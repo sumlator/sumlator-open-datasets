@@ -136,6 +136,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
   - [Global TLD Economy & Security Index (80 TLDs, 18.52M Domains)](https://gist.github.com/tqpqpqp/08dfe7ea4a3898856562c2077d346d38)
   - [Zero-Auth Developer Cheat Sheet (MCP, CLI, DuckDB, GitHub Action, Sheets)](https://gist.github.com/tqpqpqp/c1a661e0c4f3076045db431861a4eed2)
   - [10-Query Live-Tested DuckDB SQL Cookbook (Standalone Runnable Script)](https://gist.github.com/tqpqpqp/f5241b53f3b5dd2ab982f49d535ff075)
+  - [1-Page Media, Newsletter & Researcher Fact Sheet (2026-12)](https://gist.github.com/tqpqpqp/ab1d77e9648879ea14509882391c2450)
 
 ## Citation
 
