@@ -1,103 +1,103 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/ai-crawler-blocking-6m.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/ai-crawler-blocking-6m.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/backlinks-126m-csr-benchmarks.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/backlinks-126m-csr-benchmarks.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/country-web-security-index-2026.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/country-web-security-index-2026.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/cve-backporting-noise-6m.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/cve-backporting-noise-6m.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/dns-email-ca-enterprise-skew-6m.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/dns-email-ca-enterprise-skew-6m.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/ecommerce-cms-tiers-6m.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/ecommerce-cms-tiers-6m.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/hosting-asn-security-posture-6m.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/hosting-asn-security-posture-6m.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/modern-web-protocols-frameworks-6m.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/modern-web-protocols-frameworks-6m.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/ownership-signal-precision-4m.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/ownership-signal-precision-4m.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/payments-analytics-cmp-6m.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/payments-analytics-cmp-6m.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/tld-economy-19m-2026.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/tld-economy-19m-2026.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/web-centralization-cloud-asn-6m.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/web-centralization-cloud-asn-6m.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/web-tech-cooccurrence-gravity-4m.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/web-tech-cooccurrence-gravity-4m.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/multisource-web-ranking-divergence-19m.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/multisource-web-ranking-divergence-19m.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/infra-spof-concentration-6m.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/infra-spof-concentration-6m.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tqpqpqp.github.io/sumlator-open-datasets/charts/gdpr-cmp-analytics-adtech-density-4m.svg</loc>
+    <loc>https://sumlator.github.io/sumlator-open-datasets/charts/gdpr-cmp-analytics-adtech-density-4m.svg</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

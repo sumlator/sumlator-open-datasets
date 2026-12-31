@@ -171,5 +171,5 @@
 
   <line x1="56" y1="606" x2="1144" y2="606" stroke="#CBD5E1" stroke-width="1"/>
   <text x="56" y="630" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">robots.txt directives only (lower bound vs WAF/edge blocks). Zero PII or domain lists.</text>
-  <text x="1144" y="630" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0F172A">sumlator.com/reports · tqpqpqp/sumlator-open-datasets</text>
+  <text x="1144" y="630" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0F172A">sumlator.com/reports · sumlator/sumlator-open-datasets</text>
 </svg>

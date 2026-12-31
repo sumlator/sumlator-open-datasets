@@ -3,9 +3,9 @@
 Every query below executes directly against Sumlator's live **CC BY 4.0** ZSTD-compressed Parquet files hosted on GitHub — **zero API key, zero sign-up, zero manual download**.
 
 - **Full SQL script:** [`top_10_web_intel_queries.sql`](./top_10_web_intel_queries.sql)
-- **Open Data Portal & 11 Charts:** https://tqpqpqp.github.io/sumlator-open-datasets/
+- **Open Data Portal & 11 Charts:** https://sumlator.github.io/sumlator-open-datasets/
 - **Live Interactive Explorer:** https://sumlator.com/datasets · https://sumlator.com/reports
-- **Verification:** All 10/10 queries executed live via DuckDB against `raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/*.parquet` on `2026-12-31` (**zero PII, zero per-CVE domain target lists**).
+- **Verification:** All 10/10 queries executed live via DuckDB against `raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/*.parquet` on `2026-12-31` (**zero PII, zero per-CVE domain target lists**).
 
 ```bash
 # Run all 10 queries locally in one command:
@@ -21,7 +21,7 @@ Ranks Top 80 IANA Root TLDs by 5-signal Security Maturity Index (`.sg` 53.5, `.g
 ```sql
 SELECT tld, tld_class, ranked_domains, elite_density_top_100k_pct,
        security_maturity_index, nextjs_pct, wordpress_pct
-FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet')
+FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet')
 ORDER BY security_maturity_index DESC
 LIMIT 10;
 ```
@@ -39,7 +39,7 @@ Separates Cloudflare Anycast (`AS13335`) from physical hosting across 35 countri
 ```sql
 SELECT slug AS country_code, total_sites, cloudflare_asn13335_pct,
        raw_domestic_ip_pct, ex_cf_domestic_ip_pct, ex_cf_us_ip_pct
-FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-centralization-cloud-asn-6m-2026-12.parquet')
+FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-centralization-cloud-asn-6m-2026-12.parquet')
 WHERE record_type = 'hosting_sovereignty'
 ORDER BY ex_cf_domestic_ip_pct DESC
 LIMIT 10;
@@ -60,7 +60,7 @@ SELECT category, name,
        MAX(CASE WHEN rank_tier = 'all' THEN adoption_pct END) AS all_pct,
        MAX(CASE WHEN rank_tier = 'top_10k' THEN adoption_pct END) AS top10k_pct,
        MAX(CASE WHEN rank_tier = 'top_1k' THEN adoption_pct END) AS top1k_pct
-FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.parquet')
+FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.parquet')
 WHERE category IN ('frontend_framework', 'cms_platform', 'legacy_js')
 GROUP BY category, name
 ORDER BY top1k_pct DESC
@@ -82,7 +82,7 @@ SELECT bot_or_metric AS bot_name, bot_role,
        MAX(CASE WHEN segment_slug = 'all' THEN disallow_pct END) AS all_block_pct,
        MAX(CASE WHEN segment_slug = 'top_10k' THEN disallow_pct END) AS top10k_block_pct,
        MAX(CASE WHEN segment_slug = 'top_1k' THEN disallow_pct END) AS top1k_block_pct
-FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.parquet')
+FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.parquet')
 WHERE segment_type = 'rank_tier' AND bot_role IN ('training', 'search')
 GROUP BY bot_or_metric, bot_role
 ORDER BY top1k_block_pct DESC;
@@ -104,7 +104,7 @@ SELECT confidence_tier,
        COUNT(*) FILTER (WHERE is_kev) AS kev_rows,
        SUM(affected_sites) AS total_site_cve_matches,
        MAX(affected_sites) AS max_single_cve_sites
-FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.parquet')
+FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.parquet')
 GROUP BY confidence_tier
 ORDER BY total_site_cve_matches DESC;
 ```
@@ -120,7 +120,7 @@ Compares Let's Encrypt & Google Trust Services (`~87%` overall duopoly) against 
 
 ```sql
 SELECT name, all_count, all_pct, top_10k_count, top_10k_pct, top_10k_vs_all_ratio
-FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.parquet')
+FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.parquet')
 WHERE ecosystem = 'ca_issuer'
 ORDER BY all_count DESC
 LIMIT 10;
@@ -139,7 +139,7 @@ Ranks 64 countries (`n >= 2,000` reachable sites each, grouped by CrUX `primary_
 ```sql
 SELECT country_code, country_name, crawled_sites, security_maturity_index,
        grade_a_or_aplus_pct, dmarc_pct, http3_pct, nextjs_pct
-FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/country-web-security-and-stack-index-2026-12.parquet')
+FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/country-web-security-and-stack-index-2026-12.parquet')
 ORDER BY security_maturity_index DESC
 LIMIT 10;
 ```
@@ -157,7 +157,7 @@ Identifies top net technology gainers (`Cloudflare`, `Astro`, `Shopify`) and ret
 ```sql
 SELECT group_category, name, mig_before_sites, mig_after_sites,
        mig_joined_sites, mig_left_sites, mig_net_change, mig_retention_pct
-FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/ecommerce-cms-and-migrations-6m-2026-12.parquet')
+FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ecommerce-cms-and-migrations-6m-2026-12.parquet')
 WHERE record_type = 'longitudinal_migration'
 ORDER BY mig_net_change DESC
 LIMIT 10;
@@ -176,7 +176,7 @@ Measures top Cookie CMP platforms and how often Google Analytics / GTM tags stil
 ```sql
 SELECT name, adopted_sites, adoption_pct, top_10k_vs_all_ratio,
        cooccurs_ga_or_gtm_sites, cooccurs_ga_or_gtm_pct
-FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.parquet')
+FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.parquet')
 WHERE category = 'cookie_cmp' AND rank_tier = 'all'
 ORDER BY adopted_sites DESC
 LIMIT 10;
@@ -195,7 +195,7 @@ Compares cross-domain linkage signals (`ads.txt`, favicon hashes, verification t
 ```sql
 SELECT slug, name, total_rows, distinct_domains,
        shared_identifier_pct, avg_confidence
-FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.parquet')
+FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.parquet')
 WHERE record_type = 'ownership_signal_type'
 ORDER BY total_rows DESC
 LIMIT 10;

@@ -5,7 +5,7 @@ title: "Sumlator Open Web Intelligence Datasets"
 version: "2026.12"
 date-released: "2026-12-31"
 license: CC-BY-4.0
-repository-code: "https://github.com/tqpqpqp/sumlator-open-datasets"
+repository-code: "https://github.com/sumlator/sumlator-open-datasets"
 url: "https://sumlator.com/datasets"
 authors:
   - name: "Sumlator"

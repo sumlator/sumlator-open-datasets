@@ -133,5 +133,5 @@
   <rect x="710" y="568" width="278.5" height="11" rx="1.5" fill="#e4e4e7" stroke="#52525b" stroke-width="1"/>
   <text class="meta" x="995.5" y="577">76.3% v6</text>
   <line x1="32" y1="630" x2="1168" y2="630" stroke="#e4e4e7" stroke-width="1"/>
-  <text class="foot" x="32" y="651">Source: Sumlator Open Datasets (v2026.12, CC BY 4.0) · hosting-asn-security-posture-6m-2026-12.parquet · github.com/tqpqpqp/sumlator-open-datasets · sumlator.com/atlas</text>
+  <text class="foot" x="32" y="651">Source: Sumlator Open Datasets (v2026.12, CC BY 4.0) · hosting-asn-security-posture-6m-2026-12.parquet · github.com/sumlator/sumlator-open-datasets · sumlator.com/atlas</text>
 </svg>
