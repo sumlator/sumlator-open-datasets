@@ -6,7 +6,7 @@ All files in this repository are licensed under **[Creative Commons Attribution 
 
 ---
 
-## Latest Snapshot (`2026-12` — 10 Datasets)
+## Latest Snapshot (`2026-12` — 11 Datasets)
 
 | Dataset | Format | Rows | What's Inside |
 |---|---|---:|---|
@@ -18,6 +18,7 @@ All files in this repository are licensed under **[Creative Commons Attribution 
 | `2026-12/web-tech-stack-and-security-posture-6m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 358 | Aggregate HTTP security header posture (Grades A+..F, HSTS, CSP, TLS validity) across 57 major CMS/frameworks/CDNs (6.62M crawled / 3.74M graded) + Top 300 tech market share (**zero PII / zero domains**) |
 | `2026-12/ai-crawlers-and-llms-txt-6m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 300 | Aggregate `robots.txt` blocking rates for 7 major AI crawlers (`GPTBot`, `ClaudeBot`, `CCBot`, `Google-Extended`, `Applebot-Extended`, `PerplexityBot`, `OAI-SearchBot`) and `/llms.txt` across 2.31M checked domains by 5 rank tiers (All..Top 1K) & 25 industry categories (**zero PII / zero domains**) |
 | `2026-12/modern-web-protocols-and-frameworks-6m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 150 | Aggregate adoption of HTTP/3, IPv6, HSTS, CSP, DNSSEC, CAA, and 19 major frameworks/CMS (`Next.js`, `React`, `Vue`, `Astro`, `Nuxt`, `Svelte`, `Angular`, `Laravel`, `Django`, `Rails`, `WordPress`, `Shopify`, `Webflow`) across 5 rank tiers (`All`..`Top 1K`; **zero PII / zero domains**) |
+| `2026-12/payments-analytics-cmp-and-b2b-6m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 250 | Aggregate adoption across 3.78M reachable HTTP sites for 11 payment rails, 13 analytics/replay platforms, 11 Cookie Consent CMPs (with static initial-HTML GA/GTM co-occurrence), 8 B2B commercial `site_paths`, and 7 Schema.org types across 5 rank tiers (**zero PII / zero domains**) |
 | `2026-12/security-headers-and-email-auth` | `.parquet`, `.csv.gz` | 68 | SPF, DMARC, DNSSEC, IPv6, CAA, HSTS, CSP, and Security Grade (`A+..F`) adoption breakdowns across rank tiers |
 | `2026-12/ai-bot-blocking-and-llms-txt` | `.parquet`, `.csv.gz` | 28 | `robots.txt` allow/disallow statistics for 7 major AI crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `CCBot`, `OAI-SearchBot`, `Applebot-Extended`) and `/llms.txt` adoption |
 
@@ -95,6 +96,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
 - **[Brand Ownership Signal Precision vs Mega-Hub Leakage (`4.67M` Signals)](./charts/ownership-signal-precision-4m.svg)**
 - **[AI Crawler Blocking & Training-vs-Search Split (`2.31M` Checked Domains)](./charts/ai-crawler-blocking-6m.svg)**
 - **[Modern Web Protocols & Framework Adoption by Rank Tier (`3.77M` HTTP Sites)](./charts/modern-web-protocols-frameworks-6m.svg)**
+- **[Payments, Analytics, Cookie Consent CMP & B2B Signals (`3.78M` HTTP Sites)](./charts/payments-analytics-cmp-6m.svg)**
 
 ![Web CVE OS-Backport Noise](./charts/cve-backporting-noise-6m.svg)
 ![DNS Email CA Enterprise Skew](./charts/dns-email-ca-enterprise-skew-6m.svg)
@@ -104,6 +106,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
 
 ## Companion Open Tools & Live Access
 
+- **Interactive Open-Data Portal (GitHub Pages):** https://tqpqpqp.github.io/sumlator-open-datasets/
 - **Web Datasets & Methodology:** https://sumlator.com/datasets
 - **Empirical Studies (SHA-256 verified):** https://sumlator.com/reports
 - **Raw Web Stack Search Engine:** https://sumlator.com/explorer
@@ -117,6 +120,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
   - [126.1M Backlinks CSR + Categories & Ownership Clusters](https://gist.github.com/tqpqpqp/417197a30acb94bd4cf20ebb632a0c92)
   - [AI Crawler Blocking & Training-vs-Search Split (2.31M Sites)](https://gist.github.com/tqpqpqp/5e6ac5387baf800dc44669706a6a17d3)
   - [Modern Web Protocols & Framework Adoption (Next.js vs WordPress in Top 10K)](https://gist.github.com/tqpqpqp/3276e13a80e3c0b6bdbf46339609dea7)
+  - [Payments, Analytics, Cookie Consent CMP & B2B Signals (3.78M Sites)](https://gist.github.com/tqpqpqp/71fe4fe8c91da157e5f6d7e3536e0e3e)
 
 ## Citation
 
