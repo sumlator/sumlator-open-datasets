@@ -1,0 +1,692 @@
+period,measured_at,ecosystem,slug,name,denominator_basis,all_total,all_count,all_pct,top_10k_total,top_10k_count,top_10k_pct,top_100k_total,top_100k_count,top_100k_pct,top_1m_total,top_1m_count,top_1m_pct,top_10k_vs_all_ratio
+2026-12,2026-12-31T02:34:46Z,dns_auth_signal,spf_all_probed,SPF (v=spf1) — All Probed,domain_dns_signals_all_probed,6015537,2192053,36.4399,10502,8127,77.3853,107436,72313,67.308,1003152,143649,14.3198,2.124
+2026-12,2026-12-31T02:34:46Z,dns_auth_signal,spf_dns_ok,SPF (v=spf1) — Resolved (dns_status=ok),domain_dns_signals_status_ok,3961776,2189209,55.2583,10459,8122,77.6556,106850,72251,67.6191,285640,143542,50.2528,1.405
+2026-12,2026-12-31T02:34:46Z,dns_auth_signal,dmarc_all_probed,DMARC (_dmarc) — All Probed,domain_dns_signals_all_probed,6015537,1525849,25.3651,10502,7760,73.8907,107436,65979,61.4124,1003152,131561,13.1148,2.913
+2026-12,2026-12-31T02:34:46Z,dns_auth_signal,dmarc_dns_ok,DMARC (_dmarc) — Resolved (dns_status=ok),domain_dns_signals_status_ok,3961776,1525123,38.4959,10459,7757,74.1658,106850,65936,61.7089,285640,131487,46.0324,1.927
+2026-12,2026-12-31T02:34:46Z,dns_auth_signal,bimi_all_probed,BIMI (default._bimi) — All Probed,domain_dns_signals_all_probed,6015537,1756,0.0292,10502,22,0.2095,107436,440,0.4095,1003152,440,0.0439,7.175
+2026-12,2026-12-31T02:34:46Z,dns_auth_signal,bimi_dns_ok,BIMI (default._bimi) — Resolved (dns_status=ok),domain_dns_signals_status_ok,3961776,1754,0.0443,10459,22,0.2103,106850,440,0.4118,285640,440,0.154,4.747
+2026-12,2026-12-31T02:34:46Z,dns_auth_signal,ipv6_all_probed,IPv6 (AAAA) — All Probed,domain_dns_signals_all_probed,6015537,1289483,21.4359,10502,3250,30.9465,107436,32822,30.5503,1003152,88198,8.7921,1.444
+2026-12,2026-12-31T02:34:46Z,dns_auth_signal,ipv6_dns_ok,IPv6 (AAAA) — Resolved (dns_status=ok),domain_dns_signals_status_ok,3961776,1289401,32.546,10459,3250,31.0737,106850,32819,30.715,285640,88192,30.8752,0.955
+2026-12,2026-12-31T02:34:46Z,dns_status,status_ok,DNS Resolution Status: ok,domain_dns_signals_all_probed,6015537,3961776,65.8591,10502,10459,99.5906,107436,106850,99.4546,1003152,285640,28.4742,1.512
+2026-12,2026-12-31T02:34:46Z,dns_status,status_timeout,DNS Resolution Status: timeout,domain_dns_signals_all_probed,6015537,1901421,31.6085,10502,3,0.0286,107436,37,0.0344,1003152,703621,70.141,0.001
+2026-12,2026-12-31T02:34:46Z,dns_status,status_nxdomain,DNS Resolution Status: nxdomain,domain_dns_signals_all_probed,6015537,75431,1.2539,10502,13,0.1238,107436,174,0.162,1003152,1971,0.1965,0.099
+2026-12,2026-12-31T02:34:46Z,dns_status,status_empty,DNS Resolution Status: empty,domain_dns_signals_all_probed,6015537,71786,1.1933,10502,16,0.1524,107436,253,0.2355,1003152,11673,1.1636,0.128
+2026-12,2026-12-31T02:34:46Z,dns_status,status_ssrf_blocked,DNS Resolution Status: ssrf_blocked,domain_dns_signals_all_probed,6015537,5123,0.0852,10502,11,0.1047,107436,122,0.1136,1003152,247,0.0246,1.229
+2026-12,2026-12-31T02:34:46Z,dns_provider,cloudflare,Cloudflare,combined_dns_and_tech_cache,4839298,1154238,23.8514,10513,2270,21.5923,108216,31291,28.9153,389234,86558,22.238,0.905
+2026-12,2026-12-31T02:34:46Z,dns_provider,godaddy,GoDaddy,combined_dns_and_tech_cache,4839298,246002,5.0834,10513,132,1.2556,108216,2806,2.593,389234,9267,2.3808,0.247
+2026-12,2026-12-31T02:34:46Z,dns_provider,aws-route-53,AWS Route 53,combined_dns_and_tech_cache,4839298,127005,2.6245,10513,2128,20.2416,108216,16143,14.9174,389234,26733,6.8681,7.713
+2026-12,2026-12-31T02:34:46Z,dns_provider,ovhcloud,OVHcloud,combined_dns_and_tech_cache,4839298,51091,1.0558,10513,10,0.0951,108216,360,0.3327,389234,1367,0.3512,0.09
+2026-12,2026-12-31T02:34:46Z,dns_provider,ionos,IONOS,combined_dns_and_tech_cache,4839298,50029,1.0338,10513,23,0.2188,108216,167,0.1543,389234,210,0.054,0.212
+2026-12,2026-12-31T02:34:46Z,dns_provider,hostinger,Hostinger,combined_dns_and_tech_cache,4839298,41629,0.8602,10513,27,0.2568,108216,106,0.098,389234,211,0.0542,0.299
+2026-12,2026-12-31T02:34:46Z,dns_provider,namecheap,Namecheap,combined_dns_and_tech_cache,4839298,41602,0.8597,10513,29,0.2758,108216,497,0.4593,389234,1824,0.4686,0.321
+2026-12,2026-12-31T02:34:46Z,dns_provider,google-cloud-dns,Google Cloud DNS,combined_dns_and_tech_cache,4839298,40595,0.8389,10513,246,2.34,108216,1684,1.5561,389234,3342,0.8586,2.789
+2026-12,2026-12-31T02:34:46Z,dns_provider,siteground,SiteGround,combined_dns_and_tech_cache,4839298,30937,0.6393,10513,12,0.1141,108216,75,0.0693,389234,100,0.0257,0.178
+2026-12,2026-12-31T02:34:46Z,dns_provider,ns1,NS1,combined_dns_and_tech_cache,4839298,26844,0.5547,10513,238,2.2639,108216,1089,1.0063,389234,1654,0.4249,4.081
+2026-12,2026-12-31T02:34:46Z,dns_provider,all-inkl,ALL-INKL,combined_dns_and_tech_cache,4839298,22515,0.4653,10513,12,0.1141,108216,40,0.037,389234,57,0.0146,0.245
+2026-12,2026-12-31T02:34:46Z,dns_provider,azure-dns,Azure DNS,combined_dns_and_tech_cache,4839298,21616,0.4467,10513,187,1.7788,108216,2002,1.85,389234,3492,0.8971,3.982
+2026-12,2026-12-31T02:34:46Z,dns_provider,strato,Strato,combined_dns_and_tech_cache,4839298,19849,0.4102,10513,6,0.0571,108216,39,0.036,389234,47,0.0121,0.139
+2026-12,2026-12-31T02:34:46Z,dns_provider,bluehost,Bluehost,combined_dns_and_tech_cache,4839298,18504,0.3824,10513,13,0.1237,108216,55,0.0508,389234,74,0.019,0.323
+2026-12,2026-12-31T02:34:46Z,dns_provider,dreamhost,DreamHost,combined_dns_and_tech_cache,4839298,18451,0.3813,10513,10,0.0951,108216,110,0.1016,389234,125,0.0321,0.249
+2026-12,2026-12-31T02:34:46Z,dns_provider,gandi,Gandi,combined_dns_and_tech_cache,4839298,18317,0.3785,10513,33,0.3139,108216,475,0.4389,389234,1096,0.2816,0.829
+2026-12,2026-12-31T02:34:46Z,dns_provider,aruba-it,Aruba.it,combined_dns_and_tech_cache,4839298,16736,0.3458,10513,4,0.038,108216,63,0.0582,389234,76,0.0195,0.11
+2026-12,2026-12-31T02:34:46Z,dns_provider,xserver,Xserver,combined_dns_and_tech_cache,4839298,15846,0.3274,10513,3,0.0285,108216,19,0.0176,389234,25,0.0064,0.087
+2026-12,2026-12-31T02:34:46Z,dns_provider,tencent-dnspod,Tencent DNSPod,combined_dns_and_tech_cache,4839298,14240,0.2943,10513,76,0.7229,108216,448,0.414,389234,919,0.2361,2.456
+2026-12,2026-12-31T02:34:46Z,dns_provider,sakura-internet,Sakura Internet,combined_dns_and_tech_cache,4839298,13203,0.2728,10513,2,0.019,108216,37,0.0342,389234,59,0.0152,0.07
+2026-12,2026-12-31T02:34:46Z,dns_provider,infomaniak,Infomaniak,combined_dns_and_tech_cache,4839298,11387,0.2353,10513,3,0.0285,108216,44,0.0407,389234,55,0.0141,0.121
+2026-12,2026-12-31T02:34:46Z,dns_provider,alibaba-cloud-dns,Alibaba Cloud DNS,combined_dns_and_tech_cache,4839298,11075,0.2289,10513,99,0.9417,108216,997,0.9213,389234,1763,0.4529,4.114
+2026-12,2026-12-31T02:34:46Z,dns_provider,hostgator,Hostgator,combined_dns_and_tech_cache,4839298,10779,0.2227,10513,7,0.0666,108216,25,0.0231,389234,35,0.009,0.299
+2026-12,2026-12-31T02:34:46Z,dns_provider,one-com,One.com,combined_dns_and_tech_cache,4839298,10315,0.2132,10513,3,0.0285,108216,32,0.0296,389234,37,0.0095,0.134
+2026-12,2026-12-31T02:34:46Z,dns_provider,digitalocean,DigitalOcean,combined_dns_and_tech_cache,4839298,10108,0.2089,10513,9,0.0856,108216,217,0.2005,389234,608,0.1562,0.41
+2026-12,2026-12-31T02:34:46Z,dns_provider,akamai,Akamai,combined_dns_and_tech_cache,4839298,9600,0.1984,10513,655,6.2304,108216,2910,2.6891,389234,3762,0.9665,31.403
+2026-12,2026-12-31T02:34:46Z,dns_provider,reg-ru,REG.RU,combined_dns_and_tech_cache,4839298,9037,0.1867,10513,7,0.0666,108216,146,0.1349,389234,176,0.0452,0.357
+2026-12,2026-12-31T02:34:46Z,dns_provider,hetzner,Hetzner,combined_dns_and_tech_cache,4839298,8203,0.1695,10513,6,0.0571,108216,159,0.1469,389234,351,0.0902,0.337
+2026-12,2026-12-31T02:34:46Z,dns_provider,cloudns,ClouDNS,combined_dns_and_tech_cache,4839298,7499,0.155,10513,28,0.2663,108216,378,0.3493,389234,757,0.1945,1.718
+2026-12,2026-12-31T02:34:46Z,dns_provider,dns-made-easy,DNS Made Easy,combined_dns_and_tech_cache,4839298,7244,0.1497,10513,60,0.5707,108216,618,0.5711,389234,1092,0.2806,3.812
+2026-12,2026-12-31T02:34:46Z,dns_provider,hostpoint,Hostpoint,combined_dns_and_tech_cache,4839298,5690,0.1176,10513,2,0.019,108216,15,0.0139,389234,16,0.0041,0.162
+2026-12,2026-12-31T02:34:46Z,dns_provider,ru-center,RU-CENTER,combined_dns_and_tech_cache,4839298,5609,0.1159,10513,46,0.4376,108216,376,0.3475,389234,767,0.1971,3.776
+2026-12,2026-12-31T02:34:46Z,dns_provider,vercel,Vercel,combined_dns_and_tech_cache,4839298,5151,0.1064,10513,4,0.038,108216,71,0.0656,389234,244,0.0627,0.357
+2026-12,2026-12-31T02:34:46Z,dns_provider,mittwald,Mittwald,combined_dns_and_tech_cache,4839298,5085,0.1051,10513,1,0.0095,108216,14,0.0129,389234,19,0.0049,0.09
+2026-12,2026-12-31T02:34:46Z,dns_provider,ultradns,UltraDNS,combined_dns_and_tech_cache,4839298,5084,0.1051,10513,133,1.2651,108216,891,0.8234,389234,1252,0.3217,12.037
+2026-12,2026-12-31T02:34:46Z,dns_provider,juming,Juming,combined_dns_and_tech_cache,4839298,4668,0.0965,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,ventraip,VentraIP,combined_dns_and_tech_cache,4839298,4447,0.0919,10513,0,0.0,108216,7,0.0065,389234,9,0.0023,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,gname,Gname,combined_dns_and_tech_cache,4839298,4419,0.0913,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,akamai-linode,Akamai / Linode,combined_dns_and_tech_cache,4839298,4065,0.084,10513,8,0.0761,108216,133,0.1229,389234,317,0.0814,0.906
+2026-12,2026-12-31T02:34:46Z,dns_provider,world4you,World4You,combined_dns_and_tech_cache,4839298,2180,0.045,10513,0,0.0,108216,2,0.0018,389234,3,0.0008,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,liquid-web,Liquid Web,combined_dns_and_tech_cache,4839298,2002,0.0414,10513,0,0.0,108216,27,0.025,389234,32,0.0082,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,superhosting-bg,SuperHosting.BG,combined_dns_and_tech_cache,4839298,1684,0.0348,10513,2,0.019,108216,7,0.0065,389234,13,0.0033,0.546
+2026-12,2026-12-31T02:34:46Z,dns_provider,webempresa,Webempresa,combined_dns_and_tech_cache,4839298,1482,0.0306,10513,1,0.0095,108216,4,0.0037,389234,5,0.0013,0.31
+2026-12,2026-12-31T02:34:46Z,dns_provider,proserve,Proserve,combined_dns_and_tech_cache,4839298,1244,0.0257,10513,0,0.0,108216,6,0.0055,389234,6,0.0015,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,constellix,Constellix,combined_dns_and_tech_cache,4839298,1241,0.0256,10513,23,0.2188,108216,141,0.1303,389234,288,0.074,8.547
+2026-12,2026-12-31T02:34:46Z,dns_provider,fastly-foundationdns,Fastly / FoundationDNS,combined_dns_and_tech_cache,4839298,1195,0.0247,10513,75,0.7134,108216,317,0.2929,389234,467,0.12,28.883
+2026-12,2026-12-31T02:34:46Z,dns_provider,dandomain-hosting,DanDomain hosting,combined_dns_and_tech_cache,4839298,1051,0.0217,10513,1,0.0095,108216,12,0.0111,389234,16,0.0041,0.438
+2026-12,2026-12-31T02:34:46Z,dns_provider,network-solutions,Network Solutions,combined_dns_and_tech_cache,4839298,1007,0.0208,10513,0,0.0,108216,28,0.0259,389234,28,0.0072,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,pa-vietnam,PA Vietnam,combined_dns_and_tech_cache,4839298,979,0.0202,10513,0,0.0,108216,16,0.0148,389234,73,0.0188,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,wix,Wix,combined_dns_and_tech_cache,4839298,971,0.0201,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,contabo,Contabo,combined_dns_and_tech_cache,4839298,947,0.0196,10513,2,0.019,108216,4,0.0037,389234,6,0.0015,0.969
+2026-12,2026-12-31T02:34:46Z,dns_provider,ptisp,PTisp,combined_dns_and_tech_cache,4839298,857,0.0177,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,mat-bao,Mat Bao,combined_dns_and_tech_cache,4839298,781,0.0161,10513,1,0.0095,108216,7,0.0065,389234,40,0.0103,0.59
+2026-12,2026-12-31T02:34:46Z,dns_provider,quic-cloud,QUIC.cloud,combined_dns_and_tech_cache,4839298,756,0.0156,10513,2,0.019,108216,4,0.0037,389234,4,0.001,1.218
+2026-12,2026-12-31T02:34:46Z,dns_provider,natro,Natro,combined_dns_and_tech_cache,4839298,691,0.0143,10513,2,0.019,108216,4,0.0037,389234,8,0.0021,1.329
+2026-12,2026-12-31T02:34:46Z,dns_provider,vultr,Vultr,combined_dns_and_tech_cache,4839298,651,0.0135,10513,0,0.0,108216,11,0.0102,389234,14,0.0036,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,ans,ANS,combined_dns_and_tech_cache,4839298,623,0.0129,10513,0,0.0,108216,20,0.0185,389234,20,0.0051,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,oracle-dyn,Oracle Dyn,combined_dns_and_tech_cache,4839298,586,0.0121,10513,0,0.0,108216,10,0.0092,389234,35,0.009,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,51dns,51DNS,combined_dns_and_tech_cache,4839298,558,0.0115,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,google-dns,Google DNS,combined_dns_and_tech_cache,4839298,544,0.0112,10513,258,2.4541,108216,353,0.3262,389234,407,0.1046,219.116
+2026-12,2026-12-31T02:34:46Z,dns_provider,hostiq,Hostiq,combined_dns_and_tech_cache,4839298,498,0.0103,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,fastcomet,FastComet,combined_dns_and_tech_cache,4839298,467,0.0097,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,spaceship,Spaceship,combined_dns_and_tech_cache,4839298,465,0.0096,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,swizzonic,Swizzonic,combined_dns_and_tech_cache,4839298,461,0.0095,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,west-cn,West.cn,combined_dns_and_tech_cache,4839298,438,0.0091,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,meta-dns,Meta DNS,combined_dns_and_tech_cache,4839298,417,0.0086,10513,18,0.1712,108216,44,0.0407,389234,71,0.0182,19.907
+2026-12,2026-12-31T02:34:46Z,dns_provider,afternic,Afternic,combined_dns_and_tech_cache,4839298,402,0.0083,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,wordpress-com,WordPress.com,combined_dns_and_tech_cache,4839298,373,0.0077,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,onamae-com-gmo,Onamae.com (GMO),combined_dns_and_tech_cache,4839298,366,0.0076,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,turhost,Turhost,combined_dns_and_tech_cache,4839298,345,0.0071,10513,1,0.0095,108216,1,0.0009,389234,2,0.0005,1.338
+2026-12,2026-12-31T02:34:46Z,dns_provider,taoa,Taoa,combined_dns_and_tech_cache,4839298,342,0.0071,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,365-hk,365.HK,combined_dns_and_tech_cache,4839298,290,0.006,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,parkingcrew,ParkingCrew,combined_dns_and_tech_cache,4839298,283,0.0058,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,namebright,NameBright,combined_dns_and_tech_cache,4839298,278,0.0057,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,letshost,LetsHost,combined_dns_and_tech_cache,4839298,258,0.0053,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,transip,TransIP,combined_dns_and_tech_cache,4839298,251,0.0052,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,loopia,Loopia,combined_dns_and_tech_cache,4839298,240,0.005,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,csc,CSC,combined_dns_and_tech_cache,4839298,233,0.0048,10513,0,0.0,108216,13,0.012,389234,13,0.0033,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,todaynic,Todaynic,combined_dns_and_tech_cache,4839298,229,0.0047,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,above-com,Above.com,combined_dns_and_tech_cache,4839298,228,0.0047,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,xin-net,Xin Net,combined_dns_and_tech_cache,4839298,227,0.0047,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,register-com,Register.com,combined_dns_and_tech_cache,4839298,217,0.0045,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,beget,Beget,combined_dns_and_tech_cache,4839298,215,0.0044,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,o2switch,o2switch,combined_dns_and_tech_cache,4839298,210,0.0043,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,dynadot,Dynadot,combined_dns_and_tech_cache,4839298,208,0.0043,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,websupport,Websupport,combined_dns_and_tech_cache,4839298,208,0.0043,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,microsoft-365-dns,Microsoft 365 DNS,combined_dns_and_tech_cache,4839298,202,0.0042,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,internetx,InterNetX,combined_dns_and_tech_cache,4839298,189,0.0039,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,parklogic,ParkLogic,combined_dns_and_tech_cache,4839298,189,0.0039,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,hover,Hover,combined_dns_and_tech_cache,4839298,183,0.0038,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,muumuu-domain,Muumuu Domain,combined_dns_and_tech_cache,4839298,178,0.0037,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,simply-com,Simply.com,combined_dns_and_tech_cache,4839298,178,0.0037,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,enom,Enom,combined_dns_and_tech_cache,4839298,170,0.0035,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,register-it,Register.it,combined_dns_and_tech_cache,4839298,170,0.0035,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,timeweb,Timeweb,combined_dns_and_tech_cache,4839298,168,0.0035,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,home-pl,home.pl,combined_dns_and_tech_cache,4839298,166,0.0034,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,namemart,NameMart,combined_dns_and_tech_cache,4839298,162,0.0033,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,namesilo,NameSilo,combined_dns_and_tech_cache,4839298,162,0.0033,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,idcloudhost,idCloudHost,combined_dns_and_tech_cache,4839298,161,0.0033,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,dns-la,DNS.LA,combined_dns_and_tech_cache,4839298,155,0.0032,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,inmotion-hosting,InMotion Hosting,combined_dns_and_tech_cache,4839298,143,0.003,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,wedos,WEDOS,combined_dns_and_tech_cache,4839298,135,0.0028,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,apple-dns,Apple DNS,combined_dns_and_tech_cache,4839298,133,0.0027,10513,12,0.1141,108216,34,0.0314,389234,46,0.0118,42.259
+2026-12,2026-12-31T02:34:46Z,dns_provider,guru,GURU,combined_dns_and_tech_cache,4839298,132,0.0027,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,name-com,Name.com,combined_dns_and_tech_cache,4839298,132,0.0027,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,hosting-ukraine,Hosting Ukraine,combined_dns_and_tech_cache,4839298,125,0.0026,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,leaseweb,Leaseweb,combined_dns_and_tech_cache,4839298,124,0.0026,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,united-domains,united-domains,combined_dns_and_tech_cache,4839298,123,0.0025,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,openprovider,Openprovider,combined_dns_and_tech_cache,4839298,122,0.0025,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,20i,20i,combined_dns_and_tech_cache,4839298,119,0.0025,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,fasthosts,Fasthosts,combined_dns_and_tech_cache,4839298,111,0.0023,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,arsys,Arsys,combined_dns_and_tech_cache,4839298,108,0.0022,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,forpsi,Forpsi,combined_dns_and_tech_cache,4839298,107,0.0022,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,hypernode,Hypernode,combined_dns_and_tech_cache,4839298,106,0.0022,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,registro-br,Registro.br,combined_dns_and_tech_cache,4839298,103,0.0021,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,inwx,INWX,combined_dns_and_tech_cache,4839298,102,0.0021,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,maxcluster,maxcluster,combined_dns_and_tech_cache,4839298,101,0.0021,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,combell,Combell,combined_dns_and_tech_cache,4839298,97,0.002,10513,0,0.0,108216,3,0.0028,389234,3,0.0008,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,cyon,cyon,combined_dns_and_tech_cache,4839298,97,0.002,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,dinahosting,Dinahosting,combined_dns_and_tech_cache,4839298,96,0.002,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,cdmon,CDmon,combined_dns_and_tech_cache,4839298,95,0.002,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,a2-hosting,A2 Hosting,combined_dns_and_tech_cache,4839298,91,0.0019,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,eurodns,EuroDNS,combined_dns_and_tech_cache,4839298,90,0.0019,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,lolipop,Lolipop,combined_dns_and_tech_cache,4839298,87,0.0018,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,domeneshop,Domeneshop,combined_dns_and_tech_cache,4839298,86,0.0018,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,hostnet,Hostnet,combined_dns_and_tech_cache,4839298,85,0.0018,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,markmonitor,MarkMonitor,combined_dns_and_tech_cache,4839298,82,0.0017,10513,0,0.0,108216,5,0.0046,389234,5,0.0013,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,value-domain,Value Domain,combined_dns_and_tech_cache,4839298,82,0.0017,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,dondominio,DonDominio,combined_dns_and_tech_cache,4839298,81,0.0017,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,media-temple,Media Temple,combined_dns_and_tech_cache,4839298,81,0.0017,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,ename,eName,combined_dns_and_tech_cache,4839298,80,0.0017,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,schlundtech,SchlundTech,combined_dns_and_tech_cache,4839298,79,0.0016,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,greengeeks,GreenGeeks,combined_dns_and_tech_cache,4839298,76,0.0016,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,dnsimple,DNSimple,combined_dns_and_tech_cache,4839298,69,0.0014,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,alfahosting,Alfahosting,combined_dns_and_tech_cache,4839298,68,0.0014,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,sedo-parking,Sedo Parking,combined_dns_and_tech_cache,4839298,66,0.0014,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,yandex,Yandex,combined_dns_and_tech_cache,4839298,66,0.0014,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,locaweb,Locaweb,combined_dns_and_tech_cache,4839298,65,0.0013,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,netcup,netcup,combined_dns_and_tech_cache,4839298,65,0.0013,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,cafe24,Cafe24,combined_dns_and_tech_cache,4839298,64,0.0013,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,tangled-network,Tangled Network,combined_dns_and_tech_cache,4839298,64,0.0013,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,cyber-folks,cyber_Folks,combined_dns_and_tech_cache,4839298,62,0.0013,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,easydns,easyDNS,combined_dns_and_tech_cache,4839298,62,0.0013,10513,1,0.0095,108216,3,0.0028,389234,3,0.0008,7.308
+2026-12,2026-12-31T02:34:46Z,dns_provider,cpi,CPI,combined_dns_and_tech_cache,4839298,60,0.0012,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,bunny-dns,Bunny DNS,combined_dns_and_tech_cache,4839298,59,0.0012,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,names-co-uk,names.co.uk,combined_dns_and_tech_cache,4839298,58,0.0012,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,nazwa-pl,nazwa.pl,combined_dns_and_tech_cache,4839298,58,0.0012,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,jimdo,Jimdo,combined_dns_and_tech_cache,4839298,57,0.0012,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,rackspace,Rackspace,combined_dns_and_tech_cache,4839298,55,0.0011,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,bizcn,Bizcn,combined_dns_and_tech_cache,4839298,53,0.0011,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,gabia,Gabia,combined_dns_and_tech_cache,4839298,51,0.0011,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,hawk-host,Hawk Host,combined_dns_and_tech_cache,4839298,50,0.001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,heteml,Heteml,combined_dns_and_tech_cache,4839298,49,0.001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,netsons,Netsons,combined_dns_and_tech_cache,4839298,49,0.001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,webgo,webgo,combined_dns_and_tech_cache,4839298,49,0.001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,mijndomein,Mijndomein,combined_dns_and_tech_cache,4839298,48,0.001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,oderland,Oderland,combined_dns_and_tech_cache,4839298,48,0.001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,pair-networks,pair Networks,combined_dns_and_tech_cache,4839298,47,0.001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,krystal,Krystal,combined_dns_and_tech_cache,4839298,44,0.0009,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,zone-ee,Zone.ee,combined_dns_and_tech_cache,4839298,43,0.0009,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,digicert-dns,DigiCert DNS,combined_dns_and_tech_cache,4839298,42,0.0009,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,domaindiscount24,domaindiscount24,combined_dns_and_tech_cache,4839298,42,0.0009,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,resellerclub,ResellerClub,combined_dns_and_tech_cache,4839298,41,0.0008,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,ignum,Ignum,combined_dns_and_tech_cache,4839298,40,0.0008,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,joker-com,Joker.com,combined_dns_and_tech_cache,4839298,40,0.0008,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,spaceweb,SpaceWeb,combined_dns_and_tech_cache,4839298,40,0.0008,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,wikimedia-dns,Wikimedia DNS,combined_dns_and_tech_cache,4839298,40,0.0008,10513,13,0.1237,108216,15,0.0139,389234,17,0.0044,154.625
+2026-12,2026-12-31T02:34:46Z,dns_provider,sfera-networks,Sfera Networks,combined_dns_and_tech_cache,4839298,37,0.0008,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,turbify,Turbify,combined_dns_and_tech_cache,4839298,36,0.0007,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,guzel-hosting,Guzel Hosting,combined_dns_and_tech_cache,4839298,35,0.0007,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,a1-telekom-austria,A1 Telekom Austria,combined_dns_and_tech_cache,4839298,34,0.0007,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,selectel,Selectel,combined_dns_and_tech_cache,4839298,34,0.0007,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,argeweb,Argeweb,combined_dns_and_tech_cache,4839298,28,0.0006,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,arvancloud,ArvanCloud,combined_dns_and_tech_cache,4839298,28,0.0006,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,nominalia,Nominalia,combined_dns_and_tech_cache,4839298,28,0.0006,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,masterhost,Masterhost,combined_dns_and_tech_cache,4839298,27,0.0006,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,centralnic,CentralNic,combined_dns_and_tech_cache,4839298,25,0.0005,10513,19,0.1807,108216,24,0.0222,389234,25,0.0064,361.4
+2026-12,2026-12-31T02:34:46Z,dns_provider,kinghost,KingHost,combined_dns_and_tech_cache,4839298,23,0.0005,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,antagus,Antagus,combined_dns_and_tech_cache,4839298,20,0.0004,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,oracle-cloud-dns,Oracle Cloud DNS,combined_dns_and_tech_cache,4839298,19,0.0004,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,x-twitter-dns,X / Twitter DNS,combined_dns_and_tech_cache,4839298,19,0.0004,10513,4,0.038,108216,7,0.0065,389234,7,0.0018,95.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,vng-zalo-dns,VNG / Zalo DNS,combined_dns_and_tech_cache,4839298,16,0.0003,10513,5,0.0476,108216,11,0.0102,389234,12,0.0031,158.667
+2026-12,2026-12-31T02:34:46Z,dns_provider,digital-pacific,Digital Pacific,combined_dns_and_tech_cache,4839298,13,0.0003,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,hostens,Hostens,combined_dns_and_tech_cache,4839298,13,0.0003,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,com-laude,Com Laude,combined_dns_and_tech_cache,4839298,9,0.0002,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,fpt-telecom,FPT Telecom,combined_dns_and_tech_cache,4839298,9,0.0002,10513,1,0.0095,108216,6,0.0055,389234,6,0.0015,47.5
+2026-12,2026-12-31T02:34:46Z,dns_provider,zen-internet,Zen Internet,combined_dns_and_tech_cache,4839298,9,0.0002,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,dns_provider,webhostuk,WebHostUK,combined_dns_and_tech_cache,4839298,8,0.0002,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,email_provider,google-workspace,Google Workspace,combined_dns_and_tech_cache,4839298,473503,9.7845,10513,2786,26.5005,108216,22817,21.0847,389234,44208,11.3577,2.708
+2026-12,2026-12-31T02:34:46Z,email_provider,microsoft-365,Microsoft 365,combined_dns_and_tech_cache,4839298,433604,8.9601,10513,1601,15.2288,108216,18086,16.7129,389234,35283,9.0647,1.7
+2026-12,2026-12-31T02:34:46Z,email_provider,cloudflare-email,Cloudflare Email,combined_dns_and_tech_cache,4839298,45457,0.9393,10513,85,0.8085,108216,1145,1.0581,389234,4072,1.0462,0.861
+2026-12,2026-12-31T02:34:46Z,email_provider,proofpoint,Proofpoint,combined_dns_and_tech_cache,4839298,34184,0.7064,10513,678,6.4492,108216,4250,3.9273,389234,6213,1.5962,9.13
+2026-12,2026-12-31T02:34:46Z,email_provider,zoho-mail,Zoho Mail,combined_dns_and_tech_cache,4839298,25489,0.5267,10513,44,0.4185,108216,685,0.633,389234,2124,0.5457,0.795
+2026-12,2026-12-31T02:34:46Z,email_provider,godaddy-email,GoDaddy Email,combined_dns_and_tech_cache,4839298,25257,0.5219,10513,31,0.2949,108216,312,0.2883,389234,1064,0.2734,0.565
+2026-12,2026-12-31T02:34:46Z,email_provider,namecheap-private-email,Namecheap Private Email,combined_dns_and_tech_cache,4839298,23664,0.489,10513,28,0.2663,108216,510,0.4713,389234,1508,0.3874,0.545
+2026-12,2026-12-31T02:34:46Z,email_provider,mimecast,Mimecast,combined_dns_and_tech_cache,4839298,17651,0.3647,10513,220,2.0926,108216,2252,2.081,389234,3524,0.9054,5.738
+2026-12,2026-12-31T02:34:46Z,email_provider,yandex-mail,Yandex Mail,combined_dns_and_tech_cache,4839298,16165,0.334,10513,60,0.5707,108216,688,0.6358,389234,1716,0.4409,1.709
+2026-12,2026-12-31T02:34:46Z,email_provider,tencent-enterprise-mail,Tencent Enterprise Mail,combined_dns_and_tech_cache,4839298,12444,0.2571,10513,56,0.5327,108216,694,0.6413,389234,1443,0.3707,2.072
+2026-12,2026-12-31T02:34:46Z,email_provider,barracuda,Barracuda,combined_dns_and_tech_cache,4839298,11752,0.2428,10513,26,0.2473,108216,499,0.4611,389234,1044,0.2682,1.019
+2026-12,2026-12-31T02:34:46Z,email_provider,hornetsecurity,Hornetsecurity,combined_dns_and_tech_cache,4839298,8822,0.1823,10513,11,0.1046,108216,204,0.1885,389234,488,0.1254,0.574
+2026-12,2026-12-31T02:34:46Z,email_provider,rackspace-email,Rackspace Email,combined_dns_and_tech_cache,4839298,8154,0.1685,10513,16,0.1522,108216,223,0.2061,389234,549,0.141,0.903
+2026-12,2026-12-31T02:34:46Z,email_provider,fastmail,Fastmail,combined_dns_and_tech_cache,4839298,6893,0.1424,10513,25,0.2378,108216,287,0.2652,389234,571,0.1467,1.67
+2026-12,2026-12-31T02:34:46Z,email_provider,mailgun,Mailgun,combined_dns_and_tech_cache,4839298,6620,0.1368,10513,32,0.3044,108216,273,0.2523,389234,619,0.159,2.225
+2026-12,2026-12-31T02:34:46Z,email_provider,proton-mail,Proton Mail,combined_dns_and_tech_cache,4839298,6495,0.1342,10513,26,0.2473,108216,254,0.2347,389234,539,0.1385,1.843
+2026-12,2026-12-31T02:34:46Z,email_provider,amazon-ses,Amazon SES,combined_dns_and_tech_cache,4839298,6322,0.1306,10513,72,0.6849,108216,640,0.5914,389234,1171,0.3008,5.244
+2026-12,2026-12-31T02:34:46Z,email_provider,mail-ru,Mail.ru,combined_dns_and_tech_cache,4839298,4764,0.0984,10513,20,0.1902,108216,194,0.1793,389234,471,0.121,1.933
+2026-12,2026-12-31T02:34:46Z,email_provider,netease-mail,NetEase Mail,combined_dns_and_tech_cache,4839298,3369,0.0696,10513,13,0.1237,108216,176,0.1626,389234,376,0.0966,1.777
+2026-12,2026-12-31T02:34:46Z,email_provider,cisco-secure-email,Cisco Secure Email,combined_dns_and_tech_cache,4839298,3305,0.0683,10513,90,0.8561,108216,575,0.5313,389234,866,0.2225,12.534
+2026-12,2026-12-31T02:34:46Z,email_provider,apple-icloud,Apple iCloud,combined_dns_and_tech_cache,4839298,3134,0.0648,10513,4,0.038,108216,35,0.0323,389234,103,0.0265,0.586
+2026-12,2026-12-31T02:34:46Z,email_provider,yahoo-mail,Yahoo Mail,combined_dns_and_tech_cache,4839298,1595,0.033,10513,10,0.0951,108216,36,0.0333,389234,74,0.019,2.882
+2026-12,2026-12-31T02:34:46Z,email_provider,broadcom-symantec,Broadcom / Symantec,combined_dns_and_tech_cache,4839298,1136,0.0235,10513,12,0.1141,108216,130,0.1201,389234,193,0.0496,4.855
+2026-12,2026-12-31T02:34:46Z,email_provider,trellix-fireeye,Trellix / FireEye,combined_dns_and_tech_cache,4839298,407,0.0084,10513,9,0.0856,108216,71,0.0656,389234,103,0.0265,10.19
+2026-12,2026-12-31T02:34:46Z,email_provider,sendgrid,SendGrid,combined_dns_and_tech_cache,4839298,350,0.0072,10513,6,0.0571,108216,33,0.0305,389234,66,0.017,7.931
+2026-12,2026-12-31T02:34:46Z,email_provider,cloudflare-email-security,Cloudflare Email Security,combined_dns_and_tech_cache,4839298,298,0.0062,10513,18,0.1712,108216,79,0.073,389234,106,0.0272,27.613
+2026-12,2026-12-31T02:34:46Z,email_provider,dandomain-email,DanDomain email,combined_dns_and_tech_cache,4839298,249,0.0051,10513,0,0.0,108216,0,0.0,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,email_provider,postmark,Postmark,combined_dns_and_tech_cache,4839298,119,0.0025,10513,0,0.0,108216,5,0.0046,389234,8,0.0021,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,let-s-encrypt,Let's Encrypt,https_tls_checked,4061670,2489790,61.2997,7176,1723,24.0106,15356,4743,30.8869,384197,203487,52.9642,0.392
+2026-12,2026-12-31T02:34:46Z,ca_issuer,google-trust-services,Google Trust Services,https_tls_checked,4061670,1045131,25.7316,7176,1728,24.0803,15356,4189,27.2792,384197,115705,30.1161,0.936
+2026-12,2026-12-31T02:34:46Z,ca_issuer,sectigo,Sectigo,https_tls_checked,4061670,108407,2.669,7176,422,5.8807,15356,721,4.6952,384197,9663,2.5151,2.203
+2026-12,2026-12-31T02:34:46Z,ca_issuer,amazon,Amazon,https_tls_checked,4061670,95101,2.3414,7176,1108,15.4404,15356,1777,11.572,384197,16012,4.1677,6.595
+2026-12,2026-12-31T02:34:46Z,ca_issuer,digicert,DigiCert,https_tls_checked,4061670,89861,2.2124,7176,1039,14.4788,15356,1733,11.2855,384197,14367,3.7395,6.544
+2026-12,2026-12-31T02:34:46Z,ca_issuer,godaddy,GoDaddy,https_tls_checked,4061670,66749,1.6434,7176,118,1.6444,15356,233,1.5173,384197,4410,1.1478,1.001
+2026-12,2026-12-31T02:34:46Z,ca_issuer,globalsign,GlobalSign,https_tls_checked,4061670,35323,0.8697,7176,469,6.5357,15356,789,5.1381,384197,6290,1.6372,7.515
+2026-12,2026-12-31T02:34:46Z,ca_issuer,zerossl,ZeroSSL,https_tls_checked,4061670,28006,0.6895,7176,21,0.2926,15356,67,0.4363,384197,1794,0.4669,0.424
+2026-12,2026-12-31T02:34:46Z,ca_issuer,starfield-technologies,Starfield Technologies,https_tls_checked,4061670,17741,0.4368,7176,10,0.1394,15356,31,0.2019,384197,1348,0.3509,0.319
+2026-12,2026-12-31T02:34:46Z,ca_issuer,ssl-com,SSL.com,https_tls_checked,4061670,14679,0.3614,7176,89,1.2402,15356,136,0.8856,384197,1701,0.4427,3.432
+2026-12,2026-12-31T02:34:46Z,ca_issuer,trustasia,TrustAsia,https_tls_checked,4061670,14630,0.3602,7176,11,0.1533,15356,163,1.0615,384197,1564,0.4071,0.426
+2026-12,2026-12-31T02:34:46Z,ca_issuer,jprs,JPRS,https_tls_checked,4061670,7400,0.1822,7176,3,0.0418,15356,6,0.0391,384197,405,0.1054,0.229
+2026-12,2026-12-31T02:34:46Z,ca_issuer,certum-asseco,Certum (Asseco),https_tls_checked,4061670,5905,0.1454,7176,23,0.3205,15356,87,0.5666,384197,893,0.2324,2.204
+2026-12,2026-12-31T02:34:46Z,ca_issuer,harica,HARICA,https_tls_checked,4061670,4005,0.0986,7176,121,1.6862,15356,178,1.1592,384197,883,0.2298,17.101
+2026-12,2026-12-31T02:34:46Z,ca_issuer,certainly,Certainly,https_tls_checked,4061670,3519,0.0866,7176,47,0.655,15356,64,0.4168,384197,455,0.1184,7.564
+2026-12,2026-12-31T02:34:46Z,ca_issuer,gandi,Gandi,https_tls_checked,4061670,3231,0.0795,7176,19,0.2648,15356,29,0.1889,384197,341,0.0888,3.331
+2026-12,2026-12-31T02:34:46Z,ca_issuer,gogetssl,GoGetSSL,https_tls_checked,4061670,3000,0.0739,7176,5,0.0697,15356,14,0.0912,384197,472,0.1229,0.943
+2026-12,2026-12-31T02:34:46Z,ca_issuer,beijing-xinchacha,Beijing Xinchacha,https_tls_checked,4061670,2424,0.0597,7176,2,0.0279,15356,11,0.0716,384197,509,0.1325,0.467
+2026-12,2026-12-31T02:34:46Z,ca_issuer,actalis,Actalis,https_tls_checked,4061670,1904,0.0469,7176,6,0.0836,15356,12,0.0781,384197,418,0.1088,1.783
+2026-12,2026-12-31T02:34:46Z,ca_issuer,wotrus,WoTrus,https_tls_checked,4061670,1884,0.0464,7176,10,0.1394,15356,25,0.1628,384197,391,0.1018,3.004
+2026-12,2026-12-31T02:34:46Z,ca_issuer,dondominio,DonDominio,https_tls_checked,4061670,1501,0.037,7176,2,0.0279,15356,6,0.0391,384197,76,0.0198,0.754
+2026-12,2026-12-31T02:34:46Z,ca_issuer,nazwa-pl,nazwa.pl,https_tls_checked,4061670,1284,0.0316,7176,0,0.0,15356,0,0.0,384197,41,0.0107,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,perfectssl,PerfectSSL,https_tls_checked,4061670,1277,0.0314,7176,0,0.0,15356,2,0.013,384197,99,0.0258,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,entrust,Entrust,https_tls_checked,4061670,1169,0.0288,7176,34,0.4738,15356,49,0.3191,384197,241,0.0627,16.451
+2026-12,2026-12-31T02:34:46Z,ca_issuer,cloudsecure-corporation,CloudSecure Corporation,https_tls_checked,4061670,1149,0.0283,7176,0,0.0,15356,1,0.0065,384197,48,0.0125,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,nijimo-inc,"Nijimo, Inc.",https_tls_checked,4061670,1107,0.0273,7176,1,0.0139,15356,2,0.013,384197,117,0.0305,0.509
+2026-12,2026-12-31T02:34:46Z,ca_issuer,xin-net-technology-corp,Xin Net Technology Corp.,https_tls_checked,4061670,1080,0.0266,7176,0,0.0,15356,1,0.0065,384197,77,0.02,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,trust-provider,Trust Provider,https_tls_checked,4061670,858,0.0211,7176,4,0.0557,15356,6,0.0391,384197,92,0.0239,2.64
+2026-12,2026-12-31T02:34:46Z,ca_issuer,cybertrust-japan,Cybertrust Japan,https_tls_checked,4061670,773,0.019,7176,12,0.1672,15356,19,0.1237,384197,91,0.0237,8.8
+2026-12,2026-12-31T02:34:46Z,ca_issuer,csc,CSC,https_tls_checked,4061670,728,0.0179,7176,8,0.1115,15356,13,0.0847,384197,114,0.0297,6.229
+2026-12,2026-12-31T02:34:46Z,ca_issuer,ssltrus,sslTrus,https_tls_checked,4061670,657,0.0162,7176,2,0.0279,15356,7,0.0456,384197,106,0.0276,1.722
+2026-12,2026-12-31T02:34:46Z,ca_issuer,cyber-folks,cyber_Folks,https_tls_checked,4061670,565,0.0139,7176,2,0.0279,15356,3,0.0195,384197,58,0.0151,2.007
+2026-12,2026-12-31T02:34:46Z,ca_issuer,shoper-s-a,Shoper S.A.,https_tls_checked,4061670,523,0.0129,7176,0,0.0,15356,0,0.0,384197,23,0.006,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,swisssign,SwissSign,https_tls_checked,4061670,487,0.012,7176,1,0.0139,15356,4,0.026,384197,74,0.0193,1.158
+2026-12,2026-12-31T02:34:46Z,ca_issuer,home-pl,home.pl,https_tls_checked,4061670,445,0.011,7176,1,0.0139,15356,2,0.013,384197,50,0.013,1.264
+2026-12,2026-12-31T02:34:46Z,ca_issuer,dnspod-inc,"DNSPod, Inc.",https_tls_checked,4061670,436,0.0107,7176,3,0.0418,15356,14,0.0912,384197,120,0.0312,3.907
+2026-12,2026-12-31T02:34:46Z,ca_issuer,xserver-inc,XServer Inc.,https_tls_checked,4061670,432,0.0106,7176,1,0.0139,15356,1,0.0065,384197,16,0.0042,1.311
+2026-12,2026-12-31T02:34:46Z,ca_issuer,microsoft,Microsoft,https_tls_checked,4061670,412,0.0101,7176,41,0.5713,15356,49,0.3191,384197,131,0.0341,56.564
+2026-12,2026-12-31T02:34:46Z,ca_issuer,network-solutions,Network Solutions,https_tls_checked,4061670,370,0.0091,7176,1,0.0139,15356,1,0.0065,384197,42,0.0109,1.527
+2026-12,2026-12-31T02:34:46Z,ca_issuer,ssl2buy-emea-llc,SSL2BUY EMEA LLC,https_tls_checked,4061670,364,0.009,7176,0,0.0,15356,4,0.026,384197,58,0.0151,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,cfca,CFCA,https_tls_checked,4061670,346,0.0085,7176,2,0.0279,15356,4,0.026,384197,84,0.0219,3.282
+2026-12,2026-12-31T02:34:46Z,ca_issuer,secom-trust-systems,SECOM Trust Systems,https_tls_checked,4061670,344,0.0085,7176,1,0.0139,15356,3,0.0195,384197,40,0.0104,1.635
+2026-12,2026-12-31T02:34:46Z,ca_issuer,telekom-security,Telekom Security,https_tls_checked,4061670,332,0.0082,7176,7,0.0975,15356,16,0.1042,384197,93,0.0242,11.89
+2026-12,2026-12-31T02:34:46Z,ca_issuer,joyssl-limited,JoySSL Limited,https_tls_checked,4061670,329,0.0081,7176,0,0.0,15356,0,0.0,384197,42,0.0109,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,twca,TWCA,https_tls_checked,4061670,325,0.008,7176,0,0.0,15356,4,0.026,384197,58,0.0151,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,hongkong-post,Hongkong Post,https_tls_checked,4061670,303,0.0075,7176,0,0.0,15356,5,0.0326,384197,71,0.0185,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,alpiro-s-r-o,Alpiro s.r.o.,https_tls_checked,4061670,278,0.0068,7176,0,0.0,15356,0,0.0,384197,36,0.0094,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,baota-aapanel,BaoTa (aaPanel),https_tls_checked,4061670,269,0.0066,7176,0,0.0,15356,0,0.0,384197,34,0.0088,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,identrust,IdenTrust,https_tls_checked,4061670,269,0.0066,7176,12,0.1672,15356,18,0.1172,384197,66,0.0172,25.333
+2026-12,2026-12-31T02:34:46Z,ca_issuer,incommon,InCommon,https_tls_checked,4061670,246,0.0061,7176,22,0.3066,15356,25,0.1628,384197,70,0.0182,50.262
+2026-12,2026-12-31T02:34:46Z,ca_issuer,telia,Telia,https_tls_checked,4061670,244,0.006,7176,0,0.0,15356,1,0.0065,384197,16,0.0042,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,turingsign-global-sa,TuringSign Global SA,https_tls_checked,4061670,243,0.006,7176,0,0.0,15356,0,0.0,384197,32,0.0083,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,d-trust,D-Trust,https_tls_checked,4061670,229,0.0056,7176,2,0.0279,15356,7,0.0456,384197,69,0.018,4.982
+2026-12,2026-12-31T02:34:46Z,ca_issuer,unitrust,UniTrust,https_tls_checked,4061670,217,0.0053,7176,2,0.0279,15356,4,0.026,384197,48,0.0125,5.264
+2026-12,2026-12-31T02:34:46Z,ca_issuer,zhejiang-huluwa-digital-certification-co-ltd,"Zhejiang Huluwa Digital Certification Co., Ltd.",https_tls_checked,4061670,208,0.0051,7176,0,0.0,15356,0,0.0,384197,69,0.018,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,the-trustico-group-ltd,The Trustico Group Ltd,https_tls_checked,4061670,204,0.005,7176,4,0.0557,15356,5,0.0326,384197,26,0.0068,11.14
+2026-12,2026-12-31T02:34:46Z,ca_issuer,cpanel,cPanel,https_tls_checked,4061670,198,0.0049,7176,0,0.0,15356,0,0.0,384197,16,0.0042,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,itruschina-co-ltd,"iTrusChina Co., Ltd.",https_tls_checked,4061670,191,0.0047,7176,0,0.0,15356,2,0.013,384197,30,0.0078,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,alibaba-cloud,Alibaba Cloud,https_tls_checked,4061670,189,0.0047,7176,1,0.0139,15356,3,0.0195,384197,70,0.0182,2.957
+2026-12,2026-12-31T02:34:46Z,ca_issuer,fnmt-rcm,FNMT-RCM,https_tls_checked,4061670,186,0.0046,7176,1,0.0139,15356,11,0.0716,384197,41,0.0107,3.022
+2026-12,2026-12-31T02:34:46Z,ca_issuer,henan-fierce-fire-network-technology-co-ltd,"Henan Fierce Fire Network Technology Co., Ltd.",https_tls_checked,4061670,184,0.0045,7176,0,0.0,15356,0,0.0,384197,29,0.0075,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,microsec-ltd,Microsec Ltd.,https_tls_checked,4061670,174,0.0043,7176,0,0.0,15356,1,0.0065,384197,18,0.0047,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,eunetic-gmbh,EUNETIC GmbH,https_tls_checked,4061670,143,0.0035,7176,0,0.0,15356,1,0.0065,384197,11,0.0029,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,key-systems-gmbh,Key-Systems GmbH,https_tls_checked,4061670,142,0.0035,7176,5,0.0697,15356,5,0.0326,384197,26,0.0068,19.914
+2026-12,2026-12-31T02:34:46Z,ca_issuer,shanghai-huandu-info-tech-co-ltd,Shanghai Huandu Info Tech Co. Ltd.,https_tls_checked,4061670,141,0.0035,7176,1,0.0139,15356,2,0.013,384197,23,0.006,3.971
+2026-12,2026-12-31T02:34:46Z,ca_issuer,apple,Apple,https_tls_checked,4061670,124,0.0031,7176,12,0.1672,15356,16,0.1042,384197,33,0.0086,53.935
+2026-12,2026-12-31T02:34:46Z,ca_issuer,tbs-internet,TBS Internet,https_tls_checked,4061670,94,0.0023,7176,0,0.0,15356,0,0.0,384197,11,0.0029,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,deutsche-post-ag,Deutsche Post AG,https_tls_checked,4061670,88,0.0022,7176,2,0.0279,15356,3,0.0195,384197,18,0.0047,12.682
+2026-12,2026-12-31T02:34:46Z,ca_issuer,certera-llc,Certera LLC,https_tls_checked,4061670,80,0.002,7176,1,0.0139,15356,1,0.0065,384197,10,0.0026,6.95
+2026-12,2026-12-31T02:34:46Z,ca_issuer,global-digital-cybersecurity-authority-co-ltd,"Global Digital Cybersecurity Authority Co., Ltd.",https_tls_checked,4061670,77,0.0019,7176,0,0.0,15356,0,0.0,384197,7,0.0018,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,pki-chongqing-limited,PKI(Chongqing) Limited,https_tls_checked,4061670,75,0.0018,7176,1,0.0139,15356,1,0.0065,384197,12,0.0031,7.722
+2026-12,2026-12-31T02:34:46Z,ca_issuer,lh-pl-sp-z-o-o,LH.pl Sp. z o.o.,https_tls_checked,4061670,63,0.0016,7176,0,0.0,15356,0,0.0,384197,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,geossl-inc,"GeoSSL, Inc.",https_tls_checked,4061670,62,0.0015,7176,0,0.0,15356,0,0.0,384197,8,0.0021,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,verokey,Verokey,https_tls_checked,4061670,62,0.0015,7176,0,0.0,15356,0,0.0,384197,4,0.001,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,certsign-sa,CERTSIGN SA,https_tls_checked,4061670,50,0.0012,7176,0,0.0,15356,2,0.013,384197,22,0.0057,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,centralnic-luxembourg-s-rl,CentralNic Luxembourg Sàrl,https_tls_checked,4061670,41,0.001,7176,1,0.0139,15356,2,0.013,384197,8,0.0021,13.9
+2026-12,2026-12-31T02:34:46Z,ca_issuer,istec,ISTEC,https_tls_checked,4061670,37,0.0009,7176,1,0.0139,15356,3,0.0195,384197,15,0.0039,15.444
+2026-12,2026-12-31T02:34:46Z,ca_issuer,itrust-inc,"iTrust, Inc",https_tls_checked,4061670,37,0.0009,7176,0,0.0,15356,1,0.0065,384197,10,0.0026,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,chunghwa-telecom-co-ltd,"Chunghwa Telecom Co., Ltd.",https_tls_checked,4061670,36,0.0009,7176,1,0.0139,15356,1,0.0065,384197,5,0.0013,15.444
+2026-12,2026-12-31T02:34:46Z,ca_issuer,autontrust-pte-ltd,AutonTrust PTE. LTD.,https_tls_checked,4061670,35,0.0009,7176,0,0.0,15356,0,0.0,384197,9,0.0023,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,envers-group-sia,EnVers Group SIA,https_tls_checked,4061670,31,0.0008,7176,1,0.0139,15356,1,0.0065,384197,7,0.0018,17.375
+2026-12,2026-12-31T02:34:46Z,ca_issuer,zhejiang-xinya-network-technology-co-ltd,"Zhejiang Xinya Network Technology Co., Ltd.",https_tls_checked,4061670,30,0.0007,7176,0,0.0,15356,0,0.0,384197,12,0.0031,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,valid-certificadora-digital-ltda,Valid Certificadora Digital LTDA,https_tls_checked,4061670,21,0.0005,7176,2,0.0279,15356,2,0.013,384197,7,0.0018,55.8
+2026-12,2026-12-31T02:34:46Z,ca_issuer,certcloud-pte-ltd,CertCloud Pte. Ltd.,https_tls_checked,4061670,17,0.0004,7176,0,0.0,15356,0,0.0,384197,4,0.001,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,genious-communications,Genious Communications,https_tls_checked,4061670,17,0.0004,7176,0,0.0,15356,0,0.0,384197,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,hao-quang-viet-software-company-limited,Hao Quang Viet Software Company Limited,https_tls_checked,4061670,17,0.0004,7176,0,0.0,15356,0,0.0,384197,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,tubitak-kamu-sertifikasyon-merkezi,TUBITAK Kamu Sertifikasyon Merkezi,https_tls_checked,4061670,16,0.0004,7176,0,0.0,15356,1,0.0065,384197,6,0.0016,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,wisekey,WISeKey,https_tls_checked,4061670,15,0.0004,7176,0,0.0,15356,0,0.0,384197,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,rede-nacional-de-ensino-e-pesquisa-rnp,REDE NACIONAL DE ENSINO E PESQUISA - RNP,https_tls_checked,4061670,14,0.0003,7176,2,0.0279,15356,3,0.0195,384197,10,0.0026,93.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,izenpe,Izenpe,https_tls_checked,4061670,13,0.0003,7176,0,0.0,15356,1,0.0065,384197,4,0.001,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,gehirn-inc,Gehirn Inc.,https_tls_checked,4061670,12,0.0003,7176,0,0.0,15356,0,0.0,384197,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,soluti-solucoes-em-negocios-inteligentes-s-a,SOLUTI - SOLUCOES EM NEGOCIOS INTELIGENTES S/A,https_tls_checked,4061670,12,0.0003,7176,0,0.0,15356,1,0.0065,384197,5,0.0013,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,disig-a-s,Disig a.s.,https_tls_checked,4061670,11,0.0003,7176,0,0.0,15356,0,0.0,384197,6,0.0016,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,telecom-italia-trust-technologies-s-r-l,Telecom Italia Trust Technologies S.R.L.,https_tls_checked,4061670,11,0.0003,7176,0,0.0,15356,0,0.0,384197,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,e-safer-consultoria-em-tecnologia-da-informacao-ltda,E-SAFER CONSULTORIA EM TECNOLOGIA DA INFORMACAO LTDA,https_tls_checked,4061670,9,0.0002,7176,0,0.0,15356,0,0.0,384197,4,0.001,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,ti-trust-technologies-s-r-l,TI Trust Technologies S.R.L.,https_tls_checked,4061670,9,0.0002,7176,2,0.0279,15356,2,0.013,384197,3,0.0008,139.5
+2026-12,2026-12-31T02:34:46Z,ca_issuer,isimtescil-bilisim-a-s,Isimtescil Bilisim A.S.,https_tls_checked,4061670,8,0.0002,7176,0,0.0,15356,0,0.0,384197,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,shaanxi-digital-certificate-authority,Shaanxi Digital Certificate Authority,https_tls_checked,4061670,8,0.0002,7176,0,0.0,15356,0,0.0,384197,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,ca_issuer,vitalwerks-internet-solutions-llc,"Vitalwerks Internet Solutions, LLC",https_tls_checked,4061670,8,0.0002,7176,0,0.0,15356,0,0.0,384197,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,cdn_provider,cloudflare,Cloudflare,http_cdn_checked,3741978,1343360,35.8997,7649,1642,21.4669,73828,23532,31.8741,723671,308080,42.5718,0.598
+2026-12,2026-12-31T02:34:46Z,cdn_provider,aws-cloudfront,AWS CloudFront,http_cdn_checked,3741978,89523,2.3924,7649,797,10.4197,73828,6286,8.5144,723671,33405,4.616,4.355
+2026-12,2026-12-31T02:34:46Z,cdn_provider,fastly,Fastly,http_cdn_checked,3741978,52969,1.4155,7649,60,0.7844,73828,2304,3.1208,723671,13382,1.8492,0.554
+2026-12,2026-12-31T02:34:46Z,cdn_provider,vercel,Vercel,http_cdn_checked,3741978,52043,1.3908,7649,94,1.2289,73828,1208,1.6362,723671,10574,1.4612,0.884
+2026-12,2026-12-31T02:34:46Z,cdn_provider,google-edge,Google Edge,http_cdn_checked,3741978,30757,0.8219,7649,142,1.8565,73828,1066,1.4439,723671,6580,0.9093,2.259
+2026-12,2026-12-31T02:34:46Z,cdn_provider,netlify,Netlify,http_cdn_checked,3741978,17227,0.4604,7649,49,0.6406,73828,420,0.5689,723671,3060,0.4228,1.391
+2026-12,2026-12-31T02:34:46Z,cdn_provider,azure-front-door,Azure Front Door,http_cdn_checked,3741978,10272,0.2745,7649,14,0.183,73828,664,0.8994,723671,3892,0.5378,0.667
+2026-12,2026-12-31T02:34:46Z,cdn_provider,sucuri,Sucuri,http_cdn_checked,3741978,9341,0.2496,7649,5,0.0654,73828,124,0.168,723671,1858,0.2567,0.262
+2026-12,2026-12-31T02:34:46Z,cdn_provider,imperva,Imperva,http_cdn_checked,3741978,6528,0.1745,7649,60,0.7844,73828,143,0.1937,723671,2287,0.316,4.495
+2026-12,2026-12-31T02:34:46Z,cdn_provider,bunny-cdn,Bunny CDN,http_cdn_checked,3741978,5611,0.1499,7649,9,0.1177,73828,182,0.2465,723671,1419,0.1961,0.785
+2026-12,2026-12-31T02:34:46Z,cdn_provider,akamai,Akamai,http_cdn_checked,3741978,4697,0.1255,7649,291,3.8044,73828,507,0.6867,723671,2148,0.2968,30.314
+2026-12,2026-12-31T02:34:46Z,cdn_provider,alibaba-cloud-cdn,Alibaba Cloud CDN,http_cdn_checked,3741978,36,0.001,7649,29,0.3791,73828,36,0.0488,723671,36,0.005,379.1
+2026-12,2026-12-31T02:34:46Z,cdn_provider,datadome,DataDome,http_cdn_checked,3741978,27,0.0007,7649,25,0.3268,73828,27,0.0366,723671,27,0.0037,466.857
+2026-12,2026-12-31T02:34:46Z,cdn_provider,ddos-guard,DDoS-Guard,http_cdn_checked,3741978,23,0.0006,7649,12,0.1569,73828,23,0.0312,723671,23,0.0032,261.5
+2026-12,2026-12-31T02:34:46Z,cdn_provider,qrator,Qrator,http_cdn_checked,3741978,19,0.0005,7649,16,0.2092,73828,19,0.0257,723671,19,0.0026,418.4
+2026-12,2026-12-31T02:34:46Z,hosting_provider,cloudflare,Cloudflare,combined_dns_and_tech_cache,4839298,1517225,31.3522,10513,2601,24.7408,108216,33376,30.842,389234,138381,35.5521,0.789
+2026-12,2026-12-31T02:34:46Z,hosting_provider,aws,AWS,combined_dns_and_tech_cache,4839298,346683,7.1639,10513,2286,21.7445,108216,16376,15.1327,389234,40029,10.284,3.035
+2026-12,2026-12-31T02:34:46Z,hosting_provider,hetzner,Hetzner,combined_dns_and_tech_cache,4839298,125073,2.5845,10513,90,0.8561,108216,1412,1.3048,389234,7288,1.8724,0.331
+2026-12,2026-12-31T02:34:46Z,hosting_provider,ovhcloud,OVHcloud,combined_dns_and_tech_cache,4839298,120638,2.4929,10513,65,0.6183,108216,1133,1.047,389234,5499,1.4128,0.248
+2026-12,2026-12-31T02:34:46Z,hosting_provider,google-cloud,Google Cloud,combined_dns_and_tech_cache,4839298,111673,2.3076,10513,597,5.6787,108216,2773,2.5625,389234,7581,1.9477,2.461
+2026-12,2026-12-31T02:34:46Z,hosting_provider,godaddy,GoDaddy,combined_dns_and_tech_cache,4839298,76465,1.5801,10513,32,0.3044,108216,513,0.4741,389234,681,0.175,0.193
+2026-12,2026-12-31T02:34:46Z,hosting_provider,squarespace,Squarespace,combined_dns_and_tech_cache,4839298,72816,1.5047,10513,9,0.0856,108216,120,0.1109,389234,1517,0.3897,0.057
+2026-12,2026-12-31T02:34:46Z,hosting_provider,digitalocean,DigitalOcean,combined_dns_and_tech_cache,4839298,59604,1.2317,10513,34,0.3234,108216,637,0.5886,389234,3486,0.8956,0.263
+2026-12,2026-12-31T02:34:46Z,hosting_provider,fastly,Fastly,combined_dns_and_tech_cache,4839298,50179,1.0369,10513,460,4.3755,108216,3121,2.884,389234,7192,1.8477,4.22
+2026-12,2026-12-31T02:34:46Z,hosting_provider,microsoft-azure,Microsoft Azure,combined_dns_and_tech_cache,4839298,49056,1.0137,10513,271,2.5778,108216,2638,2.4377,389234,6613,1.699,2.543
+2026-12,2026-12-31T02:34:46Z,hosting_provider,alibaba-cloud,Alibaba Cloud,combined_dns_and_tech_cache,4839298,45170,0.9334,10513,156,1.4839,108216,1208,1.1163,389234,3514,0.9028,1.59
+2026-12,2026-12-31T02:34:46Z,hosting_provider,oracle-cloud,Oracle Cloud,combined_dns_and_tech_cache,4839298,44854,0.9269,10513,43,0.409,108216,283,0.2615,389234,1522,0.391,0.441
+2026-12,2026-12-31T02:34:46Z,hosting_provider,hostinger,Hostinger,combined_dns_and_tech_cache,4839298,39237,0.8108,10513,27,0.2568,108216,101,0.0933,389234,195,0.0501,0.317
+2026-12,2026-12-31T02:34:46Z,hosting_provider,ionos,IONOS,combined_dns_and_tech_cache,4839298,39126,0.8085,10513,19,0.1807,108216,88,0.0813,389234,118,0.0303,0.224
+2026-12,2026-12-31T02:34:46Z,hosting_provider,akamai,Akamai,combined_dns_and_tech_cache,4839298,33045,0.6828,10513,699,6.6489,108216,3177,2.9358,389234,6282,1.6139,9.738
+2026-12,2026-12-31T02:34:46Z,hosting_provider,tencent-cloud,Tencent Cloud,combined_dns_and_tech_cache,4839298,22324,0.4613,10513,72,0.6849,108216,370,0.3419,389234,920,0.2364,1.485
+2026-12,2026-12-31T02:34:46Z,hosting_provider,automattic,Automattic,combined_dns_and_tech_cache,4839298,21101,0.436,10513,109,1.0368,108216,793,0.7328,389234,1841,0.473,2.378
+2026-12,2026-12-31T02:34:46Z,hosting_provider,all-inkl,ALL-INKL,combined_dns_and_tech_cache,4839298,20694,0.4276,10513,11,0.1046,108216,31,0.0286,389234,45,0.0116,0.245
+2026-12,2026-12-31T02:34:46Z,hosting_provider,strato,Strato,combined_dns_and_tech_cache,4839298,16732,0.3458,10513,6,0.0571,108216,30,0.0277,389234,36,0.0092,0.165
+2026-12,2026-12-31T02:34:46Z,hosting_provider,vultr,Vultr,combined_dns_and_tech_cache,4839298,16643,0.3439,10513,9,0.0856,108216,147,0.1358,389234,795,0.2042,0.249
+2026-12,2026-12-31T02:34:46Z,hosting_provider,xserver,Xserver,combined_dns_and_tech_cache,4839298,15225,0.3146,10513,3,0.0285,108216,19,0.0176,389234,25,0.0064,0.091
+2026-12,2026-12-31T02:34:46Z,hosting_provider,dreamhost,DreamHost,combined_dns_and_tech_cache,4839298,14982,0.3096,10513,8,0.0761,108216,70,0.0647,389234,78,0.02,0.246
+2026-12,2026-12-31T02:34:46Z,hosting_provider,aruba-it,Aruba.it,combined_dns_and_tech_cache,4839298,14086,0.2911,10513,4,0.038,108216,36,0.0333,389234,44,0.0113,0.131
+2026-12,2026-12-31T02:34:46Z,hosting_provider,sakura-internet,Sakura Internet,combined_dns_and_tech_cache,4839298,12610,0.2606,10513,2,0.019,108216,34,0.0314,389234,53,0.0136,0.073
+2026-12,2026-12-31T02:34:46Z,hosting_provider,infomaniak,Infomaniak,combined_dns_and_tech_cache,4839298,9683,0.2001,10513,2,0.019,108216,34,0.0314,389234,43,0.011,0.095
+2026-12,2026-12-31T02:34:46Z,hosting_provider,reg-ru,REG.RU,combined_dns_and_tech_cache,4839298,8302,0.1716,10513,7,0.0666,108216,134,0.1238,389234,158,0.0406,0.388
+2026-12,2026-12-31T02:34:46Z,hosting_provider,one-com,One.com,combined_dns_and_tech_cache,4839298,7675,0.1586,10513,3,0.0285,108216,21,0.0194,389234,24,0.0062,0.18
+2026-12,2026-12-31T02:34:46Z,hosting_provider,imperva,Imperva,combined_dns_and_tech_cache,4839298,7069,0.1461,10513,102,0.9702,108216,993,0.9176,389234,1888,0.4851,6.641
+2026-12,2026-12-31T02:34:46Z,hosting_provider,scaleway,Scaleway,combined_dns_and_tech_cache,4839298,6975,0.1441,10513,4,0.038,108216,125,0.1155,389234,484,0.1243,0.264
+2026-12,2026-12-31T02:34:46Z,hosting_provider,cdn77,CDN77,combined_dns_and_tech_cache,4839298,5713,0.1181,10513,21,0.1998,108216,185,0.171,389234,542,0.1392,1.692
+2026-12,2026-12-31T02:34:46Z,hosting_provider,bluehost,Bluehost,combined_dns_and_tech_cache,4839298,5633,0.1164,10513,4,0.038,108216,17,0.0157,389234,24,0.0062,0.326
+2026-12,2026-12-31T02:34:46Z,hosting_provider,hostpoint,Hostpoint,combined_dns_and_tech_cache,4839298,4747,0.0981,10513,2,0.019,108216,12,0.0111,389234,12,0.0031,0.194
+2026-12,2026-12-31T02:34:46Z,hosting_provider,mittwald,Mittwald,combined_dns_and_tech_cache,4839298,4696,0.097,10513,1,0.0095,108216,12,0.0111,389234,16,0.0041,0.098
+2026-12,2026-12-31T02:34:46Z,hosting_provider,gandi,Gandi,combined_dns_and_tech_cache,4839298,4529,0.0936,10513,19,0.1807,108216,100,0.0924,389234,256,0.0658,1.931
+2026-12,2026-12-31T02:34:46Z,hosting_provider,ddos-guard,DDoS-Guard,combined_dns_and_tech_cache,4839298,4345,0.0898,10513,27,0.2568,108216,255,0.2356,389234,675,0.1734,2.86
+2026-12,2026-12-31T02:34:46Z,hosting_provider,viettel,Viettel,combined_dns_and_tech_cache,4839298,3521,0.0728,10513,13,0.1237,108216,457,0.4223,389234,1179,0.3029,1.699
+2026-12,2026-12-31T02:34:46Z,hosting_provider,ventraip,VentraIP,combined_dns_and_tech_cache,4839298,2633,0.0544,10513,0,0.0,108216,3,0.0028,389234,4,0.001,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,vnpt,VNPT,combined_dns_and_tech_cache,4839298,2244,0.0464,10513,6,0.0571,108216,73,0.0675,389234,206,0.0529,1.231
+2026-12,2026-12-31T02:34:46Z,hosting_provider,world4you,World4You,combined_dns_and_tech_cache,4839298,1687,0.0349,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,liquid-web,Liquid Web,combined_dns_and_tech_cache,4839298,1592,0.0329,10513,0,0.0,108216,21,0.0194,389234,25,0.0064,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,superhosting-bg,SuperHosting.BG,combined_dns_and_tech_cache,4839298,1527,0.0316,10513,2,0.019,108216,7,0.0065,389234,13,0.0033,0.601
+2026-12,2026-12-31T02:34:46Z,hosting_provider,webempresa,Webempresa,combined_dns_and_tech_cache,4839298,1405,0.029,10513,1,0.0095,108216,4,0.0037,389234,5,0.0013,0.328
+2026-12,2026-12-31T02:34:46Z,hosting_provider,fly-io,Fly.io,combined_dns_and_tech_cache,4839298,1264,0.0261,10513,3,0.0285,108216,20,0.0185,389234,77,0.0198,1.092
+2026-12,2026-12-31T02:34:46Z,hosting_provider,siteground,SiteGround,combined_dns_and_tech_cache,4839298,975,0.0201,10513,0,0.0,108216,2,0.0018,389234,3,0.0008,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,contabo,Contabo,combined_dns_and_tech_cache,4839298,890,0.0184,10513,2,0.019,108216,4,0.0037,389234,6,0.0015,1.033
+2026-12,2026-12-31T02:34:46Z,hosting_provider,meta,Meta,combined_dns_and_tech_cache,4839298,844,0.0174,10513,20,0.1902,108216,39,0.036,389234,114,0.0293,10.931
+2026-12,2026-12-31T02:34:46Z,hosting_provider,hostgator,Hostgator,combined_dns_and_tech_cache,4839298,716,0.0148,10513,0,0.0,108216,2,0.0018,389234,3,0.0008,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,dandomain-hosting,DanDomain hosting,combined_dns_and_tech_cache,4839298,601,0.0124,10513,1,0.0095,108216,3,0.0028,389234,4,0.001,0.766
+2026-12,2026-12-31T02:34:46Z,hosting_provider,github,GitHub,combined_dns_and_tech_cache,4839298,579,0.012,10513,1,0.0095,108216,9,0.0083,389234,31,0.008,0.792
+2026-12,2026-12-31T02:34:46Z,hosting_provider,fpt-telecom,FPT Telecom,combined_dns_and_tech_cache,4839298,555,0.0115,10513,3,0.0285,108216,38,0.0351,389234,96,0.0247,2.478
+2026-12,2026-12-31T02:34:46Z,hosting_provider,vk,VK,combined_dns_and_tech_cache,4839298,514,0.0106,10513,22,0.2093,108216,65,0.0601,389234,146,0.0375,19.745
+2026-12,2026-12-31T02:34:46Z,hosting_provider,quic-cloud,QUIC.cloud,combined_dns_and_tech_cache,4839298,335,0.0069,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,fastcomet,FastComet,combined_dns_and_tech_cache,4839298,330,0.0068,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,ans,ANS,combined_dns_and_tech_cache,4839298,292,0.006,10513,0,0.0,108216,7,0.0065,389234,7,0.0018,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,hostiq,Hostiq,combined_dns_and_tech_cache,4839298,261,0.0054,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,idcloudhost,idCloudHost,combined_dns_and_tech_cache,4839298,158,0.0033,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,wikimedia,Wikimedia,combined_dns_and_tech_cache,4839298,108,0.0022,10513,13,0.1237,108216,18,0.0166,389234,22,0.0057,56.227
+2026-12,2026-12-31T02:34:46Z,hosting_provider,apple,Apple,combined_dns_and_tech_cache,4839298,99,0.002,10513,11,0.1046,108216,24,0.0222,389234,34,0.0087,52.3
+2026-12,2026-12-31T02:34:46Z,hosting_provider,hosting-ukraine,Hosting Ukraine,combined_dns_and_tech_cache,4839298,99,0.002,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,leaseweb,Leaseweb,combined_dns_and_tech_cache,4839298,91,0.0019,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,vercel,Vercel,combined_dns_and_tech_cache,4839298,87,0.0018,10513,3,0.0285,108216,4,0.0037,389234,5,0.0013,15.833
+2026-12,2026-12-31T02:34:46Z,hosting_provider,bunny-cdn,Bunny CDN,combined_dns_and_tech_cache,4839298,85,0.0018,10513,0,0.0,108216,4,0.0037,389234,6,0.0015,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,railway,Railway,combined_dns_and_tech_cache,4839298,68,0.0014,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,tangled-network,Tangled Network,combined_dns_and_tech_cache,4839298,62,0.0013,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,vng-cloud,VNG Cloud,combined_dns_and_tech_cache,4839298,61,0.0013,10513,4,0.038,108216,18,0.0166,389234,23,0.0059,29.231
+2026-12,2026-12-31T02:34:46Z,hosting_provider,render,Render,combined_dns_and_tech_cache,4839298,40,0.0008,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,canonical,Canonical,combined_dns_and_tech_cache,4839298,26,0.0005,10513,4,0.038,108216,7,0.0065,389234,9,0.0023,76.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,hostens,Hostens,combined_dns_and_tech_cache,4839298,13,0.0003,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,hosting_provider,webhostuk,WebHostUK,combined_dns_and_tech_cache,4839298,7,0.0001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,spf_sender,microsoft-365,Microsoft 365,combined_dns_and_tech_cache,4839298,462848,9.5644,10513,1841,17.5117,108216,20882,19.2966,389234,34842,8.9514,1.831
+2026-12,2026-12-31T02:34:46Z,spf_sender,google-workspace,Google Workspace,combined_dns_and_tech_cache,4839298,316677,6.5439,10513,2410,22.924,108216,19792,18.2893,389234,33884,8.7053,3.503
+2026-12,2026-12-31T02:34:46Z,spf_sender,godaddy,GoDaddy,combined_dns_and_tech_cache,4839298,56222,1.1618,10513,53,0.5041,108216,436,0.4029,389234,1777,0.4565,0.434
+2026-12,2026-12-31T02:34:46Z,spf_sender,sendgrid,SendGrid,combined_dns_and_tech_cache,4839298,53861,1.113,10513,619,5.8879,108216,5476,5.0602,389234,8200,2.1067,5.29
+2026-12,2026-12-31T02:34:46Z,spf_sender,amazon-ses,Amazon SES,combined_dns_and_tech_cache,4839298,52271,1.0801,10513,993,9.4454,108216,8174,7.5534,389234,11858,3.0465,8.745
+2026-12,2026-12-31T02:34:46Z,spf_sender,mailchimp,Mailchimp,combined_dns_and_tech_cache,4839298,50160,1.0365,10513,463,4.4041,108216,3940,3.6409,389234,6206,1.5944,4.249
+2026-12,2026-12-31T02:34:46Z,spf_sender,mailgun,Mailgun,combined_dns_and_tech_cache,4839298,49019,1.0129,10513,355,3.3768,108216,3539,3.2703,389234,6284,1.6145,3.334
+2026-12,2026-12-31T02:34:46Z,spf_sender,cloudflare-email,Cloudflare Email,combined_dns_and_tech_cache,4839298,46113,0.9529,10513,82,0.78,108216,1172,1.083,389234,4101,1.0536,0.819
+2026-12,2026-12-31T02:34:46Z,spf_sender,hubspot,HubSpot,combined_dns_and_tech_cache,4839298,44863,0.9271,10513,464,4.4136,108216,6078,5.6165,389234,7631,1.9605,4.761
+2026-12,2026-12-31T02:34:46Z,spf_sender,ionos,IONOS,combined_dns_and_tech_cache,4839298,44274,0.9149,10513,29,0.2758,108216,192,0.1774,389234,903,0.232,0.301
+2026-12,2026-12-31T02:34:46Z,spf_sender,hostinger,Hostinger,combined_dns_and_tech_cache,4839298,38581,0.7972,10513,20,0.1902,108216,127,0.1174,389234,1174,0.3016,0.239
+2026-12,2026-12-31T02:34:46Z,spf_sender,ovhcloud,OVHcloud,combined_dns_and_tech_cache,4839298,38073,0.7867,10513,16,0.1522,108216,278,0.2569,389234,976,0.2507,0.193
+2026-12,2026-12-31T02:34:46Z,spf_sender,mandrill,Mandrill,combined_dns_and_tech_cache,4839298,34018,0.703,10513,411,3.9094,108216,3782,3.4949,389234,5702,1.4649,5.561
+2026-12,2026-12-31T02:34:46Z,spf_sender,zoho-mail,Zoho Mail,combined_dns_and_tech_cache,4839298,32316,0.6678,10513,93,0.8846,108216,1303,1.2041,389234,2879,0.7397,1.325
+2026-12,2026-12-31T02:34:46Z,spf_sender,hostgator-bluehost,HostGator / Bluehost,combined_dns_and_tech_cache,4839298,32176,0.6649,10513,28,0.2663,108216,138,0.1275,389234,653,0.1678,0.401
+2026-12,2026-12-31T02:34:46Z,spf_sender,mailchannels,MailChannels,combined_dns_and_tech_cache,4839298,32087,0.6631,10513,26,0.2473,108216,430,0.3974,389234,1131,0.2906,0.373
+2026-12,2026-12-31T02:34:46Z,spf_sender,mailjet,Mailjet,combined_dns_and_tech_cache,4839298,31356,0.6479,10513,152,1.4458,108216,1880,1.7373,389234,3367,0.865,2.232
+2026-12,2026-12-31T02:34:46Z,spf_sender,namecheap,Namecheap,combined_dns_and_tech_cache,4839298,28993,0.5991,10513,36,0.3424,108216,620,0.5729,389234,1904,0.4892,0.572
+2026-12,2026-12-31T02:34:46Z,spf_sender,salesforce,Salesforce,combined_dns_and_tech_cache,4839298,27651,0.5714,10513,854,8.1233,108216,6436,5.9474,389234,7683,1.9739,14.216
+2026-12,2026-12-31T02:34:46Z,spf_sender,mailerlite,MailerLite,combined_dns_and_tech_cache,4839298,24659,0.5096,10513,80,0.761,108216,748,0.6912,389234,1584,0.407,1.493
+2026-12,2026-12-31T02:34:46Z,spf_sender,brevo,Brevo,combined_dns_and_tech_cache,4839298,23193,0.4793,10513,86,0.818,108216,1106,1.022,389234,2108,0.5416,1.707
+2026-12,2026-12-31T02:34:46Z,spf_sender,zendesk,Zendesk,combined_dns_and_tech_cache,4839298,22276,0.4603,10513,867,8.2469,108216,5535,5.1148,389234,7282,1.8709,17.916
+2026-12,2026-12-31T02:34:46Z,spf_sender,xserver,Xserver,combined_dns_and_tech_cache,4839298,20425,0.4221,10513,0,0.0,108216,45,0.0416,389234,424,0.1089,0.0
+2026-12,2026-12-31T02:34:46Z,spf_sender,mimecast,Mimecast,combined_dns_and_tech_cache,4839298,16353,0.3379,10513,165,1.5695,108216,1893,1.7493,389234,2507,0.6441,4.645
+2026-12,2026-12-31T02:34:46Z,spf_sender,yandex-mail,Yandex Mail,combined_dns_and_tech_cache,4839298,14180,0.293,10513,71,0.6754,108216,673,0.6219,389234,1555,0.3995,2.305
+2026-12,2026-12-31T02:34:46Z,spf_sender,elastic-email,Elastic Email,combined_dns_and_tech_cache,4839298,11661,0.241,10513,39,0.371,108216,611,0.5646,389234,1094,0.2811,1.539
+2026-12,2026-12-31T02:34:46Z,spf_sender,dreamhost,DreamHost,combined_dns_and_tech_cache,4839298,10187,0.2105,10513,3,0.0285,108216,78,0.0721,389234,286,0.0735,0.135
+2026-12,2026-12-31T02:34:46Z,spf_sender,campaign-monitor,Campaign Monitor,combined_dns_and_tech_cache,4839298,9917,0.2049,10513,60,0.5707,108216,679,0.6274,389234,1081,0.2777,2.785
+2026-12,2026-12-31T02:34:46Z,spf_sender,barracuda,Barracuda,combined_dns_and_tech_cache,4839298,9526,0.1968,10513,15,0.1427,108216,336,0.3105,389234,579,0.1488,0.725
+2026-12,2026-12-31T02:34:46Z,spf_sender,rackspace-email,Rackspace Email,combined_dns_and_tech_cache,4839298,9522,0.1968,10513,26,0.2473,108216,305,0.2818,389234,666,0.1711,1.257
+2026-12,2026-12-31T02:34:46Z,spf_sender,gandi,Gandi,combined_dns_and_tech_cache,4839298,8116,0.1677,10513,8,0.0761,108216,126,0.1164,389234,319,0.082,0.454
+2026-12,2026-12-31T02:34:46Z,spf_sender,proofpoint,Proofpoint,combined_dns_and_tech_cache,4839298,8093,0.1672,10513,214,2.0356,108216,1446,1.3362,389234,1806,0.464,12.175
+2026-12,2026-12-31T02:34:46Z,spf_sender,alibaba-mail,Alibaba Mail,combined_dns_and_tech_cache,4839298,7540,0.1558,10513,66,0.6278,108216,472,0.4362,389234,916,0.2353,4.03
+2026-12,2026-12-31T02:34:46Z,spf_sender,shopify,Shopify,combined_dns_and_tech_cache,4839298,7419,0.1533,10513,43,0.409,108216,513,0.4741,389234,977,0.251,2.668
+2026-12,2026-12-31T02:34:46Z,spf_sender,fastmail,Fastmail,combined_dns_and_tech_cache,4839298,6980,0.1442,10513,30,0.2854,108216,303,0.28,389234,594,0.1526,1.979
+2026-12,2026-12-31T02:34:46Z,spf_sender,tencent-qq-mail,Tencent QQ Mail,combined_dns_and_tech_cache,4839298,6807,0.1407,10513,40,0.3805,108216,456,0.4214,389234,882,0.2266,2.704
+2026-12,2026-12-31T02:34:46Z,spf_sender,proton-mail,Proton Mail,combined_dns_and_tech_cache,4839298,6753,0.1395,10513,32,0.3044,108216,269,0.2486,389234,540,0.1387,2.182
+2026-12,2026-12-31T02:34:46Z,spf_sender,constant-contact,Constant Contact,combined_dns_and_tech_cache,4839298,6293,0.13,10513,19,0.1807,108216,302,0.2791,389234,526,0.1351,1.39
+2026-12,2026-12-31T02:34:46Z,spf_sender,activecampaign,ActiveCampaign,combined_dns_and_tech_cache,4839298,6251,0.1292,10513,34,0.3234,108216,447,0.4131,389234,727,0.1868,2.503
+2026-12,2026-12-31T02:34:46Z,spf_sender,postmark,Postmark,combined_dns_and_tech_cache,4839298,5128,0.106,10513,71,0.6754,108216,584,0.5397,389234,892,0.2292,6.372
+2026-12,2026-12-31T02:34:46Z,spf_sender,mail-ru,Mail.ru,combined_dns_and_tech_cache,4839298,4661,0.0963,10513,21,0.1998,108216,206,0.1904,389234,454,0.1166,2.075
+2026-12,2026-12-31T02:34:46Z,spf_sender,sparkpost,SparkPost,combined_dns_and_tech_cache,4839298,4285,0.0885,10513,45,0.428,108216,462,0.4269,389234,723,0.1857,4.836
+2026-12,2026-12-31T02:34:46Z,spf_sender,smtp2go,SMTP2GO,combined_dns_and_tech_cache,4839298,3953,0.0817,10513,9,0.0856,108216,148,0.1368,389234,278,0.0714,1.048
+2026-12,2026-12-31T02:34:46Z,spf_sender,netease-mail,NetEase Mail,combined_dns_and_tech_cache,4839298,3837,0.0793,10513,12,0.1141,108216,198,0.183,389234,433,0.1112,1.439
+2026-12,2026-12-31T02:34:46Z,spf_sender,sendpulse,SendPulse,combined_dns_and_tech_cache,4839298,3647,0.0754,10513,29,0.2758,108216,265,0.2449,389234,540,0.1387,3.658
+2026-12,2026-12-31T02:34:46Z,spf_sender,marketo,Marketo,combined_dns_and_tech_cache,4839298,3315,0.0685,10513,217,2.0641,108216,1430,1.3214,389234,1589,0.4082,30.133
+2026-12,2026-12-31T02:34:46Z,spf_sender,squarespace,Squarespace,combined_dns_and_tech_cache,4839298,2820,0.0583,10513,1,0.0095,108216,15,0.0139,389234,52,0.0134,0.163
+2026-12,2026-12-31T02:34:46Z,spf_sender,atlassian,Atlassian,combined_dns_and_tech_cache,4839298,2548,0.0527,10513,56,0.5327,108216,448,0.414,389234,530,0.1362,10.108
+2026-12,2026-12-31T02:34:46Z,spf_sender,help-scout,Help Scout,combined_dns_and_tech_cache,4839298,2350,0.0486,10513,87,0.8275,108216,510,0.4713,389234,725,0.1863,17.027
+2026-12,2026-12-31T02:34:46Z,spf_sender,freshdesk,Freshdesk,combined_dns_and_tech_cache,4839298,2254,0.0466,10513,18,0.1712,108216,223,0.2061,389234,398,0.1023,3.674
+2026-12,2026-12-31T02:34:46Z,spf_sender,cisco-broadcom-email,Cisco / Broadcom Email,combined_dns_and_tech_cache,4839298,2088,0.0431,10513,20,0.1902,108216,228,0.2107,389234,299,0.0768,4.413
+2026-12,2026-12-31T02:34:46Z,spf_sender,getresponse,GetResponse,combined_dns_and_tech_cache,4839298,1780,0.0368,10513,8,0.0761,108216,81,0.0749,389234,175,0.045,2.068
+2026-12,2026-12-31T02:34:46Z,spf_sender,mailtrap,Mailtrap,combined_dns_and_tech_cache,4839298,846,0.0175,10513,6,0.0571,108216,57,0.0527,389234,116,0.0298,3.263
+2026-12,2026-12-31T02:34:46Z,spf_sender,klaviyo,Klaviyo,combined_dns_and_tech_cache,4839298,670,0.0138,10513,1,0.0095,108216,24,0.0222,389234,82,0.0211,0.688
+2026-12,2026-12-31T02:34:46Z,spf_sender,aweber,AWeber,combined_dns_and_tech_cache,4839298,650,0.0134,10513,3,0.0285,108216,39,0.036,389234,73,0.0188,2.127
+2026-12,2026-12-31T02:34:46Z,spf_sender,intercom,Intercom,combined_dns_and_tech_cache,4839298,528,0.0109,10513,21,0.1998,108216,163,0.1506,389234,206,0.0529,18.33
+2026-12,2026-12-31T02:34:46Z,spf_sender,resend,Resend,combined_dns_and_tech_cache,4839298,453,0.0094,10513,0,0.0,108216,6,0.0055,389234,31,0.008,0.0
+2026-12,2026-12-31T02:34:46Z,spf_sender,hetzner,Hetzner,combined_dns_and_tech_cache,4839298,318,0.0066,10513,1,0.0095,108216,6,0.0055,389234,24,0.0062,1.439
+2026-12,2026-12-31T02:34:46Z,spf_sender,oracle-eloqua,Oracle Eloqua,combined_dns_and_tech_cache,4839298,277,0.0057,10513,13,0.1237,108216,78,0.0721,389234,102,0.0262,21.702
+2026-12,2026-12-31T02:34:46Z,spf_sender,sakura-internet,Sakura Internet,combined_dns_and_tech_cache,4839298,179,0.0037,10513,1,0.0095,108216,1,0.0009,389234,7,0.0018,2.568
+2026-12,2026-12-31T02:34:46Z,spf_sender,wix,Wix,combined_dns_and_tech_cache,4839298,139,0.0029,10513,0,0.0,108216,1,0.0009,389234,4,0.001,0.0
+2026-12,2026-12-31T02:34:46Z,spf_sender,kit-convertkit,Kit (ConvertKit),combined_dns_and_tech_cache,4839298,111,0.0023,10513,0,0.0,108216,5,0.0046,389234,8,0.0021,0.0
+2026-12,2026-12-31T02:34:46Z,spf_sender,docusign,DocuSign,combined_dns_and_tech_cache,4839298,82,0.0017,10513,1,0.0095,108216,14,0.0129,389234,15,0.0039,5.588
+2026-12,2026-12-31T02:34:46Z,spf_sender,stripe,Stripe,combined_dns_and_tech_cache,4839298,61,0.0013,10513,0,0.0,108216,4,0.0037,389234,7,0.0018,0.0
+2026-12,2026-12-31T02:34:46Z,spf_sender,drip,Drip,combined_dns_and_tech_cache,4839298,31,0.0006,10513,0,0.0,108216,8,0.0074,389234,8,0.0021,0.0
+2026-12,2026-12-31T02:34:46Z,spf_sender,omnisend,Omnisend,combined_dns_and_tech_cache,4839298,23,0.0005,10513,0,0.0,108216,0,0.0,389234,4,0.001,0.0
+2026-12,2026-12-31T02:34:46Z,spf_sender,adobe-campaign,Adobe Campaign,combined_dns_and_tech_cache,4839298,8,0.0002,10513,0,0.0,108216,7,0.0065,389234,7,0.0018,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,google-search-console,Google Search Console,combined_dns_and_tech_cache,4839298,1033550,21.3574,10513,6624,63.0077,108216,58834,54.3672,389234,104441,26.8324,2.95
+2026-12,2026-12-31T02:34:46Z,txt_saas,microsoft-365,Microsoft 365,combined_dns_and_tech_cache,4839298,595199,12.2993,10513,3894,37.0399,108216,34927,32.2753,389234,54552,14.0152,3.012
+2026-12,2026-12-31T02:34:46Z,txt_saas,google-workspace,Google Workspace,combined_dns_and_tech_cache,4839298,323182,6.6783,10513,2627,24.9881,108216,21213,19.6025,389234,35563,9.1367,3.742
+2026-12,2026-12-31T02:34:46Z,txt_saas,brevo,Brevo,combined_dns_and_tech_cache,4839298,102742,2.1231,10513,394,3.7477,108216,3826,3.5355,389234,7506,1.9284,1.765
+2026-12,2026-12-31T02:34:46Z,txt_saas,meta-business,Meta Business,combined_dns_and_tech_cache,4839298,96004,1.9838,10513,2071,19.6994,108216,14863,13.7346,389234,20747,5.3302,9.93
+2026-12,2026-12-31T02:34:46Z,txt_saas,apple-business,Apple Business,combined_dns_and_tech_cache,4839298,94339,1.9494,10513,2072,19.7089,108216,14220,13.1404,389234,17527,4.5029,10.11
+2026-12,2026-12-31T02:34:46Z,txt_saas,mailchimp,Mailchimp,combined_dns_and_tech_cache,4839298,75734,1.565,10513,751,7.1435,108216,6715,6.2052,389234,9318,2.3939,4.565
+2026-12,2026-12-31T02:34:46Z,txt_saas,anthropic,Anthropic,combined_dns_and_tech_cache,4839298,60651,1.2533,10513,1705,16.218,108216,10762,9.9449,389234,11636,2.9895,12.94
+2026-12,2026-12-31T02:34:46Z,txt_saas,amazon-ses,Amazon SES,combined_dns_and_tech_cache,4839298,60435,1.2488,10513,1388,13.2027,108216,10191,9.4173,389234,14368,3.6914,10.572
+2026-12,2026-12-31T02:34:46Z,txt_saas,godaddy-email,GoDaddy Email,combined_dns_and_tech_cache,4839298,56215,1.1616,10513,52,0.4946,108216,435,0.402,389234,1775,0.456,0.426
+2026-12,2026-12-31T02:34:46Z,txt_saas,sendgrid,SendGrid,combined_dns_and_tech_cache,4839298,55216,1.141,10513,628,5.9736,108216,5553,5.1314,389234,8283,2.128,5.235
+2026-12,2026-12-31T02:34:46Z,txt_saas,globalsign,GlobalSign,combined_dns_and_tech_cache,4839298,50195,1.0372,10513,1482,14.0968,108216,9202,8.5034,389234,10881,2.7955,13.591
+2026-12,2026-12-31T02:34:46Z,txt_saas,mailgun,Mailgun,combined_dns_and_tech_cache,4839298,49984,1.0329,10513,355,3.3768,108216,3569,3.298,389234,6320,1.6237,3.269
+2026-12,2026-12-31T02:34:46Z,txt_saas,hubspot,HubSpot,combined_dns_and_tech_cache,4839298,48315,0.9984,10513,645,6.1353,108216,6778,6.2634,389234,8426,2.1648,6.145
+2026-12,2026-12-31T02:34:46Z,txt_saas,atlassian,Atlassian,combined_dns_and_tech_cache,4839298,47275,0.9769,10513,2315,22.0204,108216,13107,12.1119,389234,14894,3.8265,22.541
+2026-12,2026-12-31T02:34:46Z,txt_saas,cloudflare-email,Cloudflare Email,combined_dns_and_tech_cache,4839298,46106,0.9527,10513,82,0.78,108216,1172,1.083,389234,4101,1.0536,0.819
+2026-12,2026-12-31T02:34:46Z,txt_saas,mandrill,Mandrill,combined_dns_and_tech_cache,4839298,34019,0.703,10513,411,3.9094,108216,3782,3.4949,389234,5702,1.4649,5.561
+2026-12,2026-12-31T02:34:46Z,txt_saas,klaviyo,Klaviyo,combined_dns_and_tech_cache,4839298,33301,0.6881,10513,158,1.5029,108216,1769,1.6347,389234,4358,1.1196,2.184
+2026-12,2026-12-31T02:34:46Z,txt_saas,openai,OpenAI,combined_dns_and_tech_cache,4839298,32160,0.6646,10513,1218,11.5857,108216,6291,5.8134,389234,7381,1.8963,17.433
+2026-12,2026-12-31T02:34:46Z,txt_saas,mailchannels,MailChannels,combined_dns_and_tech_cache,4839298,32087,0.6631,10513,26,0.2473,108216,430,0.3974,389234,1131,0.2906,0.373
+2026-12,2026-12-31T02:34:46Z,txt_saas,mailjet,Mailjet,combined_dns_and_tech_cache,4839298,31958,0.6604,10513,154,1.4649,108216,1894,1.7502,389234,3384,0.8694,2.218
+2026-12,2026-12-31T02:34:46Z,txt_saas,zoho,Zoho,combined_dns_and_tech_cache,4839298,29540,0.6104,10513,177,1.6836,108216,1698,1.5691,389234,2943,0.7561,2.758
+2026-12,2026-12-31T02:34:46Z,txt_saas,salesforce,Salesforce,combined_dns_and_tech_cache,4839298,26683,0.5514,10513,990,9.4169,108216,6699,6.1904,389234,7777,1.998,17.078
+2026-12,2026-12-31T02:34:46Z,txt_saas,mailerlite,MailerLite,combined_dns_and_tech_cache,4839298,25822,0.5336,10513,93,0.8846,108216,812,0.7504,389234,1680,0.4316,1.658
+2026-12,2026-12-31T02:34:46Z,txt_saas,zendesk,Zendesk,combined_dns_and_tech_cache,4839298,22592,0.4668,10513,877,8.3421,108216,5587,5.1628,389234,7341,1.886,17.871
+2026-12,2026-12-31T02:34:46Z,txt_saas,yandex-webmaster,Yandex Webmaster,combined_dns_and_tech_cache,4839298,20309,0.4197,10513,261,2.4826,108216,1952,1.8038,389234,3372,0.8663,5.915
+2026-12,2026-12-31T02:34:46Z,txt_saas,mimecast,Mimecast,combined_dns_and_tech_cache,4839298,16350,0.3379,10513,165,1.5695,108216,1893,1.7493,389234,2507,0.6441,4.645
+2026-12,2026-12-31T02:34:46Z,txt_saas,adobe,Adobe,combined_dns_and_tech_cache,4839298,16131,0.3333,10513,1294,12.3086,108216,5840,5.3966,389234,6493,1.6681,36.929
+2026-12,2026-12-31T02:34:46Z,txt_saas,knowbe4,KnowBe4,combined_dns_and_tech_cache,4839298,15031,0.3106,10513,263,2.5017,108216,2120,1.959,389234,2556,0.6567,8.054
+2026-12,2026-12-31T02:34:46Z,txt_saas,zoom,Zoom,combined_dns_and_tech_cache,4839298,14485,0.2993,10513,729,6.9343,108216,4397,4.0632,389234,4742,1.2183,23.168
+2026-12,2026-12-31T02:34:46Z,txt_saas,docusign,DocuSign,combined_dns_and_tech_cache,4839298,14440,0.2984,10513,1116,10.6154,108216,5402,4.9919,389234,5948,1.5281,35.574
+2026-12,2026-12-31T02:34:46Z,txt_saas,proofpoint,Proofpoint,combined_dns_and_tech_cache,4839298,14438,0.2983,10513,216,2.0546,108216,1534,1.4175,389234,2025,0.5203,6.888
+2026-12,2026-12-31T02:34:46Z,txt_saas,salesforce-pardot,Salesforce Pardot,combined_dns_and_tech_cache,4839298,13711,0.2833,10513,459,4.366,108216,3194,2.9515,389234,3593,0.9231,15.411
+2026-12,2026-12-31T02:34:46Z,txt_saas,pinterest,Pinterest,combined_dns_and_tech_cache,4839298,12221,0.2525,10513,127,1.208,108216,1086,1.0035,389234,1778,0.4568,4.784
+2026-12,2026-12-31T02:34:46Z,txt_saas,stripe,Stripe,combined_dns_and_tech_cache,4839298,11715,0.2421,10513,594,5.6501,108216,2473,2.2852,389234,2974,0.7641,23.338
+2026-12,2026-12-31T02:34:46Z,txt_saas,ahrefs,Ahrefs,combined_dns_and_tech_cache,4839298,11197,0.2314,10513,181,1.7217,108216,1447,1.3371,389234,2025,0.5203,7.44
+2026-12,2026-12-31T02:34:46Z,txt_saas,cisco,Cisco,combined_dns_and_tech_cache,4839298,10218,0.2111,10513,593,5.6406,108216,3403,3.1446,389234,3652,0.9383,26.72
+2026-12,2026-12-31T02:34:46Z,txt_saas,dreamhost,DreamHost,combined_dns_and_tech_cache,4839298,10187,0.2105,10513,3,0.0285,108216,78,0.0721,389234,286,0.0735,0.135
+2026-12,2026-12-31T02:34:46Z,txt_saas,cisco-webex,Cisco Webex,combined_dns_and_tech_cache,4839298,9974,0.2061,10513,591,5.6216,108216,3250,3.0033,389234,3752,0.9639,27.276
+2026-12,2026-12-31T02:34:46Z,txt_saas,rackspace-email,Rackspace Email,combined_dns_and_tech_cache,4839298,9513,0.1966,10513,24,0.2283,108216,299,0.2763,389234,660,0.1696,1.161
+2026-12,2026-12-31T02:34:46Z,txt_saas,barracuda,Barracuda,combined_dns_and_tech_cache,4839298,9508,0.1965,10513,14,0.1332,108216,335,0.3096,389234,578,0.1485,0.678
+2026-12,2026-12-31T02:34:46Z,txt_saas,zoho-campaigns,Zoho Campaigns,combined_dns_and_tech_cache,4839298,9296,0.1921,10513,28,0.2663,108216,385,0.3558,389234,692,0.1778,1.386
+2026-12,2026-12-31T02:34:46Z,txt_saas,shopify,Shopify,combined_dns_and_tech_cache,4839298,8950,0.1849,10513,134,1.2746,108216,1114,1.0294,389234,1724,0.4429,6.893
+2026-12,2026-12-31T02:34:46Z,txt_saas,proton-mail,Proton Mail,combined_dns_and_tech_cache,4839298,8320,0.1719,10513,70,0.6658,108216,459,0.4242,389234,791,0.2032,3.873
+2026-12,2026-12-31T02:34:46Z,txt_saas,hornetsecurity,Hornetsecurity,combined_dns_and_tech_cache,4839298,8141,0.1682,10513,9,0.0856,108216,205,0.1894,389234,397,0.102,0.509
+2026-12,2026-12-31T02:34:46Z,txt_saas,miro,Miro,combined_dns_and_tech_cache,4839298,7676,0.1586,10513,745,7.0865,108216,3686,3.4062,389234,3982,1.023,44.682
+2026-12,2026-12-31T02:34:46Z,txt_saas,campaign-monitor,Campaign Monitor,combined_dns_and_tech_cache,4839298,7554,0.1561,10513,43,0.409,108216,532,0.4916,389234,895,0.2299,2.62
+2026-12,2026-12-31T02:34:46Z,txt_saas,1password,1Password,combined_dns_and_tech_cache,4839298,7163,0.148,10513,267,2.5397,108216,1581,1.461,389234,1845,0.474,17.16
+2026-12,2026-12-31T02:34:46Z,txt_saas,have-i-been-pwned,Have I Been Pwned,combined_dns_and_tech_cache,4839298,7076,0.1462,10513,193,1.8358,108216,1351,1.2484,389234,1553,0.399,12.557
+2026-12,2026-12-31T02:34:46Z,txt_saas,slack,Slack,combined_dns_and_tech_cache,4839298,6973,0.1441,10513,398,3.7858,108216,2087,1.9286,389234,2350,0.6037,26.272
+2026-12,2026-12-31T02:34:46Z,txt_saas,fastmail,Fastmail,combined_dns_and_tech_cache,4839298,6969,0.144,10513,30,0.2854,108216,302,0.2791,389234,593,0.1524,1.982
+2026-12,2026-12-31T02:34:46Z,txt_saas,canva,Canva,combined_dns_and_tech_cache,4839298,6167,0.1274,10513,459,4.366,108216,1977,1.8269,389234,2101,0.5398,34.27
+2026-12,2026-12-31T02:34:46Z,txt_saas,constant-contact,Constant Contact,combined_dns_and_tech_cache,4839298,6161,0.1273,10513,19,0.1807,108216,296,0.2735,389234,513,0.1318,1.419
+2026-12,2026-12-31T02:34:46Z,txt_saas,box,Box,combined_dns_and_tech_cache,4839298,6106,0.1262,10513,353,3.3577,108216,1695,1.5663,389234,1864,0.4789,26.606
+2026-12,2026-12-31T02:34:46Z,txt_saas,zoho-mail,Zoho Mail,combined_dns_and_tech_cache,4839298,5944,0.1228,10513,33,0.3139,108216,407,0.3761,389234,565,0.1452,2.556
+2026-12,2026-12-31T02:34:46Z,txt_saas,titan-email,Titan Email,combined_dns_and_tech_cache,4839298,5811,0.1201,10513,11,0.1046,108216,59,0.0545,389234,216,0.0555,0.871
+2026-12,2026-12-31T02:34:46Z,txt_saas,bluehost,Bluehost,combined_dns_and_tech_cache,4839298,5515,0.114,10513,3,0.0285,108216,24,0.0222,389234,92,0.0236,0.25
+2026-12,2026-12-31T02:34:46Z,txt_saas,postmark,Postmark,combined_dns_and_tech_cache,4839298,5074,0.1048,10513,71,0.6754,108216,582,0.5378,389234,889,0.2284,6.445
+2026-12,2026-12-31T02:34:46Z,txt_saas,smartsheet,Smartsheet,combined_dns_and_tech_cache,4839298,5012,0.1036,10513,405,3.8524,108216,1963,1.814,389234,2080,0.5344,37.185
+2026-12,2026-12-31T02:34:46Z,txt_saas,jamf,Jamf,combined_dns_and_tech_cache,4839298,4886,0.101,10513,797,7.5811,108216,2914,2.6928,389234,3121,0.8018,75.06
+2026-12,2026-12-31T02:34:46Z,txt_saas,zoho-zeptomail,Zoho ZeptoMail,combined_dns_and_tech_cache,4839298,4851,0.1002,10513,17,0.1617,108216,300,0.2772,389234,484,0.1243,1.614
+2026-12,2026-12-31T02:34:46Z,txt_saas,yahoo,Yahoo,combined_dns_and_tech_cache,4839298,4679,0.0967,10513,341,3.2436,108216,1617,1.4942,389234,1753,0.4504,33.543
+2026-12,2026-12-31T02:34:46Z,txt_saas,autodesk,Autodesk,combined_dns_and_tech_cache,4839298,4646,0.096,10513,224,2.1307,108216,1062,0.9814,389234,1142,0.2934,22.195
+2026-12,2026-12-31T02:34:46Z,txt_saas,namecheap-private-email,Namecheap Private Email,combined_dns_and_tech_cache,4839298,4604,0.0951,10513,7,0.0666,108216,147,0.1358,389234,408,0.1048,0.7
+2026-12,2026-12-31T02:34:46Z,txt_saas,cursor,Cursor,combined_dns_and_tech_cache,4839298,4601,0.0951,10513,585,5.5645,108216,2270,2.0977,389234,2407,0.6184,58.512
+2026-12,2026-12-31T02:34:46Z,txt_saas,sparkpost,SparkPost,combined_dns_and_tech_cache,4839298,4538,0.0938,10513,49,0.4661,108216,504,0.4657,389234,767,0.1971,4.969
+2026-12,2026-12-31T02:34:46Z,txt_saas,firebase,Firebase,combined_dns_and_tech_cache,4839298,4421,0.0914,10513,66,0.6278,108216,482,0.4454,389234,763,0.196,6.869
+2026-12,2026-12-31T02:34:46Z,txt_saas,mailersend,MailerSend,combined_dns_and_tech_cache,4839298,4321,0.0893,10513,7,0.0666,108216,238,0.2199,389234,467,0.12,0.746
+2026-12,2026-12-31T02:34:46Z,txt_saas,twilio,Twilio,combined_dns_and_tech_cache,4839298,3994,0.0825,10513,210,1.9975,108216,1040,0.961,389234,1223,0.3142,24.212
+2026-12,2026-12-31T02:34:46Z,txt_saas,smtp2go,SMTP2GO,combined_dns_and_tech_cache,4839298,3953,0.0817,10513,9,0.0856,108216,148,0.1368,389234,278,0.0714,1.048
+2026-12,2026-12-31T02:34:46Z,txt_saas,figma,Figma,combined_dns_and_tech_cache,4839298,3731,0.0771,10513,400,3.8048,108216,1887,1.7437,389234,2058,0.5287,49.349
+2026-12,2026-12-31T02:34:46Z,txt_saas,netease-mail,NetEase Mail,combined_dns_and_tech_cache,4839298,3701,0.0765,10513,9,0.0856,108216,183,0.1691,389234,408,0.1048,1.119
+2026-12,2026-12-31T02:34:46Z,txt_saas,sendpulse,SendPulse,combined_dns_and_tech_cache,4839298,3647,0.0754,10513,29,0.2758,108216,265,0.2449,389234,540,0.1387,3.658
+2026-12,2026-12-31T02:34:46Z,txt_saas,smtp-com,SMTP.com,combined_dns_and_tech_cache,4839298,3590,0.0742,10513,22,0.2093,108216,224,0.207,389234,361,0.0927,2.821
+2026-12,2026-12-31T02:34:46Z,txt_saas,notion,Notion,combined_dns_and_tech_cache,4839298,3538,0.0731,10513,284,2.7014,108216,1227,1.1338,389234,1352,0.3473,36.955
+2026-12,2026-12-31T02:34:46Z,txt_saas,tiktok,TikTok,combined_dns_and_tech_cache,4839298,3512,0.0726,10513,123,1.17,108216,565,0.5221,389234,815,0.2094,16.116
+2026-12,2026-12-31T02:34:46Z,txt_saas,onetrust,OneTrust,combined_dns_and_tech_cache,4839298,3323,0.0687,10513,547,5.2031,108216,2079,1.9212,389234,2194,0.5637,75.737
+2026-12,2026-12-31T02:34:46Z,txt_saas,adobe-marketo,Adobe Marketo,combined_dns_and_tech_cache,4839298,3314,0.0685,10513,217,2.0641,108216,1430,1.3214,389234,1589,0.4082,30.133
+2026-12,2026-12-31T02:34:46Z,txt_saas,apple-icloud,Apple iCloud,combined_dns_and_tech_cache,4839298,3299,0.0682,10513,4,0.038,108216,44,0.0407,389234,53,0.0136,0.557
+2026-12,2026-12-31T02:34:46Z,txt_saas,teamviewer,TeamViewer,combined_dns_and_tech_cache,4839298,3047,0.063,10513,218,2.0736,108216,1208,1.1163,389234,1329,0.3414,32.914
+2026-12,2026-12-31T02:34:46Z,txt_saas,keybase,Keybase,combined_dns_and_tech_cache,4839298,2841,0.0587,10513,27,0.2568,108216,140,0.1294,389234,219,0.0563,4.375
+2026-12,2026-12-31T02:34:46Z,txt_saas,dropbox,Dropbox,combined_dns_and_tech_cache,4839298,2827,0.0584,10513,221,2.1022,108216,929,0.8585,389234,1035,0.2659,35.997
+2026-12,2026-12-31T02:34:46Z,txt_saas,logmein,LogMeIn,combined_dns_and_tech_cache,4839298,2804,0.0579,10513,121,1.151,108216,747,0.6903,389234,812,0.2086,19.879
+2026-12,2026-12-31T02:34:46Z,txt_saas,cloudflare,Cloudflare,combined_dns_and_tech_cache,4839298,2784,0.0575,10513,208,1.9785,108216,1106,1.022,389234,1175,0.3019,34.409
+2026-12,2026-12-31T02:34:46Z,txt_saas,airtable,Airtable,combined_dns_and_tech_cache,4839298,2768,0.0572,10513,315,2.9963,108216,1104,1.0202,389234,1224,0.3145,52.383
+2026-12,2026-12-31T02:34:46Z,txt_saas,improvmx,ImprovMX,combined_dns_and_tech_cache,4839298,2666,0.0551,10513,2,0.019,108216,82,0.0758,389234,210,0.054,0.345
+2026-12,2026-12-31T02:34:46Z,txt_saas,turbosmtp,turboSMTP,combined_dns_and_tech_cache,4839298,2556,0.0528,10513,3,0.0285,108216,101,0.0933,389234,231,0.0593,0.54
+2026-12,2026-12-31T02:34:46Z,txt_saas,rippling,Rippling,combined_dns_and_tech_cache,4839298,2512,0.0519,10513,89,0.8466,108216,567,0.524,389234,649,0.1667,16.312
+2026-12,2026-12-31T02:34:46Z,txt_saas,help-scout,Help Scout,combined_dns_and_tech_cache,4839298,2323,0.048,10513,87,0.8275,108216,506,0.4676,389234,718,0.1845,17.24
+2026-12,2026-12-31T02:34:46Z,txt_saas,postman,Postman,combined_dns_and_tech_cache,4839298,2314,0.0478,10513,234,2.2258,108216,949,0.8769,389234,1073,0.2757,46.565
+2026-12,2026-12-31T02:34:46Z,txt_saas,freshdesk,Freshdesk,combined_dns_and_tech_cache,4839298,2247,0.0464,10513,18,0.1712,108216,223,0.2061,389234,397,0.102,3.69
+2026-12,2026-12-31T02:34:46Z,txt_saas,docker,Docker,combined_dns_and_tech_cache,4839298,2220,0.0459,10513,543,5.165,108216,1654,1.5284,389234,1746,0.4486,112.527
+2026-12,2026-12-31T02:34:46Z,txt_saas,atlassian-statuspage,Atlassian Statuspage,combined_dns_and_tech_cache,4839298,2116,0.0437,10513,299,2.8441,108216,1244,1.1496,389234,1303,0.3348,65.082
+2026-12,2026-12-31T02:34:46Z,txt_saas,mongodb-atlas,MongoDB Atlas,combined_dns_and_tech_cache,4839298,2096,0.0433,10513,374,3.5575,108216,1344,1.242,389234,1433,0.3682,82.159
+2026-12,2026-12-31T02:34:46Z,txt_saas,broadcom-symantec,Broadcom / Symantec,combined_dns_and_tech_cache,4839298,2029,0.0419,10513,19,0.1807,108216,221,0.2042,389234,290,0.0745,4.313
+2026-12,2026-12-31T02:34:46Z,txt_saas,brave,Brave,combined_dns_and_tech_cache,4839298,1984,0.041,10513,96,0.9132,108216,454,0.4195,389234,611,0.157,22.273
+2026-12,2026-12-31T02:34:46Z,txt_saas,workplace-by-meta,Workplace by Meta,combined_dns_and_tech_cache,4839298,1881,0.0389,10513,83,0.7895,108216,479,0.4426,389234,516,0.1326,20.296
+2026-12,2026-12-31T02:34:46Z,txt_saas,detectify,Detectify,combined_dns_and_tech_cache,4839298,1789,0.037,10513,92,0.8751,108216,556,0.5138,389234,665,0.1708,23.651
+2026-12,2026-12-31T02:34:46Z,txt_saas,salesforce-marketing-cloud,Salesforce Marketing Cloud,combined_dns_and_tech_cache,4839298,1685,0.0348,10513,78,0.7419,108216,578,0.5341,389234,687,0.1765,21.319
+2026-12,2026-12-31T02:34:46Z,txt_saas,uber,Uber,combined_dns_and_tech_cache,4839298,1637,0.0338,10513,102,0.9702,108216,416,0.3844,389234,438,0.1125,28.704
+2026-12,2026-12-31T02:34:46Z,txt_saas,zapier,Zapier,combined_dns_and_tech_cache,4839298,1553,0.0321,10513,257,2.4446,108216,902,0.8335,389234,969,0.249,76.156
+2026-12,2026-12-31T02:34:46Z,txt_saas,oracle-netsuite,Oracle NetSuite,combined_dns_and_tech_cache,4839298,1486,0.0307,10513,38,0.3615,108216,282,0.2606,389234,351,0.0902,11.775
+2026-12,2026-12-31T02:34:46Z,txt_saas,wiz,Wiz,combined_dns_and_tech_cache,4839298,1425,0.0294,10513,225,2.1402,108216,886,0.8187,389234,925,0.2376,72.796
+2026-12,2026-12-31T02:34:46Z,txt_saas,dynatrace,Dynatrace,combined_dns_and_tech_cache,4839298,1392,0.0288,10513,221,2.1022,108216,1033,0.9546,389234,1087,0.2793,72.993
+2026-12,2026-12-31T02:34:46Z,txt_saas,jetbrains,JetBrains,combined_dns_and_tech_cache,4839298,1370,0.0283,10513,129,1.2271,108216,554,0.5119,389234,619,0.159,43.36
+2026-12,2026-12-31T02:34:46Z,txt_saas,adobe-sign,Adobe Sign,combined_dns_and_tech_cache,4839298,1230,0.0254,10513,138,1.3127,108216,574,0.5304,389234,621,0.1595,51.681
+2026-12,2026-12-31T02:34:46Z,txt_saas,freshservice,Freshservice,combined_dns_and_tech_cache,4839298,1085,0.0224,10513,11,0.1046,108216,115,0.1063,389234,157,0.0403,4.67
+2026-12,2026-12-31T02:34:46Z,txt_saas,mixpanel,Mixpanel,combined_dns_and_tech_cache,4839298,984,0.0203,10513,178,1.6931,108216,685,0.633,389234,725,0.1863,83.404
+2026-12,2026-12-31T02:34:46Z,txt_saas,lovable,Lovable,combined_dns_and_tech_cache,4839298,936,0.0193,10513,86,0.818,108216,386,0.3567,389234,408,0.1048,42.383
+2026-12,2026-12-31T02:34:46Z,txt_saas,forward-email,Forward Email,combined_dns_and_tech_cache,4839298,930,0.0192,10513,5,0.0476,108216,51,0.0471,389234,97,0.0249,2.479
+2026-12,2026-12-31T02:34:46Z,txt_saas,fastly,Fastly,combined_dns_and_tech_cache,4839298,906,0.0187,10513,215,2.0451,108216,636,0.5877,389234,695,0.1786,109.364
+2026-12,2026-12-31T02:34:46Z,txt_saas,qualtrics,Qualtrics,combined_dns_and_tech_cache,4839298,878,0.0181,10513,58,0.5517,108216,406,0.3752,389234,456,0.1172,30.481
+2026-12,2026-12-31T02:34:46Z,txt_saas,hpe-greenlake,HPE GreenLake,combined_dns_and_tech_cache,4839298,821,0.017,10513,102,0.9702,108216,407,0.3761,389234,430,0.1105,57.071
+2026-12,2026-12-31T02:34:46Z,txt_saas,pendo,Pendo,combined_dns_and_tech_cache,4839298,716,0.0148,10513,156,1.4839,108216,568,0.5249,389234,600,0.1541,100.264
+2026-12,2026-12-31T02:34:46Z,txt_saas,oracle-cloud,Oracle Cloud,combined_dns_and_tech_cache,4839298,698,0.0144,10513,42,0.3995,108216,272,0.2513,389234,317,0.0814,27.743
+2026-12,2026-12-31T02:34:46Z,txt_saas,palo-alto-networks,Palo Alto Networks,combined_dns_and_tech_cache,4839298,664,0.0137,10513,131,1.2461,108216,483,0.4463,389234,504,0.1295,90.956
+2026-12,2026-12-31T02:34:46Z,txt_saas,greenhouse,Greenhouse,combined_dns_and_tech_cache,4839298,656,0.0136,10513,57,0.5422,108216,241,0.2227,389234,267,0.0686,39.868
+2026-12,2026-12-31T02:34:46Z,txt_saas,hashicorp,HashiCorp,combined_dns_and_tech_cache,4839298,642,0.0133,10513,111,1.0558,108216,384,0.3548,389234,402,0.1033,79.383
+2026-12,2026-12-31T02:34:46Z,txt_saas,ibm,IBM,combined_dns_and_tech_cache,4839298,642,0.0133,10513,55,0.5232,108216,283,0.2615,389234,302,0.0776,39.338
+2026-12,2026-12-31T02:34:46Z,txt_saas,linear,Linear,combined_dns_and_tech_cache,4839298,617,0.0127,10513,105,0.9988,108216,354,0.3271,389234,385,0.0989,78.646
+2026-12,2026-12-31T02:34:46Z,txt_saas,aweber,AWeber,combined_dns_and_tech_cache,4839298,616,0.0127,10513,3,0.0285,108216,36,0.0333,389234,70,0.018,2.244
+2026-12,2026-12-31T02:34:46Z,txt_saas,hackerone,HackerOne,combined_dns_and_tech_cache,4839298,613,0.0127,10513,209,1.988,108216,541,0.4999,389234,553,0.1421,156.535
+2026-12,2026-12-31T02:34:46Z,txt_saas,loader-io,Loader.io,combined_dns_and_tech_cache,4839298,604,0.0125,10513,41,0.39,108216,236,0.2181,389234,286,0.0735,31.2
+2026-12,2026-12-31T02:34:46Z,txt_saas,dell-technologies,Dell Technologies,combined_dns_and_tech_cache,4839298,566,0.0117,10513,58,0.5517,108216,284,0.2624,389234,300,0.0771,47.154
+2026-12,2026-12-31T02:34:46Z,txt_saas,twilio-segment,Twilio Segment,combined_dns_and_tech_cache,4839298,548,0.0113,10513,138,1.3127,108216,436,0.4029,389234,466,0.1197,116.168
+2026-12,2026-12-31T02:34:46Z,txt_saas,wp-engine,WP Engine,combined_dns_and_tech_cache,4839298,511,0.0106,10513,2,0.019,108216,12,0.0111,389234,23,0.0059,1.792
+2026-12,2026-12-31T02:34:46Z,txt_saas,cisco-intersight,Cisco Intersight,combined_dns_and_tech_cache,4839298,509,0.0105,10513,77,0.7324,108216,365,0.3373,389234,381,0.0979,69.752
+2026-12,2026-12-31T02:34:46Z,txt_saas,resend,Resend,combined_dns_and_tech_cache,4839298,443,0.0092,10513,0,0.0,108216,6,0.0055,389234,30,0.0077,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,flexera,Flexera,combined_dns_and_tech_cache,4839298,414,0.0086,10513,102,0.9702,108216,322,0.2976,389234,334,0.0858,112.814
+2026-12,2026-12-31T02:34:46Z,txt_saas,parallels,Parallels,combined_dns_and_tech_cache,4839298,405,0.0084,10513,86,0.818,108216,248,0.2292,389234,260,0.0668,97.381
+2026-12,2026-12-31T02:34:46Z,txt_saas,elevenlabs,ElevenLabs,combined_dns_and_tech_cache,4839298,397,0.0082,10513,102,0.9702,108216,277,0.256,389234,287,0.0737,118.317
+2026-12,2026-12-31T02:34:46Z,txt_saas,netcore-cloud,Netcore Cloud,combined_dns_and_tech_cache,4839298,384,0.0079,10513,4,0.038,108216,58,0.0536,389234,121,0.0311,4.81
+2026-12,2026-12-31T02:34:46Z,txt_saas,zalo,Zalo,combined_dns_and_tech_cache,4839298,362,0.0075,10513,4,0.038,108216,37,0.0342,389234,63,0.0162,5.067
+2026-12,2026-12-31T02:34:46Z,txt_saas,aws-cloudfront,AWS CloudFront,combined_dns_and_tech_cache,4839298,338,0.007,10513,0,0.0,108216,30,0.0277,389234,39,0.01,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,loom,Loom,combined_dns_and_tech_cache,4839298,308,0.0064,10513,69,0.6563,108216,212,0.1959,389234,221,0.0568,102.547
+2026-12,2026-12-31T02:34:46Z,txt_saas,github-pages,GitHub Pages,combined_dns_and_tech_cache,4839298,298,0.0062,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,vmware-cloudhealth,VMware CloudHealth,combined_dns_and_tech_cache,4839298,295,0.0061,10513,71,0.6754,108216,233,0.2153,389234,244,0.0627,110.721
+2026-12,2026-12-31T02:34:46Z,txt_saas,drift,Drift,combined_dns_and_tech_cache,4839298,280,0.0058,10513,87,0.8275,108216,254,0.2347,389234,262,0.0673,142.672
+2026-12,2026-12-31T02:34:46Z,txt_saas,oracle-eloqua,Oracle Eloqua,combined_dns_and_tech_cache,4839298,277,0.0057,10513,13,0.1237,108216,78,0.0721,389234,102,0.0262,21.702
+2026-12,2026-12-31T02:34:46Z,txt_saas,chargebee,Chargebee,combined_dns_and_tech_cache,4839298,271,0.0056,10513,5,0.0476,108216,75,0.0693,389234,99,0.0254,8.5
+2026-12,2026-12-31T02:34:46Z,txt_saas,sentinelone,SentinelOne,combined_dns_and_tech_cache,4839298,194,0.004,10513,4,0.038,108216,55,0.0508,389234,63,0.0162,9.5
+2026-12,2026-12-31T02:34:46Z,txt_saas,trellix-fireeye,Trellix / FireEye,combined_dns_and_tech_cache,4839298,187,0.0039,10513,4,0.038,108216,36,0.0333,389234,46,0.0118,9.744
+2026-12,2026-12-31T02:34:46Z,txt_saas,heroku,Heroku,combined_dns_and_tech_cache,4839298,183,0.0038,10513,16,0.1522,108216,44,0.0407,389234,51,0.0131,40.053
+2026-12,2026-12-31T02:34:46Z,txt_saas,intuit,Intuit,combined_dns_and_tech_cache,4839298,180,0.0037,10513,5,0.0476,108216,14,0.0129,389234,19,0.0049,12.865
+2026-12,2026-12-31T02:34:46Z,txt_saas,siteground,SiteGround,combined_dns_and_tech_cache,4839298,179,0.0037,10513,1,0.0095,108216,1,0.0009,389234,5,0.0013,2.568
+2026-12,2026-12-31T02:34:46Z,txt_saas,liveramp,LiveRamp,combined_dns_and_tech_cache,4839298,144,0.003,10513,84,0.799,108216,132,0.122,389234,135,0.0347,266.333
+2026-12,2026-12-31T02:34:46Z,txt_saas,wix,Wix,combined_dns_and_tech_cache,4839298,137,0.0028,10513,0,0.0,108216,1,0.0009,389234,4,0.001,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,elastic-email,Elastic Email,combined_dns_and_tech_cache,4839298,117,0.0024,10513,1,0.0095,108216,9,0.0083,389234,17,0.0044,3.958
+2026-12,2026-12-31T02:34:46Z,txt_saas,surveymonkey,SurveyMonkey,combined_dns_and_tech_cache,4839298,103,0.0021,10513,0,0.0,108216,7,0.0065,389234,15,0.0039,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,webflow,Webflow,combined_dns_and_tech_cache,4839298,103,0.0021,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,xero,Xero,combined_dns_and_tech_cache,4839298,100,0.0021,10513,1,0.0095,108216,3,0.0028,389234,5,0.0013,4.524
+2026-12,2026-12-31T02:34:46Z,txt_saas,recurly,Recurly,combined_dns_and_tech_cache,4839298,97,0.002,10513,9,0.0856,108216,42,0.0388,389234,51,0.0131,42.8
+2026-12,2026-12-31T02:34:46Z,txt_saas,bugcrowd,Bugcrowd,combined_dns_and_tech_cache,4839298,89,0.0018,10513,48,0.4566,108216,82,0.0758,389234,86,0.0221,253.667
+2026-12,2026-12-31T02:34:46Z,txt_saas,windsurf,Windsurf,combined_dns_and_tech_cache,4839298,89,0.0018,10513,25,0.2378,108216,66,0.061,389234,68,0.0175,132.111
+2026-12,2026-12-31T02:34:46Z,txt_saas,railway,Railway,combined_dns_and_tech_cache,4839298,68,0.0014,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,bunny-cdn,Bunny CDN,combined_dns_and_tech_cache,4839298,63,0.0013,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,cisco-secure-email,Cisco Secure Email,combined_dns_and_tech_cache,4839298,59,0.0012,10513,1,0.0095,108216,7,0.0065,389234,9,0.0023,7.917
+2026-12,2026-12-31T02:34:46Z,txt_saas,netlify,Netlify,combined_dns_and_tech_cache,4839298,56,0.0012,10513,0,0.0,108216,3,0.0028,389234,4,0.001,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,squarespace,Squarespace,combined_dns_and_tech_cache,4839298,51,0.0011,10513,1,0.0095,108216,1,0.0009,389234,1,0.0003,8.636
+2026-12,2026-12-31T02:34:46Z,txt_saas,azure-front-door,Azure Front Door,combined_dns_and_tech_cache,4839298,50,0.001,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,akamai,Akamai,combined_dns_and_tech_cache,4839298,48,0.001,10513,1,0.0095,108216,22,0.0203,389234,23,0.0059,9.5
+2026-12,2026-12-31T02:34:46Z,txt_saas,socketlabs,SocketLabs,combined_dns_and_tech_cache,4839298,47,0.001,10513,0,0.0,108216,3,0.0028,389234,4,0.001,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,azure,Azure,combined_dns_and_tech_cache,4839298,45,0.0009,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,vercel,Vercel,combined_dns_and_tech_cache,4839298,44,0.0009,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,render,Render,combined_dns_and_tech_cache,4839298,40,0.0008,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,getresponse,GetResponse,combined_dns_and_tech_cache,4839298,39,0.0008,10513,2,0.019,108216,3,0.0028,389234,4,0.001,23.75
+2026-12,2026-12-31T02:34:46Z,txt_saas,hostgator,HostGator,combined_dns_and_tech_cache,4839298,33,0.0007,10513,1,0.0095,108216,2,0.0018,389234,2,0.0005,13.571
+2026-12,2026-12-31T02:34:46Z,txt_saas,intercom,Intercom,combined_dns_and_tech_cache,4839298,33,0.0007,10513,0,0.0,108216,8,0.0074,389234,11,0.0028,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,paypal,PayPal,combined_dns_and_tech_cache,4839298,33,0.0007,10513,3,0.0285,108216,10,0.0092,389234,10,0.0026,40.714
+2026-12,2026-12-31T02:34:46Z,txt_saas,ghost,Ghost,combined_dns_and_tech_cache,4839298,30,0.0006,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,yandex-mail,Yandex Mail,combined_dns_and_tech_cache,4839298,27,0.0006,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,workos,WorkOS,combined_dns_and_tech_cache,4839298,26,0.0005,10513,2,0.019,108216,7,0.0065,389234,7,0.0018,38.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,omnisend,Omnisend,combined_dns_and_tech_cache,4839298,23,0.0005,10513,0,0.0,108216,0,0.0,389234,4,0.001,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,zuora,Zuora,combined_dns_and_tech_cache,4839298,22,0.0005,10513,2,0.019,108216,13,0.012,389234,13,0.0033,38.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,cloudflare-pages,Cloudflare Pages,combined_dns_and_tech_cache,4839298,21,0.0004,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,activecampaign,ActiveCampaign,combined_dns_and_tech_cache,4839298,18,0.0004,10513,1,0.0095,108216,1,0.0009,389234,1,0.0003,23.75
+2026-12,2026-12-31T02:34:46Z,txt_saas,digicert,DigiCert,combined_dns_and_tech_cache,4839298,17,0.0004,10513,2,0.019,108216,12,0.0111,389234,14,0.0036,47.5
+2026-12,2026-12-31T02:34:46Z,txt_saas,mailtrap,Mailtrap,combined_dns_and_tech_cache,4839298,17,0.0004,10513,0,0.0,108216,0,0.0,389234,3,0.0008,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,mail-ru,Mail.ru,combined_dns_and_tech_cache,4839298,12,0.0002,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,alibaba-cloud,Alibaba Cloud,combined_dns_and_tech_cache,4839298,11,0.0002,10513,0,0.0,108216,3,0.0028,389234,4,0.001,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,customer-io,Customer.io,combined_dns_and_tech_cache,4839298,11,0.0002,10513,0,0.0,108216,4,0.0037,389234,4,0.001,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,cvent,Cvent,combined_dns_and_tech_cache,4839298,9,0.0002,10513,1,0.0095,108216,4,0.0037,389234,4,0.001,47.5
+2026-12,2026-12-31T02:34:46Z,txt_saas,front,Front,combined_dns_and_tech_cache,4839298,8,0.0002,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,kinsta,Kinsta,combined_dns_and_tech_cache,4839298,8,0.0002,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,naver,Naver,combined_dns_and_tech_cache,4839298,8,0.0002,10513,2,0.019,108216,2,0.0018,389234,2,0.0005,95.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,bill-com,Bill.com,combined_dns_and_tech_cache,4839298,7,0.0001,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,fly-io,Fly.io,combined_dns_and_tech_cache,4839298,7,0.0001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,algolia,Algolia,combined_dns_and_tech_cache,4839298,6,0.0001,10513,1,0.0095,108216,2,0.0018,389234,2,0.0005,95.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,feishu-lark,Feishu / Lark,combined_dns_and_tech_cache,4839298,6,0.0001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,gitlab,GitLab,combined_dns_and_tech_cache,4839298,6,0.0001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,bing-webmaster,Bing Webmaster,combined_dns_and_tech_cache,4839298,5,0.0001,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,drip,Drip,combined_dns_and_tech_cache,4839298,5,0.0001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,okta,Okta,combined_dns_and_tech_cache,4839298,5,0.0001,10513,1,0.0095,108216,5,0.0046,389234,5,0.0013,95.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,pandadoc,PandaDoc,combined_dns_and_tech_cache,4839298,5,0.0001,10513,0,0.0,108216,0,0.0,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,coda,Coda,combined_dns_and_tech_cache,4839298,4,0.0001,10513,0,0.0,108216,2,0.0018,389234,2,0.0005,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,dropbox-sign,Dropbox Sign,combined_dns_and_tech_cache,4839298,4,0.0001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,kajabi,Kajabi,combined_dns_and_tech_cache,4839298,4,0.0001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,lever,Lever,combined_dns_and_tech_cache,4839298,4,0.0001,10513,1,0.0095,108216,2,0.0018,389234,2,0.0005,95.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,workday,Workday,combined_dns_and_tech_cache,4839298,4,0.0001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,auth0,Auth0,combined_dns_and_tech_cache,4839298,3,0.0001,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,framer,Framer,combined_dns_and_tech_cache,4839298,3,0.0001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,infobip,Infobip,combined_dns_and_tech_cache,4839298,3,0.0001,10513,1,0.0095,108216,1,0.0009,389234,1,0.0003,95.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,iterable,Iterable,combined_dns_and_tech_cache,4839298,3,0.0001,10513,0,0.0,108216,0,0.0,389234,0,0.0,0.0
+2026-12,2026-12-31T02:34:46Z,txt_saas,baidu,Baidu,combined_dns_and_tech_cache,4839298,2,0.0,10513,0,0.0,108216,0,0.0,389234,0,0.0,
+2026-12,2026-12-31T02:34:46Z,txt_saas,braze,Braze,combined_dns_and_tech_cache,4839298,2,0.0,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,
+2026-12,2026-12-31T02:34:46Z,txt_saas,tencent-enterprise-mail,Tencent Enterprise Mail,combined_dns_and_tech_cache,4839298,2,0.0,10513,0,0.0,108216,0,0.0,389234,0,0.0,
+2026-12,2026-12-31T02:34:46Z,txt_saas,zscaler,Zscaler,combined_dns_and_tech_cache,4839298,2,0.0,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,
+2026-12,2026-12-31T02:34:46Z,txt_saas,asana,Asana,combined_dns_and_tech_cache,4839298,1,0.0,10513,0,0.0,108216,1,0.0009,389234,1,0.0003,
+2026-12,2026-12-31T02:34:46Z,txt_saas,azure-cdn,Azure CDN,combined_dns_and_tech_cache,4839298,1,0.0,10513,0,0.0,108216,0,0.0,389234,0,0.0,
+2026-12,2026-12-31T02:34:46Z,txt_saas,bamboohr,BambooHR,combined_dns_and_tech_cache,4839298,1,0.0,10513,0,0.0,108216,0,0.0,389234,0,0.0,
+2026-12,2026-12-31T02:34:46Z,txt_saas,gusto,Gusto,combined_dns_and_tech_cache,4839298,1,0.0,10513,1,0.0095,108216,1,0.0009,389234,1,0.0003,
+2026-12,2026-12-31T02:34:46Z,txt_saas,pantheon,Pantheon,combined_dns_and_tech_cache,4839298,1,0.0,10513,0,0.0,108216,0,0.0,389234,0,0.0,
