@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Global TLD Economy and Security Index Across 19.39M Ranked Domains">
+  <rect x="0" y="0" width="1200" height="675" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#0F172A"/>
+  <rect x="24" y="24" width="1152" height="627" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="56" y="72" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#0F172A">Global TLD Economy &amp; Security Index Across 19.39M Ranked Domains</text>
+  <text x="56" y="100" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">.ai matches .gov on Security Maturity (52.8 vs 53.2) and runs 2.9x more Next.js than WordPress · 4.1x gap vs .xyz</text>
+  <rect x="954" y="48" width="190" height="30" rx="4" fill="#0F172A"/>
+  <text x="1049" y="68" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#FFFFFF">CC BY 4.0 · DEC 2026</text>
+  <line x1="56" y1="122" x2="1144" y2="122" stroke="#CBD5E1" stroke-width="1"/>
+
+  <text x="56" y="154" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">1. Web Security Maturity Index (0-100)</text>
+  <text x="56" y="175" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">Mean of Grade A/A+, HSTS, CSP, SPF &amp; DMARC across Top 80 IANA Root TLDs</text>
+
+  <text x="56" y="207" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">.sg</text>
+  <text x="108" y="207" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">ccTLD</text>
+  <rect x="184" y="196" width="320" height="14" fill="#F1F5F9" rx="1"/>
+  <rect x="184" y="196" width="285" height="14" fill="#0F172A" rx="1"/>
+  <text x="476" y="207" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">53.5</text>
+  <text x="56" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">.gov</text>
+  <text x="108" y="236" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">Restricted</text>
+  <rect x="184" y="225" width="320" height="14" fill="#F1F5F9" rx="1"/>
+  <rect x="184" y="225" width="284" height="14" fill="#0F172A" rx="1"/>
+  <text x="475" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">53.2</text>
+  <text x="56" y="265" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">.ai</text>
+  <text x="108" y="265" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">Tech ccTLD</text>
+  <rect x="184" y="254" width="320" height="14" fill="#F1F5F9" rx="1"/>
+  <rect x="184" y="254" width="282" height="14" fill="#0F172A" rx="1"/>
+  <text x="473" y="265" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">52.8</text>
+  <text x="56" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#0F172A">.edu</text>
+  <text x="108" y="294" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">Restricted</text>
+  <rect x="184" y="283" width="320" height="14" fill="#F1F5F9" rx="1"/>
+  <rect x="184" y="283" width="261" height="14" fill="#334155" rx="1"/>
+  <text x="452" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#0F172A">48.9</text>
+  <text x="56" y="323" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#0F172A">.fr</text>
+  <text x="108" y="323" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">ccTLD</text>
+  <rect x="184" y="312" width="320" height="14" fill="#F1F5F9" rx="1"/>
+  <rect x="184" y="312" width="221" height="14" fill="#475569" rx="1"/>
+  <text x="412" y="323" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#0F172A">41.5</text>
+  <text x="56" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#0F172A">.io</text>
+  <text x="108" y="352" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">Tech ccTLD</text>
+  <rect x="184" y="341" width="320" height="14" fill="#F1F5F9" rx="1"/>
+  <rect x="184" y="341" width="217" height="14" fill="#475569" rx="1"/>
+  <text x="408" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#0F172A">40.8</text>
+  <text x="56" y="381" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#0F172A">.de</text>
+  <text x="108" y="381" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">ccTLD</text>
+  <rect x="184" y="370" width="320" height="14" fill="#F1F5F9" rx="1"/>
+  <rect x="184" y="370" width="206" height="14" fill="#64748B" rx="1"/>
+  <text x="397" y="381" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#0F172A">38.7</text>
+  <text x="56" y="410" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#0F172A">.app</text>
+  <text x="108" y="410" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">Tech gTLD</text>
+  <rect x="184" y="399" width="320" height="14" fill="#F1F5F9" rx="1"/>
+  <rect x="184" y="399" width="202" height="14" fill="#64748B" rx="1"/>
+  <text x="393" y="410" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#0F172A">37.9</text>
+  <text x="56" y="439" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#0F172A">.dev</text>
+  <text x="108" y="439" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">Tech gTLD</text>
+  <rect x="184" y="428" width="320" height="14" fill="#F1F5F9" rx="1"/>
+  <rect x="184" y="428" width="172" height="14" fill="#64748B" rx="1"/>
+  <text x="363" y="439" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#0F172A">32.2</text>
+  <text x="56" y="468" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">.com</text>
+  <text x="108" y="468" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">Legacy</text>
+  <rect x="184" y="457" width="320" height="14" fill="#F1F5F9" rx="1"/>
+  <rect x="184" y="457" width="163" height="14" fill="#94A3B8" rx="1"/>
+  <text x="354" y="468" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">30.5</text>
+  <text x="56" y="497" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#0F172A">.top</text>
+  <text x="108" y="497" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">New gTLD</text>
+  <rect x="184" y="486" width="320" height="14" fill="#F1F5F9" rx="1"/>
+  <rect x="184" y="486" width="78" height="14" fill="#CBD5E1" rx="1"/>
+  <text x="269" y="497" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#0F172A">14.7</text>
+  <text x="56" y="526" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">.xyz</text>
+  <text x="108" y="526" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#64748B">New gTLD</text>
+  <rect x="184" y="515" width="320" height="14" fill="#F1F5F9" rx="1"/>
+  <rect x="184" y="515" width="69" height="14" fill="#CBD5E1" rx="1"/>
+  <text x="260" y="526" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">12.9</text>
+  <rect x="56" y="550" width="510" height="38" fill="#F8FAFC" stroke="#CBD5E1" rx="3"/>
+  <text x="68" y="573" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#0F172A"><tspan font-weight="700">Elite Density (Top 100K %):</tspan> .edu 16.7% · .gov 6.6% · .io 1.6% · .ai 1.2% · .com 0.6% · .xyz 0.08%</text>
+
+  <line x1="598" y1="142" x2="598" y2="588" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="630" y="154" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">2. Modern Stack Split: Next.js vs WordPress</text>
+  <rect x="630" y="166" width="11" height="10" fill="#0F172A" rx="1"/>
+  <text x="646" y="175" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">Next.js (% of reachable sites)</text>
+  <rect x="836" y="166" width="11" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="852" y="175" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">WordPress (% of reachable sites)</text>
+
+  <text x="630" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#0F172A">.ai</text>
+  <rect x="704" y="192" width="320" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="192" width="171" height="11" fill="#0F172A" rx="1"/>
+  <text x="881" y="201" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">32.0%</text>
+  <rect x="704" y="207" width="320" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="207" width="60" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="770" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">11.2%</text>
+  <text x="630" y="247" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#0F172A">.app</text>
+  <rect x="704" y="231" width="320" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="231" width="117" height="11" fill="#0F172A" rx="1"/>
+  <text x="827" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">21.9%</text>
+  <rect x="704" y="246" width="320" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="246" width="44" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="754" y="255" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">8.3%</text>
+  <text x="630" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#0F172A">.io</text>
+  <rect x="704" y="270" width="320" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="270" width="91" height="11" fill="#0F172A" rx="1"/>
+  <text x="801" y="279" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">17.0%</text>
+  <rect x="704" y="285" width="320" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="285" width="95" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="805" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">17.8%</text>
+  <text x="630" y="325" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#0F172A">.dev</text>
+  <rect x="704" y="309" width="320" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="309" width="87" height="11" fill="#0F172A" rx="1"/>
+  <text x="797" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">16.3%</text>
+  <rect x="704" y="324" width="320" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="324" width="32" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="742" y="333" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">6.0%</text>
+  <text x="630" y="364" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#0F172A">.co</text>
+  <rect x="704" y="348" width="320" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="348" width="55" height="11" fill="#0F172A" rx="1"/>
+  <text x="765" y="357" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">10.4%</text>
+  <rect x="704" y="363" width="320" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="363" width="151" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="861" y="372" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">28.3%</text>
+  <text x="630" y="403" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#0F172A">.vn</text>
+  <rect x="704" y="387" width="320" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="387" width="45" height="11" fill="#0F172A" rx="1"/>
+  <text x="755" y="396" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">8.4%</text>
+  <rect x="704" y="402" width="320" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="402" width="185" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="895" y="411" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">34.7%</text>
+  <text x="630" y="442" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#0F172A">.com</text>
+  <rect x="704" y="426" width="320" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="426" width="23" height="11" fill="#0F172A" rx="1"/>
+  <text x="733" y="435" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">4.3%</text>
+  <rect x="704" y="441" width="320" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="441" width="155" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="865" y="450" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">29.1%</text>
+  <text x="630" y="481" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#0F172A">.gov</text>
+  <rect x="704" y="465" width="320" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="465" width="12" height="11" fill="#0F172A" rx="1"/>
+  <text x="722" y="474" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">2.2%</text>
+  <rect x="704" y="480" width="320" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="480" width="143" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="853" y="489" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">26.9%</text>
+  <text x="630" y="520" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#0F172A">.org</text>
+  <rect x="704" y="504" width="320" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="504" width="11" height="11" fill="#0F172A" rx="1"/>
+  <text x="721" y="513" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">2.0%</text>
+  <rect x="704" y="519" width="320" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="519" width="200" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="910" y="528" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">37.5%</text>
+  <text x="630" y="559" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#0F172A">.shop</text>
+  <rect x="704" y="543" width="320" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="543" width="9" height="11" fill="#0F172A" rx="1"/>
+  <text x="719" y="552" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">1.7%</text>
+  <rect x="704" y="558" width="320" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="704" y="558" width="284" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="994" y="567" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">53.2%</text>
+
+  <line x1="56" y1="606" x2="1144" y2="606" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="56" y="630" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">19.39M ranked domains (18.52M in Top 80 TLDs), 3.62M crawled, 3.86M DNS-ok (Dec 2026). Zero PII.</text>
+  <text x="1144" y="630" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0F172A">sumlator.com/tlds · tqpqpqp/sumlator-open-datasets</text>
+</svg>
