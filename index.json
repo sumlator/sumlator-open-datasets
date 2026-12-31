@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T03:26:28Z",
+  "generated_at": "2026-12-31T03:39:01Z",
   "period": "2026-12",
   "latest_period": "2026-12",
   "license": "CC BY 4.0",
@@ -851,12 +851,94 @@
           "sha256": "d92039474295e45dab3fd06783291a458672d3cbfa185a3d38eeb0e701cf921e"
         }
       }
+    },
+    {
+      "slug": "ecommerce-cms-and-migrations-6m-2026-12",
+      "title": "E-Commerce, CMS Rank Tiers, Stack Complexity & Longitudinal Tech Migrations (Dec 2026)",
+      "description": "Aggregate benchmark of 16 major CMS & E-Commerce platforms across 3,801,297 reachable HTTP 2xx/3xx domains (5 rank tiers: All, Top 1M, Top 100K, Top 10K, Top 1K) measuring share, security posture (Grade A/A+, HSTS, CSP), HTTP/3, and stack complexity (avg detected technologies per site), PLUS 1-year longitudinal migration/retention telemetry (2025-12-04 to 2026-12-31, n=38,395 matched sites, 1,945 switches) and 4,495 live 5-day changelog signal counts. Zero PII / zero domains.",
+      "period": "2026-12",
+      "rows": 228,
+      "columns": [
+        "period",
+        "measured_at",
+        "record_type",
+        "group_category",
+        "slug",
+        "name",
+        "rank_tier",
+        "checked_sites",
+        "adopted_sites",
+        "adoption_pct",
+        "top_10k_vs_all_ratio",
+        "top_1k_vs_all_ratio",
+        "graded_or_distinct_sites",
+        "grade_a_or_aplus_pct",
+        "hsts_pct",
+        "csp_pct",
+        "http3_pct",
+        "avg_techs_per_site",
+        "mig_before_sites",
+        "mig_after_sites",
+        "mig_joined_sites",
+        "mig_left_sites",
+        "mig_net_change",
+        "mig_retention_pct",
+        "mig_joined_top10k",
+        "mig_left_top10k"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-31T03:39:01Z",
+      "methodology": {
+        "http_2xx_3xx_all": 3801297,
+        "http_2xx_3xx_top_10k": 7485,
+        "http_2xx_3xx_top_1k": 731,
+        "platforms_benchmarked": 16,
+        "longitudinal_window": "2025-12-04 to 2026-12-31",
+        "longitudinal_measured_sites": 38395,
+        "longitudinal_switched_sites": 1824,
+        "longitudinal_switches": 1945,
+        "live_changelog_events": 4495,
+        "live_changelog_window": "2026-12-26T16:39:22.869101+00:00 to 2026-12-31T03:31:18.672806+00:00",
+        "caveats": [
+          "Longitudinal migration cohort compares matched Common Crawl / live snapshots (CC-MAIN-2025-51 -> CC-MAIN-2026-43 -> live 2026-12) across 38,395 longitudinally matched domains \u2014 represents switching velocity among surviving matched domains, not new greenfield site creation.",
+          "Live domain_tech_changelog covers a short rolling 5-day observation window (Dec 26\u201331, 2026, n=4,495 events) dominated by high-frequency llms.txt, gptbot_policy, and hosting changes.",
+          "avg_techs_per_site measures average passively detected signatures per site (including platform plugins/themes/CDNs/analytics).",
+          "Zero individual domain names, zero PII."
+        ]
+      },
+      "files": {
+        "parquet": {
+          "filename": "ecommerce-cms-and-migrations-6m-2026-12.parquet",
+          "relative_path": "2026-12/ecommerce-cms-and-migrations-6m-2026-12.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 13315,
+          "sha256": "59d7d7a3c3994cee018b94e99bb21934e945b1ac1050bb09369134504195ee0e"
+        },
+        "csv": {
+          "filename": "ecommerce-cms-and-migrations-6m-2026-12.csv",
+          "relative_path": "2026-12/ecommerce-cms-and-migrations-6m-2026-12.csv",
+          "format": "csv",
+          "mime": "text/csv",
+          "size_bytes": 31927,
+          "sha256": "6643d1bc10bde1b9d92e944e096386b66bb59bd133b29a934a1002ed8aa675ce"
+        },
+        "csv_gz": {
+          "filename": "ecommerce-cms-and-migrations-6m-2026-12.csv.gz",
+          "relative_path": "2026-12/ecommerce-cms-and-migrations-6m-2026-12.csv.gz",
+          "format": "csv.gz",
+          "mime": "application/gzip",
+          "size_bytes": 6534,
+          "sha256": "aa0cf18057b9bf208007b8fc48385916c26eba494e392c7592117e03c74d3051"
+        }
+      }
     }
   ],
   "archives": [
     {
       "period": "2026-12",
-      "generated_at": "2026-12-31T03:26:28Z",
+      "generated_at": "2026-12-31T03:39:01Z",
       "datasets": [
         {
           "slug": "top-100k-rankings",
@@ -1700,6 +1782,88 @@
               "mime": "application/gzip",
               "size_bytes": 4681,
               "sha256": "d92039474295e45dab3fd06783291a458672d3cbfa185a3d38eeb0e701cf921e"
+            }
+          }
+        },
+        {
+          "slug": "ecommerce-cms-and-migrations-6m-2026-12",
+          "title": "E-Commerce, CMS Rank Tiers, Stack Complexity & Longitudinal Tech Migrations (Dec 2026)",
+          "description": "Aggregate benchmark of 16 major CMS & E-Commerce platforms across 3,801,297 reachable HTTP 2xx/3xx domains (5 rank tiers: All, Top 1M, Top 100K, Top 10K, Top 1K) measuring share, security posture (Grade A/A+, HSTS, CSP), HTTP/3, and stack complexity (avg detected technologies per site), PLUS 1-year longitudinal migration/retention telemetry (2025-12-04 to 2026-12-31, n=38,395 matched sites, 1,945 switches) and 4,495 live 5-day changelog signal counts. Zero PII / zero domains.",
+          "period": "2026-12",
+          "rows": 228,
+          "columns": [
+            "period",
+            "measured_at",
+            "record_type",
+            "group_category",
+            "slug",
+            "name",
+            "rank_tier",
+            "checked_sites",
+            "adopted_sites",
+            "adoption_pct",
+            "top_10k_vs_all_ratio",
+            "top_1k_vs_all_ratio",
+            "graded_or_distinct_sites",
+            "grade_a_or_aplus_pct",
+            "hsts_pct",
+            "csp_pct",
+            "http3_pct",
+            "avg_techs_per_site",
+            "mig_before_sites",
+            "mig_after_sites",
+            "mig_joined_sites",
+            "mig_left_sites",
+            "mig_net_change",
+            "mig_retention_pct",
+            "mig_joined_top10k",
+            "mig_left_top10k"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-31T03:39:01Z",
+          "methodology": {
+            "http_2xx_3xx_all": 3801297,
+            "http_2xx_3xx_top_10k": 7485,
+            "http_2xx_3xx_top_1k": 731,
+            "platforms_benchmarked": 16,
+            "longitudinal_window": "2025-12-04 to 2026-12-31",
+            "longitudinal_measured_sites": 38395,
+            "longitudinal_switched_sites": 1824,
+            "longitudinal_switches": 1945,
+            "live_changelog_events": 4495,
+            "live_changelog_window": "2026-12-26T16:39:22.869101+00:00 to 2026-12-31T03:31:18.672806+00:00",
+            "caveats": [
+              "Longitudinal migration cohort compares matched Common Crawl / live snapshots (CC-MAIN-2025-51 -> CC-MAIN-2026-43 -> live 2026-12) across 38,395 longitudinally matched domains \u2014 represents switching velocity among surviving matched domains, not new greenfield site creation.",
+              "Live domain_tech_changelog covers a short rolling 5-day observation window (Dec 26\u201331, 2026, n=4,495 events) dominated by high-frequency llms.txt, gptbot_policy, and hosting changes.",
+              "avg_techs_per_site measures average passively detected signatures per site (including platform plugins/themes/CDNs/analytics).",
+              "Zero individual domain names, zero PII."
+            ]
+          },
+          "files": {
+            "parquet": {
+              "filename": "ecommerce-cms-and-migrations-6m-2026-12.parquet",
+              "relative_path": "2026-12/ecommerce-cms-and-migrations-6m-2026-12.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 13315,
+              "sha256": "59d7d7a3c3994cee018b94e99bb21934e945b1ac1050bb09369134504195ee0e"
+            },
+            "csv": {
+              "filename": "ecommerce-cms-and-migrations-6m-2026-12.csv",
+              "relative_path": "2026-12/ecommerce-cms-and-migrations-6m-2026-12.csv",
+              "format": "csv",
+              "mime": "text/csv",
+              "size_bytes": 31927,
+              "sha256": "6643d1bc10bde1b9d92e944e096386b66bb59bd133b29a934a1002ed8aa675ce"
+            },
+            "csv_gz": {
+              "filename": "ecommerce-cms-and-migrations-6m-2026-12.csv.gz",
+              "relative_path": "2026-12/ecommerce-cms-and-migrations-6m-2026-12.csv.gz",
+              "format": "csv.gz",
+              "mime": "application/gzip",
+              "size_bytes": 6534,
+              "sha256": "aa0cf18057b9bf208007b8fc48385916c26eba494e392c7592117e03c74d3051"
             }
           }
         }
