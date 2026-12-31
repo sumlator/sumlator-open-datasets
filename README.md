@@ -6,7 +6,7 @@ All files in this repository are licensed under **[Creative Commons Attribution 
 
 ---
 
-## Latest Snapshot (`2026-12` — 14 Datasets)
+## Latest Snapshot (`2026-12` — 15 Datasets)
 
 | Dataset | Format | Rows | What's Inside |
 |---|---|---:|---|
@@ -22,6 +22,7 @@ All files in this repository are licensed under **[Creative Commons Attribution 
 | `2026-12/country-web-security-and-stack-index-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 64 | Per-country web security maturity index (`Grade A/A+`, `HSTS`, `CSP`, `SPF`, `DMARC`, `IPv6`, `HTTP/3`), tech stack mix (`Cloudflare`, `WordPress`, `Shopify`, `Next.js`), and AI-crawler blocking across 64 countries (`1.56M` sites, grouped by CrUX `primary_country`; **zero PII / zero domains**) |
 | `2026-12/ecommerce-cms-and-migrations-6m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 228 | 16 major CMS & E-Commerce platforms across 5 rank tiers (`3.80M` HTTP sites: share, Grade A/A+, HSTS, CSP, HTTP/3, avg techs/site) + 1-year longitudinal migration/retention flows (`n=38,395`, `1,945` switches; **zero PII / zero domains**) |
 | `2026-12/web-centralization-cloud-asn-6m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 345 | Top 30 hosting/cloud/CDN providers & Top 30 ASNs across 5 rank tiers (`3.78M` resolved domains, `21,176` ASNs), concentration ratios (`CR1..CR25`, `HHI`), and cross-border hosting sovereignty across 30 countries with Ex-Cloudflare Anycast separation (**zero PII / zero domains**) |
+| `2026-12/tld-economy-and-security-19m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 80 | Global TLD economy & web security index across 80 IANA root TLDs (`18.52M` ranked domains / `95.54%` of catalog, `3.62M` crawled): Elite Density (`Top 100K %`), Security Maturity (`Grade A/A+`, `HSTS`, `CSP`, `SPF`, `DMARC`), `IPv6`, `HTTP/3`, `Cloudflare`, `Next.js`, `WordPress`, `Shopify`, and AI-bot blocking (**zero PII / zero domains**) |
 | `2026-12/security-headers-and-email-auth` | `.parquet`, `.csv.gz` | 68 | SPF, DMARC, DNSSEC, IPv6, CAA, HSTS, CSP, and Security Grade (`A+..F`) adoption breakdowns across rank tiers |
 | `2026-12/ai-bot-blocking-and-llms-txt` | `.parquet`, `.csv.gz` | 28 | `robots.txt` allow/disallow statistics for 7 major AI crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `CCBot`, `OAI-SearchBot`, `Applebot-Extended`) and `/llms.txt` adoption |
 
@@ -103,6 +104,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
 - **[Global Country Web Security & Stack Index (`64` Countries, `1.56M` Sites)](./charts/country-web-security-index-2026.svg)**
 - **[E-Commerce, CMS Rank Tiers & 1-Year Tech Stack Migrations (`3.80M` Sites)](./charts/ecommerce-cms-tiers-6m.svg)**
 - **[Web Centralization, Cloud/ASN Concentration & Hosting Sovereignty (`3.78M` Sites)](./charts/web-centralization-cloud-asn-6m.svg)**
+- **[Global TLD Economy & Web Security Index (`80` TLDs, `18.52M` Ranked Domains)](./charts/tld-economy-19m-2026.svg)**
 
 ![Web CVE OS-Backport Noise](./charts/cve-backporting-noise-6m.svg)
 ![DNS Email CA Enterprise Skew](./charts/dns-email-ca-enterprise-skew-6m.svg)
@@ -130,6 +132,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
   - [Global & Vietnam Country Web Security Index (64 Countries)](https://gist.github.com/tqpqpqp/d6c49b2436c63e366db6636a40711693)
   - [E-Commerce, CMS & 1-Year Tech Stack Migrations (3.80M Sites)](https://gist.github.com/tqpqpqp/87cc917f6397df8261d5f1c9e405d1fc)
   - [Web Centralization, Cloud/ASN Concentration & Hosting Sovereignty (3.78M Sites)](https://gist.github.com/tqpqpqp/dfad145de82fe467bcfdc3d6444a5ab3)
+  - [Global TLD Economy & Security Index (80 TLDs, 18.52M Domains)](https://gist.github.com/tqpqpqp/08dfe7ea4a3898856562c2077d346d38)
 
 ## Citation
 
