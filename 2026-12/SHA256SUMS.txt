@@ -27,6 +27,9 @@ a4f7c8e60e5bfcaaf243995324d0bc9f4e172b972a5d6226c34e3b287cf633a1  security-heade
 8c4ffea543e2e547a4e72536b6942ef7b8fbd2727d51b826ab64e193e831f29a  top-100k-rankings.parquet
 6f3c2360728e5f9cb79a4098560570cd4df156bf946d7293e0f83150f2477fc9  top-100k-tech-stack.csv.gz
 423f746acad7a0f860d8d5664f61686232647f79705ec5ba47cc4e38c52eb841  top-100k-tech-stack.parquet
+5d9d8a479858960b25c792a9421f5599631481643edf8f242c986bd0161bf11b  web-centralization-cloud-asn-6m-2026-12.csv
+87e14e5b0971ab5a67fd4f23fc065f1ebc25d7824d27e23ad5c23b4b3367aacb  web-centralization-cloud-asn-6m-2026-12.csv.gz
+836487aa1ed824edc25bdc1d67021ac16cd277bbaa9e3c5ae23fb8cab25e7ef6  web-centralization-cloud-asn-6m-2026-12.parquet
 d3298630274b15efb15acc969786ef30735daa8f0f4c71f329fb43dea8a1ecc6  web-cve-exposure-aggregate-2026-12.csv
 708ae0535c79811a04569438bca5c0fcef6e9286b8d13a49b047942a21cb37e9  web-cve-exposure-aggregate-2026-12.csv.gz
 fbe00781a1044e27a7b4978e3b4baef5b3a82a830769171025707ca5c98b6c1a  web-cve-exposure-aggregate-2026-12.parquet
