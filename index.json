@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T11:15:43Z",
+  "generated_at": "2026-12-31T02:34:46Z",
   "period": "2026-12",
   "latest_period": "2026-12",
   "license": "CC BY 4.0",
@@ -200,12 +200,295 @@
           "sha256": "1a841fe7eb8689d1a81d373c04606b35287a638580311dbf9117cb3a13ea56e8"
         }
       }
+    },
+    {
+      "slug": "web-cve-exposure-aggregate-2026-12",
+      "title": "Web CVE Passive Exposure Aggregate Telemetry (Dec 2026)",
+      "description": "Aggregate passive web CVE exposure counts per (cve_id, tech_slug) across 6,616,755 crawled domains (1,967,991 with explicit version signals). Separates High-Confidence app/CMS/JS exposure from OS-backport Advisory server banners. Strict anti-weaponization policy: ZERO domain names or target lists.",
+      "period": "2026-12",
+      "rows": 1491,
+      "columns": [
+        "snapshot_date",
+        "cve_id",
+        "tech_slug",
+        "confidence_tier",
+        "affected_sites",
+        "top_rank_count",
+        "share_of_versioned_pct",
+        "is_kev",
+        "kev_date_added",
+        "cvss_score",
+        "cvss_severity",
+        "epss_score",
+        "epss_percentile",
+        "is_web_reachable",
+        "ssvc_exploitation",
+        "ssvc_automatable",
+        "cwe_ids",
+        "published_at",
+        "rule_count",
+        "top_versions_json",
+        "top_countries_json",
+        "top_asns_json",
+        "title"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-31T02:34:46Z",
+      "methodology": {
+        "snapshot_date": "2026-12-30",
+        "crawled_domains_total": 6616755,
+        "versioned_domains_total": 1967991,
+        "cve_catalog_total": 6824,
+        "cve_tech_rules_total": 16654,
+        "matched_cve_tech_rows": 1491,
+        "high_confidence_cves": 997,
+        "high_confidence_kev_cves": 20,
+        "high_confidence_matches": 3362243,
+        "advisory_cves": 489,
+        "advisory_kev_cves": 11,
+        "advisory_matches": 9366526,
+        "advisory_share_pct": 73.59,
+        "caveats": [
+          "Passive HTTP/HTML/header observation only; no exploit probes, WAF checks, or authenticated checks.",
+          "Advisory tier (php, nginx, apache, openssl, varnish) is heavily affected by Linux distro backporting where security patches do not change upstream version banners.",
+          "Anti-weaponization policy: strictly aggregate counts, version distributions, country codes, and ASNs. Zero per-CVE domain lists."
+        ]
+      },
+      "files": {
+        "parquet": {
+          "filename": "web-cve-exposure-aggregate-2026-12.parquet",
+          "relative_path": "2026-12/web-cve-exposure-aggregate-2026-12.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 132779,
+          "sha256": "fbe00781a1044e27a7b4978e3b4baef5b3a82a830769171025707ca5c98b6c1a"
+        },
+        "csv": {
+          "filename": "web-cve-exposure-aggregate-2026-12.csv",
+          "relative_path": "2026-12/web-cve-exposure-aggregate-2026-12.csv",
+          "format": "csv",
+          "mime": "text/csv",
+          "size_bytes": 786121,
+          "sha256": "d3298630274b15efb15acc969786ef30735daa8f0f4c71f329fb43dea8a1ecc6"
+        },
+        "csv_gz": {
+          "filename": "web-cve-exposure-aggregate-2026-12.csv.gz",
+          "relative_path": "2026-12/web-cve-exposure-aggregate-2026-12.csv.gz",
+          "format": "csv.gz",
+          "mime": "application/gzip",
+          "size_bytes": 135787,
+          "sha256": "708ae0535c79811a04569438bca5c0fcef6e9286b8d13a49b047942a21cb37e9"
+        }
+      }
+    },
+    {
+      "slug": "dns-email-ca-ecosystems-6m-2026-12",
+      "title": "DNS, Email Auth, TLS CA & Edge Infrastructure Ecosystems (6.01M Domains, Dec 2026)",
+      "description": "Aggregate adoption of SPF, DMARC, BIMI, and IPv6 across 6,015,537 probed domains (3,961,776 resolved dns_status=ok), plus provider market share across DNS, Email, TLS Certificate Authorities, CDN/Edge, Hosting, SPF Senders, and TXT SaaS verifications segmented by All vs Top 1M vs Top 100K vs Top 10K.",
+      "period": "2026-12",
+      "rows": 691,
+      "columns": [
+        "period",
+        "measured_at",
+        "ecosystem",
+        "slug",
+        "name",
+        "denominator_basis",
+        "all_total",
+        "all_count",
+        "all_pct",
+        "top_10k_total",
+        "top_10k_count",
+        "top_10k_pct",
+        "top_100k_total",
+        "top_100k_count",
+        "top_100k_pct",
+        "top_1m_total",
+        "top_1m_count",
+        "top_1m_pct",
+        "top_10k_vs_all_ratio"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-31T02:34:46Z",
+      "methodology": {
+        "domain_dns_signals_probed": 6015537,
+        "domain_dns_signals_ok": 3961776,
+        "snapshots_included": {
+          "dns_provider": {
+            "snapshot_key": "dns_share",
+            "basis": "combined_dns_and_tech_cache",
+            "total_checked": 4839298,
+            "total_matched": 2167031,
+            "updated_at": "2026-12-31T02:31:21.006644Z",
+            "items_count": 188
+          },
+          "email_provider": {
+            "snapshot_key": "email_share",
+            "basis": "combined_dns_and_tech_cache",
+            "total_checked": 4839298,
+            "total_matched": 1181203,
+            "updated_at": "2026-12-31T02:31:21.006644Z",
+            "items_count": 28
+          },
+          "ca_issuer": {
+            "snapshot_key": "ca_issuer_share",
+            "basis": "https_tls_checked",
+            "total_checked": 4061670,
+            "total_matched": 4061670,
+            "updated_at": "2026-12-31T02:31:21.006644Z",
+            "items_count": 100
+          },
+          "cdn_provider": {
+            "snapshot_key": "cdn_share",
+            "basis": "http_cdn_checked",
+            "total_checked": 3741978,
+            "total_matched": 1622433,
+            "updated_at": "2026-12-31T02:31:21.006644Z",
+            "items_count": 15
+          },
+          "hosting_provider": {
+            "snapshot_key": "hosting_share",
+            "basis": "combined_dns_and_tech_cache",
+            "total_checked": 4839298,
+            "total_matched": 2978394,
+            "updated_at": "2026-12-31T02:31:21.006644Z",
+            "items_count": 69
+          },
+          "spf_sender": {
+            "snapshot_key": "spf_senders_share",
+            "basis": "combined_dns_and_tech_cache",
+            "total_checked": 4839298,
+            "total_matched": 1237937,
+            "updated_at": "2026-12-31T02:31:21.006644Z",
+            "items_count": 67
+          },
+          "txt_saas": {
+            "snapshot_key": "txt_saas_share",
+            "basis": "combined_dns_and_tech_cache",
+            "total_checked": 4839298,
+            "total_matched": 1629472,
+            "updated_at": "2026-12-31T02:31:21.006644Z",
+            "items_count": 212
+          }
+        },
+        "caveats": [
+          "domain_dns_signals.global_rank reflects rank at probe time, so Top 10K / Top 100K / Top 1M buckets may slightly exceed nominal size (e.g. 10,502 in Top 10K) as ranks shift across sweeps.",
+          "SPF/DMARC/BIMI/IPv6 adoption is reported under BOTH all_probed (6.01M) and dns_status=ok (3.96M) denominators because 1.90M long-tail probes timed out and 75K were NXDOMAIN.",
+          "Cloudflare Universal SSL auto-issues Google Trust Services certificates on proxied domains, amplifying GTS share in ca_issuer.",
+          "Pure aggregate counts only; zero individual domain names or PII."
+        ]
+      },
+      "files": {
+        "parquet": {
+          "filename": "dns-email-ca-ecosystems-6m-2026-12.parquet",
+          "relative_path": "2026-12/dns-email-ca-ecosystems-6m-2026-12.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 29704,
+          "sha256": "03623dd706080dfb077c3e6f626c02f45c5b0186247318b9697d054304bc5be2"
+        },
+        "csv": {
+          "filename": "dns-email-ca-ecosystems-6m-2026-12.csv",
+          "relative_path": "2026-12/dns-email-ca-ecosystems-6m-2026-12.csv",
+          "format": "csv",
+          "mime": "text/csv",
+          "size_bytes": 112280,
+          "sha256": "a1c1371c0cd0da1c289bb140bd3ea43f8e1cbd41dcc135d94b8b94f30137a115"
+        },
+        "csv_gz": {
+          "filename": "dns-email-ca-ecosystems-6m-2026-12.csv.gz",
+          "relative_path": "2026-12/dns-email-ca-ecosystems-6m-2026-12.csv.gz",
+          "format": "csv.gz",
+          "mime": "application/gzip",
+          "size_bytes": 22922,
+          "sha256": "4ceaad694d5c295b8dca1189ac06fff5c6c422b6998f31ad7a021f0e838677a7"
+        }
+      }
+    },
+    {
+      "slug": "category-and-ownership-clusters-summary-2026-12",
+      "title": "Website Industry Categories (1.09M) & Brand Ownership Signal Clusters (4.67M) Summary",
+      "description": "Aggregate summary of 1,087,580 website category classifications across 685,348 distinct domains (107 categories) and 4,668,431 multi-domain ownership signals across 1,510,370 sites (299,045 linked in cross-domain clusters). Strictly aggregate; ZERO PII or raw identifiers.",
+      "period": "2026-12",
+      "rows": 119,
+      "columns": [
+        "period",
+        "measured_at",
+        "record_type",
+        "slug",
+        "name",
+        "parent_slug",
+        "total_rows",
+        "distinct_domains",
+        "share_pct",
+        "top_10k_domains",
+        "top_100k_domains",
+        "top_1m_domains",
+        "median_global_rank",
+        "distinct_identifiers",
+        "shared_identifiers_2plus",
+        "shared_identifier_pct",
+        "avg_confidence",
+        "min_confidence",
+        "max_confidence",
+        "sec_grade_a_pct",
+        "sec_grade_checked",
+        "top_market_country",
+        "top_market_pct",
+        "dominant_tech_top3",
+        "source_breakdown_json"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-31T02:34:46Z",
+      "methodology": {
+        "domain_categories_rows": 1087580,
+        "domain_categories_distinct_domains": 685348,
+        "domain_categories_distinct_slugs": 107,
+        "ownership_signals_rows": 4668431,
+        "ownership_signals_sites": 1510370,
+        "ownership_signals_linked_sites": 299045,
+        "ownership_snapshot_generated_at": "2026-12-30T22:19:48+00:00",
+        "caveats": [
+          "domain_categories is multi-label: 1,087,580 classifications cover 685,348 distinct domains (~1.59 categories/domain).",
+          "ownership_signals distinct_sites/identifiers/shared counts come from the 2026-12-30T22:19:48Z full-table snapshot while total_rows and confidence stats are live PostgreSQL counts (delta < 0.01%).",
+          "Strict zero-PII policy: zero email addresses, zero raw tracker/publisher IDs, zero individual domain names."
+        ]
+      },
+      "files": {
+        "parquet": {
+          "filename": "category-and-ownership-clusters-summary-2026-12.parquet",
+          "relative_path": "2026-12/category-and-ownership-clusters-summary-2026-12.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 15705,
+          "sha256": "600a24376f01ff63bbe5ec8e50242746c1fe6ab764cdcfa967ce1f5ede15d4a2"
+        },
+        "csv": {
+          "filename": "category-and-ownership-clusters-summary-2026-12.csv",
+          "relative_path": "2026-12/category-and-ownership-clusters-summary-2026-12.csv",
+          "format": "csv",
+          "mime": "text/csv",
+          "size_bytes": 29769,
+          "sha256": "2a00a2557fe65acfea1ef2d5c358c9af8944eea9c23039689baf7cd62c58b7a9"
+        },
+        "csv_gz": {
+          "filename": "category-and-ownership-clusters-summary-2026-12.csv.gz",
+          "relative_path": "2026-12/category-and-ownership-clusters-summary-2026-12.csv.gz",
+          "format": "csv.gz",
+          "mime": "application/gzip",
+          "size_bytes": 9371,
+          "sha256": "9c4bf7e4bb5f9e7887b926825295edc9ad344aae99180dced54ae24f9071dda4"
+        }
+      }
     }
   ],
   "archives": [
     {
       "period": "2026-12",
-      "generated_at": "2026-12-29T11:15:43Z",
+      "generated_at": "2026-12-31T02:34:46Z",
       "datasets": [
         {
           "slug": "top-100k-rankings",
@@ -398,6 +681,289 @@
               "mime": "application/gzip",
               "size_bytes": 1261,
               "sha256": "1a841fe7eb8689d1a81d373c04606b35287a638580311dbf9117cb3a13ea56e8"
+            }
+          }
+        },
+        {
+          "slug": "web-cve-exposure-aggregate-2026-12",
+          "title": "Web CVE Passive Exposure Aggregate Telemetry (Dec 2026)",
+          "description": "Aggregate passive web CVE exposure counts per (cve_id, tech_slug) across 6,616,755 crawled domains (1,967,991 with explicit version signals). Separates High-Confidence app/CMS/JS exposure from OS-backport Advisory server banners. Strict anti-weaponization policy: ZERO domain names or target lists.",
+          "period": "2026-12",
+          "rows": 1491,
+          "columns": [
+            "snapshot_date",
+            "cve_id",
+            "tech_slug",
+            "confidence_tier",
+            "affected_sites",
+            "top_rank_count",
+            "share_of_versioned_pct",
+            "is_kev",
+            "kev_date_added",
+            "cvss_score",
+            "cvss_severity",
+            "epss_score",
+            "epss_percentile",
+            "is_web_reachable",
+            "ssvc_exploitation",
+            "ssvc_automatable",
+            "cwe_ids",
+            "published_at",
+            "rule_count",
+            "top_versions_json",
+            "top_countries_json",
+            "top_asns_json",
+            "title"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-31T02:34:46Z",
+          "methodology": {
+            "snapshot_date": "2026-12-30",
+            "crawled_domains_total": 6616755,
+            "versioned_domains_total": 1967991,
+            "cve_catalog_total": 6824,
+            "cve_tech_rules_total": 16654,
+            "matched_cve_tech_rows": 1491,
+            "high_confidence_cves": 997,
+            "high_confidence_kev_cves": 20,
+            "high_confidence_matches": 3362243,
+            "advisory_cves": 489,
+            "advisory_kev_cves": 11,
+            "advisory_matches": 9366526,
+            "advisory_share_pct": 73.59,
+            "caveats": [
+              "Passive HTTP/HTML/header observation only; no exploit probes, WAF checks, or authenticated checks.",
+              "Advisory tier (php, nginx, apache, openssl, varnish) is heavily affected by Linux distro backporting where security patches do not change upstream version banners.",
+              "Anti-weaponization policy: strictly aggregate counts, version distributions, country codes, and ASNs. Zero per-CVE domain lists."
+            ]
+          },
+          "files": {
+            "parquet": {
+              "filename": "web-cve-exposure-aggregate-2026-12.parquet",
+              "relative_path": "2026-12/web-cve-exposure-aggregate-2026-12.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 132779,
+              "sha256": "fbe00781a1044e27a7b4978e3b4baef5b3a82a830769171025707ca5c98b6c1a"
+            },
+            "csv": {
+              "filename": "web-cve-exposure-aggregate-2026-12.csv",
+              "relative_path": "2026-12/web-cve-exposure-aggregate-2026-12.csv",
+              "format": "csv",
+              "mime": "text/csv",
+              "size_bytes": 786121,
+              "sha256": "d3298630274b15efb15acc969786ef30735daa8f0f4c71f329fb43dea8a1ecc6"
+            },
+            "csv_gz": {
+              "filename": "web-cve-exposure-aggregate-2026-12.csv.gz",
+              "relative_path": "2026-12/web-cve-exposure-aggregate-2026-12.csv.gz",
+              "format": "csv.gz",
+              "mime": "application/gzip",
+              "size_bytes": 135787,
+              "sha256": "708ae0535c79811a04569438bca5c0fcef6e9286b8d13a49b047942a21cb37e9"
+            }
+          }
+        },
+        {
+          "slug": "dns-email-ca-ecosystems-6m-2026-12",
+          "title": "DNS, Email Auth, TLS CA & Edge Infrastructure Ecosystems (6.01M Domains, Dec 2026)",
+          "description": "Aggregate adoption of SPF, DMARC, BIMI, and IPv6 across 6,015,537 probed domains (3,961,776 resolved dns_status=ok), plus provider market share across DNS, Email, TLS Certificate Authorities, CDN/Edge, Hosting, SPF Senders, and TXT SaaS verifications segmented by All vs Top 1M vs Top 100K vs Top 10K.",
+          "period": "2026-12",
+          "rows": 691,
+          "columns": [
+            "period",
+            "measured_at",
+            "ecosystem",
+            "slug",
+            "name",
+            "denominator_basis",
+            "all_total",
+            "all_count",
+            "all_pct",
+            "top_10k_total",
+            "top_10k_count",
+            "top_10k_pct",
+            "top_100k_total",
+            "top_100k_count",
+            "top_100k_pct",
+            "top_1m_total",
+            "top_1m_count",
+            "top_1m_pct",
+            "top_10k_vs_all_ratio"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-31T02:34:46Z",
+          "methodology": {
+            "domain_dns_signals_probed": 6015537,
+            "domain_dns_signals_ok": 3961776,
+            "snapshots_included": {
+              "dns_provider": {
+                "snapshot_key": "dns_share",
+                "basis": "combined_dns_and_tech_cache",
+                "total_checked": 4839298,
+                "total_matched": 2167031,
+                "updated_at": "2026-12-31T02:31:21.006644Z",
+                "items_count": 188
+              },
+              "email_provider": {
+                "snapshot_key": "email_share",
+                "basis": "combined_dns_and_tech_cache",
+                "total_checked": 4839298,
+                "total_matched": 1181203,
+                "updated_at": "2026-12-31T02:31:21.006644Z",
+                "items_count": 28
+              },
+              "ca_issuer": {
+                "snapshot_key": "ca_issuer_share",
+                "basis": "https_tls_checked",
+                "total_checked": 4061670,
+                "total_matched": 4061670,
+                "updated_at": "2026-12-31T02:31:21.006644Z",
+                "items_count": 100
+              },
+              "cdn_provider": {
+                "snapshot_key": "cdn_share",
+                "basis": "http_cdn_checked",
+                "total_checked": 3741978,
+                "total_matched": 1622433,
+                "updated_at": "2026-12-31T02:31:21.006644Z",
+                "items_count": 15
+              },
+              "hosting_provider": {
+                "snapshot_key": "hosting_share",
+                "basis": "combined_dns_and_tech_cache",
+                "total_checked": 4839298,
+                "total_matched": 2978394,
+                "updated_at": "2026-12-31T02:31:21.006644Z",
+                "items_count": 69
+              },
+              "spf_sender": {
+                "snapshot_key": "spf_senders_share",
+                "basis": "combined_dns_and_tech_cache",
+                "total_checked": 4839298,
+                "total_matched": 1237937,
+                "updated_at": "2026-12-31T02:31:21.006644Z",
+                "items_count": 67
+              },
+              "txt_saas": {
+                "snapshot_key": "txt_saas_share",
+                "basis": "combined_dns_and_tech_cache",
+                "total_checked": 4839298,
+                "total_matched": 1629472,
+                "updated_at": "2026-12-31T02:31:21.006644Z",
+                "items_count": 212
+              }
+            },
+            "caveats": [
+              "domain_dns_signals.global_rank reflects rank at probe time, so Top 10K / Top 100K / Top 1M buckets may slightly exceed nominal size (e.g. 10,502 in Top 10K) as ranks shift across sweeps.",
+              "SPF/DMARC/BIMI/IPv6 adoption is reported under BOTH all_probed (6.01M) and dns_status=ok (3.96M) denominators because 1.90M long-tail probes timed out and 75K were NXDOMAIN.",
+              "Cloudflare Universal SSL auto-issues Google Trust Services certificates on proxied domains, amplifying GTS share in ca_issuer.",
+              "Pure aggregate counts only; zero individual domain names or PII."
+            ]
+          },
+          "files": {
+            "parquet": {
+              "filename": "dns-email-ca-ecosystems-6m-2026-12.parquet",
+              "relative_path": "2026-12/dns-email-ca-ecosystems-6m-2026-12.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 29704,
+              "sha256": "03623dd706080dfb077c3e6f626c02f45c5b0186247318b9697d054304bc5be2"
+            },
+            "csv": {
+              "filename": "dns-email-ca-ecosystems-6m-2026-12.csv",
+              "relative_path": "2026-12/dns-email-ca-ecosystems-6m-2026-12.csv",
+              "format": "csv",
+              "mime": "text/csv",
+              "size_bytes": 112280,
+              "sha256": "a1c1371c0cd0da1c289bb140bd3ea43f8e1cbd41dcc135d94b8b94f30137a115"
+            },
+            "csv_gz": {
+              "filename": "dns-email-ca-ecosystems-6m-2026-12.csv.gz",
+              "relative_path": "2026-12/dns-email-ca-ecosystems-6m-2026-12.csv.gz",
+              "format": "csv.gz",
+              "mime": "application/gzip",
+              "size_bytes": 22922,
+              "sha256": "4ceaad694d5c295b8dca1189ac06fff5c6c422b6998f31ad7a021f0e838677a7"
+            }
+          }
+        },
+        {
+          "slug": "category-and-ownership-clusters-summary-2026-12",
+          "title": "Website Industry Categories (1.09M) & Brand Ownership Signal Clusters (4.67M) Summary",
+          "description": "Aggregate summary of 1,087,580 website category classifications across 685,348 distinct domains (107 categories) and 4,668,431 multi-domain ownership signals across 1,510,370 sites (299,045 linked in cross-domain clusters). Strictly aggregate; ZERO PII or raw identifiers.",
+          "period": "2026-12",
+          "rows": 119,
+          "columns": [
+            "period",
+            "measured_at",
+            "record_type",
+            "slug",
+            "name",
+            "parent_slug",
+            "total_rows",
+            "distinct_domains",
+            "share_pct",
+            "top_10k_domains",
+            "top_100k_domains",
+            "top_1m_domains",
+            "median_global_rank",
+            "distinct_identifiers",
+            "shared_identifiers_2plus",
+            "shared_identifier_pct",
+            "avg_confidence",
+            "min_confidence",
+            "max_confidence",
+            "sec_grade_a_pct",
+            "sec_grade_checked",
+            "top_market_country",
+            "top_market_pct",
+            "dominant_tech_top3",
+            "source_breakdown_json"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-31T02:34:46Z",
+          "methodology": {
+            "domain_categories_rows": 1087580,
+            "domain_categories_distinct_domains": 685348,
+            "domain_categories_distinct_slugs": 107,
+            "ownership_signals_rows": 4668431,
+            "ownership_signals_sites": 1510370,
+            "ownership_signals_linked_sites": 299045,
+            "ownership_snapshot_generated_at": "2026-12-30T22:19:48+00:00",
+            "caveats": [
+              "domain_categories is multi-label: 1,087,580 classifications cover 685,348 distinct domains (~1.59 categories/domain).",
+              "ownership_signals distinct_sites/identifiers/shared counts come from the 2026-12-30T22:19:48Z full-table snapshot while total_rows and confidence stats are live PostgreSQL counts (delta < 0.01%).",
+              "Strict zero-PII policy: zero email addresses, zero raw tracker/publisher IDs, zero individual domain names."
+            ]
+          },
+          "files": {
+            "parquet": {
+              "filename": "category-and-ownership-clusters-summary-2026-12.parquet",
+              "relative_path": "2026-12/category-and-ownership-clusters-summary-2026-12.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 15705,
+              "sha256": "600a24376f01ff63bbe5ec8e50242746c1fe6ab764cdcfa967ce1f5ede15d4a2"
+            },
+            "csv": {
+              "filename": "category-and-ownership-clusters-summary-2026-12.csv",
+              "relative_path": "2026-12/category-and-ownership-clusters-summary-2026-12.csv",
+              "format": "csv",
+              "mime": "text/csv",
+              "size_bytes": 29769,
+              "sha256": "2a00a2557fe65acfea1ef2d5c358c9af8944eea9c23039689baf7cd62c58b7a9"
+            },
+            "csv_gz": {
+              "filename": "category-and-ownership-clusters-summary-2026-12.csv.gz",
+              "relative_path": "2026-12/category-and-ownership-clusters-summary-2026-12.csv.gz",
+              "format": "csv.gz",
+              "mime": "application/gzip",
+              "size_bytes": 9371,
+              "sha256": "9c4bf7e4bb5f9e7887b926825295edc9ad344aae99180dced54ae24f9071dda4"
             }
           }
         }
