@@ -23,6 +23,9 @@ c1ec1525d71093b182f7bfcaaf8742552fe95e118c5dafde6758d0df26f56f1f  payments-analy
 682091573339247d0ad0a7c107be95729360c4597b83211adaa61d4dac55a22e  payments-analytics-cmp-and-b2b-6m-2026-12.parquet
 1a841fe7eb8689d1a81d373c04606b35287a638580311dbf9117cb3a13ea56e8  security-headers-and-email-auth.csv.gz
 a4f7c8e60e5bfcaaf243995324d0bc9f4e172b972a5d6226c34e3b287cf633a1  security-headers-and-email-auth.parquet
+ab1f128feb419843b56228ffdd6bd90da0b350d867c2965cc697e8d234e07f70  tld-economy-and-security-19m-2026-12.csv
+d34995b70e52aa7979dddf19ea7e7c1bf72fca0862d6bd13399a277ec7844d54  tld-economy-and-security-19m-2026-12.csv.gz
+7fc2b58e2e45069fc68b09b9eef2c21274c5f93cb003116a22d062a437206c38  tld-economy-and-security-19m-2026-12.parquet
 3327b42c8600b37e74beeb405210e34aee5258b31d1e586dcb99bb4d63fd81fe  top-100k-rankings.csv.gz
 8c4ffea543e2e547a4e72536b6942ef7b8fbd2727d51b826ab64e193e831f29a  top-100k-rankings.parquet
 6f3c2360728e5f9cb79a4098560570cd4df156bf946d7293e0f83150f2477fc9  top-100k-tech-stack.csv.gz
