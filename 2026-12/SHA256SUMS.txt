@@ -6,6 +6,9 @@
 2a00a2557fe65acfea1ef2d5c358c9af8944eea9c23039689baf7cd62c58b7a9  category-and-ownership-clusters-summary-2026-12.csv
 9c4bf7e4bb5f9e7887b926825295edc9ad344aae99180dced54ae24f9071dda4  category-and-ownership-clusters-summary-2026-12.csv.gz
 600a24376f01ff63bbe5ec8e50242746c1fe6ab764cdcfa967ce1f5ede15d4a2  category-and-ownership-clusters-summary-2026-12.parquet
+df7cfe4ad37d2ee95661abb5b054c0f0a0291113162bbbfa217f7efa85b5540f  country-web-security-and-stack-index-2026-12.csv
+d92039474295e45dab3fd06783291a458672d3cbfa185a3d38eeb0e701cf921e  country-web-security-and-stack-index-2026-12.csv.gz
+0e131a017f41376e082dabc1f2b68c6b00193e0ef65605b3265879de1358b953  country-web-security-and-stack-index-2026-12.parquet
 a1c1371c0cd0da1c289bb140bd3ea43f8e1cbd41dcc135d94b8b94f30137a115  dns-email-ca-ecosystems-6m-2026-12.csv
 4ceaad694d5c295b8dca1189ac06fff5c6c422b6998f31ad7a021f0e838677a7  dns-email-ca-ecosystems-6m-2026-12.csv.gz
 03623dd706080dfb077c3e6f626c02f45c5b0186247318b9697d054304bc5be2  dns-email-ca-ecosystems-6m-2026-12.parquet
