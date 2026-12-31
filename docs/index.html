@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sumlator Open Web Infrastructure Datasets (CC BY 4.0) — Parquet &amp; CSV</title>
+  <meta name="description" content="10 CC BY 4.0 Parquet and CSV web infrastructure datasets from Sumlator: Top 100K rankings, tech stacks, aggregate web CVE telemetry, 6M DNS/CA, AI crawlers &amp; protocols.">
+  <link rel="canonical" href="https://tqpqpqp.github.io/sumlator-open-datasets/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sumlator Open Web Infrastructure Datasets (CC BY 4.0)">
+  <meta property="og:description" content="10 SHA-256 verified Parquet &amp; CSV datasets + 6 standalone monochrome SVG charts derived from 19.39M ranked domains and 6.6M+ crawled websites.">
+  <meta property="og:url" content="https://tqpqpqp.github.io/sumlator-open-datasets/">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DataCatalog", "name": "Sumlator Open Web Infrastructure Datasets", "description": "10 CC BY 4.0 Parquet and CSV datasets covering global domain rankings, tech stacks, aggregate web CVE telemetry, DNS/email/TLS CA ecosystems, AI crawler policies, and modern web protocols.", "url": "https://tqpqpqp.github.io/sumlator-open-datasets/", "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@type": "Organization", "name": "Sumlator", "url": "https://sumlator.com"}, "dataset": [{"@type": "Dataset", "name": "Top 100K Global Rankings (8-Source RRF)", "description": "Top 100,000 ranked domains from Sumlator's 8-source consensus index (CrUX, Cloudflare Radar, Tranco, Majestic, Cisco Umbrella, Open PageRank, Host.io, Common Crawl Host Graph) with TLD, country, PageRank, and rank deltas.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://tqpqpqp.github.io/sumlator-open-datasets/#ds-top-100k-rankings", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/top-100k-rankings.parquet"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/top-100k-rankings.csv.gz"}]}, {"@type": "Dataset", "name": "Top 100K Web Tech Stack & Infrastructure", "description": "Observed HTTP protocol, CDN, hosting, DNS, email provider, ASN, security grade, email/DNS auth flags, latency, page weight, tech stack, and ad networks for enriched Top 100,000 domains.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://tqpqpqp.github.io/sumlator-open-datasets/#ds-top-100k-tech-stack", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/top-100k-tech-stack.parquet"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/top-100k-tech-stack.csv.gz"}]}, {"@type": "Dataset", "name": "AI Bot Blocking & /llms.txt Distribution", "description": "Allow, disallow, and unspecified robots.txt policy counts and shares for 7 major AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot, OAI-SearchBot, Applebot-Extended) plus /llms.txt adoption across rank tiers.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://tqpqpqp.github.io/sumlator-open-datasets/#ds-ai-bot-blocking-and-llms-txt", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/ai-bot-blocking-and-llms-txt.parquet"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/ai-bot-blocking-and-llms-txt.csv.gz"}]}, {"@type": "Dataset", "name": "Security Headers & Email Authentication Distribution", "description": "Aggregate adoption rates for HTTP security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy), DNS/email auth (SPF, DMARC, DNSSEC, IPv6, CAA), and security grades (A+ to F) across rank tiers.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://tqpqpqp.github.io/sumlator-open-datasets/#ds-security-headers-and-email-auth", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/security-headers-and-email-auth.parquet"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/security-headers-and-email-auth.csv.gz"}]}, {"@type": "Dataset", "name": "Web CVE Passive Exposure Aggregate Telemetry (Dec 2026)", "description": "Aggregate passive web CVE exposure counts per (cve_id, tech_slug) across 6,616,755 crawled domains (1,967,991 with explicit version signals). Separates High-Confidence app/CMS/JS exposure from OS-backport Advisory server banners. Strict anti-weaponization policy: ZERO domain names or target lists.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://tqpqpqp.github.io/sumlator-open-datasets/#ds-web-cve-exposure-aggregate-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "DNS, Email Auth, TLS CA & Edge Infrastructure Ecosystems (6.01M Domains, Dec 2026)", "description": "Aggregate adoption of SPF, DMARC, BIMI, and IPv6 across 6,015,537 probed domains (3,961,776 resolved dns_status=ok), plus provider market share across DNS, Email, TLS Certificate Authorities, CDN/Edge, Hosting, SPF Senders, and TXT SaaS verifications segmented by All vs Top 1M vs Top 100K vs Top 10K.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://tqpqpqp.github.io/sumlator-open-datasets/#ds-dns-email-ca-ecosystems-6m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "Website Industry Categories (1.09M) & Brand Ownership Signal Clusters (4.67M) Summary", "description": "Aggregate summary of 1,087,580 website category classifications across 685,348 distinct domains (107 categories) and 4,668,431 multi-domain ownership signals across 1,510,370 sites (299,045 linked in cross-domain clusters). Strictly aggregate; ZERO PII or raw identifiers.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://tqpqpqp.github.io/sumlator-open-datasets/#ds-category-and-ownership-clusters-summary-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "Web Tech Stack Market Share & Security Posture Across 6.6M Sites (Dec 2026)", "description": "Aggregate security header posture (Grades A+ to F, HSTS, CSP, TLS validity, median page weight) for 57 major CMS, frameworks, ecommerce platforms, web servers, and CDNs across 6,627,803 crawled domains (3,743,527 graded), plus Top 300 web technology market share (n=3,741,978). Zero PII and zero individual domain names.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://tqpqpqp.github.io/sumlator-open-datasets/#ds-web-tech-stack-and-security-posture-6m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "AI Crawler robots.txt Blocking & /llms.txt Policy Benchmark (2.31M Sites, Dec 2026)", "description": "Aggregate robots.txt allow/disallow/unspecified rates for 7 major AI crawlers (GPTBot, ClaudeBot, CCBot, Google-Extended, Applebot-Extended, PerplexityBot, OAI-SearchBot), selective training-vs-search blocking policies, and /llms.txt responses across 2,309,562 checked domains (3,170,331 enriched) segmented by 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K) and 25 industry categories. Zero PII and zero individual domain names.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://tqpqpqp.github.io/sumlator-open-datasets/#ds-ai-crawlers-and-llms-txt-6m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "Modern Web Protocols (HTTP/3, IPv6, HSTS, CSP, DNSSEC) & Framework Adoption by Rank Tier (Dec 2026)", "description": "Aggregate adoption of modern web transport/security protocols (HTTP/3, IPv6, HSTS, CSP, Valid TLS, Security Grade A/A+, DNSSEC, CAA) and 19 major web frameworks/CMS (Next.js, React, Vue.js, Astro, Nuxt, Svelte, Angular, Tailwind CSS, Laravel, Django, Rails, WordPress, Shopify, Webflow, jQuery, Bootstrap) across 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K). Denominators: 3,772,348 reachable HTTP sites, 3,995,219 resolved DNS domains, 9,600 DNSSEC/CAA checks. Zero PII / zero domains.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://tqpqpqp.github.io/sumlator-open-datasets/#ds-modern-web-protocols-and-frameworks-6m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.csv.gz"}]}]}</script>
+  <style>
+    :root {
+      --bg: #09090b;
+      --panel: #111114;
+      --border: #27272a;
+      --border-strong: #3f3f46;
+      --fg: #fafafa;
+      --muted: #a1a1aa;
+      --accent: #ffffff;
+      --code-bg: #18181b;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #ffffff;
+        --panel: #fafafa;
+        --border: #e4e4e7;
+        --border-strong: #d4d4d8;
+        --fg: #09090b;
+        --muted: #52525b;
+        --accent: #09090b;
+        --code-bg: #f4f4f5;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+    a { color: var(--fg); text-decoration: underline; text-decoration-color: var(--border-strong); text-underline-offset: 3px; }
+    a:hover { text-decoration-color: var(--fg); }
+    code, pre, .num { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .wrap { max-width: 1240px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    .brand { font-weight: 600; font-size: 15px; letter-spacing: -0.01em; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+    .badge { font-size: 11px; padding: 2px 7px; border: 1px solid var(--border-strong); border-radius: 4px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    nav { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; }
+    nav a { text-decoration: none; color: var(--muted); }
+    nav a:hover { color: var(--fg); }
+    .hero { padding: 30px 0 22px; border-bottom: 1px solid var(--border); }
+    h1 { font-size: clamp(24px, 3vw, 34px); font-weight: 600; letter-spacing: -0.025em; margin: 0 0 10px; line-height: 1.15; }
+    .lead { margin: 0 0 18px; max-width: 820px; color: var(--muted); font-size: 15px; }
+    .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px; margin-top: 18px; }
+    .metric { background: var(--panel); border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; }
+    .metric strong { display: block; font-size: 20px; font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+    .metric span { font-size: 12px; color: var(--muted); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 5px; font-size: 13px; font-weight: 500; text-decoration: none; border: 1px solid var(--border-strong); background: var(--panel); color: var(--fg); cursor: pointer; }
+    .btn-primary { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+    .btn:hover { opacity: 0.88; }
+    section { padding: 28px 0; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 18px; font-weight: 600; letter-spacing: -0.015em; margin: 0 0 14px; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 6px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--panel); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 600; }
+    tr:last-child td { border-bottom: 0; }
+    .ds-title { font-weight: 600; margin-bottom: 2px; }
+    .ds-slug { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+    .ds-desc { margin: 0; color: var(--muted); font-size: 12.5px; max-width: 560px; }
+    .num { white-space: nowrap; text-align: right; font-weight: 500; }
+    .dl-wrap { display: flex; flex-wrap: wrap; gap: 6px; min-width: 170px; }
+    .pill { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; padding: 3px 8px; border: 1px solid var(--border-strong); border-radius: 4px; text-decoration: none; background: var(--panel); white-space: nowrap; }
+    .pill span { color: var(--muted); font-size: 11px; }
+    .copy-btn { font-size: 12px; padding: 5px 9px; border-radius: 4px; border: 1px solid var(--border-strong); background: var(--code-bg); color: var(--fg); cursor: pointer; white-space: nowrap; }
+    .copy-btn:hover { border-color: var(--fg); }
+    .code-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; }
+    .code-box { background: var(--panel); border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; }
+    .code-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 12px; color: var(--muted); font-weight: 600; }
+    pre { margin: 0; padding: 10px 12px; background: var(--code-bg); border-radius: 4px; overflow-x: auto; font-size: 12px; line-height: 1.45; }
+    .charts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 14px; }
+    .chart-card { margin: 0; background: var(--panel); border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+    .chart-card img { display: block; width: 100%; height: auto; background: #09090b; border-bottom: 1px solid var(--border); }
+    .chart-card figcaption { padding: 12px 14px; font-size: 12.5px; }
+    .chart-card figcaption strong { display: block; margin-bottom: 4px; font-size: 13px; }
+    .chart-card figcaption span { color: var(--muted); }
+    .links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; font-size: 13px; }
+    .links-grid ul { margin: 6px 0 0; padding-left: 18px; }
+    .links-grid li { margin-bottom: 5px; color: var(--muted); }
+    footer { padding-top: 20px; font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="https://sumlator.com">Sumlator Open Datasets <span class="badge">CC BY 4.0 · 2026-12</span></a>
+      <nav aria-label="Primary links">
+        <a href="https://sumlator.com/datasets">sumlator.com/datasets</a>
+        <a href="https://sumlator.com/explorer">Raw Search</a>
+        <a href="https://sumlator.com/reports">SHA-256 Reports</a>
+        <a href="https://sumlator.com/cve">Web CVEs</a>
+        <a href="https://sumlator.com/developers">API &amp; MCP</a>
+        <a href="https://github.com/tqpqpqp/sumlator-open-datasets">GitHub Repo</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <h1>Open Web Infrastructure Datasets (Parquet &amp; CSV)</h1>
+      <p class="lead">Reproducible, SHA-256-verified snapshots of global domain rankings, web tech stacks, aggregate passive CVE exposure (zero target domain lists), DNS/email/TLS CA ecosystems, website categories, brand ownership signal clusters, AI crawler policies, and modern web protocols — exported from <a href="https://sumlator.com">Sumlator</a> under CC BY 4.0.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/tqpqpqp/sumlator-open-datasets/releases/tag/v2026.12">Release v2026.12 (10 Datasets)</a>
+        <a class="btn" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/index.json">index.json</a>
+        <a class="btn" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/SHA256SUMS.txt">SHA256SUMS.txt</a>
+        <a class="btn" href="https://sumlator.com/explorer">Open Live Search Engine</a>
+        <button type="button" class="btn copy-btn" data-copy="claude mcp add --transport http sumlator https://sumlator.com/mcp">Copy MCP Install</button>
+      </div>
+      <div class="metrics">
+        <div class="metric"><strong>10 Datasets</strong><span>Parquet (ZSTD) + CSV.gz · CC BY 4.0</span></div>
+        <div class="metric"><strong>19.39M+</strong><span>Multi-source ranked global domains</span></div>
+        <div class="metric"><strong>6.62M+</strong><span>Passively crawled sites · 9,200+ techs</span></div>
+        <div class="metric"><strong>126.1M / 1.53B</strong><span>Common Crawl backlink graph CSR</span></div>
+        <div class="metric"><strong>6,824 CVEs</strong><span>Aggregate telemetry · Zero target lists</span></div>
+        <div class="metric"><strong>0 Auth</strong><span>Free downloads, API &amp; 20-tool MCP</span></div>
+      </div>
+    </div>
+
+    <section id="catalog">
+      <h2>Snapshot <code>2026-12</code> Dataset Catalog (10 Verified Datasets)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Dataset &amp; Scope</th>
+              <th style="text-align:right">Rows</th>
+              <th>Direct Downloads</th>
+              <th>DuckDB</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr id="ds-top-100k-rankings">
+  <td>
+    <div class="ds-title">Top 100K Global Rankings (8-Source RRF)</div>
+    <div class="ds-slug"><code>top-100k-rankings</code></div>
+    <p class="ds-desc">Top 100,000 ranked domains from Sumlator&#x27;s 8-source consensus index (CrUX, Cloudflare Radar, Tranco, Majestic, Cisco Umbrella, Open PageRank, Host.io, Common Crawl Host Graph) with TLD, country, PageRank, and rank deltas.</p>
+  </td>
+  <td class="num">100,000</td>
+  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/top-100k-rankings.parquet">Parquet <span>3.88 MB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/top-100k-rankings.csv.gz">CSV.gz <span>4.14 MB</span></a></div></td>
+  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/top-100k-rankings.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
+</tr><tr id="ds-top-100k-tech-stack">
+  <td>
+    <div class="ds-title">Top 100K Web Tech Stack &amp; Infrastructure</div>
+    <div class="ds-slug"><code>top-100k-tech-stack</code></div>
+    <p class="ds-desc">Observed HTTP protocol, CDN, hosting, DNS, email provider, ASN, security grade, email/DNS auth flags, latency, page weight, tech stack, and ad networks for enriched Top 100,000 domains.</p>
+  </td>
+  <td class="num">100,000</td>
+  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/top-100k-tech-stack.parquet">Parquet <span>1.38 MB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/top-100k-tech-stack.csv.gz">CSV.gz <span>1.50 MB</span></a></div></td>
+  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/top-100k-tech-stack.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
+</tr><tr id="ds-ai-bot-blocking-and-llms-txt">
+  <td>
+    <div class="ds-title">AI Bot Blocking &amp; /llms.txt Distribution</div>
+    <div class="ds-slug"><code>ai-bot-blocking-and-llms-txt</code></div>
+    <p class="ds-desc">Allow, disallow, and unspecified robots.txt policy counts and shares for 7 major AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot, OAI-SearchBot, Applebot-Extended) plus /llms.txt adoption across rank tiers.</p>
+  </td>
+  <td class="num">28</td>
+  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/ai-bot-blocking-and-llms-txt.parquet">Parquet <span>3.4 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/ai-bot-blocking-and-llms-txt.csv.gz">CSV.gz <span>866 B</span></a></div></td>
+  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/ai-bot-blocking-and-llms-txt.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
+</tr><tr id="ds-security-headers-and-email-auth">
+  <td>
+    <div class="ds-title">Security Headers &amp; Email Authentication Distribution</div>
+    <div class="ds-slug"><code>security-headers-and-email-auth</code></div>
+    <p class="ds-desc">Aggregate adoption rates for HTTP security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy), DNS/email auth (SPF, DMARC, DNSSEC, IPv6, CAA), and security grades (A+ to F) across rank tiers.</p>
+  </td>
+  <td class="num">68</td>
+  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/security-headers-and-email-auth.parquet">Parquet <span>2.7 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/security-headers-and-email-auth.csv.gz">CSV.gz <span>1.2 KB</span></a></div></td>
+  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/security-headers-and-email-auth.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
+</tr><tr id="ds-web-cve-exposure-aggregate-2026-12">
+  <td>
+    <div class="ds-title">Web CVE Passive Exposure Aggregate Telemetry (Dec 2026)</div>
+    <div class="ds-slug"><code>web-cve-exposure-aggregate-2026-12</code></div>
+    <p class="ds-desc">Aggregate passive web CVE exposure counts per (cve_id, tech_slug) across 6,616,755 crawled domains (1,967,991 with explicit version signals). Separates High-Confidence app/CMS/JS exposure from OS-backport Advisory server banners. Strict anti-weaponization policy: ZERO domain names or target lists.</p>
+  </td>
+  <td class="num">1,491</td>
+  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.parquet">Parquet <span>129.7 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.csv.gz">CSV.gz <span>132.6 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.csv">CSV <span>767.7 KB</span></a></div></td>
+  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
+</tr><tr id="ds-dns-email-ca-ecosystems-6m-2026-12">
+  <td>
+    <div class="ds-title">DNS, Email Auth, TLS CA &amp; Edge Infrastructure Ecosystems (6.01M Domains, Dec 2026)</div>
+    <div class="ds-slug"><code>dns-email-ca-ecosystems-6m-2026-12</code></div>
+    <p class="ds-desc">Aggregate adoption of SPF, DMARC, BIMI, and IPv6 across 6,015,537 probed domains (3,961,776 resolved dns_status=ok), plus provider market share across DNS, Email, TLS Certificate Authorities, CDN/Edge, Hosting, SPF Senders, and TXT SaaS verifications segmented by All vs Top 1M vs Top 100K vs Top 10K.</p>
+  </td>
+  <td class="num">691</td>
+  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.parquet">Parquet <span>29.0 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.csv.gz">CSV.gz <span>22.4 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.csv">CSV <span>109.6 KB</span></a></div></td>
+  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
+</tr><tr id="ds-category-and-ownership-clusters-summary-2026-12">
+  <td>
+    <div class="ds-title">Website Industry Categories (1.09M) &amp; Brand Ownership Signal Clusters (4.67M) Summary</div>
+    <div class="ds-slug"><code>category-and-ownership-clusters-summary-2026-12</code></div>
+    <p class="ds-desc">Aggregate summary of 1,087,580 website category classifications across 685,348 distinct domains (107 categories) and 4,668,431 multi-domain ownership signals across 1,510,370 sites (299,045 linked in cross-domain clusters). Strictly aggregate; ZERO PII or raw identifiers.</p>
+  </td>
+  <td class="num">119</td>
+  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.parquet">Parquet <span>15.3 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.csv.gz">CSV.gz <span>9.2 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.csv">CSV <span>29.1 KB</span></a></div></td>
+  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
+</tr><tr id="ds-web-tech-stack-and-security-posture-6m-2026-12">
+  <td>
+    <div class="ds-title">Web Tech Stack Market Share &amp; Security Posture Across 6.6M Sites (Dec 2026)</div>
+    <div class="ds-slug"><code>web-tech-stack-and-security-posture-6m-2026-12</code></div>
+    <p class="ds-desc">Aggregate security header posture (Grades A+ to F, HSTS, CSP, TLS validity, median page weight) for 57 major CMS, frameworks, ecommerce platforms, web servers, and CDNs across 6,627,803 crawled domains (3,743,527 graded), plus Top 300 web technology market share (n=3,741,978). Zero PII and zero individual domain names.</p>
+  </td>
+  <td class="num">358</td>
+  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.parquet">Parquet <span>23.3 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.csv.gz">CSV.gz <span>13.6 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.csv">CSV <span>51.5 KB</span></a></div></td>
+  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
+</tr><tr id="ds-ai-crawlers-and-llms-txt-6m-2026-12">
+  <td>
+    <div class="ds-title">AI Crawler robots.txt Blocking &amp; /llms.txt Policy Benchmark (2.31M Sites, Dec 2026)</div>
+    <div class="ds-slug"><code>ai-crawlers-and-llms-txt-6m-2026-12</code></div>
+    <p class="ds-desc">Aggregate robots.txt allow/disallow/unspecified rates for 7 major AI crawlers (GPTBot, ClaudeBot, CCBot, Google-Extended, Applebot-Extended, PerplexityBot, OAI-SearchBot), selective training-vs-search blocking policies, and /llms.txt responses across 2,309,562 checked domains (3,170,331 enriched) segmented by 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K) and 25 industry categories. Zero PII and zero individual domain names.</p>
+  </td>
+  <td class="num">300</td>
+  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.parquet">Parquet <span>10.5 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.csv.gz">CSV.gz <span>7.5 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.csv">CSV <span>45.4 KB</span></a></div></td>
+  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
+</tr><tr id="ds-modern-web-protocols-and-frameworks-6m-2026-12">
+  <td>
+    <div class="ds-title">Modern Web Protocols (HTTP/3, IPv6, HSTS, CSP, DNSSEC) &amp; Framework Adoption by Rank Tier (Dec 2026)</div>
+    <div class="ds-slug"><code>modern-web-protocols-and-frameworks-6m-2026-12</code></div>
+    <p class="ds-desc">Aggregate adoption of modern web transport/security protocols (HTTP/3, IPv6, HSTS, CSP, Valid TLS, Security Grade A/A+, DNSSEC, CAA) and 19 major web frameworks/CMS (Next.js, React, Vue.js, Astro, Nuxt, Svelte, Angular, Tailwind CSS, Laravel, Django, Rails, WordPress, Shopify, Webflow, jQuery, Bootstrap) across 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K). Denominators: 3,772,348 reachable HTTP sites, 3,995,219 resolved DNS domains, 9,600 DNSSEC/CAA checks. Zero PII / zero domains.</p>
+  </td>
+  <td class="num">150</td>
+  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.parquet">Parquet <span>6.2 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.csv.gz">CSV.gz <span>2.6 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.csv">CSV <span>23.4 KB</span></a></div></td>
+  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
+</tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="quickstart">
+      <h2>Zero-Download Quick Start (DuckDB, SHA-256 &amp; MCP)</h2>
+      <div class="code-grid">
+        <div class="code-box">
+          <div class="code-head"><span>Query Parquet Directly in DuckDB</span><button type="button" class="copy-btn" data-copy="SELECT confidence_tier, COUNT(DISTINCT cve_id) AS cves, SUM(affected_sites) AS matches
+FROM read_parquet(&#x27;https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.parquet&#x27;)
+GROUP BY confidence_tier ORDER BY matches DESC;">Copy</button></div>
+          <pre><code>SELECT confidence_tier, COUNT(DISTINCT cve_id) AS cves, SUM(affected_sites) AS matches
+FROM read_parquet(&#x27;https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.parquet&#x27;)
+GROUP BY confidence_tier ORDER BY matches DESC;</code></pre>
+        </div>
+        <div class="code-box">
+          <div class="code-head"><span>Connect 20-Tool Zero-Auth MCP Server</span><button type="button" class="copy-btn" data-copy="claude mcp add --transport http sumlator https://sumlator.com/mcp">Copy</button></div>
+          <pre><code>claude mcp add --transport http sumlator https://sumlator.com/mcp</code></pre>
+        </div>
+        <div class="code-box">
+          <div class="code-head"><span>Inspect SHA-256 Checksums</span><button type="button" class="copy-btn" data-copy="curl -sL https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/SHA256SUMS.txt | head -n 30">Copy</button></div>
+          <pre><code>curl -sL https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/SHA256SUMS.txt | head -n 30</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="charts">
+      <h2>Standalone Monochrome Empirical Charts (6 SVGs, CC BY 4.0)</h2>
+      <div class="charts-grid">
+        <figure class="chart-card">
+  <a href="./charts/ai-crawler-blocking-6m.svg" target="_blank" rel="noopener">
+    <img src="./charts/ai-crawler-blocking-6m.svg" alt="AI Crawler robots.txt Blocking &amp; Training-vs-Search Split (2.31M Sites)" loading="lazy" width="1200" height="675">
+  </a>
+  <figcaption>
+    <strong>AI Crawler robots.txt Blocking &amp; Training-vs-Search Split (2.31M Sites)</strong>
+    <span>27.45% of Top 1K sites block &gt;=1 AI crawler; 3.50x selective split between GPTBot training and OAI-SearchBot.</span>
+  </figcaption>
+</figure><figure class="chart-card">
+  <a href="./charts/backlinks-126m-csr-benchmarks.svg" target="_blank" rel="noopener">
+    <img src="./charts/backlinks-126m-csr-benchmarks.svg" alt="126.1M-Domain / 1.53B-Edge Common Crawl Backlinks CSR Benchmarks" loading="lazy" width="1200" height="675">
+  </a>
+  <figcaption>
+    <strong>126.1M-Domain / 1.53B-Edge Common Crawl Backlinks CSR Benchmarks</strong>
+    <span>Read-only 18.4 GB binary CSR layout delivering sub-3ms inbound/outbound web graph lookups on a single workstation.</span>
+  </figcaption>
+</figure><figure class="chart-card">
+  <a href="./charts/cve-backporting-noise-6m.svg" target="_blank" rel="noopener">
+    <img src="./charts/cve-backporting-noise-6m.svg" alt="Web CVE OS-Backport Noise vs High-Confidence Exposure (6.61M Sites)" loading="lazy" width="1200" height="675">
+  </a>
+  <figcaption>
+    <strong>Web CVE OS-Backport Noise vs High-Confidence Exposure (6.61M Sites)</strong>
+    <span>73.59% of passive web CVE matches are Linux distro backport advisories vs 26.41% high-confidence app/CMS/JS exposure.</span>
+  </figcaption>
+</figure><figure class="chart-card">
+  <a href="./charts/dns-email-ca-enterprise-skew-6m.svg" target="_blank" rel="noopener">
+    <img src="./charts/dns-email-ca-enterprise-skew-6m.svg" alt="DNS, Email Auth &amp; TLS CA Enterprise Skew (6.01M Probed Domains)" loading="lazy" width="1200" height="675">
+  </a>
+  <figcaption>
+    <strong>DNS, Email Auth &amp; TLS CA Enterprise Skew (6.01M Probed Domains)</strong>
+    <span>Top 10K vs overall web provider market share and SPF/DMARC/BIMI/IPv6 adoption under dual denominators.</span>
+  </figcaption>
+</figure><figure class="chart-card">
+  <a href="./charts/modern-web-protocols-frameworks-6m.svg" target="_blank" rel="noopener">
+    <img src="./charts/modern-web-protocols-frameworks-6m.svg" alt="Modern Web Protocols &amp; Framework Adoption by Rank Tier (3.77M HTTP Sites)" loading="lazy" width="1200" height="675">
+  </a>
+  <figcaption>
+    <strong>Modern Web Protocols &amp; Framework Adoption by Rank Tier (3.77M HTTP Sites)</strong>
+    <span>Next.js overtakes WordPress in Top 10K (11.65% vs 11.44%) and Top 1K (13.95% vs 9.85%); CSP climbs 2.76x in Top 1K.</span>
+  </figcaption>
+</figure><figure class="chart-card">
+  <a href="./charts/ownership-signal-precision-4m.svg" target="_blank" rel="noopener">
+    <img src="./charts/ownership-signal-precision-4m.svg" alt="Brand Ownership Signal Precision vs Mega-Hub Leakage (4.67M Signals)" loading="lazy" width="1200" height="675">
+  </a>
+  <figcaption>
+    <strong>Brand Ownership Signal Precision vs Mega-Hub Leakage (4.67M Signals)</strong>
+    <span>Cluster-size distribution exposing ads.txt/favicon false-positive mega-hubs vs high-precision Meta Pixel &amp; owner_domain signals.</span>
+  </figcaption>
+</figure>
+      </div>
+    </section>
+
+    <section id="ecosystem">
+      <h2>Open-Source Ecosystem &amp; Benchmark Recipes</h2>
+      <div class="links-grid">
+        <div>
+          <strong>Public Sumlator Repositories</strong>
+          <ul>
+            <li><a href="https://github.com/tqpqpqp/sumlator-mcp">tqpqpqp/sumlator-mcp</a> — Official 20-tool zero-auth MCP server (MIT)</li>
+            <li><a href="https://github.com/tqpqpqp/sumlator-cli">tqpqpqp/sumlator-cli</a> — Zero-dependency Node 18+ CLI (MIT)</li>
+            <li><a href="https://github.com/tqpqpqp/sumlator-open-datasets">tqpqpqp/sumlator-open-datasets</a> — Monthly CC BY 4.0 snapshots</li>
+            <li><a href="https://github.com/tqpqpqp/sumlator-security-audit">tqpqpqp/sumlator-security-audit</a> — CI/CD security header &amp; DMARC GitHub Action (MIT)</li>
+            <li><a href="https://github.com/tqpqpqp/sumlator-sheets">tqpqpqp/sumlator-sheets</a> — Free Google Sheets domain enrichment formulas (MIT)</li>
+          </ul>
+        </div>
+        <div>
+          <strong>Live Web Tools &amp; Studies</strong>
+          <ul>
+            <li><a href="https://sumlator.com/explorer">Raw HTML/Header/Script Search Engine</a></li>
+            <li><a href="https://sumlator.com/reports">SHA-256 Verified Empirical Studies</a></li>
+            <li><a href="https://sumlator.com/cve">Aggregate Web CVE Exposure Telemetry</a></li>
+            <li><a href="https://sumlator.com/tech">Web Technology Market Share &amp; Migrations</a></li>
+            <li><a href="https://sumlator.com/badge">Embeddable Dark/Light README Profile Cards</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong>Public DuckDB Benchmark Gists</strong>
+          <ul>
+            <li><a href="https://gist.github.com/tqpqpqp/67ce57329e8785bcfe1349ac07323a13" target="_blank" rel="noopener">Web CVE Backporting Telemetry (6.61M Sites)</a></li>
+<li><a href="https://gist.github.com/tqpqpqp/f4d511d714a1584e3ec7512926c1ea74" target="_blank" rel="noopener">6.01M DNS / Email Auth / 4.06M TLS CA Benchmark</a></li>
+<li><a href="https://gist.github.com/tqpqpqp/417197a30acb94bd4cf20ebb632a0c92" target="_blank" rel="noopener">126.1M Backlinks CSR + Categories &amp; Ownership Clusters</a></li>
+<li><a href="https://gist.github.com/tqpqpqp/5e6ac5387baf800dc44669706a6a17d3" target="_blank" rel="noopener">AI Crawler Blocking &amp; Training-vs-Search Split (2.31M Sites)</a></li>
+<li><a href="https://gist.github.com/tqpqpqp/3276e13a80e3c0b6bdbf46339609dea7" target="_blank" rel="noopener">Modern Web Protocols &amp; Framework Adoption (Next.js vs WordPress)</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>Data licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Strict anti-weaponization &amp; zero-PII policy (no per-CVE target lists, no personal emails).</span>
+      <span>Published by <a href="https://sumlator.com">Sumlator</a> · <a href="https://github.com/tqpqpqp">github.com/tqpqpqp</a></span>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll('.copy-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var val = btn.getAttribute('data-copy') || '';
+        if (!val) return;
+        var orig = btn.textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(val).then(function () {
+            btn.textContent = 'Copied!';
+            setTimeout(function () { btn.textContent = orig; }, 1400);
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
