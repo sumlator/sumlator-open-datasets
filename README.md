@@ -114,6 +114,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
 
 ## Companion Open Tools & Live Access
 
+- **10-Query Live-Tested DuckDB SQL Cookbook:** [`queries/README.md`](./queries/README.md) · [`queries/top_10_web_intel_queries.sql`](./queries/top_10_web_intel_queries.sql) (10 reproducible HTTPS Parquet queries executed live across 10 datasets)
 - **Interactive Open-Data Portal (GitHub Pages):** https://tqpqpqp.github.io/sumlator-open-datasets/
 - **Web Datasets & Methodology:** https://sumlator.com/datasets
 - **Empirical Studies (SHA-256 verified):** https://sumlator.com/reports
@@ -135,6 +136,8 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
   - [Global TLD Economy & Security Index (80 TLDs, 18.52M Domains)](https://gist.github.com/tqpqpqp/08dfe7ea4a3898856562c2077d346d38)
 
 ## Citation
+
+Machine-readable citation metadata is available in [`CITATION.cff`](./CITATION.cff) (CFF 1.2.0 — activates GitHub's **Cite this repository** BibTeX/APA widget).
 
 ```bibtex
 @dataset{sumlator_open_datasets_2026,

@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use Sumlator Open Web Intelligence Datasets, charts, or DuckDB benchmarks in research, journalism, or engineering analysis, please cite them using the metadata below."
+type: dataset
+title: "Sumlator Open Web Intelligence Datasets"
+version: "2026.12"
+date-released: "2026-12-31"
+license: CC-BY-4.0
+repository-code: "https://github.com/tqpqpqp/sumlator-open-datasets"
+url: "https://sumlator.com/datasets"
+authors:
+  - name: "Sumlator"
+    website: "https://sumlator.com"
+abstract: >-
+  Monthly CC BY 4.0 open archive of 15 ZSTD-compressed Parquet and CSV datasets
+  (with SHA-256 checksums and standalone monochrome SVG charts) measuring global
+  web infrastructure across 19.39M ranked domains, 6.59M crawled websites, 6.0M
+  DNS/email authentication records, 4.0M TLS certificates, 2.31M parsed
+  robots.txt files, and 21,176 Autonomous Systems. Covers TLD economies,
+  cloud/ASN centralization and ex-Cloudflare hosting sovereignty, modern web
+  frameworks and protocols, AI-crawler blocking, aggregate passive CVE exposure
+  (strictly zero domain target lists), DNS/email/CA ecosystems, country web
+  security maturity across 64 nations, CMS/e-commerce migrations, cookie CMPs
+  and analytics, and cross-domain ownership signal precision with zero PII.
+keywords:
+  - web-intelligence
+  - internet-measurement
+  - open-datasets
+  - parquet
+  - duckdb
+  - cybersecurity
+  - web-security
+  - dns
+  - dmarc
+  - tls
+  - asn-centralization
+  - ai-crawlers
+  - robots-txt
+  - tld-analytics
+  - tech-stack
