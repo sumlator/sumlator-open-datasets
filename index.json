@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T02:34:46Z",
+  "generated_at": "2026-12-31T02:47:02Z",
   "period": "2026-12",
   "latest_period": "2026-12",
   "license": "CC BY 4.0",
@@ -483,12 +483,93 @@
           "sha256": "9c4bf7e4bb5f9e7887b926825295edc9ad344aae99180dced54ae24f9071dda4"
         }
       }
+    },
+    {
+      "slug": "web-tech-stack-and-security-posture-6m-2026-12",
+      "title": "Web Tech Stack Market Share & Security Posture Across 6.6M Sites (Dec 2026)",
+      "description": "Aggregate security header posture (Grades A+ to F, HSTS, CSP, TLS validity, median page weight) for 57 major CMS, frameworks, ecommerce platforms, web servers, and CDNs across 6,627,803 crawled domains (3,743,527 graded), plus Top 300 web technology market share (n=3,741,978). Zero PII and zero individual domain names.",
+      "period": "2026-12",
+      "rows": 358,
+      "columns": [
+        "period",
+        "measured_at",
+        "record_type",
+        "tech_slug",
+        "tech_name",
+        "category",
+        "corpus_total",
+        "sites_count",
+        "corpus_share_pct",
+        "graded_sites",
+        "grade_a_or_aplus_pct",
+        "grade_a_plus_pct",
+        "grade_a_pct",
+        "grade_b_pct",
+        "grade_c_pct",
+        "grade_d_pct",
+        "grade_f_pct",
+        "hsts_count",
+        "hsts_pct",
+        "csp_count",
+        "csp_pct",
+        "tls_valid_count",
+        "tls_valid_pct",
+        "top_10k_sites",
+        "top_100k_sites",
+        "top_1m_sites",
+        "median_page_bytes"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-31T02:47:02Z",
+      "methodology": {
+        "domain_search_docs_total": 6627803,
+        "domain_search_docs_ok_http": 3758070,
+        "domain_search_docs_graded": 3743527,
+        "corpus_grade_a_or_aplus_pct": 16.47,
+        "corpus_hsts_pct": 34.42,
+        "corpus_csp_pct": 16.91,
+        "stacks_benchmarked": 57,
+        "tech_share_checked": 3741978,
+        "tech_share_updated_at": "2026-12-31T02:31:21.006644Z",
+        "caveats": [
+          "Passive HTTP/HTML observation only; technologies hidden behind SSR/bundlers without detectable signatures are under-counted.",
+          "stack_security_posture uses the full 6.6M+ domain_search_docs corpus (GIN indexed tech_slugs), while tech_market_share uses the 3.74M tech_share market snapshot (consistent with sumlator.com/tech).",
+          "Zero individual domain names, zero PII."
+        ]
+      },
+      "files": {
+        "parquet": {
+          "filename": "web-tech-stack-and-security-posture-6m-2026-12.parquet",
+          "relative_path": "2026-12/web-tech-stack-and-security-posture-6m-2026-12.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 23848,
+          "sha256": "03b8db690437fce97a8f5e98260a895b7e5a481ca00567247dc8d8a7dc531bcd"
+        },
+        "csv": {
+          "filename": "web-tech-stack-and-security-posture-6m-2026-12.csv",
+          "relative_path": "2026-12/web-tech-stack-and-security-posture-6m-2026-12.csv",
+          "format": "csv",
+          "mime": "text/csv",
+          "size_bytes": 52759,
+          "sha256": "7a95894caf816d3e31f399a1d86499fb2dc86d924ec9ae049be29e06db137f09"
+        },
+        "csv_gz": {
+          "filename": "web-tech-stack-and-security-posture-6m-2026-12.csv.gz",
+          "relative_path": "2026-12/web-tech-stack-and-security-posture-6m-2026-12.csv.gz",
+          "format": "csv.gz",
+          "mime": "application/gzip",
+          "size_bytes": 13913,
+          "sha256": "9277b6db4bb101ef78223edaeafb52a3f18949ba7d880559fabf4563e3d3a24a"
+        }
+      }
     }
   ],
   "archives": [
     {
       "period": "2026-12",
-      "generated_at": "2026-12-31T02:34:46Z",
+      "generated_at": "2026-12-31T02:47:02Z",
       "datasets": [
         {
           "slug": "top-100k-rankings",
@@ -964,6 +1045,87 @@
               "mime": "application/gzip",
               "size_bytes": 9371,
               "sha256": "9c4bf7e4bb5f9e7887b926825295edc9ad344aae99180dced54ae24f9071dda4"
+            }
+          }
+        },
+        {
+          "slug": "web-tech-stack-and-security-posture-6m-2026-12",
+          "title": "Web Tech Stack Market Share & Security Posture Across 6.6M Sites (Dec 2026)",
+          "description": "Aggregate security header posture (Grades A+ to F, HSTS, CSP, TLS validity, median page weight) for 57 major CMS, frameworks, ecommerce platforms, web servers, and CDNs across 6,627,803 crawled domains (3,743,527 graded), plus Top 300 web technology market share (n=3,741,978). Zero PII and zero individual domain names.",
+          "period": "2026-12",
+          "rows": 358,
+          "columns": [
+            "period",
+            "measured_at",
+            "record_type",
+            "tech_slug",
+            "tech_name",
+            "category",
+            "corpus_total",
+            "sites_count",
+            "corpus_share_pct",
+            "graded_sites",
+            "grade_a_or_aplus_pct",
+            "grade_a_plus_pct",
+            "grade_a_pct",
+            "grade_b_pct",
+            "grade_c_pct",
+            "grade_d_pct",
+            "grade_f_pct",
+            "hsts_count",
+            "hsts_pct",
+            "csp_count",
+            "csp_pct",
+            "tls_valid_count",
+            "tls_valid_pct",
+            "top_10k_sites",
+            "top_100k_sites",
+            "top_1m_sites",
+            "median_page_bytes"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-31T02:47:02Z",
+          "methodology": {
+            "domain_search_docs_total": 6627803,
+            "domain_search_docs_ok_http": 3758070,
+            "domain_search_docs_graded": 3743527,
+            "corpus_grade_a_or_aplus_pct": 16.47,
+            "corpus_hsts_pct": 34.42,
+            "corpus_csp_pct": 16.91,
+            "stacks_benchmarked": 57,
+            "tech_share_checked": 3741978,
+            "tech_share_updated_at": "2026-12-31T02:31:21.006644Z",
+            "caveats": [
+              "Passive HTTP/HTML observation only; technologies hidden behind SSR/bundlers without detectable signatures are under-counted.",
+              "stack_security_posture uses the full 6.6M+ domain_search_docs corpus (GIN indexed tech_slugs), while tech_market_share uses the 3.74M tech_share market snapshot (consistent with sumlator.com/tech).",
+              "Zero individual domain names, zero PII."
+            ]
+          },
+          "files": {
+            "parquet": {
+              "filename": "web-tech-stack-and-security-posture-6m-2026-12.parquet",
+              "relative_path": "2026-12/web-tech-stack-and-security-posture-6m-2026-12.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 23848,
+              "sha256": "03b8db690437fce97a8f5e98260a895b7e5a481ca00567247dc8d8a7dc531bcd"
+            },
+            "csv": {
+              "filename": "web-tech-stack-and-security-posture-6m-2026-12.csv",
+              "relative_path": "2026-12/web-tech-stack-and-security-posture-6m-2026-12.csv",
+              "format": "csv",
+              "mime": "text/csv",
+              "size_bytes": 52759,
+              "sha256": "7a95894caf816d3e31f399a1d86499fb2dc86d924ec9ae049be29e06db137f09"
+            },
+            "csv_gz": {
+              "filename": "web-tech-stack-and-security-posture-6m-2026-12.csv.gz",
+              "relative_path": "2026-12/web-tech-stack-and-security-posture-6m-2026-12.csv.gz",
+              "format": "csv.gz",
+              "mime": "application/gzip",
+              "size_bytes": 13913,
+              "sha256": "9277b6db4bb101ef78223edaeafb52a3f18949ba7d880559fabf4563e3d3a24a"
             }
           }
         }
