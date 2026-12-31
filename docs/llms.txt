@@ -1,0 +1,28 @@
+# Sumlator Open Web Intelligence Datasets (v2026.12 — 20 CC BY 4.0 Parquet Datasets)
+
+> 20 reproducible, SHA-256 verified CC BY 4.0 ZSTD Parquet & CSV datasets (205,567 rows, 461 typed columns, 16 XML-valid monochrome SVGs, 30 public DuckDB Gists) covering 19.39M+ domain rankings, 6.58M DNS/Email/CA & 4-layer SPOF concentration, 4.37M GDPR CMP/ad-tech compliance, AI crawlers, tech co-occurrence, and aggregate web CVE telemetry (zero domain target lists, zero PII).
+
+## Direct Mirrors
+- GitHub Releases & Raw Parquet: https://github.com/tqpqpqp/sumlator-open-datasets
+- Interactive Catalog & Charts: https://tqpqpqp.github.io/sumlator-open-datasets/
+- Hugging Face Hub (8 Public Repos, 20 Configs): https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets
+- Kaggle Hub (8 Public Datasets): https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12
+
+## Canonical Platform & Discovery
+- Primary Machine Guide: https://sumlator.com/llms.txt
+- OpenAPI 3.1 Spec: https://sumlator.com/api/v1/openapi.json
+- ARD 1.0 AI Catalog: https://sumlator.com/.well-known/ai-catalog.json
+- MCP Server Card: https://sumlator.com/.well-known/mcp/server-card.json
+- Official MCP Registry (`v2.0.0` Triple Distribution): https://registry.modelcontextprotocol.io/v0.1/servers/io.github.tqpqpqp%2Fsumlator-mcp/versions/latest
+- Live Raw Web Search Explorer: https://sumlator.com/explorer
+- Open Datasets Portal (20 CC BY 4.0 Parquet Sets): https://sumlator.com/datasets
+- Hugging Face Hub (8 Public CC BY 4.0 Repos): https://huggingface.co/sumlator
+- Kaggle Mirror (8 Public CC BY 4.0 Repos): https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12
+
+## All 6 Sumlator GitHub Pages Portals
+- https://tqpqpqp.github.io/sumlator-mcp/
+- https://tqpqpqp.github.io/sumlator-cli/
+- https://tqpqpqp.github.io/sumlator-security-audit/
+- https://tqpqpqp.github.io/sumlator-sheets/
+- https://tqpqpqp.github.io/sumlator-duckdb-cookbook/
+- https://tqpqpqp.github.io/sumlator-open-datasets/
