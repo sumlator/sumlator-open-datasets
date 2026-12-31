@@ -12,6 +12,9 @@ a1c1371c0cd0da1c289bb140bd3ea43f8e1cbd41dcc135d94b8b94f30137a115  dns-email-ca-e
 134e6c9c85be665f9d63187295414cad5a4d2e1c5312a74234ac5db389972cd5  modern-web-protocols-and-frameworks-6m-2026-12.csv
 2de5dc475189f40032a832af9f9d5b91f47f68a160e1ed570591c4d7c2749faa  modern-web-protocols-and-frameworks-6m-2026-12.csv.gz
 c5d3a064522d2c691884e18a210a95071d3627a55ddce7dcbf1318406fed4468  modern-web-protocols-and-frameworks-6m-2026-12.parquet
+a66c69119e6f7bc2e921f094a3d2c97853cdaec10937d11a9f06858477e984c1  payments-analytics-cmp-and-b2b-6m-2026-12.csv
+c1ec1525d71093b182f7bfcaaf8742552fe95e118c5dafde6758d0df26f56f1f  payments-analytics-cmp-and-b2b-6m-2026-12.csv.gz
+682091573339247d0ad0a7c107be95729360c4597b83211adaa61d4dac55a22e  payments-analytics-cmp-and-b2b-6m-2026-12.parquet
 1a841fe7eb8689d1a81d373c04606b35287a638580311dbf9117cb3a13ea56e8  security-headers-and-email-auth.csv.gz
 a4f7c8e60e5bfcaaf243995324d0bc9f4e172b972a5d6226c34e3b287cf633a1  security-headers-and-email-auth.parquet
 3327b42c8600b37e74beeb405210e34aee5258b31d1e586dcb99bb4d63fd81fe  top-100k-rankings.csv.gz
