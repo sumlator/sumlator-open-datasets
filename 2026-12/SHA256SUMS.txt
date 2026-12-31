@@ -1,5 +1,8 @@
 66016ea94c04f539050378440535421f89ba52a086a89185e03fcd9d2ea696be  ai-bot-blocking-and-llms-txt.csv.gz
 5f2db13a6bf6ac2470aeb0be1eac31a12df05012a9bb7dded9cc0caa89da4a1f  ai-bot-blocking-and-llms-txt.parquet
+476f8af25ba502e4b75b0e4c8651b610bb857bc0afe3d1fc05dc8467fcbf6333  ai-crawlers-and-llms-txt-6m-2026-12.csv
+055d07c828a338d81efbfd767694cdf67671018a7fc8c067e82f83dbd0717c91  ai-crawlers-and-llms-txt-6m-2026-12.csv.gz
+83c4e2669477f99c6b7e8ac8dd2c4f67f034887da52ca884aa29f86b46f5461b  ai-crawlers-and-llms-txt-6m-2026-12.parquet
 2a00a2557fe65acfea1ef2d5c358c9af8944eea9c23039689baf7cd62c58b7a9  category-and-ownership-clusters-summary-2026-12.csv
 9c4bf7e4bb5f9e7887b926825295edc9ad344aae99180dced54ae24f9071dda4  category-and-ownership-clusters-summary-2026-12.csv.gz
 600a24376f01ff63bbe5ec8e50242746c1fe6ab764cdcfa967ce1f5ede15d4a2  category-and-ownership-clusters-summary-2026-12.parquet
