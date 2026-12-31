@@ -152,6 +152,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
   - [15-Dataset Column-by-Column DuckDB Schema Dictionary (`204,172` Rows, `308` Cols)](https://gist.github.com/tqpqpqp/32587ff51da0748f4ae6fc363d26bde0)
   - [Hugging Face Hub & Kaggle Dataset Distribution Card (`15` Parquet Configs, CC BY 4.0)](https://gist.github.com/tqpqpqp/520983b0560096d41b0745a5e1583471)
   - [Master Open Web Intelligence Permalink Index (`85/85` Live Links, 5 Portals, 15 Datasets, 25 Gists)](https://gist.github.com/tqpqpqp/cc92dbabafe3460d5fce5a8ed4d8b78a)
+  - [500-ASN Global Hosting & Cloud Security Posture Benchmark (`3.43M` Reachable Sites, DuckDB SQL)](https://gist.github.com/tqpqpqp/5a9307bed0df9393e8fa88879927ba68)
 
 ## Citation
 
