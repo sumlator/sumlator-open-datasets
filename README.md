@@ -145,6 +145,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
   - [Live SVG Badges, Cards & Public RSS 2.0 Embed Pack](https://gist.github.com/tqpqpqp/dd26ac568c91f6cd9a0959ddc6b8af7c)
   - [1-Click Importable OPML 2.0 Bundle (`sumlator-feeds.opml` — 5 Live RSS Feeds)](https://gist.github.com/tqpqpqp/1b63998405be11406ac002b2c7c39a60)
   - [Vietnamese Developer, SEO & DevOps Web-Intel Cheat Sheet (`14.659` VN Sites, VI)](https://gist.github.com/tqpqpqp/2a4f8645de59cc6dbff21825db0d2d6d)
+  - [5 Zero-Login Web Intelligence Workflows (Competitor, B2B, AppSec, Recon, MCP)](https://gist.github.com/tqpqpqp/16caebe0c90a852b4bfc8c56bfc91a78)
 
 ## Citation
 
