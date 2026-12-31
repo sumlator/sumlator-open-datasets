@@ -12,6 +12,9 @@ d92039474295e45dab3fd06783291a458672d3cbfa185a3d38eeb0e701cf921e  country-web-se
 a1c1371c0cd0da1c289bb140bd3ea43f8e1cbd41dcc135d94b8b94f30137a115  dns-email-ca-ecosystems-6m-2026-12.csv
 4ceaad694d5c295b8dca1189ac06fff5c6c422b6998f31ad7a021f0e838677a7  dns-email-ca-ecosystems-6m-2026-12.csv.gz
 03623dd706080dfb077c3e6f626c02f45c5b0186247318b9697d054304bc5be2  dns-email-ca-ecosystems-6m-2026-12.parquet
+6643d1bc10bde1b9d92e944e096386b66bb59bd133b29a934a1002ed8aa675ce  ecommerce-cms-and-migrations-6m-2026-12.csv
+aa0cf18057b9bf208007b8fc48385916c26eba494e392c7592117e03c74d3051  ecommerce-cms-and-migrations-6m-2026-12.csv.gz
+59d7d7a3c3994cee018b94e99bb21934e945b1ac1050bb09369134504195ee0e  ecommerce-cms-and-migrations-6m-2026-12.parquet
 134e6c9c85be665f9d63187295414cad5a4d2e1c5312a74234ac5db389972cd5  modern-web-protocols-and-frameworks-6m-2026-12.csv
 2de5dc475189f40032a832af9f9d5b91f47f68a160e1ed570591c4d7c2749faa  modern-web-protocols-and-frameworks-6m-2026-12.csv.gz
 c5d3a064522d2c691884e18a210a95071d3627a55ddce7dcbf1318406fed4468  modern-web-protocols-and-frameworks-6m-2026-12.parquet
