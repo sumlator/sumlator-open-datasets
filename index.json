@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T03:39:01Z",
+  "generated_at": "2026-12-31T03:46:31Z",
   "period": "2026-12",
   "latest_period": "2026-12",
   "license": "CC BY 4.0",
@@ -933,12 +933,85 @@
           "sha256": "aa0cf18057b9bf208007b8fc48385916c26eba494e392c7592117e03c74d3051"
         }
       }
+    },
+    {
+      "slug": "web-centralization-cloud-asn-6m-2026-12",
+      "title": "Web Centralization, Cloud/ASN Concentration (CR/HHI) & Cross-Border Hosting Sovereignty (Dec 2026)",
+      "description": "Empirical measurement of live web infrastructure centralization across 3,781,637 resolved domains (21,176 distinct ASNs): Top 30 ASNs and Top 30 Hosting/Cloud providers segmented across 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K), Top-1/3/5/10/25 concentration ratios + HHI index, and Cross-Border Hosting Sovereignty across 35 countries (both raw IP geolocation and ex-Cloudflare AS13335 domestic vs US hosting shares). Zero PII / zero domains.",
+      "period": "2026-12",
+      "rows": 345,
+      "columns": [
+        "period",
+        "measured_at",
+        "record_type",
+        "rank_tier",
+        "slug",
+        "name",
+        "total_sites",
+        "matched_or_distinct",
+        "share_pct",
+        "top_10k_vs_all_ratio",
+        "top_1k_vs_all_ratio",
+        "cr1_pct",
+        "cr3_pct",
+        "cr5_pct",
+        "cr10_pct",
+        "cr25_pct",
+        "hhi_index",
+        "raw_domestic_ip_pct",
+        "raw_us_ip_pct",
+        "cloudflare_asn13335_pct",
+        "ex_cloudflare_sites",
+        "ex_cf_domestic_ip_pct",
+        "ex_cf_us_ip_pct"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-31T03:46:31Z",
+      "methodology": {
+        "dns_ok_with_asn_all": 3781637,
+        "dns_ok_with_asn_top_10k": 9452,
+        "dns_ok_with_asn_top_1k": 869,
+        "distinct_asns_all": 21176,
+        "sovereignty_countries": 35,
+        "caveats": [
+          "Cloudflare Anycast IP geolocation caveat: Cloudflare (AS13335) serves traffic from local edge PoPs in 300+ cities, yet GeoIP databases register most AS13335 IP blocks to US. To avoid misleading sovereignty stats, every country reports BOTH raw domestic/US IP % AND ex-Cloudflare (asn <> 13335) domestic/US IP %.",
+          "Hosting provider HHI excludes the 'Other / Self-Hosted' long-tail bucket when summing squared provider shares, while keeping full resolved domains as denominator.",
+          "Zero individual domain names, zero PII."
+        ]
+      },
+      "files": {
+        "parquet": {
+          "filename": "web-centralization-cloud-asn-6m-2026-12.parquet",
+          "relative_path": "2026-12/web-centralization-cloud-asn-6m-2026-12.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 13199,
+          "sha256": "836487aa1ed824edc25bdc1d67021ac16cd277bbaa9e3c5ae23fb8cab25e7ef6"
+        },
+        "csv": {
+          "filename": "web-centralization-cloud-asn-6m-2026-12.csv",
+          "relative_path": "2026-12/web-centralization-cloud-asn-6m-2026-12.csv",
+          "format": "csv",
+          "mime": "text/csv",
+          "size_bytes": 43727,
+          "sha256": "5d9d8a479858960b25c792a9421f5599631481643edf8f242c986bd0161bf11b"
+        },
+        "csv_gz": {
+          "filename": "web-centralization-cloud-asn-6m-2026-12.csv.gz",
+          "relative_path": "2026-12/web-centralization-cloud-asn-6m-2026-12.csv.gz",
+          "format": "csv.gz",
+          "mime": "application/gzip",
+          "size_bytes": 6893,
+          "sha256": "87e14e5b0971ab5a67fd4f23fc065f1ebc25d7824d27e23ad5c23b4b3367aacb"
+        }
+      }
     }
   ],
   "archives": [
     {
       "period": "2026-12",
-      "generated_at": "2026-12-31T03:39:01Z",
+      "generated_at": "2026-12-31T03:46:31Z",
       "datasets": [
         {
           "slug": "top-100k-rankings",
@@ -1864,6 +1937,79 @@
               "mime": "application/gzip",
               "size_bytes": 6534,
               "sha256": "aa0cf18057b9bf208007b8fc48385916c26eba494e392c7592117e03c74d3051"
+            }
+          }
+        },
+        {
+          "slug": "web-centralization-cloud-asn-6m-2026-12",
+          "title": "Web Centralization, Cloud/ASN Concentration (CR/HHI) & Cross-Border Hosting Sovereignty (Dec 2026)",
+          "description": "Empirical measurement of live web infrastructure centralization across 3,781,637 resolved domains (21,176 distinct ASNs): Top 30 ASNs and Top 30 Hosting/Cloud providers segmented across 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K), Top-1/3/5/10/25 concentration ratios + HHI index, and Cross-Border Hosting Sovereignty across 35 countries (both raw IP geolocation and ex-Cloudflare AS13335 domestic vs US hosting shares). Zero PII / zero domains.",
+          "period": "2026-12",
+          "rows": 345,
+          "columns": [
+            "period",
+            "measured_at",
+            "record_type",
+            "rank_tier",
+            "slug",
+            "name",
+            "total_sites",
+            "matched_or_distinct",
+            "share_pct",
+            "top_10k_vs_all_ratio",
+            "top_1k_vs_all_ratio",
+            "cr1_pct",
+            "cr3_pct",
+            "cr5_pct",
+            "cr10_pct",
+            "cr25_pct",
+            "hhi_index",
+            "raw_domestic_ip_pct",
+            "raw_us_ip_pct",
+            "cloudflare_asn13335_pct",
+            "ex_cloudflare_sites",
+            "ex_cf_domestic_ip_pct",
+            "ex_cf_us_ip_pct"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-31T03:46:31Z",
+          "methodology": {
+            "dns_ok_with_asn_all": 3781637,
+            "dns_ok_with_asn_top_10k": 9452,
+            "dns_ok_with_asn_top_1k": 869,
+            "distinct_asns_all": 21176,
+            "sovereignty_countries": 35,
+            "caveats": [
+              "Cloudflare Anycast IP geolocation caveat: Cloudflare (AS13335) serves traffic from local edge PoPs in 300+ cities, yet GeoIP databases register most AS13335 IP blocks to US. To avoid misleading sovereignty stats, every country reports BOTH raw domestic/US IP % AND ex-Cloudflare (asn <> 13335) domestic/US IP %.",
+              "Hosting provider HHI excludes the 'Other / Self-Hosted' long-tail bucket when summing squared provider shares, while keeping full resolved domains as denominator.",
+              "Zero individual domain names, zero PII."
+            ]
+          },
+          "files": {
+            "parquet": {
+              "filename": "web-centralization-cloud-asn-6m-2026-12.parquet",
+              "relative_path": "2026-12/web-centralization-cloud-asn-6m-2026-12.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 13199,
+              "sha256": "836487aa1ed824edc25bdc1d67021ac16cd277bbaa9e3c5ae23fb8cab25e7ef6"
+            },
+            "csv": {
+              "filename": "web-centralization-cloud-asn-6m-2026-12.csv",
+              "relative_path": "2026-12/web-centralization-cloud-asn-6m-2026-12.csv",
+              "format": "csv",
+              "mime": "text/csv",
+              "size_bytes": 43727,
+              "sha256": "5d9d8a479858960b25c792a9421f5599631481643edf8f242c986bd0161bf11b"
+            },
+            "csv_gz": {
+              "filename": "web-centralization-cloud-asn-6m-2026-12.csv.gz",
+              "relative_path": "2026-12/web-centralization-cloud-asn-6m-2026-12.csv.gz",
+              "format": "csv.gz",
+              "mime": "application/gzip",
+              "size_bytes": 6893,
+              "sha256": "87e14e5b0971ab5a67fd4f23fc065f1ebc25d7824d27e23ad5c23b4b3367aacb"
             }
           }
         }
