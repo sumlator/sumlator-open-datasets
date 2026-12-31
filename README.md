@@ -141,6 +141,9 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
   - [Global 80-TLD Security & Tech Stack Benchmark (19.39M Domains)](https://gist.github.com/tqpqpqp/8af59469c34669f4106436ecf1843aca)
   - [6M DNS, SPF/DMARC & TLS CA Duopoly Cheat Sheet](https://gist.github.com/tqpqpqp/3be946eb302d33c08f6309d09b5b8a41)
   - [1-Year Tech Migrations & E-Commerce Security Benchmark (3.80M Sites)](https://gist.github.com/tqpqpqp/1cf13ace84fb0e2beda9d7b229655d0e)
+  - [Zero-Auth API, MCP & DuckDB Quickstart Recipes (`curl`, Python, Node.js)](https://gist.github.com/tqpqpqp/d486dda9c6cb98f407d66db579320565)
+  - [Live SVG Badges, Cards & Public RSS 2.0 Embed Pack](https://gist.github.com/tqpqpqp/dd26ac568c91f6cd9a0959ddc6b8af7c)
+  - [1-Click Importable OPML 2.0 Bundle (`sumlator-feeds.opml` — 5 Live RSS Feeds)](https://gist.github.com/tqpqpqp/1b63998405be11406ac002b2c7c39a60)
 
 ## Citation
 
