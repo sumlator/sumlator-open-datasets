@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Cookie CMP Tracker Co-occurrence and B2B Commercial Signals Across 3.78M Sites">
+  <rect x="0" y="0" width="1200" height="675" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#0F172A"/>
+  <rect x="24" y="24" width="1152" height="627" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="56" y="72" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#0F172A">Cookie CMPs, Analytics &amp; B2B Commercial Signals Across 3.78M Sites</text>
+  <text x="56" y="100" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">3,784,388 reachable HTTP 2xx/3xx domains · 58%–79% of CMP sites embed static GA/GTM in initial HTML</text>
+  <rect x="954" y="48" width="190" height="30" rx="4" fill="#0F172A"/>
+  <text x="1049" y="68" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#FFFFFF">CC BY 4.0 · DEC 2026</text>
+  <line x1="56" y1="122" x2="1144" y2="122" stroke="#CBD5E1" stroke-width="1"/>
+
+  <text x="56" y="154" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">1. % of CMP Sites With Static GA/GTM in Raw HTML</text>
+  <text x="56" y="174" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Note: Consent Mode v2 may still gate cookies at runtime</text>
+
+  <text x="56" y="206" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Didomi</text>
+  <rect x="172" y="192" width="280" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="172" y="192" width="221" height="20" fill="#0F172A" rx="2"/>
+  <text x="401" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#0F172A">79.0% (10.3x Top10K)</text>
+  <text x="56" y="244" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Termly</text>
+  <rect x="172" y="230" width="280" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="172" y="230" width="218" height="20" fill="#475569" rx="2"/>
+  <text x="398" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#0F172A">77.7%</text>
+  <text x="56" y="282" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">CookieYes</text>
+  <rect x="172" y="268" width="280" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="172" y="268" width="208" height="20" fill="#475569" rx="2"/>
+  <text x="388" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#0F172A">74.4%</text>
+  <text x="56" y="320" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Iubenda</text>
+  <rect x="172" y="306" width="280" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="172" y="306" width="203" height="20" fill="#475569" rx="2"/>
+  <text x="383" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#0F172A">72.4%</text>
+  <text x="56" y="358" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Cookiebot</text>
+  <rect x="172" y="344" width="280" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="172" y="344" width="195" height="20" fill="#475569" rx="2"/>
+  <text x="375" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#0F172A">69.6%</text>
+  <text x="56" y="396" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">WP Cookie Law</text>
+  <rect x="172" y="382" width="280" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="172" y="382" width="190" height="20" fill="#475569" rx="2"/>
+  <text x="370" y="396" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#0F172A">68.0%</text>
+  <text x="56" y="434" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Complianz</text>
+  <rect x="172" y="420" width="280" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="172" y="420" width="188" height="20" fill="#475569" rx="2"/>
+  <text x="368" y="434" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#0F172A">67.2%</text>
+  <text x="56" y="472" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">OneTrust</text>
+  <rect x="172" y="458" width="280" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="172" y="458" width="184" height="20" fill="#0F172A" rx="2"/>
+  <text x="364" y="472" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#0F172A">65.6% (5.5x Top10K)</text>
+  <text x="56" y="510" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Borlabs Cookie</text>
+  <rect x="172" y="496" width="280" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="172" y="496" width="175" height="20" fill="#475569" rx="2"/>
+  <text x="355" y="510" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#0F172A">62.4%</text>
+  <text x="56" y="548" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Usercentrics</text>
+  <rect x="172" y="534" width="280" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="172" y="534" width="161" height="20" fill="#475569" rx="2"/>
+  <text x="341" y="548" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#0F172A">57.6%</text>
+
+  <line x1="616" y1="142" x2="616" y2="588" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="646" y="154" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">2. Highest Top-10K Enterprise Skew (Top 10K / All)</text>
+  <text x="646" y="174" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">In Top 1K: /pricing = 11.9%, /careers = 11.6%, /security = 6.4%</text>
+
+  <text x="646" y="206" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Segment</text>
+  <text x="748" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">Analytics</text>
+  <rect x="816" y="192" width="260" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="816" y="192" width="255" height="20" fill="#0F172A" rx="2"/>
+  <text x="1079" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">12.77x</text>
+  <text x="646" y="244" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">Didomi</text>
+  <text x="748" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">CMP</text>
+  <rect x="816" y="230" width="260" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="816" y="230" width="206" height="20" fill="#0F172A" rx="2"/>
+  <text x="1030" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">10.29x</text>
+  <text x="646" y="282" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">NewsMediaOrg</text>
+  <text x="748" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">JSON-LD</text>
+  <rect x="816" y="268" width="260" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="816" y="268" width="184" height="20" fill="#0F172A" rx="2"/>
+  <text x="1008" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">9.19x</text>
+  <text x="646" y="320" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">/security</text>
+  <text x="748" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">B2B Path</text>
+  <rect x="816" y="306" width="260" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="816" y="306" width="171" height="20" fill="#0F172A" rx="2"/>
+  <text x="995" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">8.55x</text>
+  <text x="646" y="358" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">/docs</text>
+  <text x="748" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">B2B Path</text>
+  <rect x="816" y="344" width="260" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="816" y="344" width="110" height="20" fill="#0F172A" rx="2"/>
+  <text x="934" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">5.49x</text>
+  <text x="646" y="396" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">OneTrust</text>
+  <text x="748" y="396" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">CMP</text>
+  <rect x="816" y="382" width="260" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="816" y="382" width="109" height="20" fill="#0F172A" rx="2"/>
+  <text x="933" y="396" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">5.47x</text>
+  <text x="646" y="434" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">/api</text>
+  <text x="748" y="434" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">B2B Path</text>
+  <rect x="816" y="420" width="260" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="816" y="420" width="106" height="20" fill="#0F172A" rx="2"/>
+  <text x="930" y="434" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">5.31x</text>
+  <text x="646" y="472" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">/pricing</text>
+  <text x="748" y="472" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">B2B Path</text>
+  <rect x="816" y="458" width="260" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="816" y="458" width="99" height="20" fill="#64748B" rx="2"/>
+  <text x="923" y="472" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">4.95x</text>
+  <text x="646" y="510" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">PostHog</text>
+  <text x="748" y="510" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">Analytics</text>
+  <rect x="816" y="496" width="260" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="816" y="496" width="70" height="20" fill="#64748B" rx="2"/>
+  <text x="894" y="510" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">3.52x</text>
+  <text x="646" y="548" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A">/careers</text>
+  <text x="748" y="548" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">B2B Path</text>
+  <rect x="816" y="534" width="260" height="20" fill="#F1F5F9" rx="2"/>
+  <rect x="816" y="534" width="64" height="20" fill="#64748B" rx="2"/>
+  <text x="888" y="548" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">3.21x</text>
+
+  <line x1="56" y1="606" x2="1144" y2="606" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="56" y="630" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Homepage passive HTTP observation (Dec 2026). Zero PII or domain lists.</text>
+  <text x="1144" y="630" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0F172A">sumlator.com/lists · tqpqpqp/sumlator-open-datasets</text>
+</svg>
