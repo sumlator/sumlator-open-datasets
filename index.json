@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-29T11:15:43Z",
+  "period": "2026-12",
+  "latest_period": "2026-12",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "sumlator.com",
+  "datasets": [
+    {
+      "slug": "top-100k-rankings",
+      "title": "Top 100K Global Rankings (8-Source RRF)",
+      "description": "Top 100,000 ranked domains from Sumlator's 8-source consensus index (CrUX, Cloudflare Radar, Tranco, Majestic, Cisco Umbrella, Open PageRank, Host.io, Common Crawl Host Graph) with TLD, country, PageRank, and rank deltas.",
+      "period": "2026-12",
+      "rows": 100000,
+      "columns": [
+        "global_rank",
+        "domain",
+        "tld",
+        "primary_country",
+        "crux_rank",
+        "cf_radar_rank",
+        "tranco_rank",
+        "majestic_rank",
+        "umbrella_rank",
+        "opr_rank",
+        "hostio_rank",
+        "cc_hc_rank",
+        "ref_subnets",
+        "ref_ips",
+        "subdomain_count",
+        "pagerank",
+        "composite_score",
+        "rank_delta",
+        "updated_at"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-29T11:15:43Z",
+      "files": {
+        "parquet": {
+          "filename": "top-100k-rankings.parquet",
+          "relative_path": "2026-12/top-100k-rankings.parquet",
+          "url": "/downloads/datasets/2026-12/top-100k-rankings.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 4064044,
+          "sha256": "8c4ffea543e2e547a4e72536b6942ef7b8fbd2727d51b826ab64e193e831f29a"
+        },
+        "csv_gz": {
+          "filename": "top-100k-rankings.csv.gz",
+          "relative_path": "2026-12/top-100k-rankings.csv.gz",
+          "url": "/downloads/datasets/2026-12/top-100k-rankings.csv.gz",
+          "format": "csv.gz",
+          "mime": "application/gzip",
+          "size_bytes": 4346174,
+          "sha256": "3327b42c8600b37e74beeb405210e34aee5258b31d1e586dcb99bb4d63fd81fe"
+        }
+      }
+    },
+    {
+      "slug": "top-100k-tech-stack",
+      "title": "Top 100K Web Tech Stack & Infrastructure",
+      "description": "Observed HTTP protocol, CDN, hosting, DNS, email provider, ASN, security grade, email/DNS auth flags, latency, page weight, tech stack, and ad networks for enriched Top 100,000 domains.",
+      "period": "2026-12",
+      "rows": 100000,
+      "columns": [
+        "global_rank",
+        "domain",
+        "primary_country",
+        "http_status",
+        "http_protocol",
+        "cdn_provider",
+        "hosting_provider",
+        "dns_provider",
+        "email_provider",
+        "server_header",
+        "security_grade",
+        "asn",
+        "asn_org",
+        "ip_country",
+        "has_ipv6",
+        "has_dnssec",
+        "has_spf",
+        "has_dmarc",
+        "has_caa",
+        "has_llms_txt",
+        "has_ads_txt",
+        "ttfb_ms",
+        "page_bytes",
+        "tech_stack",
+        "ad_networks",
+        "checked_at"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-29T11:15:43Z",
+      "files": {
+        "parquet": {
+          "filename": "top-100k-tech-stack.parquet",
+          "relative_path": "2026-12/top-100k-tech-stack.parquet",
+          "url": "/downloads/datasets/2026-12/top-100k-tech-stack.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 1446615,
+          "sha256": "423f746acad7a0f860d8d5664f61686232647f79705ec5ba47cc4e38c52eb841"
+        },
+        "csv_gz": {
+          "filename": "top-100k-tech-stack.csv.gz",
+          "relative_path": "2026-12/top-100k-tech-stack.csv.gz",
+          "url": "/downloads/datasets/2026-12/top-100k-tech-stack.csv.gz",
+          "format": "csv.gz",
+          "mime": "application/gzip",
+          "size_bytes": 1569633,
+          "sha256": "6f3c2360728e5f9cb79a4098560570cd4df156bf946d7293e0f83150f2477fc9"
+        }
+      }
+    },
+    {
+      "slug": "ai-bot-blocking-and-llms-txt",
+      "title": "AI Bot Blocking & /llms.txt Distribution",
+      "description": "Allow, disallow, and unspecified robots.txt policy counts and shares for 7 major AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot, OAI-SearchBot, Applebot-Extended) plus /llms.txt adoption across rank tiers.",
+      "period": "2026-12",
+      "rows": 28,
+      "columns": [
+        "period",
+        "segment",
+        "bot",
+        "total_checked",
+        "allow_count",
+        "disallow_count",
+        "unspecified_count",
+        "allow_pct",
+        "disallow_pct",
+        "unspecified_pct",
+        "llms_txt_checked",
+        "llms_txt_count",
+        "llms_txt_pct"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-29T11:15:43Z",
+      "files": {
+        "parquet": {
+          "filename": "ai-bot-blocking-and-llms-txt.parquet",
+          "relative_path": "2026-12/ai-bot-blocking-and-llms-txt.parquet",
+          "url": "/downloads/datasets/2026-12/ai-bot-blocking-and-llms-txt.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 3465,
+          "sha256": "5f2db13a6bf6ac2470aeb0be1eac31a12df05012a9bb7dded9cc0caa89da4a1f"
+        },
+        "csv_gz": {
+          "filename": "ai-bot-blocking-and-llms-txt.csv.gz",
+          "relative_path": "2026-12/ai-bot-blocking-and-llms-txt.csv.gz",
+          "url": "/downloads/datasets/2026-12/ai-bot-blocking-and-llms-txt.csv.gz",
+          "format": "csv.gz",
+          "mime": "application/gzip",
+          "size_bytes": 866,
+          "sha256": "66016ea94c04f539050378440535421f89ba52a086a89185e03fcd9d2ea696be"
+        }
+      }
+    },
+    {
+      "slug": "security-headers-and-email-auth",
+      "title": "Security Headers & Email Authentication Distribution",
+      "description": "Aggregate adoption rates for HTTP security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy), DNS/email auth (SPF, DMARC, DNSSEC, IPv6, CAA), and security grades (A+ to F) across rank tiers.",
+      "period": "2026-12",
+      "rows": 68,
+      "columns": [
+        "period",
+        "segment",
+        "signal",
+        "checked_count",
+        "present_count",
+        "absent_count",
+        "present_pct",
+        "absent_pct"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-29T11:15:43Z",
+      "files": {
+        "parquet": {
+          "filename": "security-headers-and-email-auth.parquet",
+          "relative_path": "2026-12/security-headers-and-email-auth.parquet",
+          "url": "/downloads/datasets/2026-12/security-headers-and-email-auth.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 2782,
+          "sha256": "a4f7c8e60e5bfcaaf243995324d0bc9f4e172b972a5d6226c34e3b287cf633a1"
+        },
+        "csv_gz": {
+          "filename": "security-headers-and-email-auth.csv.gz",
+          "relative_path": "2026-12/security-headers-and-email-auth.csv.gz",
+          "url": "/downloads/datasets/2026-12/security-headers-and-email-auth.csv.gz",
+          "format": "csv.gz",
+          "mime": "application/gzip",
+          "size_bytes": 1261,
+          "sha256": "1a841fe7eb8689d1a81d373c04606b35287a638580311dbf9117cb3a13ea56e8"
+        }
+      }
+    }
+  ],
+  "archives": [
+    {
+      "period": "2026-12",
+      "generated_at": "2026-12-29T11:15:43Z",
+      "datasets": [
+        {
+          "slug": "top-100k-rankings",
+          "title": "Top 100K Global Rankings (8-Source RRF)",
+          "description": "Top 100,000 ranked domains from Sumlator's 8-source consensus index (CrUX, Cloudflare Radar, Tranco, Majestic, Cisco Umbrella, Open PageRank, Host.io, Common Crawl Host Graph) with TLD, country, PageRank, and rank deltas.",
+          "period": "2026-12",
+          "rows": 100000,
+          "columns": [
+            "global_rank",
+            "domain",
+            "tld",
+            "primary_country",
+            "crux_rank",
+            "cf_radar_rank",
+            "tranco_rank",
+            "majestic_rank",
+            "umbrella_rank",
+            "opr_rank",
+            "hostio_rank",
+            "cc_hc_rank",
+            "ref_subnets",
+            "ref_ips",
+            "subdomain_count",
+            "pagerank",
+            "composite_score",
+            "rank_delta",
+            "updated_at"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-29T11:15:43Z",
+          "files": {
+            "parquet": {
+              "filename": "top-100k-rankings.parquet",
+              "relative_path": "2026-12/top-100k-rankings.parquet",
+              "url": "/downloads/datasets/2026-12/top-100k-rankings.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 4064044,
+              "sha256": "8c4ffea543e2e547a4e72536b6942ef7b8fbd2727d51b826ab64e193e831f29a"
+            },
+            "csv_gz": {
+              "filename": "top-100k-rankings.csv.gz",
+              "relative_path": "2026-12/top-100k-rankings.csv.gz",
+              "url": "/downloads/datasets/2026-12/top-100k-rankings.csv.gz",
+              "format": "csv.gz",
+              "mime": "application/gzip",
+              "size_bytes": 4346174,
+              "sha256": "3327b42c8600b37e74beeb405210e34aee5258b31d1e586dcb99bb4d63fd81fe"
+            }
+          }
+        },
+        {
+          "slug": "top-100k-tech-stack",
+          "title": "Top 100K Web Tech Stack & Infrastructure",
+          "description": "Observed HTTP protocol, CDN, hosting, DNS, email provider, ASN, security grade, email/DNS auth flags, latency, page weight, tech stack, and ad networks for enriched Top 100,000 domains.",
+          "period": "2026-12",
+          "rows": 100000,
+          "columns": [
+            "global_rank",
+            "domain",
+            "primary_country",
+            "http_status",
+            "http_protocol",
+            "cdn_provider",
+            "hosting_provider",
+            "dns_provider",
+            "email_provider",
+            "server_header",
+            "security_grade",
+            "asn",
+            "asn_org",
+            "ip_country",
+            "has_ipv6",
+            "has_dnssec",
+            "has_spf",
+            "has_dmarc",
+            "has_caa",
+            "has_llms_txt",
+            "has_ads_txt",
+            "ttfb_ms",
+            "page_bytes",
+            "tech_stack",
+            "ad_networks",
+            "checked_at"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-29T11:15:43Z",
+          "files": {
+            "parquet": {
+              "filename": "top-100k-tech-stack.parquet",
+              "relative_path": "2026-12/top-100k-tech-stack.parquet",
+              "url": "/downloads/datasets/2026-12/top-100k-tech-stack.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 1446615,
+              "sha256": "423f746acad7a0f860d8d5664f61686232647f79705ec5ba47cc4e38c52eb841"
+            },
+            "csv_gz": {
+              "filename": "top-100k-tech-stack.csv.gz",
+              "relative_path": "2026-12/top-100k-tech-stack.csv.gz",
+              "url": "/downloads/datasets/2026-12/top-100k-tech-stack.csv.gz",
+              "format": "csv.gz",
+              "mime": "application/gzip",
+              "size_bytes": 1569633,
+              "sha256": "6f3c2360728e5f9cb79a4098560570cd4df156bf946d7293e0f83150f2477fc9"
+            }
+          }
+        },
+        {
+          "slug": "ai-bot-blocking-and-llms-txt",
+          "title": "AI Bot Blocking & /llms.txt Distribution",
+          "description": "Allow, disallow, and unspecified robots.txt policy counts and shares for 7 major AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot, OAI-SearchBot, Applebot-Extended) plus /llms.txt adoption across rank tiers.",
+          "period": "2026-12",
+          "rows": 28,
+          "columns": [
+            "period",
+            "segment",
+            "bot",
+            "total_checked",
+            "allow_count",
+            "disallow_count",
+            "unspecified_count",
+            "allow_pct",
+            "disallow_pct",
+            "unspecified_pct",
+            "llms_txt_checked",
+            "llms_txt_count",
+            "llms_txt_pct"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-29T11:15:43Z",
+          "files": {
+            "parquet": {
+              "filename": "ai-bot-blocking-and-llms-txt.parquet",
+              "relative_path": "2026-12/ai-bot-blocking-and-llms-txt.parquet",
+              "url": "/downloads/datasets/2026-12/ai-bot-blocking-and-llms-txt.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 3465,
+              "sha256": "5f2db13a6bf6ac2470aeb0be1eac31a12df05012a9bb7dded9cc0caa89da4a1f"
+            },
+            "csv_gz": {
+              "filename": "ai-bot-blocking-and-llms-txt.csv.gz",
+              "relative_path": "2026-12/ai-bot-blocking-and-llms-txt.csv.gz",
+              "url": "/downloads/datasets/2026-12/ai-bot-blocking-and-llms-txt.csv.gz",
+              "format": "csv.gz",
+              "mime": "application/gzip",
+              "size_bytes": 866,
+              "sha256": "66016ea94c04f539050378440535421f89ba52a086a89185e03fcd9d2ea696be"
+            }
+          }
+        },
+        {
+          "slug": "security-headers-and-email-auth",
+          "title": "Security Headers & Email Authentication Distribution",
+          "description": "Aggregate adoption rates for HTTP security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy), DNS/email auth (SPF, DMARC, DNSSEC, IPv6, CAA), and security grades (A+ to F) across rank tiers.",
+          "period": "2026-12",
+          "rows": 68,
+          "columns": [
+            "period",
+            "segment",
+            "signal",
+            "checked_count",
+            "present_count",
+            "absent_count",
+            "present_pct",
+            "absent_pct"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-29T11:15:43Z",
+          "files": {
+            "parquet": {
+              "filename": "security-headers-and-email-auth.parquet",
+              "relative_path": "2026-12/security-headers-and-email-auth.parquet",
+              "url": "/downloads/datasets/2026-12/security-headers-and-email-auth.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 2782,
+              "sha256": "a4f7c8e60e5bfcaaf243995324d0bc9f4e172b972a5d6226c34e3b287cf633a1"
+            },
+            "csv_gz": {
+              "filename": "security-headers-and-email-auth.csv.gz",
+              "relative_path": "2026-12/security-headers-and-email-auth.csv.gz",
+              "url": "/downloads/datasets/2026-12/security-headers-and-email-auth.csv.gz",
+              "format": "csv.gz",
+              "mime": "application/gzip",
+              "size_bytes": 1261,
+              "sha256": "1a841fe7eb8689d1a81d373c04606b35287a638580311dbf9117cb3a13ea56e8"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
