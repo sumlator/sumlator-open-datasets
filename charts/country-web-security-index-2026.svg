@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Global Country Web Security Maturity Index Across 64 Countries">
+  <rect x="0" y="0" width="1200" height="675" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#0F172A"/>
+  <rect x="24" y="24" width="1152" height="627" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="56" y="72" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#0F172A">Global Country Web Security Maturity Index (64 Countries, 1.56M Sites)</text>
+  <text x="56" y="100" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Grouped by CrUX primary_country (n &gt;= 2,000 sites/country) · Index = mean(Grade A/A+, HSTS, CSP, SPF, DMARC)</text>
+  <rect x="954" y="48" width="190" height="30" rx="4" fill="#0F172A"/>
+  <text x="1049" y="68" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#FFFFFF">CC BY 4.0 · DEC 2026</text>
+  <line x1="56" y1="122" x2="1144" y2="122" stroke="#CBD5E1" stroke-width="1"/>
+
+  <text x="56" y="154" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">1. Security Maturity Index (0–100, Selected Economies)</text>
+  <text x="56" y="173" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Singapore #1 (56.7), Australia #2 (56.3), Netherlands #4 (54.9)</text>
+
+  <text x="56" y="199.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">#1  Singapore</text>
+  <rect x="206" y="187.0" width="300" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="206" y="187.0" width="262" height="16" fill="#0F172A" rx="2"/>
+  <text x="476" y="199.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">56.7</text>
+  <text x="56" y="227.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">#2  Australia</text>
+  <rect x="206" y="215.5" width="300" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="206" y="215.5" width="260" height="16" fill="#0F172A" rx="2"/>
+  <text x="474" y="227.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">56.3</text>
+  <text x="56" y="256.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">#4  Netherlands</text>
+  <rect x="206" y="244.0" width="300" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="206" y="244.0" width="253" height="16" fill="#0F172A" rx="2"/>
+  <text x="467" y="256.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">54.9</text>
+  <text x="56" y="284.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">#7  Switzerland</text>
+  <rect x="206" y="272.5" width="300" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="206" y="272.5" width="241" height="16" fill="#0F172A" rx="2"/>
+  <text x="455" y="284.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">52.1</text>
+  <text x="56" y="313.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">#8  United Kingdom</text>
+  <rect x="206" y="301.0" width="300" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="206" y="301.0" width="237" height="16" fill="#0F172A" rx="2"/>
+  <text x="451" y="313.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">51.4</text>
+  <text x="56" y="341.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">#10 United States</text>
+  <rect x="206" y="329.5" width="300" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="206" y="329.5" width="235" height="16" fill="#0F172A" rx="2"/>
+  <text x="449" y="341.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">51.0</text>
+  <text x="56" y="370.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#0F172A">#20 Germany</text>
+  <rect x="206" y="358.0" width="300" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="206" y="358.0" width="214" height="16" fill="#64748B" rx="2"/>
+  <text x="428" y="370.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">46.3</text>
+  <text x="56" y="398.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#0F172A">#42 India</text>
+  <rect x="206" y="386.5" width="300" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="206" y="386.5" width="181" height="16" fill="#64748B" rx="2"/>
+  <text x="395" y="398.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">39.2</text>
+  <text x="56" y="427.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#0F172A">#48 Malaysia</text>
+  <rect x="206" y="415.0" width="300" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="206" y="415.0" width="177" height="16" fill="#64748B" rx="2"/>
+  <text x="391" y="427.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">38.4</text>
+  <text x="56" y="455.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#0F172A">#54 Japan</text>
+  <rect x="206" y="443.5" width="300" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="206" y="443.5" width="161" height="16" fill="#64748B" rx="2"/>
+  <text x="375" y="455.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">35.0</text>
+  <text x="56" y="484.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#0F172A">#60 South Korea</text>
+  <rect x="206" y="472.0" width="300" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="206" y="472.0" width="128" height="16" fill="#64748B" rx="2"/>
+  <text x="342" y="484.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">27.8</text>
+  <text x="56" y="512.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">#62 Vietnam</text>
+  <rect x="206" y="500.5" width="300" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="206" y="500.5" width="117" height="16" fill="#0F172A" rx="2"/>
+  <text x="331" y="512.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">25.4</text>
+  <text x="56" y="541.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#0F172A">#63 Thailand</text>
+  <rect x="206" y="529.0" width="300" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="206" y="529.0" width="115" height="16" fill="#64748B" rx="2"/>
+  <text x="329" y="541.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">24.8</text>
+  <text x="56" y="569.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#0F172A">#64 Indonesia</text>
+  <rect x="206" y="557.5" width="300" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="206" y="557.5" width="110" height="16" fill="#64748B" rx="2"/>
+  <text x="324" y="569.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#0F172A">23.8</text>
+
+  <line x1="606" y1="142" x2="606" y2="588" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="640" y="154" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">2. The Regional Paradox: DMARC vs HTTP/3</text>
+  <rect x="640" y="166" width="11" height="10" fill="#0F172A" rx="1"/>
+  <text x="656" y="175" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">DMARC (dns_status=ok)</text>
+  <rect x="814" y="166" width="11" height="10" fill="#94A3B8" rx="1"/>
+  <text x="830" y="175" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">HTTP/3 (Alt-Svc h3)</text>
+
+  <text x="640" y="211" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Netherlands (NL)</text>
+  <rect x="780" y="196" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="196" width="257" height="10" fill="#0F172A" rx="1"/>
+  <text x="1043" y="205" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">78.1%</text>
+  <rect x="780" y="209" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="209" width="108" height="10" fill="#94A3B8" rx="1"/>
+  <text x="894" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#475569">32.8%</text>
+  <text x="640" y="245" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">United States (US)</text>
+  <rect x="780" y="230" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="230" width="214" height="10" fill="#0F172A" rx="1"/>
+  <text x="1000" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">65.1%</text>
+  <rect x="780" y="243" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="243" width="132" height="10" fill="#94A3B8" rx="1"/>
+  <text x="918" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#475569">40.0%</text>
+  <text x="640" y="279" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Singapore (SG)</text>
+  <rect x="780" y="264" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="264" width="210" height="10" fill="#0F172A" rx="1"/>
+  <text x="996" y="273" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">63.8%</text>
+  <rect x="780" y="277" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="277" width="144" height="10" fill="#94A3B8" rx="1"/>
+  <text x="930" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#475569">43.6%</text>
+  <text x="640" y="313" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Germany (DE)</text>
+  <rect x="780" y="298" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="298" width="200" height="10" fill="#0F172A" rx="1"/>
+  <text x="986" y="307" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">60.7%</text>
+  <rect x="780" y="311" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="311" width="58" height="10" fill="#94A3B8" rx="1"/>
+  <text x="844" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#475569">17.7%</text>
+  <text x="640" y="347" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Japan (JP)</text>
+  <rect x="780" y="332" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="332" width="156" height="10" fill="#0F172A" rx="1"/>
+  <text x="942" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">47.3%</text>
+  <rect x="780" y="345" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="345" width="39" height="10" fill="#94A3B8" rx="1"/>
+  <text x="825" y="354" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#475569">11.9%</text>
+  <text x="640" y="381" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Malaysia (MY)</text>
+  <rect x="780" y="366" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="366" width="146" height="10" fill="#0F172A" rx="1"/>
+  <text x="932" y="375" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">44.2%</text>
+  <rect x="780" y="379" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="379" width="166" height="10" fill="#94A3B8" rx="1"/>
+  <text x="952" y="388" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#475569">50.5%</text>
+  <text x="640" y="415" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Philippines (PH)</text>
+  <rect x="780" y="400" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="400" width="106" height="10" fill="#0F172A" rx="1"/>
+  <text x="892" y="409" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">32.2%</text>
+  <rect x="780" y="413" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="413" width="157" height="10" fill="#94A3B8" rx="1"/>
+  <text x="943" y="422" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#475569">47.6%</text>
+  <text x="640" y="449" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Thailand (TH)</text>
+  <rect x="780" y="434" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="434" width="85" height="10" fill="#0F172A" rx="1"/>
+  <text x="871" y="443" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">25.8%</text>
+  <rect x="780" y="447" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="447" width="185" height="10" fill="#94A3B8" rx="1"/>
+  <text x="971" y="456" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#475569">56.3%</text>
+  <text x="640" y="483" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Indonesia (ID)</text>
+  <rect x="780" y="468" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="468" width="82" height="10" fill="#0F172A" rx="1"/>
+  <text x="868" y="477" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">24.9%</text>
+  <rect x="780" y="481" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="481" width="211" height="10" fill="#94A3B8" rx="1"/>
+  <text x="997" y="490" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#475569">64.2%</text>
+  <text x="640" y="517" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Vietnam (VN)</text>
+  <rect x="780" y="502" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="502" width="69" height="10" fill="#0F172A" rx="1"/>
+  <text x="855" y="511" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0F172A">21.0%</text>
+  <rect x="780" y="515" width="280" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="515" width="151" height="10" fill="#94A3B8" rx="1"/>
+  <text x="937" y="524" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#475569">45.8%</text>
+  <rect x="640" y="544" width="504" height="44" fill="#F8FAFC" stroke="#CBD5E1" rx="3"/>
+  <text x="652" y="562" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Vietnam Spotlight (n=14,659): Next.js 7.9% &amp; HTTP/3 45.8% beat JP/DE,</text>
+  <text x="652" y="578" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">but low DMARC (21.0%) &amp; SPF (37.0%) pull overall rank down to #62/64.</text>
+
+  <line x1="56" y1="606" x2="1144" y2="606" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="56" y="630" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">CrUX audience country (avoids Cloudflare US-IP skew). Zero PII or domains.</text>
+  <text x="1144" y="630" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0F172A">sumlator.com/security-index · tqpqpqp/sumlator-open-datasets</text>
+</svg>
