@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="6.01M Domain DNS Email and TLS CA Enterprise Skew">
+
+  <rect x="0" y="0" width="1200" height="675" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#0F172A"/>
+  <rect x="24" y="24" width="1152" height="627" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="56" y="72" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#0F172A">Enterprise Skew Across 6.01M Domains: Top 10K vs Overall Web Infrastructure</text>
+  <text x="56" y="100" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">6,015,537 probed DNS (3,961,776 ok) · 4,839,298 DNS/Email checked · 4,061,670 HTTPS TLS certificates</text>
+  <rect x="954" y="48" width="190" height="30" rx="4" fill="#0F172A"/>
+  <text x="1049" y="68" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#FFFFFF">CC BY 4.0 · DEC 2026</text>
+  <line x1="56" y1="122" x2="1144" y2="122" stroke="#CBD5E1" stroke-width="1"/>
+
+  <text x="56" y="156" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">1. Provider Enterprise Skew (Top 10K Share / All Share)</text>
+
+  <text x="56" y="198" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Proofpoint</text>
+  <text x="200" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">Email</text>
+  <rect x="270" y="183" width="360" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="270" y="183" width="329" height="22" fill="#0F172A" rx="2"/>
+  <text x="607" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">9.13x (0.7% -&gt; 6.5%)</text>
+  <text x="56" y="237" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">AWS Route 53</text>
+  <text x="200" y="237" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">DNS</text>
+  <rect x="270" y="222" width="360" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="270" y="222" width="278" height="22" fill="#0F172A" rx="2"/>
+  <text x="556" y="237" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">7.71x (2.6% -&gt; 20.2%)</text>
+  <text x="56" y="276" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">GlobalSign</text>
+  <text x="200" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">TLS CA</text>
+  <rect x="270" y="261" width="360" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="270" y="261" width="271" height="22" fill="#0F172A" rx="2"/>
+  <text x="549" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">7.52x (0.9% -&gt; 6.5%)</text>
+  <text x="56" y="315" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Amazon Trust</text>
+  <text x="200" y="315" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">TLS CA</text>
+  <rect x="270" y="300" width="360" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="270" y="300" width="238" height="22" fill="#0F172A" rx="2"/>
+  <text x="516" y="315" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">6.60x (2.3% -&gt; 15.4%)</text>
+  <text x="56" y="354" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">DigiCert</text>
+  <text x="200" y="354" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">TLS CA</text>
+  <rect x="270" y="339" width="360" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="270" y="339" width="235" height="22" fill="#0F172A" rx="2"/>
+  <text x="513" y="354" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">6.54x (2.2% -&gt; 14.5%)</text>
+  <text x="56" y="393" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Mimecast</text>
+  <text x="200" y="393" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">Email</text>
+  <rect x="270" y="378" width="360" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="270" y="378" width="207" height="22" fill="#0F172A" rx="2"/>
+  <text x="485" y="393" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">5.74x (0.4% -&gt; 2.1%)</text>
+  <text x="56" y="432" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">AWS CloudFront</text>
+  <text x="200" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">CDN</text>
+  <rect x="270" y="417" width="360" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="270" y="417" width="157" height="22" fill="#0F172A" rx="2"/>
+  <text x="435" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">4.36x (2.4% -&gt; 10.4%)</text>
+  <text x="56" y="471" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Google Workspace</text>
+  <text x="200" y="471" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">Email</text>
+  <rect x="270" y="456" width="360" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="270" y="456" width="98" height="22" fill="#0F172A" rx="2"/>
+  <text x="376" y="471" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">2.71x (9.8% -&gt; 26.5%)</text>
+  <text x="56" y="510" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Microsoft 365</text>
+  <text x="200" y="510" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">Email</text>
+  <rect x="270" y="495" width="360" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="270" y="495" width="61" height="22" fill="#64748B" rx="2"/>
+  <text x="339" y="510" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">1.70x (9.0% -&gt; 15.2%)</text>
+  <text x="56" y="549" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Let's Encrypt</text>
+  <text x="200" y="549" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">TLS CA</text>
+  <rect x="270" y="534" width="360" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="270" y="534" width="14" height="22" fill="#CBD5E1" rx="2"/>
+  <text x="292" y="549" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">0.39x (61.3% -&gt; 24.0%)</text>
+
+  <line x1="774" y1="142" x2="774" y2="584" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="800" y="156" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">2. Email Auth &amp; IPv6 (dns_status=ok)</text>
+  <rect x="800" y="166" width="12" height="10" fill="#94A3B8" rx="1"/>
+  <text x="818" y="175" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">All Resolved (3.96M)</text>
+  <rect x="948" y="166" width="12" height="10" fill="#0F172A" rx="1"/>
+  <text x="966" y="175" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A">Top 10K (10,459)</text>
+
+  <text x="800" y="200" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">SPF (v=spf1)</text>
+  <rect x="800" y="210" width="280" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="800" y="210" width="155" height="16" fill="#94A3B8" rx="2"/>
+  <text x="1088" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#475569">55.26%</text>
+  <rect x="800" y="232" width="280" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="800" y="232" width="217" height="16" fill="#0F172A" rx="2"/>
+  <text x="1088" y="245" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">77.66%</text>
+  <text x="800" y="290" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">DMARC (_dmarc)</text>
+  <rect x="800" y="300" width="280" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="800" y="300" width="108" height="16" fill="#94A3B8" rx="2"/>
+  <text x="1088" y="313" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#475569">38.50%</text>
+  <rect x="800" y="322" width="280" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="800" y="322" width="208" height="16" fill="#0F172A" rx="2"/>
+  <text x="1088" y="335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">74.17%</text>
+  <text x="800" y="380" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">IPv6 (AAAA)</text>
+  <rect x="800" y="390" width="280" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="800" y="390" width="91" height="16" fill="#94A3B8" rx="2"/>
+  <text x="1088" y="403" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#475569">32.55%</text>
+  <rect x="800" y="412" width="280" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="800" y="412" width="87" height="16" fill="#0F172A" rx="2"/>
+  <text x="1088" y="425" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">31.07%</text>
+  <text x="800" y="470" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">BIMI (_bimi)</text>
+  <rect x="800" y="480" width="280" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="800" y="480" width="2" height="16" fill="#94A3B8" rx="2"/>
+  <text x="1088" y="493" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#475569">0.04%</text>
+  <rect x="800" y="502" width="280" height="16" fill="#F1F5F9" rx="2"/>
+  <rect x="800" y="502" width="2" height="16" fill="#0F172A" rx="2"/>
+  <text x="1088" y="515" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">0.21%</text>
+  <rect x="800" y="544" width="344" height="44" fill="#F8FAFC" stroke="#CBD5E1" rx="3"/>
+  <text x="812" y="562" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#0F172A">Paradox: IPv6 is higher overall (32.55%) than Top 10K</text>
+  <text x="812" y="578" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">(31.07%) due to Cloudflare default dual-stack on long tail.</text>
+
+  <line x1="56" y1="606" x2="1144" y2="606" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="56" y="630" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Note: Cloudflare Universal SSL amplifies Google Trust Services (25.73% overall). Full dual-denominator table in Parquet.</text>
+  <text x="1144" y="630" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0F172A">sumlator.com/email · github.com/tqpqpqp/sumlator-open-datasets</text>
+
+</svg>
