@@ -1,17 +1,17 @@
 # Sumlator Open Datasets (`v2026.12`) — Live-Introspected Schema & Row-Count Dictionary
 
-> **100% Machine-Introspected (`2026-12-31`):** Every column name, DuckDB data type, row count, SHA-256 digest, and Parquet byte size below was generated directly by running `DESCRIBE`, `COUNT(*)`, and HTTP `HEAD` live over HTTPS against all **15/15** ZSTD Parquet files listed in [`index.json`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/index.json).
-> **License:** CC BY 4.0 · **Integrity:** `41` SHA-256 checksums in [`2026-12/SHA256SUMS.txt`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/SHA256SUMS.txt) · **Zero PII & Strict Anti-Weaponization:** Aggregate telemetry or public Top-100K rankings only — **zero personal emails, zero phone numbers, zero per-CVE domain target lists**.
+> **100% Machine-Introspected (`2026-12-31`):** Every column name, DuckDB data type, row count, SHA-256 digest, and Parquet byte size below was generated directly by running `DESCRIBE`, `COUNT(*)`, and HTTP `HEAD` live over HTTPS against all **16/16** ZSTD Parquet files listed in [`index.json`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/index.json).
+> **License:** CC BY 4.0 · **Integrity:** `44` SHA-256 checksums in [`2026-12/SHA256SUMS.txt`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/SHA256SUMS.txt) · **Zero PII & Strict Anti-Weaponization:** Aggregate telemetry or public Top-100K rankings only — **zero personal emails, zero phone numbers, zero per-CVE domain target lists**.
 > **Portal:** https://tqpqpqp.github.io/sumlator-open-datasets/ · **Repository:** https://github.com/tqpqpqp/sumlator-open-datasets · **10-Query Cookbook:** [`queries/top_10_web_intel_queries.sql`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/queries/top_10_web_intel_queries.sql) · **Citation:** [`CITATION.cff`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/CITATION.cff)
 
 ---
 
-## 1. Master Inventory Across All 15 Parquet Datasets (`v2026.12`)
+## 1. Master Inventory Across All 16 Parquet Datasets (`v2026.12`)
 
-- **Total Datasets:** `15` ZSTD Parquet files (paired with CWE-1236 sanitized `.csv.gz` mirrors)
-- **Total Rows:** `204,172`
-- **Total Columns Described:** `308`
-- **Total Compressed Parquet Footprint:** `5.53 MB` (`5,795,046` bytes)
+- **Total Datasets:** `16` ZSTD Parquet files (paired with CWE-1236 sanitized `.csv.gz` mirrors)
+- **Total Rows:** `204,672`
+- **Total Columns Described:** `331`
+- **Total Compressed Parquet Footprint:** `5.56 MB` (`5,833,110` bytes)
 
 | # | Parquet File | Live Rows | Cols | Parquet Size | Direct Raw HTTPS Parquet (`200`) |
 |---:|---|---:|---:|---:|---|
@@ -30,10 +30,11 @@
 | **13** | [`ecommerce-cms-and-migrations-6m-2026-12.parquet`](#dataset-13-ecommerce-cms-and-migrations-6m-2026-12-parquet) | `228` | `26` | `13.0 KB` | `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/ecommerce-cms-and-migrations-6m-2026-12.parquet` |
 | **14** | [`web-centralization-cloud-asn-6m-2026-12.parquet`](#dataset-14-web-centralization-cloud-asn-6m-2026-12-parquet) | `345` | `23` | `12.9 KB` | `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-centralization-cloud-asn-6m-2026-12.parquet` |
 | **15** | [`tld-economy-and-security-19m-2026-12.parquet`](#dataset-15-tld-economy-and-security-19m-2026-12-parquet) | `80` | `29` | `13.3 KB` | `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet` |
+| **16** | [`hosting-asn-security-posture-6m-2026-12.parquet`](#dataset-16-hosting-asn-security-posture-6m-2026-12-parquet) | `500` | `23` | `37.2 KB` | `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.parquet` |
 
 ---
 
-## 2. Column-by-Column DuckDB Schemas (All 15 Datasets)
+## 2. Column-by-Column DuckDB Schemas (All 16 Datasets)
 
 ### Dataset 1: `top-100k-rankings.parquet`
 
@@ -551,6 +552,43 @@ duckdb -c "SELECT * FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp
 
 ```bash
 duckdb -c "SELECT * FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet') LIMIT 5;"
+```
+
+### Dataset 16: `hosting-asn-security-posture-6m-2026-12.parquet`
+
+*Aggregate web security posture (HSTS, CSP, HTTP/3, TLS, IPv6, SPF, DMARC, Grade A/A+, GPTBot blocking, and composite `security_index_score`) across the Top 500 global hosting providers and ASNs (>= 200 reachable sites each), covering 3,434,267 reachable sites (91.49% coverage), 5,537 Top 10K, and 54,866 Top 100K domains. Zero PII and zero individual domain names.*
+
+- **Live Rows:** `500` · **Columns:** `23` · **Parquet Size:** `37.2 KB` (`38,064` B) · **SHA-256:** `4d74b0e6380427d14e048ba89201b0df0f59c777f27d2caf88cd759cadcbe1bc`
+- **Direct Parquet URL:** `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.parquet`
+
+| # | Column Name | DuckDB Type | Nullable |
+|---:|---|---|---|
+| 1 | `period` | `VARCHAR` | `YES` |
+| 2 | `measured_at` | `VARCHAR` | `YES` |
+| 3 | `asn_volume_rank` | `INTEGER` | `YES` |
+| 4 | `asn` | `INTEGER` | `YES` |
+| 5 | `asn_name` | `VARCHAR` | `YES` |
+| 6 | `asn_country` | `VARCHAR` | `YES` |
+| 7 | `provider_group` | `VARCHAR` | `YES` |
+| 8 | `domains_crawled` | `BIGINT` | `YES` |
+| 9 | `top10k_domains` | `BIGINT` | `YES` |
+| 10 | `top100k_domains` | `BIGINT` | `YES` |
+| 11 | `graded_sites` | `BIGINT` | `YES` |
+| 12 | `dns_ok_sites` | `BIGINT` | `YES` |
+| 13 | `gptbot_checked_sites` | `BIGINT` | `YES` |
+| 14 | `hsts_pct` | `DOUBLE` | `YES` |
+| 15 | `csp_pct` | `DOUBLE` | `YES` |
+| 16 | `http3_pct` | `DOUBLE` | `YES` |
+| 17 | `tls_valid_pct` | `DOUBLE` | `YES` |
+| 18 | `ipv6_pct` | `DOUBLE` | `YES` |
+| 19 | `dmarc_pct` | `DOUBLE` | `YES` |
+| 20 | `spf_pct` | `DOUBLE` | `YES` |
+| 21 | `grade_a_pct` | `DOUBLE` | `YES` |
+| 22 | `gptbot_block_pct` | `DOUBLE` | `YES` |
+| 23 | `security_index_score` | `DOUBLE` | `YES` |
+
+```bash
+duckdb -c "SELECT asn, asn_name, provider_group, domains_crawled, security_index_score FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.parquet') WHERE domains_crawled >= 5000 ORDER BY security_index_score DESC LIMIT 10;"
 ```
 
 ---

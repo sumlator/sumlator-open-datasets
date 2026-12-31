@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Hosting and ASN Web Security Posture across 3.43M Sites and 500 ASNs (Dec 2026)">
+  <title>Hosting &amp; Cloud ASN Web Security Posture Across 3.43M Sites (500 ASNs, Dec 2026)</title>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .title { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size: 21px; font-weight: 700; fill: #09090b; }
+      .sub { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size: 12.5px; fill: #52525b; }
+      .panel-title { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size: 13.5px; font-weight: 700; fill: #09090b; }
+      .panel-sub { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size: 11px; fill: #71717a; }
+      .lbl { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size: 11.5px; font-weight: 600; fill: #18181b; }
+      .val { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 10.5px; font-weight: 600; fill: #09090b; }
+      .meta { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 9.8px; fill: #52525b; }
+      .axis { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 10px; fill: #71717a; }
+      .foot { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size: 10.5px; fill: #71717a; }
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="675"/>
+  <rect x="0.5" y="0.5" width="1199" height="674" fill="none" stroke="#e4e4e7" stroke-width="1"/>
+  <text class="title" x="32" y="38">Web Security Posture Across 500 Global Hosting &amp; Cloud ASNs (3.43M Sites, Dec 2026)</text>
+  <text class="sub" x="32" y="58">5-Signal Security Index = avg(Grade A/A+, HSTS, CSP, SPF, DMARC) · Live PostgreSQL Census (7.05M crawled, 3.75M ASN-mapped, Top 500 ASNs = 91.5%)</text>
+  <line x1="32" y1="70" x2="1168" y2="70" stroke="#e4e4e7" stroke-width="1"/>
+  <line x1="686" y1="84" x2="686" y2="622" stroke="#e4e4e7" stroke-width="1"/>
+  <text class="panel-title" x="32" y="96">14 Major Cloud, CDN &amp; Hosting ASNs — Security Index (0–100)</text>
+  <text class="panel-sub" x="32" y="112">Sorted by 5-signal Security Index · Right annotations show Index | Grade A/A+ | DMARC</text>
+  <line x1="216.0" y1="124" x2="216.0" y2="594" stroke="#f4f4f5" stroke-width="1"/>
+  <text class="axis" x="216.0" y="610" text-anchor="middle">0</text>
+  <line x1="297.2" y1="124" x2="297.2" y2="594" stroke="#f4f4f5" stroke-width="1"/>
+  <text class="axis" x="297.2" y="610" text-anchor="middle">20</text>
+  <line x1="378.5" y1="124" x2="378.5" y2="594" stroke="#f4f4f5" stroke-width="1"/>
+  <text class="axis" x="378.5" y="610" text-anchor="middle">40</text>
+  <line x1="459.7" y1="124" x2="459.7" y2="594" stroke="#f4f4f5" stroke-width="1"/>
+  <text class="axis" x="459.7" y="610" text-anchor="middle">60</text>
+  <text class="lbl" x="206" y="147" text-anchor="end">Akamai (AS20940)</text>
+  <rect x="216" y="134" width="237.8" height="18" rx="2" fill="#09090b"/>
+  <text class="meta" x="461.8" y="147">58.5  (A:38.8% | DMARC:62.9%)</text>
+  <text class="lbl" x="206" y="180" text-anchor="end">Infomaniak CH (AS29222)</text>
+  <rect x="216" y="167" width="227.8" height="18" rx="2" fill="#09090b"/>
+  <text class="meta" x="451.8" y="180">56.1  (A:16.4% | DMARC:68.6%)</text>
+  <text class="lbl" x="206" y="213" text-anchor="end">Hostinger (AS47583)</text>
+  <rect x="216" y="200" width="207.0" height="18" rx="2" fill="#09090b"/>
+  <text class="meta" x="431.0" y="213">51.0  (A:11.5% | DMARC:64.6%)</text>
+  <text class="lbl" x="206" y="246" text-anchor="end">Cloudflare Ent (AS209242)</text>
+  <rect x="216" y="233" width="206.0" height="18" rx="2" fill="#09090b"/>
+  <text class="meta" x="430.0" y="246">50.7  (A:22.7% | DMARC:70.5%)</text>
+  <text class="lbl" x="206" y="279" text-anchor="end">Azure (AS8075)</text>
+  <rect x="216" y="266" width="204.5" height="18" rx="2" fill="#09090b"/>
+  <text class="meta" x="428.5" y="279">50.4  (A:33.7% | DMARC:61.1%)</text>
+  <text class="lbl" x="206" y="312" text-anchor="end">AWS (AS16509)</text>
+  <rect x="216" y="299" width="172.0" height="18" rx="2" fill="#3f3f46"/>
+  <text class="meta" x="396.0" y="312">42.3  (A:24.1% | DMARC:51.5%)</text>
+  <text class="lbl" x="206" y="345" text-anchor="end">Squarespace (AS53831)</text>
+  <rect x="216" y="332" width="168.6" height="18" rx="2" fill="#3f3f46"/>
+  <text class="meta" x="392.6" y="345">41.5  (A: 0.8% | DMARC:45.6%)</text>
+  <text class="lbl" x="206" y="378" text-anchor="end">Google Cloud (AS396982)</text>
+  <rect x="216" y="365" width="166.4" height="18" rx="2" fill="#3f3f46"/>
+  <text class="meta" x="390.4" y="378">41.0  (A:17.5% | DMARC:54.6%)</text>
+  <text class="lbl" x="206" y="411" text-anchor="end">Hetzner DE (AS24940)</text>
+  <rect x="216" y="398" width="166.2" height="18" rx="2" fill="#3f3f46"/>
+  <text class="meta" x="390.2" y="411">40.9  (A:21.0% | DMARC:54.2%)</text>
+  <text class="lbl" x="206" y="444" text-anchor="end">Fastly (AS54113)</text>
+  <rect x="216" y="431" width="154.7" height="18" rx="2" fill="#3f3f46"/>
+  <text class="meta" x="378.7" y="444">38.1  (A:17.0% | DMARC:45.7%)</text>
+  <text class="lbl" x="206" y="477" text-anchor="end">OVHcloud FR (AS16276)</text>
+  <rect x="216" y="464" width="148.7" height="18" rx="2" fill="#3f3f46"/>
+  <text class="meta" x="372.7" y="477">36.6  (A:15.5% | DMARC:49.4%)</text>
+  <text class="lbl" x="206" y="510" text-anchor="end">Cloudflare Std (AS13335)</text>
+  <rect x="216" y="497" width="115.4" height="18" rx="2" fill="#a1a1aa"/>
+  <text class="meta" x="339.4" y="510">28.4  (A:18.4% | DMARC:32.5%)</text>
+  <text class="lbl" x="206" y="543" text-anchor="end">Alibaba Cloud (AS37963)</text>
+  <rect x="216" y="530" width="76.2" height="18" rx="2" fill="#a1a1aa"/>
+  <text class="meta" x="300.2" y="543">18.8  (A: 6.6% | DMARC: 9.9%)</text>
+  <text class="lbl" x="206" y="576" text-anchor="end">Contabo DE (AS51167)</text>
+  <rect x="216" y="563" width="68.8" height="18" rx="2" fill="#a1a1aa"/>
+  <text class="meta" x="292.8" y="576">16.9  (A: 4.6% | DMARC:28.4%)</text>
+  <text class="panel-title" x="710" y="96">Provider Groups: Security vs Modern Protocols</text>
+  <text class="panel-sub" x="710" y="112">Site-weighted across all 500 ASNs (n = 3,434,267 reachable sites)</text>
+  <rect x="710" y="123" width="11" height="10" rx="1" fill="#09090b"/>
+  <text class="meta" x="726" y="132">Security Index</text>
+  <rect x="836" y="123" width="11" height="10" rx="1" fill="#71717a"/>
+  <text class="meta" x="852" y="132">HTTP/3 %</text>
+  <rect x="932" y="123" width="11" height="10" rx="1" fill="#e4e4e7" stroke="#52525b" stroke-width="1"/>
+  <text class="meta" x="948" y="132">IPv6 % (DNS ok)</text>
+  <line x1="710.0" y1="148" x2="710.0" y2="594" stroke="#f4f4f5" stroke-width="1"/>
+  <text class="axis" x="710.0" y="610" text-anchor="middle">0%</text>
+  <line x1="801.2" y1="148" x2="801.2" y2="594" stroke="#f4f4f5" stroke-width="1"/>
+  <text class="axis" x="801.2" y="610" text-anchor="middle">25%</text>
+  <line x1="892.5" y1="148" x2="892.5" y2="594" stroke="#f4f4f5" stroke-width="1"/>
+  <text class="axis" x="892.5" y="610" text-anchor="middle">50%</text>
+  <line x1="983.8" y1="148" x2="983.8" y2="594" stroke="#f4f4f5" stroke-width="1"/>
+  <text class="axis" x="983.8" y="610" text-anchor="middle">75%</text>
+  <line x1="1075.0" y1="148" x2="1075.0" y2="594" stroke="#f4f4f5" stroke-width="1"/>
+  <text class="axis" x="1075.0" y="610" text-anchor="middle">100%</text>
+  <text class="lbl" x="710" y="158">Managed-Platform (8 ASNs · 113.3K sites)</text>
+  <rect x="710" y="166" width="148.6" height="11" rx="1.5" fill="#09090b"/>
+  <text class="meta" x="865.6" y="175">40.7 idx</text>
+  <rect x="710" y="182" width="98.2" height="11" rx="1.5" fill="#71717a"/>
+  <text class="meta" x="815.2" y="191">26.9% H3</text>
+  <rect x="710" y="198" width="2.0" height="11" rx="1.5" fill="#e4e4e7" stroke="#52525b" stroke-width="1"/>
+  <text class="meta" x="719.0" y="207">0.5% v6</text>
+  <text class="lbl" x="710" y="232">Hyperscaler (17 ASNs · 511.4K sites)</text>
+  <rect x="710" y="240" width="143.1" height="11" rx="1.5" fill="#09090b"/>
+  <text class="meta" x="860.1" y="249">39.2 idx</text>
+  <rect x="710" y="256" width="52.2" height="11" rx="1.5" fill="#71717a"/>
+  <text class="meta" x="769.2" y="265">14.3% H3</text>
+  <rect x="710" y="272" width="24.1" height="11" rx="1.5" fill="#e4e4e7" stroke="#52525b" stroke-width="1"/>
+  <text class="meta" x="741.1" y="281">6.6% v6</text>
+  <text class="lbl" x="710" y="306">Dedicated-VPS (46 ASNs · 468.7K sites)</text>
+  <rect x="710" y="314" width="125.9" height="11" rx="1.5" fill="#09090b"/>
+  <text class="meta" x="842.9" y="323">34.5 idx</text>
+  <rect x="710" y="330" width="43.4" height="11" rx="1.5" fill="#71717a"/>
+  <text class="meta" x="760.4" y="339">11.9% H3</text>
+  <rect x="710" y="346" width="57.7" height="11" rx="1.5" fill="#e4e4e7" stroke="#52525b" stroke-width="1"/>
+  <text class="meta" x="774.7" y="355">15.8% v6</text>
+  <text class="lbl" x="710" y="380">Shared-Hosting (370 ASNs · 959.2K sites)</text>
+  <rect x="710" y="388" width="119.0" height="11" rx="1.5" fill="#09090b"/>
+  <text class="meta" x="836.0" y="397">32.6 idx</text>
+  <rect x="710" y="404" width="88.7" height="11" rx="1.5" fill="#71717a"/>
+  <text class="meta" x="805.7" y="413">24.3% H3</text>
+  <rect x="710" y="420" width="78.1" height="11" rx="1.5" fill="#e4e4e7" stroke="#52525b" stroke-width="1"/>
+  <text class="meta" x="795.1" y="429">21.4% v6</text>
+  <text class="lbl" x="710" y="454">Telco-ISP (48 ASNs · 58.2K sites)</text>
+  <rect x="710" y="462" width="117.2" height="11" rx="1.5" fill="#09090b"/>
+  <text class="meta" x="834.2" y="471">32.1 idx</text>
+  <rect x="710" y="478" width="45.6" height="11" rx="1.5" fill="#71717a"/>
+  <text class="meta" x="762.6" y="487">12.5% H3</text>
+  <rect x="710" y="494" width="33.2" height="11" rx="1.5" fill="#e4e4e7" stroke="#52525b" stroke-width="1"/>
+  <text class="meta" x="750.2" y="503">9.1% v6</text>
+  <text class="lbl" x="710" y="528">CDN-Edge (11 ASNs · 1.32M sites)</text>
+  <rect x="710" y="536" width="112.8" height="11" rx="1.5" fill="#09090b"/>
+  <text class="meta" x="829.8" y="545">30.9 idx</text>
+  <rect x="710" y="552" width="312.8" height="11" rx="1.5" fill="#71717a"/>
+  <text class="meta" x="1029.8" y="561">85.7% H3</text>
+  <rect x="710" y="568" width="278.5" height="11" rx="1.5" fill="#e4e4e7" stroke="#52525b" stroke-width="1"/>
+  <text class="meta" x="995.5" y="577">76.3% v6</text>
+  <line x1="32" y1="630" x2="1168" y2="630" stroke="#e4e4e7" stroke-width="1"/>
+  <text class="foot" x="32" y="651">Source: Sumlator Open Datasets (v2026.12, CC BY 4.0) · hosting-asn-security-posture-6m-2026-12.parquet · github.com/tqpqpqp/sumlator-open-datasets · sumlator.com/atlas</text>
+</svg>

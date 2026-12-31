@@ -39,3 +39,6 @@ fbe00781a1044e27a7b4978e3b4baef5b3a82a830769171025707ca5c98b6c1a  web-cve-exposu
 7a95894caf816d3e31f399a1d86499fb2dc86d924ec9ae049be29e06db137f09  web-tech-stack-and-security-posture-6m-2026-12.csv
 9277b6db4bb101ef78223edaeafb52a3f18949ba7d880559fabf4563e3d3a24a  web-tech-stack-and-security-posture-6m-2026-12.csv.gz
 03b8db690437fce97a8f5e98260a895b7e5a481ca00567247dc8d8a7dc531bcd  web-tech-stack-and-security-posture-6m-2026-12.parquet
+4d74b0e6380427d14e048ba89201b0df0f59c777f27d2caf88cd759cadcbe1bc  hosting-asn-security-posture-6m-2026-12.parquet
+e6bd6684949b8ce04b6ff6fe9d8c896ce41b8da06bd11ea341960a61ad2044f6  hosting-asn-security-posture-6m-2026-12.csv
+d3f12f0254077c893cf1bf374c8941337fe3c629da0c15feaf8e90691dfc5faa  hosting-asn-security-posture-6m-2026-12.csv.gz

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T03:55:57Z",
+  "generated_at": "2026-12-31T10:43:30Z",
   "period": "2026-12",
   "latest_period": "2026-12",
   "license": "CC BY 4.0",
@@ -672,7 +672,7 @@
           "top_1k"
         ],
         "caveats": [
-          "HTTP/3 (Alt-Svc h3) is measured across 3,772,348 reachable 2xx/3xx sites (41.73% overall, 34.73% Top 1M), but Top 10K/Top 1K crawl records in domain_search_docs largely predate Alt-Svc HTTP/3 header extraction (causing an artificial 0.16%/0.0% drop in Top 10K/1K \u2014 do not interpret Top-10K http-3 as real enterprise HTTP/3 abandonment).",
+          "HTTP/3 (Alt-Svc h3) is measured across 3,772,348 reachable 2xx/3xx sites (41.73% overall, 34.73% Top 1M), but Top 10K/Top 1K crawl records in domain_search_docs largely predate Alt-Svc HTTP/3 header extraction (causing an artificial 0.16%/0.0% drop in Top 10K/1K — do not interpret Top-10K http-3 as real enterprise HTTP/3 abandonment).",
           "HSTS, CSP, and Grade A/A+ are reported under BOTH domain_search_docs (3.76M corpus baseline) and domain_tech_cache_top_tiers (full deep-enriched Top 1K n=788 and Top 10K n=6,580) because early Top-10K search_docs rows predate has_hsts/has_csp columns.",
           "Framework detection is passive HTML/header/script fingerprinting; server-rendered apps stripping framework markers are lower-bounded.",
           "Zero individual domain names, zero PII."
@@ -901,8 +901,8 @@
         "live_changelog_events": 4495,
         "live_changelog_window": "2026-12-26T16:39:22.869101+00:00 to 2026-12-31T03:31:18.672806+00:00",
         "caveats": [
-          "Longitudinal migration cohort compares matched Common Crawl / live snapshots (CC-MAIN-2025-51 -> CC-MAIN-2026-43 -> live 2026-12) across 38,395 longitudinally matched domains \u2014 represents switching velocity among surviving matched domains, not new greenfield site creation.",
-          "Live domain_tech_changelog covers a short rolling 5-day observation window (Dec 26\u201331, 2026, n=4,495 events) dominated by high-frequency llms.txt, gptbot_policy, and hosting changes.",
+          "Longitudinal migration cohort compares matched Common Crawl / live snapshots (CC-MAIN-2025-51 -> CC-MAIN-2026-43 -> live 2026-12) across 38,395 longitudinally matched domains — represents switching velocity among surviving matched domains, not new greenfield site creation.",
+          "Live domain_tech_changelog covers a short rolling 5-day observation window (Dec 26–31, 2026, n=4,495 events) dominated by high-frequency llms.txt, gptbot_policy, and hosting changes.",
           "avg_techs_per_site measures average passively detected signatures per site (including platform plugins/themes/CDNs/analytics).",
           "Zero individual domain names, zero PII."
         ]
@@ -1092,12 +1092,93 @@
           "sha256": "d34995b70e52aa7979dddf19ea7e7c1bf72fca0862d6bd13399a277ec7844d54"
         }
       }
+    },
+    {
+      "slug": "hosting-asn-security-posture-6m-2026-12",
+      "title": "Global Hosting Provider & ASN Security Posture Benchmark (Top 500 ASNs, 3.43M Reachable Sites, Dec 2026)",
+      "description": "Aggregate web security posture (HSTS, CSP, HTTP/3, valid TLS, IPv6, SPF, DMARC, Security Grade A/A+, GPTBot blocking, and composite security_index_score) across the Top 500 global hosting providers and ASNs (>= 200 reachable sites each), covering 3,434,267 reachable websites (91.49% of ASN-mapped sites), 5,537 Top 10K, and 54,866 Top 100K domains across CDN-Edge, Hyperscaler, Managed-Platform, Dedicated-VPS, Shared-Hosting, and Telco-ISP provider groups. Strictly aggregate; zero PII and zero domain lists.",
+      "period": "2026-12",
+      "rows": 500,
+      "columns": [
+        "period",
+        "measured_at",
+        "asn_volume_rank",
+        "asn",
+        "asn_name",
+        "asn_country",
+        "provider_group",
+        "domains_crawled",
+        "top10k_domains",
+        "top100k_domains",
+        "graded_sites",
+        "dns_ok_sites",
+        "gptbot_checked_sites",
+        "hsts_pct",
+        "csp_pct",
+        "http3_pct",
+        "tls_valid_pct",
+        "ipv6_pct",
+        "dmarc_pct",
+        "spf_pct",
+        "grade_a_pct",
+        "gptbot_block_pct",
+        "security_index_score"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-31T10:43:30Z",
+      "methodology": {
+        "total_crawled_sites": 7052290,
+        "total_reachable_sites": 4165925,
+        "asn_mapped_reachable_sites": 3753860,
+        "asns_included": 500,
+        "top500_reachable_sites": 3434267,
+        "top500_share_of_mapped_pct": 91.49,
+        "top10k_domains_covered": 5537,
+        "top100k_domains_covered": 54866,
+        "zero_pii": true,
+        "zero_domain_names": true,
+        "zero_per_cve_domain_lists": true,
+        "cwe_1236_formula_safe": true,
+        "caveats": [
+          "Reverse-Proxy & CDN Attribution: ASN reflects the edge network answering HTTP/DNS (COALESCE(domain_dns_signals.asn, domains.asn)). Sites proxied behind Cloudflare, Akamai, Fastly, or Sucuri appear under the CDN edge ASN rather than their origin VPS.",
+          "Tenant-Mix & Plan Selection Bias: Enterprise-tier ASNs (Akamai AS20940, Cloudflare Spectrum AS209242) host security-staffed enterprise domains, whereas free/mass-market tiers (Cloudflare AS13335) and parking/registrar ASNs aggregate millions of unmanaged or parked domains.",
+          "Dual Denominators Preserved: Every row publishes explicit domains_crawled, graded_sites, dns_ok_sites, and gptbot_checked_sites denominators so HTTP header/TLS/HTTP3 rates, DNS SPF/DMARC/IPv6 rates, and robots.txt GPTBot rates are strictly comparable without missing-data distortion.",
+          "Composite security_index_score: Unweighted mean of Grade A/A+ %, HSTS %, CSP %, SPF %, and DMARC %."
+        ]
+      },
+      "files": {
+        "parquet": {
+          "filename": "hosting-asn-security-posture-6m-2026-12.parquet",
+          "relative_path": "2026-12/hosting-asn-security-posture-6m-2026-12.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 38064,
+          "sha256": "4d74b0e6380427d14e048ba89201b0df0f59c777f27d2caf88cd759cadcbe1bc"
+        },
+        "csv": {
+          "filename": "hosting-asn-security-posture-6m-2026-12.csv",
+          "relative_path": "2026-12/hosting-asn-security-posture-6m-2026-12.csv",
+          "format": "csv",
+          "mime": "text/csv",
+          "size_bytes": 83376,
+          "sha256": "e6bd6684949b8ce04b6ff6fe9d8c896ce41b8da06bd11ea341960a61ad2044f6"
+        },
+        "csv_gz": {
+          "filename": "hosting-asn-security-posture-6m-2026-12.csv.gz",
+          "relative_path": "2026-12/hosting-asn-security-posture-6m-2026-12.csv.gz",
+          "format": "csv.gz",
+          "mime": "application/gzip",
+          "size_bytes": 32346,
+          "sha256": "d3f12f0254077c893cf1bf374c8941337fe3c629da0c15feaf8e90691dfc5faa"
+        }
+      }
     }
   ],
   "archives": [
     {
       "period": "2026-12",
-      "generated_at": "2026-12-31T03:55:57Z",
+      "generated_at": "2026-12-31T10:43:30Z",
       "datasets": [
         {
           "slug": "top-100k-rankings",
@@ -1764,7 +1845,7 @@
               "top_1k"
             ],
             "caveats": [
-              "HTTP/3 (Alt-Svc h3) is measured across 3,772,348 reachable 2xx/3xx sites (41.73% overall, 34.73% Top 1M), but Top 10K/Top 1K crawl records in domain_search_docs largely predate Alt-Svc HTTP/3 header extraction (causing an artificial 0.16%/0.0% drop in Top 10K/1K \u2014 do not interpret Top-10K http-3 as real enterprise HTTP/3 abandonment).",
+              "HTTP/3 (Alt-Svc h3) is measured across 3,772,348 reachable 2xx/3xx sites (41.73% overall, 34.73% Top 1M), but Top 10K/Top 1K crawl records in domain_search_docs largely predate Alt-Svc HTTP/3 header extraction (causing an artificial 0.16%/0.0% drop in Top 10K/1K — do not interpret Top-10K http-3 as real enterprise HTTP/3 abandonment).",
               "HSTS, CSP, and Grade A/A+ are reported under BOTH domain_search_docs (3.76M corpus baseline) and domain_tech_cache_top_tiers (full deep-enriched Top 1K n=788 and Top 10K n=6,580) because early Top-10K search_docs rows predate has_hsts/has_csp columns.",
               "Framework detection is passive HTML/header/script fingerprinting; server-rendered apps stripping framework markers are lower-bounded.",
               "Zero individual domain names, zero PII."
@@ -1993,8 +2074,8 @@
             "live_changelog_events": 4495,
             "live_changelog_window": "2026-12-26T16:39:22.869101+00:00 to 2026-12-31T03:31:18.672806+00:00",
             "caveats": [
-              "Longitudinal migration cohort compares matched Common Crawl / live snapshots (CC-MAIN-2025-51 -> CC-MAIN-2026-43 -> live 2026-12) across 38,395 longitudinally matched domains \u2014 represents switching velocity among surviving matched domains, not new greenfield site creation.",
-              "Live domain_tech_changelog covers a short rolling 5-day observation window (Dec 26\u201331, 2026, n=4,495 events) dominated by high-frequency llms.txt, gptbot_policy, and hosting changes.",
+              "Longitudinal migration cohort compares matched Common Crawl / live snapshots (CC-MAIN-2025-51 -> CC-MAIN-2026-43 -> live 2026-12) across 38,395 longitudinally matched domains — represents switching velocity among surviving matched domains, not new greenfield site creation.",
+              "Live domain_tech_changelog covers a short rolling 5-day observation window (Dec 26–31, 2026, n=4,495 events) dominated by high-frequency llms.txt, gptbot_policy, and hosting changes.",
               "avg_techs_per_site measures average passively detected signatures per site (including platform plugins/themes/CDNs/analytics).",
               "Zero individual domain names, zero PII."
             ]
@@ -2182,6 +2263,87 @@
               "mime": "application/gzip",
               "size_bytes": 6118,
               "sha256": "d34995b70e52aa7979dddf19ea7e7c1bf72fca0862d6bd13399a277ec7844d54"
+            }
+          }
+        },
+        {
+          "slug": "hosting-asn-security-posture-6m-2026-12",
+          "title": "Global Hosting Provider & ASN Security Posture Benchmark (Top 500 ASNs, 3.43M Reachable Sites, Dec 2026)",
+          "description": "Aggregate web security posture (HSTS, CSP, HTTP/3, valid TLS, IPv6, SPF, DMARC, Security Grade A/A+, GPTBot blocking, and composite security_index_score) across the Top 500 global hosting providers and ASNs (>= 200 reachable sites each), covering 3,434,267 reachable websites (91.49% of ASN-mapped sites), 5,537 Top 10K, and 54,866 Top 100K domains across CDN-Edge, Hyperscaler, Managed-Platform, Dedicated-VPS, Shared-Hosting, and Telco-ISP provider groups. Strictly aggregate; zero PII and zero domain lists.",
+          "period": "2026-12",
+          "rows": 500,
+          "columns": [
+            "period",
+            "measured_at",
+            "asn_volume_rank",
+            "asn",
+            "asn_name",
+            "asn_country",
+            "provider_group",
+            "domains_crawled",
+            "top10k_domains",
+            "top100k_domains",
+            "graded_sites",
+            "dns_ok_sites",
+            "gptbot_checked_sites",
+            "hsts_pct",
+            "csp_pct",
+            "http3_pct",
+            "tls_valid_pct",
+            "ipv6_pct",
+            "dmarc_pct",
+            "spf_pct",
+            "grade_a_pct",
+            "gptbot_block_pct",
+            "security_index_score"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-31T10:43:30Z",
+          "methodology": {
+            "total_crawled_sites": 7052290,
+            "total_reachable_sites": 4165925,
+            "asn_mapped_reachable_sites": 3753860,
+            "asns_included": 500,
+            "top500_reachable_sites": 3434267,
+            "top500_share_of_mapped_pct": 91.49,
+            "top10k_domains_covered": 5537,
+            "top100k_domains_covered": 54866,
+            "zero_pii": true,
+            "zero_domain_names": true,
+            "zero_per_cve_domain_lists": true,
+            "cwe_1236_formula_safe": true,
+            "caveats": [
+              "Reverse-Proxy & CDN Attribution: ASN reflects the edge network answering HTTP/DNS (COALESCE(domain_dns_signals.asn, domains.asn)). Sites proxied behind Cloudflare, Akamai, Fastly, or Sucuri appear under the CDN edge ASN rather than their origin VPS.",
+              "Tenant-Mix & Plan Selection Bias: Enterprise-tier ASNs (Akamai AS20940, Cloudflare Spectrum AS209242) host security-staffed enterprise domains, whereas free/mass-market tiers (Cloudflare AS13335) and parking/registrar ASNs aggregate millions of unmanaged or parked domains.",
+              "Dual Denominators Preserved: Every row publishes explicit domains_crawled, graded_sites, dns_ok_sites, and gptbot_checked_sites denominators so HTTP header/TLS/HTTP3 rates, DNS SPF/DMARC/IPv6 rates, and robots.txt GPTBot rates are strictly comparable without missing-data distortion.",
+              "Composite security_index_score: Unweighted mean of Grade A/A+ %, HSTS %, CSP %, SPF %, and DMARC %."
+            ]
+          },
+          "files": {
+            "parquet": {
+              "filename": "hosting-asn-security-posture-6m-2026-12.parquet",
+              "relative_path": "2026-12/hosting-asn-security-posture-6m-2026-12.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 38064,
+              "sha256": "4d74b0e6380427d14e048ba89201b0df0f59c777f27d2caf88cd759cadcbe1bc"
+            },
+            "csv": {
+              "filename": "hosting-asn-security-posture-6m-2026-12.csv",
+              "relative_path": "2026-12/hosting-asn-security-posture-6m-2026-12.csv",
+              "format": "csv",
+              "mime": "text/csv",
+              "size_bytes": 83376,
+              "sha256": "e6bd6684949b8ce04b6ff6fe9d8c896ce41b8da06bd11ea341960a61ad2044f6"
+            },
+            "csv_gz": {
+              "filename": "hosting-asn-security-posture-6m-2026-12.csv.gz",
+              "relative_path": "2026-12/hosting-asn-security-posture-6m-2026-12.csv.gz",
+              "format": "csv.gz",
+              "mime": "application/gzip",
+              "size_bytes": 32346,
+              "sha256": "d3f12f0254077c893cf1bf374c8941337fe3c629da0c15feaf8e90691dfc5faa"
             }
           }
         }
