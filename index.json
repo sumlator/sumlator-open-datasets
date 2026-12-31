@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T03:04:10Z",
+  "generated_at": "2026-12-31T03:18:25Z",
   "period": "2026-12",
   "latest_period": "2026-12",
   "license": "CC BY 4.0",
@@ -704,12 +704,84 @@
           "sha256": "2de5dc475189f40032a832af9f9d5b91f47f68a160e1ed570591c4d7c2749faa"
         }
       }
+    },
+    {
+      "slug": "payments-analytics-cmp-and-b2b-6m-2026-12",
+      "title": "Payments, Analytics, Cookie Consent CMP & B2B Commercial Signals Across 3.77M Sites (Dec 2026)",
+      "description": "Aggregate adoption across 3,784,388 reachable HTTP 2xx/3xx domains (7,485 Top 10K, 731 Top 1K) for 11 payment providers, 13 analytics/session-replay platforms, 11 cookie consent CMPs (including raw initial-HTML co-occurrence with Google Analytics/GTM), 8 B2B commercial site paths, and 7 Schema.org JSON-LD entity types. Zero PII and zero individual domain names.",
+      "period": "2026-12",
+      "rows": 250,
+      "columns": [
+        "period",
+        "measured_at",
+        "category",
+        "slug",
+        "name",
+        "denominator_basis",
+        "rank_tier",
+        "rank_tier_label",
+        "checked_sites",
+        "adopted_sites",
+        "adoption_pct",
+        "top_10k_vs_all_ratio",
+        "top_1k_vs_all_ratio",
+        "cooccurs_ga_or_gtm_sites",
+        "cooccurs_ga_or_gtm_pct"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-31T03:18:25Z",
+      "methodology": {
+        "http_2xx_3xx_all": 3784388,
+        "http_2xx_3xx_top_10k": 7485,
+        "http_2xx_3xx_top_1k": 731,
+        "metrics_count": 50,
+        "rank_tiers": [
+          "all",
+          "top_1m",
+          "top_100k",
+          "top_10k",
+          "top_1k"
+        ],
+        "caveats": [
+          "Homepage passive HTTP GET observation only: checkout-only payment integrations (Stripe/Adyen/Braintree loaded only on /checkout) are under-counted relative to homepage-embedded widgets (Apple Pay, Shop Pay).",
+          "CMP co-occurrence with GA/GTM measures static initial-HTML script presence only; it does NOT prove non-compliant cookie drops when Google Consent Mode v2 (default: denied) or server-side gating is configured.",
+          "site_paths reflects homepage internal links discovered during crawl, not exhaustive sitemap enumeration.",
+          "Zero individual domain names, zero PII."
+        ]
+      },
+      "files": {
+        "parquet": {
+          "filename": "payments-analytics-cmp-and-b2b-6m-2026-12.parquet",
+          "relative_path": "2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 7989,
+          "sha256": "682091573339247d0ad0a7c107be95729360c4597b83211adaa61d4dac55a22e"
+        },
+        "csv": {
+          "filename": "payments-analytics-cmp-and-b2b-6m-2026-12.csv",
+          "relative_path": "2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.csv",
+          "format": "csv",
+          "mime": "text/csv",
+          "size_bytes": 39501,
+          "sha256": "a66c69119e6f7bc2e921f094a3d2c97853cdaec10937d11a9f06858477e984c1"
+        },
+        "csv_gz": {
+          "filename": "payments-analytics-cmp-and-b2b-6m-2026-12.csv.gz",
+          "relative_path": "2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.csv.gz",
+          "format": "csv.gz",
+          "mime": "application/gzip",
+          "size_bytes": 3861,
+          "sha256": "c1ec1525d71093b182f7bfcaaf8742552fe95e118c5dafde6758d0df26f56f1f"
+        }
+      }
     }
   ],
   "archives": [
     {
       "period": "2026-12",
-      "generated_at": "2026-12-31T03:04:10Z",
+      "generated_at": "2026-12-31T03:18:25Z",
       "datasets": [
         {
           "slug": "top-100k-rankings",
@@ -1406,6 +1478,78 @@
               "mime": "application/gzip",
               "size_bytes": 2674,
               "sha256": "2de5dc475189f40032a832af9f9d5b91f47f68a160e1ed570591c4d7c2749faa"
+            }
+          }
+        },
+        {
+          "slug": "payments-analytics-cmp-and-b2b-6m-2026-12",
+          "title": "Payments, Analytics, Cookie Consent CMP & B2B Commercial Signals Across 3.77M Sites (Dec 2026)",
+          "description": "Aggregate adoption across 3,784,388 reachable HTTP 2xx/3xx domains (7,485 Top 10K, 731 Top 1K) for 11 payment providers, 13 analytics/session-replay platforms, 11 cookie consent CMPs (including raw initial-HTML co-occurrence with Google Analytics/GTM), 8 B2B commercial site paths, and 7 Schema.org JSON-LD entity types. Zero PII and zero individual domain names.",
+          "period": "2026-12",
+          "rows": 250,
+          "columns": [
+            "period",
+            "measured_at",
+            "category",
+            "slug",
+            "name",
+            "denominator_basis",
+            "rank_tier",
+            "rank_tier_label",
+            "checked_sites",
+            "adopted_sites",
+            "adoption_pct",
+            "top_10k_vs_all_ratio",
+            "top_1k_vs_all_ratio",
+            "cooccurs_ga_or_gtm_sites",
+            "cooccurs_ga_or_gtm_pct"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-31T03:18:25Z",
+          "methodology": {
+            "http_2xx_3xx_all": 3784388,
+            "http_2xx_3xx_top_10k": 7485,
+            "http_2xx_3xx_top_1k": 731,
+            "metrics_count": 50,
+            "rank_tiers": [
+              "all",
+              "top_1m",
+              "top_100k",
+              "top_10k",
+              "top_1k"
+            ],
+            "caveats": [
+              "Homepage passive HTTP GET observation only: checkout-only payment integrations (Stripe/Adyen/Braintree loaded only on /checkout) are under-counted relative to homepage-embedded widgets (Apple Pay, Shop Pay).",
+              "CMP co-occurrence with GA/GTM measures static initial-HTML script presence only; it does NOT prove non-compliant cookie drops when Google Consent Mode v2 (default: denied) or server-side gating is configured.",
+              "site_paths reflects homepage internal links discovered during crawl, not exhaustive sitemap enumeration.",
+              "Zero individual domain names, zero PII."
+            ]
+          },
+          "files": {
+            "parquet": {
+              "filename": "payments-analytics-cmp-and-b2b-6m-2026-12.parquet",
+              "relative_path": "2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 7989,
+              "sha256": "682091573339247d0ad0a7c107be95729360c4597b83211adaa61d4dac55a22e"
+            },
+            "csv": {
+              "filename": "payments-analytics-cmp-and-b2b-6m-2026-12.csv",
+              "relative_path": "2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.csv",
+              "format": "csv",
+              "mime": "text/csv",
+              "size_bytes": 39501,
+              "sha256": "a66c69119e6f7bc2e921f094a3d2c97853cdaec10937d11a9f06858477e984c1"
+            },
+            "csv_gz": {
+              "filename": "payments-analytics-cmp-and-b2b-6m-2026-12.csv.gz",
+              "relative_path": "2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.csv.gz",
+              "format": "csv.gz",
+              "mime": "application/gzip",
+              "size_bytes": 3861,
+              "sha256": "c1ec1525d71093b182f7bfcaaf8742552fe95e118c5dafde6758d0df26f56f1f"
             }
           }
         }
