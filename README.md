@@ -6,7 +6,7 @@ All files in this repository are licensed under **[Creative Commons Attribution 
 
 ---
 
-## Latest Snapshot (`2026-12` — 7 Datasets)
+## Latest Snapshot (`2026-12` — 8 Datasets)
 
 | Dataset | Format | Rows | What's Inside |
 |---|---|---:|---|
@@ -15,6 +15,7 @@ All files in this repository are licensed under **[Creative Commons Attribution 
 | `2026-12/web-cve-exposure-aggregate-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 1,491 | Aggregate passive web CVE exposure counts across 6.61M+ crawled domains (1.96M+ versioned), separating High-Confidence app/CMS/JS CVEs from OS-backport Advisories, with CISA KEV, CVSS, EPSS, and version/country/ASN distributions (**strict aggregate only — zero domain target lists**) |
 | `2026-12/dns-email-ca-ecosystems-6m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 691 | Provider market share across DNS, Email, TLS Certificate Authorities (4.06M HTTPS sites), CDN, Hosting, SPF Senders, and TXT SaaS verifications plus SPF/DMARC/BIMI/IPv6 adoption across 6.01M probed domains (All / Top 1M / Top 100K / Top 10K) |
 | `2026-12/category-and-ownership-clusters-summary-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 119 | Aggregate stats for 1.09M multi-label website industry categorizations (107 categories) and 4.67M brand ownership signal clusters (**zero PII, zero raw tracker IDs, zero emails**) |
+| `2026-12/web-tech-stack-and-security-posture-6m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 358 | Aggregate HTTP security header posture (Grades A+..F, HSTS, CSP, TLS validity) across 57 major CMS/frameworks/CDNs (6.62M crawled / 3.74M graded) + Top 300 tech market share (**zero PII / zero domains**) |
 | `2026-12/security-headers-and-email-auth` | `.parquet`, `.csv.gz` | 68 | SPF, DMARC, DNSSEC, IPv6, CAA, HSTS, CSP, and Security Grade (`A+..F`) adoption breakdowns across rank tiers |
 | `2026-12/ai-bot-blocking-and-llms-txt` | `.parquet`, `.csv.gz` | 28 | `robots.txt` allow/disallow statistics for 7 major AI crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `CCBot`, `OAI-SearchBot`, `Applebot-Extended`) and `/llms.txt` adoption |
 
@@ -79,6 +80,20 @@ Verify file integrity:
 ```bash
 cd 2026-12 && sha256sum -c SHA256SUMS.txt
 ```
+
+---
+
+## Standalone Empirical Charts (`charts/`, CC BY 4.0)
+
+Zero external fonts/CDNs — pure monochrome SVG data visualizations derived from the `2026-12` corpus:
+
+- **[Web CVE OS-Backport Noise vs High-Confidence Exposure (`6.61M` Sites)](./charts/cve-backporting-noise-6m.svg)**
+- **[DNS, Email Auth & TLS CA Enterprise Skew (`6.01M` Probed Domains)](./charts/dns-email-ca-enterprise-skew-6m.svg)**
+- **[126.1M-Domain / 1.53B-Edge Common Crawl Backlinks CSR Benchmarks](./charts/backlinks-126m-csr-benchmarks.svg)**
+- **[Brand Ownership Signal Precision vs Mega-Hub Leakage (`4.67M` Signals)](./charts/ownership-signal-precision-4m.svg)**
+
+![Web CVE OS-Backport Noise](./charts/cve-backporting-noise-6m.svg)
+![DNS Email CA Enterprise Skew](./charts/dns-email-ca-enterprise-skew-6m.svg)
 
 ---
 
