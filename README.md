@@ -6,7 +6,7 @@ All files in this repository are licensed under **[Creative Commons Attribution 
 
 ---
 
-## Latest Snapshot (`2026-12` — 16 Datasets)
+## Latest Snapshot (`2026-12` — 17 Datasets)
 
 | Dataset | Format | Rows | What's Inside |
 |---|---|---:|---|
@@ -24,6 +24,7 @@ All files in this repository are licensed under **[Creative Commons Attribution 
 | `2026-12/web-centralization-cloud-asn-6m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 345 | Top 30 hosting/cloud/CDN providers & Top 30 ASNs across 5 rank tiers (`3.78M` resolved domains, `21,176` ASNs), concentration ratios (`CR1..CR25`, `HHI`), and cross-border hosting sovereignty across 30 countries with Ex-Cloudflare Anycast separation (**zero PII / zero domains**) |
 | `2026-12/tld-economy-and-security-19m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 80 | Global TLD economy & web security index across 80 IANA root TLDs (`18.52M` ranked domains / `95.54%` of catalog, `3.62M` crawled): Elite Density (`Top 100K %`), Security Maturity (`Grade A/A+`, `HSTS`, `CSP`, `SPF`, `DMARC`), `IPv6`, `HTTP/3`, `Cloudflare`, `Next.js`, `WordPress`, `Shopify`, and AI-bot blocking (**zero PII / zero domains**) |
 | `2026-12/hosting-asn-security-posture-6m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 500 | Top 500 global hosting providers & ASNs (`3.43M` reachable sites / `91.49%` coverage, `5,537` Top 10K): HSTS, CSP, HTTP/3, TLS, IPv6, SPF, DMARC, Grade A/A+, GPTBot blocking & composite `security_index_score` across `CDN-Edge`, `Hyperscaler`, `Managed-Platform`, `Dedicated-VPS`, `Shared-Hosting` & `Telco-ISP` (**zero PII / zero domains / zero per-CVE lists**) |
+| `2026-12/web-tech-cooccurrence-gravity-4m-2026-12` | `.parquet`, `.csv` | 500 | Top 500 cross-layer web tech stack co-occurrence pairs (`4.26M` reachable sites, `117` techs × `10` layers, cutoff `>= 9,872` sites): conditional probabilities `P(B|A)`/`P(A|B)`, Lift, PMI (bits), gravity asymmetry, Top-10K elite density, HSTS/CSP/Grade A+/HTTP/3 defaults, and explicit `signal_class` hygiene labels (**zero PII / zero domains / zero per-CVE lists**) |
 | `2026-12/security-headers-and-email-auth` | `.parquet`, `.csv.gz` | 68 | SPF, DMARC, DNSSEC, IPv6, CAA, HSTS, CSP, and Security Grade (`A+..F`) adoption breakdowns across rank tiers |
 | `2026-12/ai-bot-blocking-and-llms-txt` | `.parquet`, `.csv.gz` | 28 | `robots.txt` allow/disallow statistics for 7 major AI crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `CCBot`, `OAI-SearchBot`, `Applebot-Extended`) and `/llms.txt` adoption |
 
@@ -107,6 +108,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
 - **[Web Centralization, Cloud/ASN Concentration & Hosting Sovereignty (`3.78M` Sites)](./charts/web-centralization-cloud-asn-6m.svg)**
 - **[Global TLD Economy & Web Security Index (`80` TLDs, `18.52M` Ranked Domains)](./charts/tld-economy-19m-2026.svg)**
 - **[Global Hosting & ASN Security Posture Across Top 500 ASNs (`3.43M` Reachable Sites)](./charts/hosting-asn-security-posture-6m.svg)**
+- **[Web Tech Stack Co-Occurrence, Infrastructure Gravity & Security Defaults (`4.26M` Sites, Top 500 Pairs)](./charts/web-tech-cooccurrence-gravity-4m.svg)**
 
 ![Web CVE OS-Backport Noise](./charts/cve-backporting-noise-6m.svg)
 ![DNS Email CA Enterprise Skew](./charts/dns-email-ca-enterprise-skew-6m.svg)
@@ -116,7 +118,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
 
 ## Companion Open Tools & Live Access
 
-- **Column-by-Column Schema Dictionary (16 Datasets, 204,672 Rows, 331 Columns):** [`SCHEMA.md`](./SCHEMA.md) (live DuckDB `DESCRIBE` + SHA-256 + 16 copy-paste 1-liners)
+- **Column-by-Column Schema Dictionary (17 Datasets, 205,172 Rows, 360 Columns):** [`SCHEMA.md`](./SCHEMA.md) (live DuckDB `DESCRIBE` + SHA-256 + 17 copy-paste 1-liners)
 - **10-Query Live-Tested DuckDB SQL Cookbook:** [`queries/README.md`](./queries/README.md) · [`queries/top_10_web_intel_queries.sql`](./queries/top_10_web_intel_queries.sql) (10 reproducible HTTPS Parquet queries executed live across 10 datasets)
 - **Interactive Open-Data Portal (GitHub Pages):** https://tqpqpqp.github.io/sumlator-open-datasets/
 - **Web Datasets & Methodology:** https://sumlator.com/datasets
@@ -153,6 +155,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
   - [Hugging Face Hub & Kaggle Dataset Distribution Card (`15` Parquet Configs, CC BY 4.0)](https://gist.github.com/tqpqpqp/520983b0560096d41b0745a5e1583471)
   - [Master Open Web Intelligence Permalink Index (`85/85` Live Links, 5 Portals, 15 Datasets, 25 Gists)](https://gist.github.com/tqpqpqp/cc92dbabafe3460d5fce5a8ed4d8b78a)
   - [500-ASN Global Hosting & Cloud Security Posture Benchmark (`3.43M` Reachable Sites, DuckDB SQL)](https://gist.github.com/tqpqpqp/5a9307bed0df9393e8fa88879927ba68)
+  - [Web Tech Stack Co-Occurrence, Infrastructure Gravity & Security Defaults (`4.26M` Sites, Top 500 Pairs)](https://gist.github.com/tqpqpqp/4758bdc1784d26db1b8a22f2d77538b5)
 
 ## Citation
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T10:43:30Z",
+  "generated_at": "2026-12-31T12:45:00Z",
   "period": "2026-12",
   "latest_period": "2026-12",
   "license": "CC BY 4.0",
@@ -1173,12 +1173,90 @@
           "sha256": "d3f12f0254077c893cf1bf374c8941337fe3c629da0c15feaf8e90691dfc5faa"
         }
       }
+    },
+    {
+      "slug": "web-tech-cooccurrence-gravity-4m-2026-12",
+      "title": "Web Tech Stack Co-Occurrence, Infrastructure Gravity & Security Defaults Matrix (Top 500 Pairs, 4.26M Sites, Dec 2026)",
+      "description": "Aggregate cross-layer technology co-occurrence, conditional probability P(B|A) vs P(A|B), Lift, PMI (bits), gravity asymmetry, Top-10K/100K/1M elite density, and HTTP security defaults (HSTS, CSP, Grade A/A+, HTTP/3) for the Top 500 cross-layer pairs (>= 9,872 sites each) across 117 canonical technologies in 10 non-overlapping architectural layers out of 4,262,976 reachable websites. Explicitly labels signal_class (480 organic_stack_pairing, 14 platform_bundled_default, 3 implied_runtime_or_proxy, 3 fingerprint_overlap_caveat). Strictly aggregate; zero PII and zero domain lists.",
+      "period": "2026-12",
+      "rows": 500,
+      "columns": [
+        "pair_rank",
+        "tech_a_slug",
+        "tech_a_name",
+        "tech_a_layer",
+        "tech_b_slug",
+        "tech_b_name",
+        "tech_b_layer",
+        "layer_pair",
+        "cooccurrence_sites",
+        "tech_a_sites",
+        "tech_b_sites",
+        "cooccurrence_share_pct",
+        "p_b_given_a_pct",
+        "p_a_given_b_pct",
+        "jaccard_pct",
+        "lift",
+        "pmi_bits",
+        "gravity_direction",
+        "gravity_asymmetry_ratio",
+        "top_10k_sites",
+        "top_100k_sites",
+        "top_1m_sites",
+        "elite_density_10k_pct",
+        "median_global_rank",
+        "hsts_pct",
+        "csp_pct",
+        "security_grade_a_pct",
+        "http3_pct",
+        "signal_class"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-31T12:45:00Z",
+      "methodology": {
+        "total_reachable_sites": 4262976,
+        "sites_with_1plus_canonical_tech": 4184893,
+        "sites_with_2plus_canonical_techs": 3703932,
+        "distinct_canonical_techs": 117,
+        "architectural_layers": 10,
+        "total_nonzero_cross_layer_pairs": 5753,
+        "exported_top_pairs": 500,
+        "min_pair_cooccurrence_sites": 9872,
+        "zero_pii": true,
+        "zero_domain_names": true,
+        "zero_per_cve_domain_lists": true,
+        "cwe_1236_formula_safe": true,
+        "caveats": [
+          "Signal Hygiene Classification: Every row carries signal_class separating 480 organic_stack_pairing, 14 platform_bundled_default (e.g. Wix+Sentry 47.31x lift), 3 implied_runtime_or_proxy (caddy+go, fastly+varnish, github-pages+varnish), and 3 fingerprint_overlap_caveat pairs.",
+          "Cross-Layer Only: Only pairs spanning distinct architectural layers (CDN, Hosting, Server, CMS, Framework, Ecommerce, Payment, Analytics, Security/Auth, TLS CA) are computed to prevent trivial same-vendor bundling inflation.",
+          "Passive HTTP/DNS Observation: Reflects observable edge/HTML/header/TLS signals across 4.26M reachable websites; origin technologies hidden behind reverse proxies are not inferred."
+        ]
+      },
+      "files": {
+        "parquet": {
+          "filename": "web-tech-cooccurrence-gravity-4m-2026-12.parquet",
+          "relative_path": "2026-12/web-tech-cooccurrence-gravity-4m-2026-12.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 43745,
+          "sha256": "5fa23dcde9a9411c26e9dfc3b219e0881e69ee9fa1de42c689a0c91f11a0f453"
+        },
+        "csv": {
+          "filename": "web-tech-cooccurrence-gravity-4m-2026-12.csv",
+          "relative_path": "2026-12/web-tech-cooccurrence-gravity-4m-2026-12.csv",
+          "format": "csv",
+          "mime": "text/csv",
+          "size_bytes": 127281,
+          "sha256": "83cfcf0dd551d2475cb9c1eedbf722c244a35bf6974a7bb69ddd6cb63738a9dd"
+        }
+      }
     }
   ],
   "archives": [
     {
       "period": "2026-12",
-      "generated_at": "2026-12-31T10:43:30Z",
+      "generated_at": "2026-12-31T12:45:00Z",
       "datasets": [
         {
           "slug": "top-100k-rankings",
@@ -2344,6 +2422,84 @@
               "mime": "application/gzip",
               "size_bytes": 32346,
               "sha256": "d3f12f0254077c893cf1bf374c8941337fe3c629da0c15feaf8e90691dfc5faa"
+            }
+          }
+        },
+        {
+          "slug": "web-tech-cooccurrence-gravity-4m-2026-12",
+          "title": "Web Tech Stack Co-Occurrence, Infrastructure Gravity & Security Defaults Matrix (Top 500 Pairs, 4.26M Sites, Dec 2026)",
+          "description": "Aggregate cross-layer technology co-occurrence, conditional probability P(B|A) vs P(A|B), Lift, PMI (bits), gravity asymmetry, Top-10K/100K/1M elite density, and HTTP security defaults (HSTS, CSP, Grade A/A+, HTTP/3) for the Top 500 cross-layer pairs (>= 9,872 sites each) across 117 canonical technologies in 10 non-overlapping architectural layers out of 4,262,976 reachable websites. Explicitly labels signal_class (480 organic_stack_pairing, 14 platform_bundled_default, 3 implied_runtime_or_proxy, 3 fingerprint_overlap_caveat). Strictly aggregate; zero PII and zero domain lists.",
+          "period": "2026-12",
+          "rows": 500,
+          "columns": [
+            "pair_rank",
+            "tech_a_slug",
+            "tech_a_name",
+            "tech_a_layer",
+            "tech_b_slug",
+            "tech_b_name",
+            "tech_b_layer",
+            "layer_pair",
+            "cooccurrence_sites",
+            "tech_a_sites",
+            "tech_b_sites",
+            "cooccurrence_share_pct",
+            "p_b_given_a_pct",
+            "p_a_given_b_pct",
+            "jaccard_pct",
+            "lift",
+            "pmi_bits",
+            "gravity_direction",
+            "gravity_asymmetry_ratio",
+            "top_10k_sites",
+            "top_100k_sites",
+            "top_1m_sites",
+            "elite_density_10k_pct",
+            "median_global_rank",
+            "hsts_pct",
+            "csp_pct",
+            "security_grade_a_pct",
+            "http3_pct",
+            "signal_class"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-31T12:45:00Z",
+          "methodology": {
+            "total_reachable_sites": 4262976,
+            "sites_with_1plus_canonical_tech": 4184893,
+            "sites_with_2plus_canonical_techs": 3703932,
+            "distinct_canonical_techs": 117,
+            "architectural_layers": 10,
+            "total_nonzero_cross_layer_pairs": 5753,
+            "exported_top_pairs": 500,
+            "min_pair_cooccurrence_sites": 9872,
+            "zero_pii": true,
+            "zero_domain_names": true,
+            "zero_per_cve_domain_lists": true,
+            "cwe_1236_formula_safe": true,
+            "caveats": [
+              "Signal Hygiene Classification: Every row carries signal_class separating 480 organic_stack_pairing, 14 platform_bundled_default (e.g. Wix+Sentry 47.31x lift), 3 implied_runtime_or_proxy (caddy+go, fastly+varnish, github-pages+varnish), and 3 fingerprint_overlap_caveat pairs.",
+              "Cross-Layer Only: Only pairs spanning distinct architectural layers (CDN, Hosting, Server, CMS, Framework, Ecommerce, Payment, Analytics, Security/Auth, TLS CA) are computed to prevent trivial same-vendor bundling inflation.",
+              "Passive HTTP/DNS Observation: Reflects observable edge/HTML/header/TLS signals across 4.26M reachable websites; origin technologies hidden behind reverse proxies are not inferred."
+            ]
+          },
+          "files": {
+            "parquet": {
+              "filename": "web-tech-cooccurrence-gravity-4m-2026-12.parquet",
+              "relative_path": "2026-12/web-tech-cooccurrence-gravity-4m-2026-12.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 43745,
+              "sha256": "5fa23dcde9a9411c26e9dfc3b219e0881e69ee9fa1de42c689a0c91f11a0f453"
+            },
+            "csv": {
+              "filename": "web-tech-cooccurrence-gravity-4m-2026-12.csv",
+              "relative_path": "2026-12/web-tech-cooccurrence-gravity-4m-2026-12.csv",
+              "format": "csv",
+              "mime": "text/csv",
+              "size_bytes": 127281,
+              "sha256": "83cfcf0dd551d2475cb9c1eedbf722c244a35bf6974a7bb69ddd6cb63738a9dd"
             }
           }
         }

@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 740" width="1240" height="740" role="img" aria-label="Web Tech Stack Gravity and Platform-Default Security Chasm across 4.26M Sites">
+  <style>
+    .bg { fill: #ffffff; }
+    .card { fill: #fafafa; stroke: #d4d4d8; stroke-width: 1; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 21px; font-weight: 700; fill: #09090b; }
+    .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 12.5px; fill: #52525b; }
+    .sec-head { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 13.5px; font-weight: 700; fill: #18181b; }
+    .sec-sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 11px; fill: #71717a; }
+    .lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 11.5px; font-weight: 600; fill: #18181b; }
+    .lbl-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; fill: #71717a; }
+    .val { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 600; fill: #18181b; }
+    .val-muted { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; fill: #52525b; }
+    .axis { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; fill: #71717a; }
+    .footer { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; fill: #52525b; }
+    .grid { stroke: #e4e4e7; stroke-width: 1; }
+    .base-line { stroke: #18181b; stroke-width: 1.2; stroke-dasharray: 4 3; }
+    .bar-hsts { fill: #a1a1aa; }
+    .bar-csp { fill: #52525b; }
+    .bar-seca { fill: #09090b; }
+    .bar-track { fill: #f4f4f5; }
+    .badge-bg { fill: #f4f4f5; stroke: #d4d4d8; stroke-width: 1; }
+  </style>
+  <rect class="bg" x="0" y="0" width="1240" height="740"/>
+  <rect x="0" y="0" width="1240" height="4" fill="#09090b"/>
+  <text class="title" x="32" y="38">Web Tech Stack Gravity &amp; the Platform-Default Security Chasm</text>
+  <text class="subtitle" x="32" y="58">N = 4,262,976 reachable sites (HTTP 200-399) | Top 500 cross-layer pairs across 117 canonical technologies | Snapshot: 2026-12-31</text>
+  <rect class="badge-bg" x="975" y="18" width="233" height="44" rx="4"/>
+  <text class="lbl" x="989" y="36">Web Baselines (4.26M Sites)</text>
+  <text class="lbl-sub" x="989" y="52">HSTS 34.1% | CSP 16.6% | Grade A 16.1%</text>
+  <rect class="card" x="32" y="76" width="608" height="616" rx="6"/>
+  <text class="sec-head" x="50" y="102">A. Mirror-Image Security Defaults Across 9 Iconic Stacks</text>
+  <text class="sec-sub" x="50" y="119">Shopify ships HSTS+CSP (97% A/A+); Squarespace/Wix omit CSP; Hostinger omits HSTS</text>
+  <rect class="bar-hsts" x="50" y="129" width="12" height="9" rx="1"/>
+  <text class="axis" x="67" y="138">HSTS %</text>
+  <rect class="bar-csp" x="130" y="129" width="12" height="9" rx="1"/>
+  <text class="axis" x="147" y="138">CSP %</text>
+  <rect class="bar-seca" x="204" y="129" width="12" height="9" rx="1"/>
+  <text class="axis" x="221" y="138">Grade A/A+ %</text>
+  <text class="axis" x="455" y="138">HSTS / CSP / Grade A</text>
+  <line class="grid" x1="236.0" y1="152" x2="236.0" y2="664"/>
+  <text class="axis" x="236.0" y="680" text-anchor="middle">0%</text>
+  <line class="grid" x1="289.0" y1="152" x2="289.0" y2="664"/>
+  <text class="axis" x="289.0" y="680" text-anchor="middle">25%</text>
+  <line class="grid" x1="342.0" y1="152" x2="342.0" y2="664"/>
+  <text class="axis" x="342.0" y="680" text-anchor="middle">50%</text>
+  <line class="grid" x1="395.0" y1="152" x2="395.0" y2="664"/>
+  <text class="axis" x="395.0" y="680" text-anchor="middle">75%</text>
+  <line class="grid" x1="448.0" y1="152" x2="448.0" y2="664"/>
+  <text class="axis" x="448.0" y="680" text-anchor="middle">100%</text>
+  <text class="lbl" x="50" y="174">Shopify + Apple Pay</text>
+  <text class="lbl-sub" x="50" y="190">61,248 sites | lift 36.48x</text>
+  <rect class="bar-track" x="236" y="163" width="212" height="9" rx="1"/>
+  <rect class="bar-hsts" x="236" y="163" width="210.3" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="175" width="212" height="9" rx="1"/>
+  <rect class="bar-csp" x="236" y="175" width="210.1" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="187" width="212" height="9" rx="1"/>
+  <rect class="bar-seca" x="236" y="187" width="206.1" height="9" rx="1"/>
+  <text class="val" x="456" y="183"> 99.2% / 99.1% / 97.2%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="210" x2="622" y2="210"/>
+  <text class="lbl" x="50" y="230">Cloudflare + OneTrust</text>
+  <text class="lbl-sub" x="50" y="246">12,560 sites | lift 1.14x</text>
+  <rect class="bar-track" x="236" y="219" width="212" height="9" rx="1"/>
+  <rect class="bar-hsts" x="236" y="219" width="142.4" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="231" width="212" height="9" rx="1"/>
+  <rect class="bar-csp" x="236" y="231" width="106.5" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="243" width="212" height="9" rx="1"/>
+  <rect class="bar-seca" x="236" y="243" width="94.0" height="9" rx="1"/>
+  <text class="val" x="456" y="239"> 67.2% / 50.2% / 44.4%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="266" x2="622" y2="266"/>
+  <text class="lbl" x="50" y="286">CloudFront + Next.js</text>
+  <text class="lbl-sub" x="50" y="302">14,174 sites | lift 3.32x</text>
+  <rect class="bar-track" x="236" y="275" width="212" height="9" rx="1"/>
+  <rect class="bar-hsts" x="236" y="275" width="107.8" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="287" width="212" height="9" rx="1"/>
+  <rect class="bar-csp" x="236" y="287" width="71.8" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="299" width="212" height="9" rx="1"/>
+  <rect class="bar-seca" x="236" y="299" width="86.5" height="9" rx="1"/>
+  <text class="val" x="456" y="295"> 50.9% / 33.9% / 40.8%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="322" x2="622" y2="322"/>
+  <text class="lbl" x="50" y="342">Webflow + Cloudflare</text>
+  <text class="lbl-sub" x="50" y="358">40,930 sites | lift 2.45x</text>
+  <rect class="bar-track" x="236" y="331" width="212" height="9" rx="1"/>
+  <rect class="bar-hsts" x="236" y="331" width="192.6" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="343" width="212" height="9" rx="1"/>
+  <rect class="bar-csp" x="236" y="343" width="82.7" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="355" width="212" height="9" rx="1"/>
+  <rect class="bar-seca" x="236" y="355" width="79.2" height="9" rx="1"/>
+  <text class="val" x="456" y="351"> 90.8% / 39.0% / 37.4%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="378" x2="622" y2="378"/>
+  <text class="lbl" x="50" y="398">Next.js + Vercel</text>
+  <text class="lbl-sub" x="50" y="414">49,650 sites | lift 18.17x</text>
+  <rect class="bar-track" x="236" y="387" width="212" height="9" rx="1"/>
+  <rect class="bar-hsts" x="236" y="387" width="210.8" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="399" width="212" height="9" rx="1"/>
+  <rect class="bar-csp" x="236" y="399" width="58.2" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="411" width="212" height="9" rx="1"/>
+  <rect class="bar-seca" x="236" y="411" width="76.1" height="9" rx="1"/>
+  <text class="val" x="456" y="407"> 99.4% / 27.4% / 35.9%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="434" x2="622" y2="434"/>
+  <text class="lbl" x="50" y="454">Hetzner + Nginx</text>
+  <text class="lbl-sub" x="50" y="470">26,797 sites | lift 1.90x</text>
+  <rect class="bar-track" x="236" y="443" width="212" height="9" rx="1"/>
+  <rect class="bar-hsts" x="236" y="443" width="82.4" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="455" width="212" height="9" rx="1"/>
+  <rect class="bar-csp" x="236" y="455" width="28.3" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="467" width="212" height="9" rx="1"/>
+  <rect class="bar-seca" x="236" y="467" width="44.8" height="9" rx="1"/>
+  <text class="val" x="456" y="463"> 38.9% / 13.3% / 21.1%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="490" x2="622" y2="490"/>
+  <text class="lbl" x="50" y="510">Hostinger + LiteSpeed</text>
+  <text class="lbl-sub" x="50" y="526">60,372 sites | lift 7.15x</text>
+  <rect class="bar-track" x="236" y="499" width="212" height="9" rx="1"/>
+  <rect class="bar-hsts" x="236" y="499" width="27.7" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="511" width="212" height="9" rx="1"/>
+  <rect class="bar-csp" x="236" y="511" width="200.3" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="523" width="212" height="9" rx="1"/>
+  <rect class="bar-seca" x="236" y="523" width="22.9" height="9" rx="1"/>
+  <text class="val" x="456" y="519"> 13.1% / 94.5% / 10.8%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="546" x2="622" y2="546"/>
+  <text class="lbl" x="50" y="566">Wix + React</text>
+  <text class="lbl-sub" x="50" y="582">45,601 sites | lift 18.21x</text>
+  <rect class="bar-track" x="236" y="555" width="212" height="9" rx="1"/>
+  <rect class="bar-hsts" x="236" y="555" width="207.2" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="567" width="212" height="9" rx="1"/>
+  <rect class="bar-csp" x="236" y="567" width="1.5" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="579" width="212" height="9" rx="1"/>
+  <rect class="bar-seca" x="236" y="579" width="1.5" height="9" rx="1"/>
+  <text class="val" x="456" y="575"> 97.7% /  0.3% /  0.3%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="602" x2="622" y2="602"/>
+  <text class="lbl" x="50" y="622">Squarespace + Let&#x27;s Encrypt</text>
+  <text class="lbl-sub" x="50" y="638">51,317 sites | lift 2.07x</text>
+  <rect class="bar-track" x="236" y="611" width="212" height="9" rx="1"/>
+  <rect class="bar-hsts" x="236" y="611" width="210.1" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="623" width="212" height="9" rx="1"/>
+  <rect class="bar-csp" x="236" y="623" width="1.5" height="9" rx="1"/>
+  <rect class="bar-track" x="236" y="635" width="212" height="9" rx="1"/>
+  <rect class="bar-seca" x="236" y="635" width="1.5" height="9" rx="1"/>
+  <text class="val" x="456" y="631"> 99.1% /  0.1% /  0.1%</text>
+  <rect class="card" x="660" y="76" width="548" height="298" rx="6"/>
+  <text class="sec-head" x="678" y="102">B. Top-10K Elite Density (vs. 0.17% Web Baseline)</text>
+  <text class="sec-sub" x="678" y="119">CloudFront+Next.js leads all 500 pairs (1.33%, 3.7x Vercel+Next.js)</text>
+  <line class="grid" x1="860.0" y1="134" x2="860.0" y2="342"/>
+  <text class="axis" x="860.0" y="358" text-anchor="middle">0.0%</text>
+  <line class="grid" x1="936.7" y1="134" x2="936.7" y2="342"/>
+  <text class="axis" x="936.7" y="358" text-anchor="middle">0.5%</text>
+  <line class="grid" x1="1013.3" y1="134" x2="1013.3" y2="342"/>
+  <text class="axis" x="1013.3" y="358" text-anchor="middle">1.0%</text>
+  <line class="grid" x1="1090.0" y1="134" x2="1090.0" y2="342"/>
+  <text class="axis" x="1090.0" y="358" text-anchor="middle">1.5%</text>
+  <line class="base-line" x1="885.9" y1="134" x2="885.9" y2="342"/>
+  <text class="axis" x="889.9" y="144">0.17% base</text>
+  <text class="lbl" x="678" y="166">CloudFront + Next.js</text>
+  <rect class="bar-track" x="860" y="155" width="230" height="15" rx="2"/>
+  <rect fill="#09090b" x="860" y="155" width="203.4" height="15" rx="2"/>
+  <text class="val" x="1098" y="166">1.33% (188)</text>
+  <text class="lbl" x="678" y="199">Cloudflare + OneTrust</text>
+  <rect class="bar-track" x="860" y="188" width="230" height="15" rx="2"/>
+  <rect fill="#09090b" x="860" y="188" width="191.7" height="15" rx="2"/>
+  <text class="val" x="1098" y="199">1.25% (157)</text>
+  <text class="lbl" x="678" y="232">GTM + OneTrust</text>
+  <rect class="bar-track" x="860" y="221" width="230" height="15" rx="2"/>
+  <rect fill="#09090b" x="860" y="221" width="181.8" height="15" rx="2"/>
+  <text class="val" x="1098" y="232">1.19% (223)</text>
+  <text class="lbl" x="678" y="265">CloudFront + WordPress</text>
+  <rect class="bar-track" x="860" y="254" width="230" height="15" rx="2"/>
+  <rect fill="#52525b" x="860" y="254" width="136.0" height="15" rx="2"/>
+  <text class="val" x="1098" y="265">0.89% (104)</text>
+  <text class="lbl" x="678" y="298">Drupal + GTM</text>
+  <rect class="bar-track" x="860" y="287" width="230" height="15" rx="2"/>
+  <rect fill="#52525b" x="860" y="287" width="112.7" height="15" rx="2"/>
+  <text class="val" x="1098" y="298">0.74% (214)</text>
+  <text class="lbl" x="678" y="331">Next.js + Vercel</text>
+  <rect class="bar-track" x="860" y="320" width="230" height="15" rx="2"/>
+  <rect fill="#52525b" x="860" y="320" width="54.7" height="15" rx="2"/>
+  <text class="val" x="1098" y="331">0.36% (177)</text>
+  <rect class="card" x="660" y="392" width="548" height="300" rx="6"/>
+  <text class="sec-head" x="678" y="418">C. Asymmetric Infrastructure Gravity P(Target | Source)</text>
+  <text class="sec-sub" x="678" y="435">Hidden platform bundles &amp; edge dependencies across 4.26M sites</text>
+  <line class="grid" x1="860.0" y1="450" x2="860.0" y2="660"/>
+  <text class="axis" x="860.0" y="676" text-anchor="middle">0%</text>
+  <line class="grid" x1="917.5" y1="450" x2="917.5" y2="660"/>
+  <text class="axis" x="917.5" y="676" text-anchor="middle">25%</text>
+  <line class="grid" x1="975.0" y1="450" x2="975.0" y2="660"/>
+  <text class="axis" x="975.0" y="676" text-anchor="middle">50%</text>
+  <line class="grid" x1="1032.5" y1="450" x2="1032.5" y2="660"/>
+  <text class="axis" x="1032.5" y="676" text-anchor="middle">75%</text>
+  <line class="grid" x1="1090.0" y1="450" x2="1090.0" y2="660"/>
+  <text class="axis" x="1090.0" y="676" text-anchor="middle">100%</text>
+  <text class="lbl" x="678" y="474">GTS -&gt; Cloudflare</text>
+  <rect class="bar-track" x="860" y="463" width="230" height="15" rx="2"/>
+  <rect fill="#18181b" x="860" y="463" width="220.1" height="15" rx="2"/>
+  <text class="val" x="1098" y="474"> 95.7% (2.6x)</text>
+  <text class="lbl" x="678" y="507">GitHub Pages -&gt; Varnish</text>
+  <rect class="bar-track" x="860" y="496" width="230" height="15" rx="2"/>
+  <rect fill="#18181b" x="860" y="496" width="214.6" height="15" rx="2"/>
+  <text class="val" x="1098" y="507"> 93.3% (49.9x)</text>
+  <text class="lbl" x="678" y="540">Webflow -&gt; Cloudflare</text>
+  <rect class="bar-track" x="860" y="529" width="230" height="15" rx="2"/>
+  <rect fill="#18181b" x="860" y="529" width="211.1" height="15" rx="2"/>
+  <text class="val" x="1098" y="540"> 91.8% (2.5x)</text>
+  <text class="lbl" x="678" y="573">Apple Pay -&gt; Shopify</text>
+  <rect class="bar-track" x="860" y="562" width="230" height="15" rx="2"/>
+  <rect fill="#18181b" x="860" y="562" width="186.2" height="15" rx="2"/>
+  <text class="val" x="1098" y="573"> 81.0% (36.5x)</text>
+  <text class="lbl" x="678" y="606">Vercel -&gt; Next.js</text>
+  <rect class="bar-track" x="860" y="595" width="230" height="15" rx="2"/>
+  <rect fill="#52525b" x="860" y="595" width="169.8" height="15" rx="2"/>
+  <text class="val" x="1098" y="606"> 73.8% (18.2x)</text>
+  <text class="lbl" x="678" y="639">Sentry -&gt; Wix (bundled)</text>
+  <rect class="bar-track" x="860" y="628" width="230" height="15" rx="2"/>
+  <rect fill="#52525b" x="860" y="628" width="131.7" height="15" rx="2"/>
+  <text class="val" x="1098" y="639"> 57.2% (47.3x)</text>
+  <text class="footer" x="32" y="720">Source: Sumlator Open Datasets (web-tech-cooccurrence-gravity-4m-2026-12) | https://sumlator.com/datasets | CC BY 4.0</text>
+  <text class="footer" x="1208" y="720" text-anchor="end">Zero domain lists | Aggregate telemetry only</text>
+</svg>

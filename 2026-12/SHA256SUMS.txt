@@ -42,3 +42,5 @@ fbe00781a1044e27a7b4978e3b4baef5b3a82a830769171025707ca5c98b6c1a  web-cve-exposu
 4d74b0e6380427d14e048ba89201b0df0f59c777f27d2caf88cd759cadcbe1bc  hosting-asn-security-posture-6m-2026-12.parquet
 e6bd6684949b8ce04b6ff6fe9d8c896ce41b8da06bd11ea341960a61ad2044f6  hosting-asn-security-posture-6m-2026-12.csv
 d3f12f0254077c893cf1bf374c8941337fe3c629da0c15feaf8e90691dfc5faa  hosting-asn-security-posture-6m-2026-12.csv.gz
+5fa23dcde9a9411c26e9dfc3b219e0881e69ee9fa1de42c689a0c91f11a0f453  web-tech-cooccurrence-gravity-4m-2026-12.parquet
+83cfcf0dd551d2475cb9c1eedbf722c244a35bf6974a7bb69ddd6cb63738a9dd  web-tech-cooccurrence-gravity-4m-2026-12.csv

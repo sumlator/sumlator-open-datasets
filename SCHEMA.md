@@ -1,17 +1,17 @@
 # Sumlator Open Datasets (`v2026.12`) — Live-Introspected Schema & Row-Count Dictionary
 
-> **100% Machine-Introspected (`2026-12-31`):** Every column name, DuckDB data type, row count, SHA-256 digest, and Parquet byte size below was generated directly by running `DESCRIBE`, `COUNT(*)`, and HTTP `HEAD` live over HTTPS against all **16/16** ZSTD Parquet files listed in [`index.json`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/index.json).
-> **License:** CC BY 4.0 · **Integrity:** `44` SHA-256 checksums in [`2026-12/SHA256SUMS.txt`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/SHA256SUMS.txt) · **Zero PII & Strict Anti-Weaponization:** Aggregate telemetry or public Top-100K rankings only — **zero personal emails, zero phone numbers, zero per-CVE domain target lists**.
+> **100% Machine-Introspected (`2026-12-31`):** Every column name, DuckDB data type, row count, SHA-256 digest, and Parquet byte size below was generated directly by running `DESCRIBE`, `COUNT(*)`, and HTTP `HEAD` live over HTTPS against all **17/17** ZSTD Parquet files listed in [`index.json`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/index.json).
+> **License:** CC BY 4.0 · **Integrity:** `46` SHA-256 checksums in [`2026-12/SHA256SUMS.txt`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/SHA256SUMS.txt) · **Zero PII & Strict Anti-Weaponization:** Aggregate telemetry or public Top-100K rankings only — **zero personal emails, zero phone numbers, zero per-CVE domain target lists**.
 > **Portal:** https://tqpqpqp.github.io/sumlator-open-datasets/ · **Repository:** https://github.com/tqpqpqp/sumlator-open-datasets · **10-Query Cookbook:** [`queries/top_10_web_intel_queries.sql`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/queries/top_10_web_intel_queries.sql) · **Citation:** [`CITATION.cff`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/CITATION.cff)
 
 ---
 
-## 1. Master Inventory Across All 16 Parquet Datasets (`v2026.12`)
+## 1. Master Inventory Across All 17 Parquet Datasets (`v2026.12`)
 
-- **Total Datasets:** `16` ZSTD Parquet files (paired with CWE-1236 sanitized `.csv.gz` mirrors)
-- **Total Rows:** `204,672`
-- **Total Columns Described:** `331`
-- **Total Compressed Parquet Footprint:** `5.56 MB` (`5,833,110` bytes)
+- **Total Datasets:** `17` ZSTD Parquet files (paired with CWE-1236 sanitized `.csv.gz` mirrors)
+- **Total Rows:** `205,172`
+- **Total Columns Described:** `360`
+- **Total Compressed Parquet Footprint:** `5.60 MB` (`5,876,855` bytes)
 
 | # | Parquet File | Live Rows | Cols | Parquet Size | Direct Raw HTTPS Parquet (`200`) |
 |---:|---|---:|---:|---:|---|
@@ -31,10 +31,11 @@
 | **14** | [`web-centralization-cloud-asn-6m-2026-12.parquet`](#dataset-14-web-centralization-cloud-asn-6m-2026-12-parquet) | `345` | `23` | `12.9 KB` | `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-centralization-cloud-asn-6m-2026-12.parquet` |
 | **15** | [`tld-economy-and-security-19m-2026-12.parquet`](#dataset-15-tld-economy-and-security-19m-2026-12-parquet) | `80` | `29` | `13.3 KB` | `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet` |
 | **16** | [`hosting-asn-security-posture-6m-2026-12.parquet`](#dataset-16-hosting-asn-security-posture-6m-2026-12-parquet) | `500` | `23` | `37.2 KB` | `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.parquet` |
+| **17** | [`web-tech-cooccurrence-gravity-4m-2026-12.parquet`](#dataset-17-web-tech-cooccurrence-gravity-4m-2026-12-parquet) | `500` | `29` | `42.7 KB` | `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-tech-cooccurrence-gravity-4m-2026-12.parquet` |
 
 ---
 
-## 2. Column-by-Column DuckDB Schemas (All 16 Datasets)
+## 2. Column-by-Column DuckDB Schemas (All 17 Datasets)
 
 ### Dataset 1: `top-100k-rankings.parquet`
 
@@ -589,6 +590,49 @@ duckdb -c "SELECT * FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp
 
 ```bash
 duckdb -c "SELECT asn, asn_name, provider_group, domains_crawled, security_index_score FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.parquet') WHERE domains_crawled >= 5000 ORDER BY security_index_score DESC LIMIT 10;"
+```
+
+### Dataset 17: `web-tech-cooccurrence-gravity-4m-2026-12.parquet`
+
+*Aggregate cross-layer web technology co-occurrence, conditional probabilities `P(B|A)`/`P(A|B)`, Lift, PMI (bits), gravity asymmetry, Top-10K/100K/1M elite density, HTTP security defaults (HSTS, CSP, Grade A/A+, HTTP/3), and `signal_class` hygiene labels for the Top 500 cross-layer pairs (>= 9,872 sites each) across 117 canonical technologies in 10 non-overlapping layers (`4,262,976` reachable sites). Zero PII and zero individual domain names.*
+
+- **Live Rows:** `500` · **Columns:** `29` · **Parquet Size:** `42.7 KB` (`43,745` B) · **SHA-256:** `5fa23dcde9a9411c26e9dfc3b219e0881e69ee9fa1de42c689a0c91f11a0f453`
+- **Direct Parquet URL:** `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-tech-cooccurrence-gravity-4m-2026-12.parquet`
+
+| # | Column Name | DuckDB Type | Nullable |
+|---:|---|---|---|
+| 1 | `pair_rank` | `INTEGER` | `YES` |
+| 2 | `tech_a_slug` | `VARCHAR` | `YES` |
+| 3 | `tech_a_name` | `VARCHAR` | `YES` |
+| 4 | `tech_a_layer` | `VARCHAR` | `YES` |
+| 5 | `tech_b_slug` | `VARCHAR` | `YES` |
+| 6 | `tech_b_name` | `VARCHAR` | `YES` |
+| 7 | `tech_b_layer` | `VARCHAR` | `YES` |
+| 8 | `layer_pair` | `VARCHAR` | `YES` |
+| 9 | `cooccurrence_sites` | `BIGINT` | `YES` |
+| 10 | `tech_a_sites` | `BIGINT` | `YES` |
+| 11 | `tech_b_sites` | `BIGINT` | `YES` |
+| 12 | `cooccurrence_share_pct` | `DOUBLE` | `YES` |
+| 13 | `p_b_given_a_pct` | `DOUBLE` | `YES` |
+| 14 | `p_a_given_b_pct` | `DOUBLE` | `YES` |
+| 15 | `jaccard_pct` | `DOUBLE` | `YES` |
+| 16 | `lift` | `DOUBLE` | `YES` |
+| 17 | `pmi_bits` | `DOUBLE` | `YES` |
+| 18 | `gravity_direction` | `VARCHAR` | `YES` |
+| 19 | `gravity_asymmetry_ratio` | `DOUBLE` | `YES` |
+| 20 | `top_10k_sites` | `INTEGER` | `YES` |
+| 21 | `top_100k_sites` | `INTEGER` | `YES` |
+| 22 | `top_1m_sites` | `INTEGER` | `YES` |
+| 23 | `elite_density_10k_pct` | `DOUBLE` | `YES` |
+| 24 | `median_global_rank` | `INTEGER` | `YES` |
+| 25 | `hsts_pct` | `DOUBLE` | `YES` |
+| 26 | `csp_pct` | `DOUBLE` | `YES` |
+| 27 | `security_grade_a_pct` | `DOUBLE` | `YES` |
+| 28 | `http3_pct` | `DOUBLE` | `YES` |
+| 29 | `signal_class` | `VARCHAR` | `YES` |
+
+```bash
+duckdb -c "SELECT tech_a_name, tech_b_name, cooccurrence_sites, lift, elite_density_10k_pct, security_grade_a_pct FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-tech-cooccurrence-gravity-4m-2026-12.parquet') WHERE signal_class = 'organic_stack_pairing' ORDER BY elite_density_10k_pct DESC LIMIT 10;"
 ```
 
 ---
