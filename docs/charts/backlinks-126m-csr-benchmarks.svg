@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="126.1M Domain Common Crawl Binary CSR Layout and Latency">
+
+  <rect x="0" y="0" width="1200" height="675" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#0F172A"/>
+  <rect x="24" y="24" width="1152" height="627" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="56" y="72" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#0F172A">126.1M-Domain / 1.53B-Edge Common Crawl Graph in 18.39 GB Binary CSR</text>
+  <text x="56" y="100" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">cc-main-2026-oct-nov-dec · Zero graph DB · Built via file-backed DuckDB spill on 1 Windows workstation (7h 29m)</text>
+  <rect x="954" y="48" width="190" height="30" rx="4" fill="#0F172A"/>
+  <text x="1049" y="68" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#FFFFFF">CSR BENCHMARK · 2026</text>
+  <line x1="56" y1="122" x2="1144" y2="122" stroke="#CBD5E1" stroke-width="1"/>
+
+  <text x="56" y="156" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">1. Immutable On-Disk Footprint (18.39 GB total)</text>
+
+  <text x="56" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#0F172A">in_edges.bin</text>
+  <text x="500" y="186" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#0F172A">5,821.12 MB</text>
+  <rect x="56" y="194" width="444" height="18" fill="#F1F5F9" rx="2"/>
+  <rect x="56" y="194" width="427" height="18" fill="#0F172A" rx="2"/>
+  <text x="56" y="226" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">1.53B x uint32 (PageRank pre-sorted)</text>
+  <text x="56" y="248" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#0F172A">out_edges.bin</text>
+  <text x="500" y="248" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#0F172A">5,821.12 MB</text>
+  <rect x="56" y="256" width="444" height="18" fill="#F1F5F9" rx="2"/>
+  <rect x="56" y="256" width="427" height="18" fill="#0F172A" rx="2"/>
+  <text x="56" y="288" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">1.53B x uint32 (PageRank pre-sorted)</text>
+  <text x="56" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#0F172A">vertices.idx</text>
+  <text x="500" y="310" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#0F172A">3,367.76 MB</text>
+  <rect x="56" y="318" width="444" height="18" fill="#F1F5F9" rx="2"/>
+  <rect x="56" y="318" width="247" height="18" fill="#0F172A" rx="2"/>
+  <text x="56" y="350" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">126.1M x 28B fixed structs (&lt;QHHIIII)</text>
+  <text x="56" y="372" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#0F172A">domains_sorted.bin</text>
+  <text x="500" y="372" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#0F172A">1,935.78 MB</text>
+  <rect x="56" y="380" width="444" height="18" fill="#F1F5F9" rx="2"/>
+  <rect x="56" y="380" width="142" height="18" fill="#475569" rx="2"/>
+  <text x="56" y="412" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">UTF-8 lexicographical domain bytes</text>
+  <text x="56" y="434" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#0F172A">in_offsets.bin</text>
+  <text x="500" y="434" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#0F172A">962.22 MB</text>
+  <rect x="56" y="442" width="444" height="18" fill="#F1F5F9" rx="2"/>
+  <rect x="56" y="442" width="71" height="18" fill="#94A3B8" rx="2"/>
+  <text x="56" y="474" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">(N+1) x uint64 CSR offsets</text>
+  <text x="56" y="496" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#0F172A">out_offsets.bin</text>
+  <text x="500" y="496" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#0F172A">962.22 MB</text>
+  <rect x="56" y="504" width="444" height="18" fill="#F1F5F9" rx="2"/>
+  <rect x="56" y="504" width="71" height="18" fill="#94A3B8" rx="2"/>
+  <text x="56" y="536" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">(N+1) x uint64 CSR offsets</text>
+
+  <line x1="534" y1="142" x2="534" y2="584" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="566" y="156" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">2. Cold Disk Binary Search Latency (~27 seeks max)</text>
+
+  <text x="566" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#0F172A">google.com</text>
+  <text x="720" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">16.51M in</text>
+  <rect x="802" y="188" width="270" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="802" y="188" width="264" height="22" fill="#0F172A" rx="2"/>
+  <text x="1074" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">9.69 ms</text>
+  <text x="566" y="249" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#0F172A">cloudflare.com</text>
+  <text x="720" y="249" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">4.03M in</text>
+  <rect x="802" y="234" width="270" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="802" y="234" width="239" height="22" fill="#0F172A" rx="2"/>
+  <text x="1049" y="249" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">8.76 ms</text>
+  <text x="566" y="295" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#0F172A">stripe.com</text>
+  <text x="720" y="295" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">772.8K in</text>
+  <rect x="802" y="280" width="270" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="802" y="280" width="232" height="22" fill="#0F172A" rx="2"/>
+  <text x="1042" y="295" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">8.49 ms</text>
+  <text x="566" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#0F172A">github.com</text>
+  <text x="720" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">863.4K in</text>
+  <rect x="802" y="326" width="270" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="802" y="326" width="197" height="22" fill="#0F172A" rx="2"/>
+  <text x="1007" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">7.21 ms</text>
+  <text x="566" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#0F172A">vnexpress.net</text>
+  <text x="720" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">15.8K in</text>
+  <rect x="802" y="372" width="270" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="802" y="372" width="191" height="22" fill="#0F172A" rx="2"/>
+  <text x="1001" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">7.01 ms</text>
+  <text x="566" y="433" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#0F172A">wikipedia.org</text>
+  <text x="720" y="433" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">2.26M in</text>
+  <rect x="802" y="418" width="270" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="802" y="418" width="184" height="22" fill="#0F172A" rx="2"/>
+  <text x="994" y="433" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">6.73 ms</text>
+  <text x="566" y="479" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#0F172A">stackoverflow.com</text>
+  <text x="720" y="479" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">71.0K in</text>
+  <rect x="802" y="464" width="270" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="802" y="464" width="138" height="22" fill="#0F172A" rx="2"/>
+  <text x="948" y="479" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">5.06 ms</text>
+  <text x="566" y="525" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" fill="#0F172A">python.org</text>
+  <text x="720" y="525" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">51.9K in</text>
+  <rect x="802" y="510" width="270" height="22" fill="#F1F5F9" rx="2"/>
+  <rect x="802" y="510" width="133" height="22" fill="#0F172A" rx="2"/>
+  <text x="943" y="525" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F172A">4.89 ms</text>
+  <rect x="566" y="556" width="578" height="34" fill="#F8FAFC" stroke="#CBD5E1" rx="3"/>
+  <text x="580" y="577" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#0F172A"><tspan font-weight="700">Warm OS page cache:</tspan> &lt;3 ms per lookup · Top-100 PageRank referrers = 1 sequential 400B read.</text>
+
+  <line x1="56" y1="606" x2="1144" y2="606" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="56" y="630" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Domain-level graph only (no page URLs/anchor text). Measured with Python pread on Windows NVMe.</text>
+  <text x="1144" y="630" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0F172A">sumlator.com/backlinks · github.com/tqpqpqp/sumlator-open-datasets</text>
+
+</svg>
