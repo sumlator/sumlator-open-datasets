@@ -1,0 +1,301 @@
+period,measured_at,segment_type,segment_slug,segment_name,bot_or_metric,bot_role,bots_checked,allow_count,disallow_count,unspecified_count,allow_pct,disallow_pct,unspecified_pct,llms_txt_checked,llms_txt_count,llms_txt_pct
+2026-12,2026-12-31T02:56:41Z,rank_tier,all,All Checked Domains,GPTBot,training,2309562,1006031,247179,1056352,43.56,10.7,45.74,2446438,430388,17.59
+2026-12,2026-12-31T02:56:41Z,rank_tier,all,All Checked Domains,ClaudeBot,training,2309562,1009714,235168,1064680,43.72,10.18,46.1,2446438,430388,17.59
+2026-12,2026-12-31T02:56:41Z,rank_tier,all,All Checked Domains,CCBot,training,2309562,1005463,230966,1073133,43.53,10.0,46.46,2446438,430388,17.59
+2026-12,2026-12-31T02:56:41Z,rank_tier,all,All Checked Domains,Google-Extended,training,2309562,1015862,218274,1075426,43.99,9.45,46.56,2446438,430388,17.59
+2026-12,2026-12-31T02:56:41Z,rank_tier,all,All Checked Domains,Applebot-Extended,training,2309562,1006484,218026,1085052,43.58,9.44,46.98,2446438,430388,17.59
+2026-12,2026-12-31T02:56:41Z,rank_tier,all,All Checked Domains,PerplexityBot,search,2309562,1094441,80124,1134997,47.39,3.47,49.14,2446438,430388,17.59
+2026-12,2026-12-31T02:56:41Z,rank_tier,all,All Checked Domains,OAI-SearchBot,search,2309562,1095319,70585,1143658,47.43,3.06,49.52,2446438,430388,17.59
+2026-12,2026-12-31T02:56:41Z,rank_tier,all,All Checked Domains,block_any_ai_bot,composite_policy,2309562,2044565,264997,0,88.53,11.47,0.0,2446438,430388,17.59
+2026-12,2026-12-31T02:56:41Z,rank_tier,all,All Checked Domains,block_all5_training,composite_policy,2309562,2114465,195097,0,91.55,8.45,0.0,2446438,430388,17.59
+2026-12,2026-12-31T02:56:41Z,rank_tier,all,All Checked Domains,block_gptbot_allow_oai_search,composite_policy,2309562,2132420,177142,0,92.33,7.67,0.0,2446438,430388,17.59
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1m,"Top 1,000,000 Domains",GPTBot,training,118830,43554,20892,54384,36.65,17.58,45.77,114923,26410,22.98
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1m,"Top 1,000,000 Domains",ClaudeBot,training,118830,43386,20089,55355,36.51,16.91,46.58,114923,26410,22.98
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1m,"Top 1,000,000 Domains",CCBot,training,118830,50999,12117,55714,42.92,10.2,46.89,114923,26410,22.98
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1m,"Top 1,000,000 Domains",Google-Extended,training,118830,43587,19022,56221,36.68,16.01,47.31,114923,26410,22.98
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1m,"Top 1,000,000 Domains",Applebot-Extended,training,118830,42597,18976,57257,35.85,15.97,48.18,114923,26410,22.98
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1m,"Top 1,000,000 Domains",PerplexityBot,search,118830,48162,13439,57229,40.53,11.31,48.16,114923,26410,22.98
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1m,"Top 1,000,000 Domains",OAI-SearchBot,search,118830,47989,12549,58292,40.38,10.56,49.05,114923,26410,22.98
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1m,"Top 1,000,000 Domains",block_any_ai_bot,composite_policy,118830,96225,22605,0,80.98,19.02,0.0,114923,26410,22.98
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1m,"Top 1,000,000 Domains",block_all5_training,composite_policy,118830,109807,9023,0,92.41,7.59,0.0,114923,26410,22.98
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1m,"Top 1,000,000 Domains",block_gptbot_allow_oai_search,composite_policy,118830,110449,8381,0,92.95,7.05,0.0,114923,26410,22.98
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_100k,"Top 100,000 Domains",GPTBot,training,10576,3348,1569,5659,31.66,14.84,53.51,14074,2282,16.21
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_100k,"Top 100,000 Domains",ClaudeBot,training,10576,3244,1507,5825,30.67,14.25,55.08,14074,2282,16.21
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_100k,"Top 100,000 Domains",CCBot,training,10576,3139,1641,5796,29.68,15.52,54.8,14074,2282,16.21
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_100k,"Top 100,000 Domains",Google-Extended,training,10576,3275,1292,6009,30.97,12.22,56.82,14074,2282,16.21
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_100k,"Top 100,000 Domains",Applebot-Extended,training,10576,3089,1360,6127,29.21,12.86,57.93,14074,2282,16.21
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_100k,"Top 100,000 Domains",PerplexityBot,search,10576,3625,878,6073,34.28,8.3,57.42,14074,2282,16.21
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_100k,"Top 100,000 Domains",OAI-SearchBot,search,10576,3644,636,6296,34.46,6.01,59.53,14074,2282,16.21
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_100k,"Top 100,000 Domains",block_any_ai_bot,composite_policy,10576,8713,1863,0,82.38,17.62,0.0,14074,2282,16.21
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_100k,"Top 100,000 Domains",block_all5_training,composite_policy,10576,9536,1040,0,90.17,9.83,0.0,14074,2282,16.21
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_100k,"Top 100,000 Domains",block_gptbot_allow_oai_search,composite_policy,10576,9640,936,0,91.15,8.85,0.0,14074,2282,16.21
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_10k,"Top 10,000 Domains",GPTBot,training,4496,1278,848,2370,28.43,18.86,52.71,7274,984,13.53
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_10k,"Top 10,000 Domains",ClaudeBot,training,4496,1206,833,2457,26.82,18.53,54.65,7274,984,13.53
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_10k,"Top 10,000 Domains",CCBot,training,4496,1127,914,2455,25.07,20.33,54.6,7274,984,13.53
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_10k,"Top 10,000 Domains",Google-Extended,training,4496,1240,686,2570,27.58,15.26,57.16,7274,984,13.53
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_10k,"Top 10,000 Domains",Applebot-Extended,training,4496,1125,740,2631,25.02,16.46,58.52,7274,984,13.53
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_10k,"Top 10,000 Domains",PerplexityBot,search,4496,1295,550,2651,28.8,12.23,58.96,7274,984,13.53
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_10k,"Top 10,000 Domains",OAI-SearchBot,search,4496,1356,375,2765,30.16,8.34,61.5,7274,984,13.53
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_10k,"Top 10,000 Domains",block_any_ai_bot,composite_policy,4496,3443,1053,0,76.58,23.42,0.0,7274,984,13.53
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_10k,"Top 10,000 Domains",block_all5_training,composite_policy,4496,3989,507,0,88.72,11.28,0.0,7274,984,13.53
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_10k,"Top 10,000 Domains",block_gptbot_allow_oai_search,composite_policy,4496,4022,474,0,89.46,10.54,0.0,7274,984,13.53
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1k,"Top 1,000 Domains",GPTBot,training,572,148,122,302,25.87,21.33,52.8,877,151,17.22
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1k,"Top 1,000 Domains",ClaudeBot,training,572,144,122,306,25.17,21.33,53.5,877,151,17.22
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1k,"Top 1,000 Domains",CCBot,training,572,131,138,303,22.9,24.13,52.97,877,151,17.22
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1k,"Top 1,000 Domains",Google-Extended,training,572,150,104,318,26.22,18.18,55.59,877,151,17.22
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1k,"Top 1,000 Domains",Applebot-Extended,training,572,129,104,339,22.55,18.18,59.27,877,151,17.22
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1k,"Top 1,000 Domains",PerplexityBot,search,572,151,91,330,26.4,15.91,57.69,877,151,17.22
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1k,"Top 1,000 Domains",OAI-SearchBot,search,572,157,64,351,27.45,11.19,61.36,877,151,17.22
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1k,"Top 1,000 Domains",block_any_ai_bot,composite_policy,572,415,157,0,72.55,27.45,0.0,877,151,17.22
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1k,"Top 1,000 Domains",block_all5_training,composite_policy,572,508,64,0,88.81,11.19,0.0,877,151,17.22
+2026-12,2026-12-31T02:56:41Z,rank_tier,top_1k,"Top 1,000 Domains",block_gptbot_allow_oai_search,composite_policy,572,514,58,0,89.86,10.14,0.0,877,151,17.22
+2026-12,2026-12-31T02:56:41Z,website_category,gaming,Gaming,GPTBot,training,5705,2629,1422,1654,46.08,24.93,28.99,5264,976,18.54
+2026-12,2026-12-31T02:56:41Z,website_category,gaming,Gaming,ClaudeBot,training,5705,2641,1396,1668,46.29,24.47,29.24,5264,976,18.54
+2026-12,2026-12-31T02:56:41Z,website_category,gaming,Gaming,CCBot,training,5705,2663,1369,1673,46.68,24.0,29.33,5264,976,18.54
+2026-12,2026-12-31T02:56:41Z,website_category,gaming,Gaming,Google-Extended,training,5705,2646,1369,1690,46.38,24.0,29.62,5264,976,18.54
+2026-12,2026-12-31T02:56:41Z,website_category,gaming,Gaming,Applebot-Extended,training,5705,2630,1381,1694,46.1,24.21,29.69,5264,976,18.54
+2026-12,2026-12-31T02:56:41Z,website_category,gaming,Gaming,PerplexityBot,search,5705,3809,125,1771,66.77,2.19,31.04,5264,976,18.54
+2026-12,2026-12-31T02:56:41Z,website_category,gaming,Gaming,OAI-SearchBot,search,5705,3815,110,1780,66.87,1.93,31.2,5264,976,18.54
+2026-12,2026-12-31T02:56:41Z,website_category,gaming,Gaming,block_any_ai_bot,composite_policy,5705,4252,1453,0,74.53,25.47,0.0,5264,976,18.54
+2026-12,2026-12-31T02:56:41Z,website_category,gaming,Gaming,block_all5_training,composite_policy,5705,4413,1292,0,77.35,22.65,0.0,5264,976,18.54
+2026-12,2026-12-31T02:56:41Z,website_category,gaming,Gaming,block_gptbot_allow_oai_search,composite_policy,5705,4393,1312,0,77.0,23.0,0.0,5264,976,18.54
+2026-12,2026-12-31T02:56:41Z,website_category,daily-news,Daily & World News,GPTBot,training,7924,3051,1637,3236,38.5,20.66,40.84,7159,2630,36.74
+2026-12,2026-12-31T02:56:41Z,website_category,daily-news,Daily & World News,ClaudeBot,training,7924,3048,1530,3346,38.47,19.31,42.23,7159,2630,36.74
+2026-12,2026-12-31T02:56:41Z,website_category,daily-news,Daily & World News,CCBot,training,7924,2862,1659,3403,36.12,20.94,42.95,7159,2630,36.74
+2026-12,2026-12-31T02:56:41Z,website_category,daily-news,Daily & World News,Google-Extended,training,7924,3382,1090,3452,42.68,13.76,43.56,7159,2630,36.74
+2026-12,2026-12-31T02:56:41Z,website_category,daily-news,Daily & World News,Applebot-Extended,training,7924,2971,1398,3555,37.49,17.64,44.86,7159,2630,36.74
+2026-12,2026-12-31T02:56:41Z,website_category,daily-news,Daily & World News,PerplexityBot,search,7924,3938,422,3564,49.7,5.33,44.98,7159,2630,36.74
+2026-12,2026-12-31T02:56:41Z,website_category,daily-news,Daily & World News,OAI-SearchBot,search,7924,3902,289,3733,49.24,3.65,47.11,7159,2630,36.74
+2026-12,2026-12-31T02:56:41Z,website_category,daily-news,Daily & World News,block_any_ai_bot,composite_policy,7924,6132,1792,0,77.39,22.61,0.0,7159,2630,36.74
+2026-12,2026-12-31T02:56:41Z,website_category,daily-news,Daily & World News,block_all5_training,composite_policy,7924,7043,881,0,88.88,11.12,0.0,7159,2630,36.74
+2026-12,2026-12-31T02:56:41Z,website_category,daily-news,Daily & World News,block_gptbot_allow_oai_search,composite_policy,7924,6576,1348,0,82.99,17.01,0.0,7159,2630,36.74
+2026-12,2026-12-31T02:56:41Z,website_category,news-media,News & Media,GPTBot,training,20090,7861,3229,9000,39.13,16.07,44.8,18385,4116,22.39
+2026-12,2026-12-31T02:56:41Z,website_category,news-media,News & Media,ClaudeBot,training,20090,7866,3013,9211,39.15,15.0,45.85,18385,4116,22.39
+2026-12,2026-12-31T02:56:41Z,website_category,news-media,News & Media,CCBot,training,20090,7721,3111,9258,38.43,15.49,46.08,18385,4116,22.39
+2026-12,2026-12-31T02:56:41Z,website_category,news-media,News & Media,Google-Extended,training,20090,8234,2465,9391,40.99,12.27,46.74,18385,4116,22.39
+2026-12,2026-12-31T02:56:41Z,website_category,news-media,News & Media,Applebot-Extended,training,20090,7786,2738,9566,38.76,13.63,47.62,18385,4116,22.39
+2026-12,2026-12-31T02:56:41Z,website_category,news-media,News & Media,PerplexityBot,search,20090,9553,880,9657,47.55,4.38,48.07,18385,4116,22.39
+2026-12,2026-12-31T02:56:41Z,website_category,news-media,News & Media,OAI-SearchBot,search,20090,9532,686,9872,47.45,3.41,49.14,18385,4116,22.39
+2026-12,2026-12-31T02:56:41Z,website_category,news-media,News & Media,block_any_ai_bot,composite_policy,20090,16591,3499,0,82.58,17.42,0.0,18385,4116,22.39
+2026-12,2026-12-31T02:56:41Z,website_category,news-media,News & Media,block_all5_training,composite_policy,20090,18066,2024,0,89.93,10.07,0.0,18385,4116,22.39
+2026-12,2026-12-31T02:56:41Z,website_category,news-media,News & Media,block_gptbot_allow_oai_search,composite_policy,20090,17542,2548,0,87.32,12.68,0.0,18385,4116,22.39
+2026-12,2026-12-31T02:56:41Z,website_category,government,Government,GPTBot,training,17529,4878,2059,10592,27.83,11.75,60.43,19591,1572,8.02
+2026-12,2026-12-31T02:56:41Z,website_category,government,Government,ClaudeBot,training,17529,4887,1726,10916,27.88,9.85,62.27,19591,1572,8.02
+2026-12,2026-12-31T02:56:41Z,website_category,government,Government,CCBot,training,17529,4813,1834,10882,27.46,10.46,62.08,19591,1572,8.02
+2026-12,2026-12-31T02:56:41Z,website_category,government,Government,Google-Extended,training,17529,4826,1712,10991,27.53,9.77,62.7,19591,1572,8.02
+2026-12,2026-12-31T02:56:41Z,website_category,government,Government,Applebot-Extended,training,17529,4819,1688,11022,27.49,9.63,62.88,19591,1572,8.02
+2026-12,2026-12-31T02:56:41Z,website_category,government,Government,PerplexityBot,search,17529,5595,593,11341,31.92,3.38,64.7,19591,1572,8.02
+2026-12,2026-12-31T02:56:41Z,website_category,government,Government,OAI-SearchBot,search,17529,5760,428,11341,32.86,2.44,64.7,19591,1572,8.02
+2026-12,2026-12-31T02:56:41Z,website_category,government,Government,block_any_ai_bot,composite_policy,17529,15315,2214,0,87.37,12.63,0.0,19591,1572,8.02
+2026-12,2026-12-31T02:56:41Z,website_category,government,Government,block_all5_training,composite_policy,17529,15884,1645,0,90.62,9.38,0.0,19591,1572,8.02
+2026-12,2026-12-31T02:56:41Z,website_category,government,Government,block_gptbot_allow_oai_search,composite_policy,17529,15896,1633,0,90.68,9.32,0.0,19591,1572,8.02
+2026-12,2026-12-31T02:56:41Z,website_category,universities-colleges,Universities & Colleges,GPTBot,training,7598,2793,750,4055,36.76,9.87,53.37,7809,1037,13.28
+2026-12,2026-12-31T02:56:41Z,website_category,universities-colleges,Universities & Colleges,ClaudeBot,training,7598,2794,706,4098,36.77,9.29,53.94,7809,1037,13.28
+2026-12,2026-12-31T02:56:41Z,website_category,universities-colleges,Universities & Colleges,CCBot,training,7598,2383,1084,4131,31.36,14.27,54.37,7809,1037,13.28
+2026-12,2026-12-31T02:56:41Z,website_category,universities-colleges,Universities & Colleges,Google-Extended,training,7598,2783,694,4121,36.63,9.13,54.24,7809,1037,13.28
+2026-12,2026-12-31T02:56:41Z,website_category,universities-colleges,Universities & Colleges,Applebot-Extended,training,7598,2765,679,4154,36.39,8.94,54.67,7809,1037,13.28
+2026-12,2026-12-31T02:56:41Z,website_category,universities-colleges,Universities & Colleges,PerplexityBot,search,7598,3235,98,4265,42.58,1.29,56.13,7809,1037,13.28
+2026-12,2026-12-31T02:56:41Z,website_category,universities-colleges,Universities & Colleges,OAI-SearchBot,search,7598,3226,87,4285,42.46,1.15,56.4,7809,1037,13.28
+2026-12,2026-12-31T02:56:41Z,website_category,universities-colleges,Universities & Colleges,block_any_ai_bot,composite_policy,7598,6463,1135,0,85.06,14.94,0.0,7809,1037,13.28
+2026-12,2026-12-31T02:56:41Z,website_category,universities-colleges,Universities & Colleges,block_all5_training,composite_policy,7598,6938,660,0,91.31,8.69,0.0,7809,1037,13.28
+2026-12,2026-12-31T02:56:41Z,website_category,universities-colleges,Universities & Colleges,block_gptbot_allow_oai_search,composite_policy,7598,6933,665,0,91.25,8.75,0.0,7809,1037,13.28
+2026-12,2026-12-31T02:56:41Z,website_category,cloud-infrastructure,Cloud & Infrastructure,GPTBot,training,5502,2564,535,2403,46.6,9.72,43.68,6530,1312,20.09
+2026-12,2026-12-31T02:56:41Z,website_category,cloud-infrastructure,Cloud & Infrastructure,ClaudeBot,training,5502,2560,511,2431,46.53,9.29,44.18,6530,1312,20.09
+2026-12,2026-12-31T02:56:41Z,website_category,cloud-infrastructure,Cloud & Infrastructure,CCBot,training,5502,2510,415,2577,45.62,7.54,46.84,6530,1312,20.09
+2026-12,2026-12-31T02:56:41Z,website_category,cloud-infrastructure,Cloud & Infrastructure,Google-Extended,training,5502,2555,452,2495,46.44,8.22,45.35,6530,1312,20.09
+2026-12,2026-12-31T02:56:41Z,website_category,cloud-infrastructure,Cloud & Infrastructure,Applebot-Extended,training,5502,2503,409,2590,45.49,7.43,47.07,6530,1312,20.09
+2026-12,2026-12-31T02:56:41Z,website_category,cloud-infrastructure,Cloud & Infrastructure,PerplexityBot,search,5502,2808,144,2550,51.04,2.62,46.35,6530,1312,20.09
+2026-12,2026-12-31T02:56:41Z,website_category,cloud-infrastructure,Cloud & Infrastructure,OAI-SearchBot,search,5502,2788,195,2519,50.67,3.54,45.78,6530,1312,20.09
+2026-12,2026-12-31T02:56:41Z,website_category,cloud-infrastructure,Cloud & Infrastructure,block_any_ai_bot,composite_policy,5502,4908,594,0,89.2,10.8,0.0,6530,1312,20.09
+2026-12,2026-12-31T02:56:41Z,website_category,cloud-infrastructure,Cloud & Infrastructure,block_all5_training,composite_policy,5502,5174,328,0,94.04,5.96,0.0,6530,1312,20.09
+2026-12,2026-12-31T02:56:41Z,website_category,cloud-infrastructure,Cloud & Infrastructure,block_gptbot_allow_oai_search,composite_policy,5502,5161,341,0,93.8,6.2,0.0,6530,1312,20.09
+2026-12,2026-12-31T02:56:41Z,website_category,healthcare,Healthcare,GPTBot,training,32766,14485,3124,15157,44.21,9.53,46.26,31313,7778,24.84
+2026-12,2026-12-31T02:56:41Z,website_category,healthcare,Healthcare,ClaudeBot,training,32766,14489,2957,15320,44.22,9.02,46.76,31313,7778,24.84
+2026-12,2026-12-31T02:56:41Z,website_category,healthcare,Healthcare,CCBot,training,32766,14005,3035,15726,42.74,9.26,47.99,31313,7778,24.84
+2026-12,2026-12-31T02:56:41Z,website_category,healthcare,Healthcare,Google-Extended,training,32766,14430,2845,15491,44.04,8.68,47.28,31313,7778,24.84
+2026-12,2026-12-31T02:56:41Z,website_category,healthcare,Healthcare,Applebot-Extended,training,32766,14241,2835,15690,43.46,8.65,47.89,31313,7778,24.84
+2026-12,2026-12-31T02:56:41Z,website_category,healthcare,Healthcare,PerplexityBot,search,32766,16243,305,16218,49.57,0.93,49.5,31313,7778,24.84
+2026-12,2026-12-31T02:56:41Z,website_category,healthcare,Healthcare,OAI-SearchBot,search,32766,15999,247,16520,48.83,0.75,50.42,31313,7778,24.84
+2026-12,2026-12-31T02:56:41Z,website_category,healthcare,Healthcare,block_any_ai_bot,composite_policy,32766,29473,3293,0,89.95,10.05,0.0,31313,7778,24.84
+2026-12,2026-12-31T02:56:41Z,website_category,healthcare,Healthcare,block_all5_training,composite_policy,32766,30105,2661,0,91.88,8.12,0.0,31313,7778,24.84
+2026-12,2026-12-31T02:56:41Z,website_category,healthcare,Healthcare,block_gptbot_allow_oai_search,composite_policy,32766,29885,2881,0,91.21,8.79,0.0,31313,7778,24.84
+2026-12,2026-12-31T02:56:41Z,website_category,hospitals-clinics,Hospitals & Clinics,GPTBot,training,11415,4793,1034,5588,41.99,9.06,48.95,11009,3169,28.79
+2026-12,2026-12-31T02:56:41Z,website_category,hospitals-clinics,Hospitals & Clinics,ClaudeBot,training,11415,4785,993,5637,41.92,8.7,49.38,11009,3169,28.79
+2026-12,2026-12-31T02:56:41Z,website_category,hospitals-clinics,Hospitals & Clinics,CCBot,training,11415,4392,1045,5978,38.48,9.15,52.37,11009,3169,28.79
+2026-12,2026-12-31T02:56:41Z,website_category,hospitals-clinics,Hospitals & Clinics,Google-Extended,training,11415,4694,953,5768,41.12,8.35,50.53,11009,3169,28.79
+2026-12,2026-12-31T02:56:41Z,website_category,hospitals-clinics,Hospitals & Clinics,Applebot-Extended,training,11415,4598,952,5865,40.28,8.34,51.38,11009,3169,28.79
+2026-12,2026-12-31T02:56:41Z,website_category,hospitals-clinics,Hospitals & Clinics,PerplexityBot,search,11415,5630,66,5719,49.32,0.58,50.1,11009,3169,28.79
+2026-12,2026-12-31T02:56:41Z,website_category,hospitals-clinics,Hospitals & Clinics,OAI-SearchBot,search,11415,5408,52,5955,47.38,0.46,52.17,11009,3169,28.79
+2026-12,2026-12-31T02:56:41Z,website_category,hospitals-clinics,Hospitals & Clinics,block_any_ai_bot,composite_policy,11415,10305,1110,0,90.28,9.72,0.0,11009,3169,28.79
+2026-12,2026-12-31T02:56:41Z,website_category,hospitals-clinics,Hospitals & Clinics,block_all5_training,composite_policy,11415,10498,917,0,91.97,8.03,0.0,11009,3169,28.79
+2026-12,2026-12-31T02:56:41Z,website_category,hospitals-clinics,Hospitals & Clinics,block_gptbot_allow_oai_search,composite_policy,11415,10431,984,0,91.38,8.62,0.0,11009,3169,28.79
+2026-12,2026-12-31T02:56:41Z,website_category,education,Education,GPTBot,training,31477,12352,2762,16363,39.24,8.77,51.98,32808,5538,16.88
+2026-12,2026-12-31T02:56:41Z,website_category,education,Education,ClaudeBot,training,31477,12358,2602,16517,39.26,8.27,52.47,32808,5538,16.88
+2026-12,2026-12-31T02:56:41Z,website_category,education,Education,CCBot,training,31477,11730,3098,16649,37.27,9.84,52.89,32808,5538,16.88
+2026-12,2026-12-31T02:56:41Z,website_category,education,Education,Google-Extended,training,31477,12347,2531,16599,39.23,8.04,52.73,32808,5538,16.88
+2026-12,2026-12-31T02:56:41Z,website_category,education,Education,Applebot-Extended,training,31477,12216,2485,16776,38.81,7.89,53.3,32808,5538,16.88
+2026-12,2026-12-31T02:56:41Z,website_category,education,Education,PerplexityBot,search,31477,13463,496,17518,42.77,1.58,55.65,32808,5538,16.88
+2026-12,2026-12-31T02:56:41Z,website_category,education,Education,OAI-SearchBot,search,31477,13421,460,17596,42.64,1.46,55.9,32808,5538,16.88
+2026-12,2026-12-31T02:56:41Z,website_category,education,Education,block_any_ai_bot,composite_policy,31477,28174,3303,0,89.51,10.49,0.0,32808,5538,16.88
+2026-12,2026-12-31T02:56:41Z,website_category,education,Education,block_all5_training,composite_policy,31477,29080,2397,0,92.38,7.62,0.0,32808,5538,16.88
+2026-12,2026-12-31T02:56:41Z,website_category,education,Education,block_gptbot_allow_oai_search,composite_policy,31477,29170,2307,0,92.67,7.33,0.0,32808,5538,16.88
+2026-12,2026-12-31T02:56:41Z,website_category,saas-b2b,SaaS & B2B,GPTBot,training,35084,25512,2566,7006,72.72,7.31,19.97,34066,16045,47.1
+2026-12,2026-12-31T02:56:41Z,website_category,saas-b2b,SaaS & B2B,ClaudeBot,training,35084,25625,2387,7072,73.04,6.8,20.16,34066,16045,47.1
+2026-12,2026-12-31T02:56:41Z,website_category,saas-b2b,SaaS & B2B,CCBot,training,35084,25019,2798,7267,71.31,7.98,20.71,34066,16045,47.1
+2026-12,2026-12-31T02:56:41Z,website_category,saas-b2b,SaaS & B2B,Google-Extended,training,35084,25657,2300,7127,73.13,6.56,20.31,34066,16045,47.1
+2026-12,2026-12-31T02:56:41Z,website_category,saas-b2b,SaaS & B2B,Applebot-Extended,training,35084,25406,2325,7353,72.41,6.63,20.96,34066,16045,47.1
+2026-12,2026-12-31T02:56:41Z,website_category,saas-b2b,SaaS & B2B,PerplexityBot,search,35084,27667,204,7213,78.86,0.58,20.56,34066,16045,47.1
+2026-12,2026-12-31T02:56:41Z,website_category,saas-b2b,SaaS & B2B,OAI-SearchBot,search,35084,27600,145,7339,78.67,0.41,20.92,34066,16045,47.1
+2026-12,2026-12-31T02:56:41Z,website_category,saas-b2b,SaaS & B2B,block_any_ai_bot,composite_policy,35084,32097,2987,0,91.49,8.51,0.0,34066,16045,47.1
+2026-12,2026-12-31T02:56:41Z,website_category,saas-b2b,SaaS & B2B,block_all5_training,composite_policy,35084,32964,2120,0,93.96,6.04,0.0,34066,16045,47.1
+2026-12,2026-12-31T02:56:41Z,website_category,saas-b2b,SaaS & B2B,block_gptbot_allow_oai_search,composite_policy,35084,32661,2423,0,93.09,6.91,0.0,34066,16045,47.1
+2026-12,2026-12-31T02:56:41Z,website_category,entertainment,Entertainment,GPTBot,training,16128,7033,1165,7930,43.61,7.22,49.17,15477,2967,19.17
+2026-12,2026-12-31T02:56:41Z,website_category,entertainment,Entertainment,ClaudeBot,training,16128,7048,1078,8002,43.7,6.68,49.62,15477,2967,19.17
+2026-12,2026-12-31T02:56:41Z,website_category,entertainment,Entertainment,CCBot,training,16128,6945,1142,8041,43.06,7.08,49.86,15477,2967,19.17
+2026-12,2026-12-31T02:56:41Z,website_category,entertainment,Entertainment,Google-Extended,training,16128,7049,1042,8037,43.71,6.46,49.83,15477,2967,19.17
+2026-12,2026-12-31T02:56:41Z,website_category,entertainment,Entertainment,Applebot-Extended,training,16128,6997,997,8134,43.38,6.18,50.43,15477,2967,19.17
+2026-12,2026-12-31T02:56:41Z,website_category,entertainment,Entertainment,PerplexityBot,search,16128,7162,214,8752,44.41,1.33,54.27,15477,2967,19.17
+2026-12,2026-12-31T02:56:41Z,website_category,entertainment,Entertainment,OAI-SearchBot,search,16128,7197,134,8797,44.62,0.83,54.54,15477,2967,19.17
+2026-12,2026-12-31T02:56:41Z,website_category,entertainment,Entertainment,block_any_ai_bot,composite_policy,16128,14877,1251,0,92.24,7.76,0.0,15477,2967,19.17
+2026-12,2026-12-31T02:56:41Z,website_category,entertainment,Entertainment,block_all5_training,composite_policy,16128,15194,934,0,94.21,5.79,0.0,15477,2967,19.17
+2026-12,2026-12-31T02:56:41Z,website_category,entertainment,Entertainment,block_gptbot_allow_oai_search,composite_policy,16128,15091,1037,0,93.57,6.43,0.0,15477,2967,19.17
+2026-12,2026-12-31T02:56:41Z,website_category,real-estate,Real Estate,GPTBot,training,8731,4069,526,4136,46.6,6.02,47.37,9058,2467,27.24
+2026-12,2026-12-31T02:56:41Z,website_category,real-estate,Real Estate,ClaudeBot,training,8731,4020,553,4158,46.04,6.33,47.62,9058,2467,27.24
+2026-12,2026-12-31T02:56:41Z,website_category,real-estate,Real Estate,CCBot,training,8731,3946,552,4233,45.2,6.32,48.48,9058,2467,27.24
+2026-12,2026-12-31T02:56:41Z,website_category,real-estate,Real Estate,Google-Extended,training,8731,4078,427,4226,46.71,4.89,48.4,9058,2467,27.24
+2026-12,2026-12-31T02:56:41Z,website_category,real-estate,Real Estate,Applebot-Extended,training,8731,4013,454,4264,45.96,5.2,48.84,9058,2467,27.24
+2026-12,2026-12-31T02:56:41Z,website_category,real-estate,Real Estate,PerplexityBot,search,8731,4369,87,4275,50.04,1.0,48.96,9058,2467,27.24
+2026-12,2026-12-31T02:56:41Z,website_category,real-estate,Real Estate,OAI-SearchBot,search,8731,4364,61,4306,49.98,0.7,49.32,9058,2467,27.24
+2026-12,2026-12-31T02:56:41Z,website_category,real-estate,Real Estate,block_any_ai_bot,composite_policy,8731,8010,721,0,91.74,8.26,0.0,9058,2467,27.24
+2026-12,2026-12-31T02:56:41Z,website_category,real-estate,Real Estate,block_all5_training,composite_policy,8731,8352,379,0,95.66,4.34,0.0,9058,2467,27.24
+2026-12,2026-12-31T02:56:41Z,website_category,real-estate,Real Estate,block_gptbot_allow_oai_search,composite_policy,8731,8266,465,0,94.67,5.33,0.0,9058,2467,27.24
+2026-12,2026-12-31T02:56:41Z,website_category,events-ticketing,Events & Ticketing,GPTBot,training,11285,4793,664,5828,42.47,5.88,51.64,10706,2104,19.65
+2026-12,2026-12-31T02:56:41Z,website_category,events-ticketing,Events & Ticketing,ClaudeBot,training,11285,4799,611,5875,42.53,5.41,52.06,10706,2104,19.65
+2026-12,2026-12-31T02:56:41Z,website_category,events-ticketing,Events & Ticketing,CCBot,training,11285,4738,637,5910,41.98,5.64,52.37,10706,2104,19.65
+2026-12,2026-12-31T02:56:41Z,website_category,events-ticketing,Events & Ticketing,Google-Extended,training,11285,4790,591,5904,42.45,5.24,52.32,10706,2104,19.65
+2026-12,2026-12-31T02:56:41Z,website_category,events-ticketing,Events & Ticketing,Applebot-Extended,training,11285,4769,551,5965,42.26,4.88,52.86,10706,2104,19.65
+2026-12,2026-12-31T02:56:41Z,website_category,events-ticketing,Events & Ticketing,PerplexityBot,search,11285,4858,81,6346,43.05,0.72,56.23,10706,2104,19.65
+2026-12,2026-12-31T02:56:41Z,website_category,events-ticketing,Events & Ticketing,OAI-SearchBot,search,11285,4852,64,6369,43.0,0.57,56.44,10706,2104,19.65
+2026-12,2026-12-31T02:56:41Z,website_category,events-ticketing,Events & Ticketing,block_any_ai_bot,composite_policy,11285,10575,710,0,93.71,6.29,0.0,10706,2104,19.65
+2026-12,2026-12-31T02:56:41Z,website_category,events-ticketing,Events & Ticketing,block_all5_training,composite_policy,11285,10750,535,0,95.26,4.74,0.0,10706,2104,19.65
+2026-12,2026-12-31T02:56:41Z,website_category,events-ticketing,Events & Ticketing,block_gptbot_allow_oai_search,composite_policy,11285,10682,603,0,94.66,5.34,0.0,10706,2104,19.65
+2026-12,2026-12-31T02:56:41Z,website_category,food-dining,Food & Dining,GPTBot,training,23035,11421,1346,10268,49.58,5.84,44.58,22386,5374,24.01
+2026-12,2026-12-31T02:56:41Z,website_category,food-dining,Food & Dining,ClaudeBot,training,23035,11485,1152,10398,49.86,5.0,45.14,22386,5374,24.01
+2026-12,2026-12-31T02:56:41Z,website_category,food-dining,Food & Dining,CCBot,training,23035,11303,1353,10379,49.07,5.87,45.06,22386,5374,24.01
+2026-12,2026-12-31T02:56:41Z,website_category,food-dining,Food & Dining,Google-Extended,training,23035,11515,1091,10429,49.99,4.74,45.27,22386,5374,24.01
+2026-12,2026-12-31T02:56:41Z,website_category,food-dining,Food & Dining,Applebot-Extended,training,23035,11468,1048,10519,49.79,4.55,45.67,22386,5374,24.01
+2026-12,2026-12-31T02:56:41Z,website_category,food-dining,Food & Dining,PerplexityBot,search,23035,10736,216,12083,46.61,0.94,52.45,22386,5374,24.01
+2026-12,2026-12-31T02:56:41Z,website_category,food-dining,Food & Dining,OAI-SearchBot,search,23035,10776,101,12158,46.78,0.44,52.78,22386,5374,24.01
+2026-12,2026-12-31T02:56:41Z,website_category,food-dining,Food & Dining,block_any_ai_bot,composite_policy,23035,21579,1456,0,93.68,6.32,0.0,22386,5374,24.01
+2026-12,2026-12-31T02:56:41Z,website_category,food-dining,Food & Dining,block_all5_training,composite_policy,23035,22054,981,0,95.74,4.26,0.0,22386,5374,24.01
+2026-12,2026-12-31T02:56:41Z,website_category,food-dining,Food & Dining,block_gptbot_allow_oai_search,composite_policy,23035,21788,1247,0,94.59,5.41,0.0,22386,5374,24.01
+2026-12,2026-12-31T02:56:41Z,website_category,fashion-beauty,Fashion & Beauty,GPTBot,training,6654,4068,383,2203,61.14,5.76,33.11,6394,3268,51.11
+2026-12,2026-12-31T02:56:41Z,website_category,fashion-beauty,Fashion & Beauty,ClaudeBot,training,6654,4072,362,2220,61.2,5.44,33.36,6394,3268,51.11
+2026-12,2026-12-31T02:56:41Z,website_category,fashion-beauty,Fashion & Beauty,CCBot,training,6654,4007,373,2274,60.22,5.61,34.17,6394,3268,51.11
+2026-12,2026-12-31T02:56:41Z,website_category,fashion-beauty,Fashion & Beauty,Google-Extended,training,6654,4089,312,2253,61.45,4.69,33.86,6394,3268,51.11
+2026-12,2026-12-31T02:56:41Z,website_category,fashion-beauty,Fashion & Beauty,Applebot-Extended,training,6654,4050,310,2294,60.87,4.66,34.48,6394,3268,51.11
+2026-12,2026-12-31T02:56:41Z,website_category,fashion-beauty,Fashion & Beauty,PerplexityBot,search,6654,4276,57,2321,64.26,0.86,34.88,6394,3268,51.11
+2026-12,2026-12-31T02:56:41Z,website_category,fashion-beauty,Fashion & Beauty,OAI-SearchBot,search,6654,4262,51,2341,64.05,0.77,35.18,6394,3268,51.11
+2026-12,2026-12-31T02:56:41Z,website_category,fashion-beauty,Fashion & Beauty,block_any_ai_bot,composite_policy,6654,6219,435,0,93.46,6.54,0.0,6394,3268,51.11
+2026-12,2026-12-31T02:56:41Z,website_category,fashion-beauty,Fashion & Beauty,block_all5_training,composite_policy,6654,6371,283,0,95.75,4.25,0.0,6394,3268,51.11
+2026-12,2026-12-31T02:56:41Z,website_category,fashion-beauty,Fashion & Beauty,block_gptbot_allow_oai_search,composite_policy,6654,6320,334,0,94.98,5.02,0.0,6394,3268,51.11
+2026-12,2026-12-31T02:56:41Z,website_category,ecommerce,E-Commerce,GPTBot,training,107760,64245,6123,37392,59.62,5.68,34.7,100792,59418,58.95
+2026-12,2026-12-31T02:56:41Z,website_category,ecommerce,E-Commerce,ClaudeBot,training,107760,64213,5861,37686,59.59,5.44,34.97,100792,59418,58.95
+2026-12,2026-12-31T02:56:41Z,website_category,ecommerce,E-Commerce,CCBot,training,107760,63308,6060,38392,58.75,5.62,35.63,100792,59418,58.95
+2026-12,2026-12-31T02:56:41Z,website_category,ecommerce,E-Commerce,Google-Extended,training,107760,64151,5253,38356,59.53,4.87,35.59,100792,59418,58.95
+2026-12,2026-12-31T02:56:41Z,website_category,ecommerce,E-Commerce,Applebot-Extended,training,107760,63677,5178,38905,59.09,4.81,36.1,100792,59418,58.95
+2026-12,2026-12-31T02:56:41Z,website_category,ecommerce,E-Commerce,PerplexityBot,search,107760,64474,687,42599,59.83,0.64,39.53,100792,59418,58.95
+2026-12,2026-12-31T02:56:41Z,website_category,ecommerce,E-Commerce,OAI-SearchBot,search,107760,64312,535,42913,59.68,0.5,39.82,100792,59418,58.95
+2026-12,2026-12-31T02:56:41Z,website_category,ecommerce,E-Commerce,block_any_ai_bot,composite_policy,107760,100915,6845,0,93.65,6.35,0.0,100792,59418,58.95
+2026-12,2026-12-31T02:56:41Z,website_category,ecommerce,E-Commerce,block_all5_training,composite_policy,107760,102878,4882,0,95.47,4.53,0.0,100792,59418,58.95
+2026-12,2026-12-31T02:56:41Z,website_category,ecommerce,E-Commerce,block_gptbot_allow_oai_search,composite_policy,107760,102151,5609,0,94.79,5.21,0.0,100792,59418,58.95
+2026-12,2026-12-31T02:56:41Z,website_category,finance,Finance,GPTBot,training,14788,6577,793,7418,44.48,5.36,50.16,14577,3482,23.89
+2026-12,2026-12-31T02:56:41Z,website_category,finance,Finance,ClaudeBot,training,14788,6590,739,7459,44.56,5.0,50.44,14577,3482,23.89
+2026-12,2026-12-31T02:56:41Z,website_category,finance,Finance,CCBot,training,14788,6422,827,7539,43.43,5.59,50.98,14577,3482,23.89
+2026-12,2026-12-31T02:56:41Z,website_category,finance,Finance,Google-Extended,training,14788,6620,666,7502,44.77,4.5,50.73,14577,3482,23.89
+2026-12,2026-12-31T02:56:41Z,website_category,finance,Finance,Applebot-Extended,training,14788,6495,690,7603,43.92,4.67,51.41,14577,3482,23.89
+2026-12,2026-12-31T02:56:41Z,website_category,finance,Finance,PerplexityBot,search,14788,6973,130,7685,47.15,0.88,51.97,14577,3482,23.89
+2026-12,2026-12-31T02:56:41Z,website_category,finance,Finance,OAI-SearchBot,search,14788,6942,107,7739,46.94,0.72,52.33,14577,3482,23.89
+2026-12,2026-12-31T02:56:41Z,website_category,finance,Finance,block_any_ai_bot,composite_policy,14788,13889,899,0,93.92,6.08,0.0,14577,3482,23.89
+2026-12,2026-12-31T02:56:41Z,website_category,finance,Finance,block_all5_training,composite_policy,14788,14176,612,0,95.86,4.14,0.0,14577,3482,23.89
+2026-12,2026-12-31T02:56:41Z,website_category,finance,Finance,block_gptbot_allow_oai_search,composite_policy,14788,14099,689,0,95.34,4.66,0.0,14577,3482,23.89
+2026-12,2026-12-31T02:56:41Z,website_category,travel,Travel & Hospitality,GPTBot,training,18473,8519,920,9034,46.12,4.98,48.9,18139,4948,27.28
+2026-12,2026-12-31T02:56:41Z,website_category,travel,Travel & Hospitality,ClaudeBot,training,18473,8542,872,9059,46.24,4.72,49.04,18139,4948,27.28
+2026-12,2026-12-31T02:56:41Z,website_category,travel,Travel & Hospitality,CCBot,training,18473,8362,911,9200,45.27,4.93,49.8,18139,4948,27.28
+2026-12,2026-12-31T02:56:41Z,website_category,travel,Travel & Hospitality,Google-Extended,training,18473,8585,738,9150,46.47,4.0,49.53,18139,4948,27.28
+2026-12,2026-12-31T02:56:41Z,website_category,travel,Travel & Hospitality,Applebot-Extended,training,18473,8440,791,9242,45.69,4.28,50.03,18139,4948,27.28
+2026-12,2026-12-31T02:56:41Z,website_category,travel,Travel & Hospitality,PerplexityBot,search,18473,9034,116,9323,48.9,0.63,50.47,18139,4948,27.28
+2026-12,2026-12-31T02:56:41Z,website_category,travel,Travel & Hospitality,OAI-SearchBot,search,18473,9014,81,9378,48.8,0.44,50.77,18139,4948,27.28
+2026-12,2026-12-31T02:56:41Z,website_category,travel,Travel & Hospitality,block_any_ai_bot,composite_policy,18473,17451,1022,0,94.47,5.53,0.0,18139,4948,27.28
+2026-12,2026-12-31T02:56:41Z,website_category,travel,Travel & Hospitality,block_all5_training,composite_policy,18473,17786,687,0,96.28,3.72,0.0,18139,4948,27.28
+2026-12,2026-12-31T02:56:41Z,website_category,travel,Travel & Hospitality,block_gptbot_allow_oai_search,composite_policy,18473,17631,842,0,95.44,4.56,0.0,18139,4948,27.28
+2026-12,2026-12-31T02:56:41Z,website_category,d2c-retail,D2C & Brand Stores,GPTBot,training,70093,45858,3473,20762,65.42,4.95,29.62,65751,48173,73.27
+2026-12,2026-12-31T02:56:41Z,website_category,d2c-retail,D2C & Brand Stores,ClaudeBot,training,70093,45848,3292,20953,65.41,4.7,29.89,65751,48173,73.27
+2026-12,2026-12-31T02:56:41Z,website_category,d2c-retail,D2C & Brand Stores,CCBot,training,70093,45302,3388,21403,64.63,4.83,30.54,65751,48173,73.27
+2026-12,2026-12-31T02:56:41Z,website_category,d2c-retail,D2C & Brand Stores,Google-Extended,training,70093,45847,2904,21342,65.41,4.14,30.45,65751,48173,73.27
+2026-12,2026-12-31T02:56:41Z,website_category,d2c-retail,D2C & Brand Stores,Applebot-Extended,training,70093,45543,2856,21694,64.98,4.07,30.95,65751,48173,73.27
+2026-12,2026-12-31T02:56:41Z,website_category,d2c-retail,D2C & Brand Stores,PerplexityBot,search,70093,48353,359,21381,68.98,0.51,30.5,65751,48173,73.27
+2026-12,2026-12-31T02:56:41Z,website_category,d2c-retail,D2C & Brand Stores,OAI-SearchBot,search,70093,48238,287,21568,68.82,0.41,30.77,65751,48173,73.27
+2026-12,2026-12-31T02:56:41Z,website_category,d2c-retail,D2C & Brand Stores,block_any_ai_bot,composite_policy,70093,66221,3872,0,94.48,5.52,0.0,65751,48173,73.27
+2026-12,2026-12-31T02:56:41Z,website_category,d2c-retail,D2C & Brand Stores,block_all5_training,composite_policy,70093,67409,2684,0,96.17,3.83,0.0,65751,48173,73.27
+2026-12,2026-12-31T02:56:41Z,website_category,d2c-retail,D2C & Brand Stores,block_gptbot_allow_oai_search,composite_policy,70093,66895,3198,0,95.44,4.56,0.0,65751,48173,73.27
+2026-12,2026-12-31T02:56:41Z,website_category,charities-foundations,Charities & Humanitarian NGOs,GPTBot,training,7141,3092,337,3712,43.3,4.72,51.98,7043,1493,21.2
+2026-12,2026-12-31T02:56:41Z,website_category,charities-foundations,Charities & Humanitarian NGOs,ClaudeBot,training,7141,3094,316,3731,43.33,4.43,52.25,7043,1493,21.2
+2026-12,2026-12-31T02:56:41Z,website_category,charities-foundations,Charities & Humanitarian NGOs,CCBot,training,7141,3049,332,3760,42.7,4.65,52.65,7043,1493,21.2
+2026-12,2026-12-31T02:56:41Z,website_category,charities-foundations,Charities & Humanitarian NGOs,Google-Extended,training,7141,3106,306,3729,43.5,4.29,52.22,7043,1493,21.2
+2026-12,2026-12-31T02:56:41Z,website_category,charities-foundations,Charities & Humanitarian NGOs,Applebot-Extended,training,7141,3090,296,3755,43.27,4.15,52.58,7043,1493,21.2
+2026-12,2026-12-31T02:56:41Z,website_category,charities-foundations,Charities & Humanitarian NGOs,PerplexityBot,search,7141,3172,66,3903,44.42,0.92,54.66,7043,1493,21.2
+2026-12,2026-12-31T02:56:41Z,website_category,charities-foundations,Charities & Humanitarian NGOs,OAI-SearchBot,search,7141,3173,45,3923,44.43,0.63,54.94,7043,1493,21.2
+2026-12,2026-12-31T02:56:41Z,website_category,charities-foundations,Charities & Humanitarian NGOs,block_any_ai_bot,composite_policy,7141,6774,367,0,94.86,5.14,0.0,7043,1493,21.2
+2026-12,2026-12-31T02:56:41Z,website_category,charities-foundations,Charities & Humanitarian NGOs,block_all5_training,composite_policy,7141,6864,277,0,96.12,3.88,0.0,7043,1493,21.2
+2026-12,2026-12-31T02:56:41Z,website_category,charities-foundations,Charities & Humanitarian NGOs,block_gptbot_allow_oai_search,composite_policy,7141,6848,293,0,95.9,4.1,0.0,7043,1493,21.2
+2026-12,2026-12-31T02:56:41Z,website_category,restaurants-delivery,Restaurants & Food Delivery,GPTBot,training,11816,5867,549,5400,49.65,4.65,45.7,11504,2785,24.21
+2026-12,2026-12-31T02:56:41Z,website_category,restaurants-delivery,Restaurants & Food Delivery,ClaudeBot,training,11816,5854,521,5441,49.54,4.41,46.05,11504,2785,24.21
+2026-12,2026-12-31T02:56:41Z,website_category,restaurants-delivery,Restaurants & Food Delivery,CCBot,training,11816,5786,553,5477,48.97,4.68,46.35,11504,2785,24.21
+2026-12,2026-12-31T02:56:41Z,website_category,restaurants-delivery,Restaurants & Food Delivery,Google-Extended,training,11816,5859,502,5455,49.59,4.25,46.17,11504,2785,24.21
+2026-12,2026-12-31T02:56:41Z,website_category,restaurants-delivery,Restaurants & Food Delivery,Applebot-Extended,training,11816,5822,499,5495,49.27,4.22,46.5,11504,2785,24.21
+2026-12,2026-12-31T02:56:41Z,website_category,restaurants-delivery,Restaurants & Food Delivery,PerplexityBot,search,11816,5313,48,6455,44.96,0.41,54.63,11504,2785,24.21
+2026-12,2026-12-31T02:56:41Z,website_category,restaurants-delivery,Restaurants & Food Delivery,OAI-SearchBot,search,11816,5306,29,6481,44.91,0.25,54.85,11504,2785,24.21
+2026-12,2026-12-31T02:56:41Z,website_category,restaurants-delivery,Restaurants & Food Delivery,block_any_ai_bot,composite_policy,11816,11221,595,0,94.96,5.04,0.0,11504,2785,24.21
+2026-12,2026-12-31T02:56:41Z,website_category,restaurants-delivery,Restaurants & Food Delivery,block_all5_training,composite_policy,11816,11340,476,0,95.97,4.03,0.0,11504,2785,24.21
+2026-12,2026-12-31T02:56:41Z,website_category,restaurants-delivery,Restaurants & Food Delivery,block_gptbot_allow_oai_search,composite_policy,11816,11295,521,0,95.59,4.41,0.0,11504,2785,24.21
+2026-12,2026-12-31T02:56:41Z,website_category,nonprofit,Nonprofit & Standards,GPTBot,training,19675,7519,904,11252,38.22,4.59,57.19,19886,2852,14.34
+2026-12,2026-12-31T02:56:41Z,website_category,nonprofit,Nonprofit & Standards,ClaudeBot,training,19675,7516,753,11406,38.2,3.83,57.97,19886,2852,14.34
+2026-12,2026-12-31T02:56:41Z,website_category,nonprofit,Nonprofit & Standards,CCBot,training,19675,7389,824,11462,37.56,4.19,58.26,19886,2852,14.34
+2026-12,2026-12-31T02:56:41Z,website_category,nonprofit,Nonprofit & Standards,Google-Extended,training,19675,7486,716,11473,38.05,3.64,58.31,19886,2852,14.34
+2026-12,2026-12-31T02:56:41Z,website_category,nonprofit,Nonprofit & Standards,Applebot-Extended,training,19675,7459,695,11521,37.91,3.53,58.56,19886,2852,14.34
+2026-12,2026-12-31T02:56:41Z,website_category,nonprofit,Nonprofit & Standards,PerplexityBot,search,19675,7183,218,12274,36.51,1.11,62.38,19886,2852,14.34
+2026-12,2026-12-31T02:56:41Z,website_category,nonprofit,Nonprofit & Standards,OAI-SearchBot,search,19675,7189,160,12326,36.54,0.81,62.65,19886,2852,14.34
+2026-12,2026-12-31T02:56:41Z,website_category,nonprofit,Nonprofit & Standards,block_any_ai_bot,composite_policy,19675,18647,1028,0,94.78,5.22,0.0,19886,2852,14.34
+2026-12,2026-12-31T02:56:41Z,website_category,nonprofit,Nonprofit & Standards,block_all5_training,composite_policy,19675,19017,658,0,96.66,3.34,0.0,19886,2852,14.34
+2026-12,2026-12-31T02:56:41Z,website_category,nonprofit,Nonprofit & Standards,block_gptbot_allow_oai_search,composite_policy,19675,18927,748,0,96.2,3.8,0.0,19886,2852,14.34
+2026-12,2026-12-31T02:56:41Z,website_category,hotels-lodging,Hotels & Resorts,GPTBot,training,7664,3648,313,3703,47.6,4.08,48.32,7491,2262,30.2
+2026-12,2026-12-31T02:56:41Z,website_category,hotels-lodging,Hotels & Resorts,ClaudeBot,training,7664,3648,291,3725,47.6,3.8,48.6,7491,2262,30.2
+2026-12,2026-12-31T02:56:41Z,website_category,hotels-lodging,Hotels & Resorts,CCBot,training,7664,3596,300,3768,46.92,3.91,49.16,7491,2262,30.2
+2026-12,2026-12-31T02:56:41Z,website_category,hotels-lodging,Hotels & Resorts,Google-Extended,training,7664,3659,265,3740,47.74,3.46,48.8,7491,2262,30.2
+2026-12,2026-12-31T02:56:41Z,website_category,hotels-lodging,Hotels & Resorts,Applebot-Extended,training,7664,3621,267,3776,47.25,3.48,49.27,7491,2262,30.2
+2026-12,2026-12-31T02:56:41Z,website_category,hotels-lodging,Hotels & Resorts,PerplexityBot,search,7664,3831,27,3806,49.99,0.35,49.66,7491,2262,30.2
+2026-12,2026-12-31T02:56:41Z,website_category,hotels-lodging,Hotels & Resorts,OAI-SearchBot,search,7664,3803,23,3838,49.62,0.3,50.08,7491,2262,30.2
+2026-12,2026-12-31T02:56:41Z,website_category,hotels-lodging,Hotels & Resorts,block_any_ai_bot,composite_policy,7664,7319,345,0,95.5,4.5,0.0,7491,2262,30.2
+2026-12,2026-12-31T02:56:41Z,website_category,hotels-lodging,Hotels & Resorts,block_all5_training,composite_policy,7664,7422,242,0,96.84,3.16,0.0,7491,2262,30.2
+2026-12,2026-12-31T02:56:41Z,website_category,hotels-lodging,Hotels & Resorts,block_gptbot_allow_oai_search,composite_policy,7664,7373,291,0,96.2,3.8,0.0,7491,2262,30.2
+2026-12,2026-12-31T02:56:41Z,website_category,consulting-agencies,Consulting & Agencies,GPTBot,training,15134,7466,593,7075,49.33,3.92,46.75,14558,5743,39.45
+2026-12,2026-12-31T02:56:41Z,website_category,consulting-agencies,Consulting & Agencies,ClaudeBot,training,15134,7446,541,7147,49.2,3.57,47.22,14558,5743,39.45
+2026-12,2026-12-31T02:56:41Z,website_category,consulting-agencies,Consulting & Agencies,CCBot,training,15134,7218,604,7312,47.69,3.99,48.32,14558,5743,39.45
+2026-12,2026-12-31T02:56:41Z,website_category,consulting-agencies,Consulting & Agencies,Google-Extended,training,15134,7469,518,7147,49.35,3.42,47.22,14558,5743,39.45
+2026-12,2026-12-31T02:56:41Z,website_category,consulting-agencies,Consulting & Agencies,Applebot-Extended,training,15134,7272,529,7333,48.05,3.5,48.45,14558,5743,39.45
+2026-12,2026-12-31T02:56:41Z,website_category,consulting-agencies,Consulting & Agencies,PerplexityBot,search,15134,7691,86,7357,50.82,0.57,48.61,14558,5743,39.45
+2026-12,2026-12-31T02:56:41Z,website_category,consulting-agencies,Consulting & Agencies,OAI-SearchBot,search,15134,7632,67,7435,50.43,0.44,49.13,14558,5743,39.45
+2026-12,2026-12-31T02:56:41Z,website_category,consulting-agencies,Consulting & Agencies,block_any_ai_bot,composite_policy,15134,14442,692,0,95.43,4.57,0.0,14558,5743,39.45
+2026-12,2026-12-31T02:56:41Z,website_category,consulting-agencies,Consulting & Agencies,block_all5_training,composite_policy,15134,14689,445,0,97.06,2.94,0.0,14558,5743,39.45
+2026-12,2026-12-31T02:56:41Z,website_category,consulting-agencies,Consulting & Agencies,block_gptbot_allow_oai_search,composite_policy,15134,14608,526,0,96.52,3.48,0.0,14558,5743,39.45
+2026-12,2026-12-31T02:56:41Z,website_category,business-services,Business Services,GPTBot,training,16214,8014,629,7571,49.43,3.88,46.69,15625,6147,39.34
+2026-12,2026-12-31T02:56:41Z,website_category,business-services,Business Services,ClaudeBot,training,16214,7986,573,7655,49.25,3.53,47.21,15625,6147,39.34
+2026-12,2026-12-31T02:56:41Z,website_category,business-services,Business Services,CCBot,training,16214,7746,641,7827,47.77,3.95,48.27,15625,6147,39.34
+2026-12,2026-12-31T02:56:41Z,website_category,business-services,Business Services,Google-Extended,training,16214,8015,552,7647,49.43,3.4,47.16,15625,6147,39.34
+2026-12,2026-12-31T02:56:41Z,website_category,business-services,Business Services,Applebot-Extended,training,16214,7796,564,7854,48.08,3.48,48.44,15625,6147,39.34
+2026-12,2026-12-31T02:56:41Z,website_category,business-services,Business Services,PerplexityBot,search,16214,8238,93,7883,50.81,0.57,48.62,15625,6147,39.34
+2026-12,2026-12-31T02:56:41Z,website_category,business-services,Business Services,OAI-SearchBot,search,16214,8176,75,7963,50.43,0.46,49.11,15625,6147,39.34
+2026-12,2026-12-31T02:56:41Z,website_category,business-services,Business Services,block_any_ai_bot,composite_policy,16214,15476,738,0,95.45,4.55,0.0,15625,6147,39.34
+2026-12,2026-12-31T02:56:41Z,website_category,business-services,Business Services,block_all5_training,composite_policy,16214,15742,472,0,97.09,2.91,0.0,15625,6147,39.34
+2026-12,2026-12-31T02:56:41Z,website_category,business-services,Business Services,block_gptbot_allow_oai_search,composite_policy,16214,15660,554,0,96.58,3.42,0.0,15625,6147,39.34
