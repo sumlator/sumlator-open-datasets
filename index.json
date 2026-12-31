@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T02:47:02Z",
+  "generated_at": "2026-12-31T02:56:41Z",
   "period": "2026-12",
   "latest_period": "2026-12",
   "license": "CC BY 4.0",
@@ -564,12 +564,82 @@
           "sha256": "9277b6db4bb101ef78223edaeafb52a3f18949ba7d880559fabf4563e3d3a24a"
         }
       }
+    },
+    {
+      "slug": "ai-crawlers-and-llms-txt-6m-2026-12",
+      "title": "AI Crawler robots.txt Blocking & /llms.txt Policy Benchmark (2.31M Sites, Dec 2026)",
+      "description": "Aggregate robots.txt allow/disallow/unspecified rates for 7 major AI crawlers (GPTBot, ClaudeBot, CCBot, Google-Extended, Applebot-Extended, PerplexityBot, OAI-SearchBot), selective training-vs-search blocking policies, and /llms.txt responses across 2,309,562 checked domains (3,170,331 enriched) segmented by 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K) and 25 industry categories. Zero PII and zero individual domain names.",
+      "period": "2026-12",
+      "rows": 300,
+      "columns": [
+        "period",
+        "measured_at",
+        "segment_type",
+        "segment_slug",
+        "segment_name",
+        "bot_or_metric",
+        "bot_role",
+        "bots_checked",
+        "allow_count",
+        "disallow_count",
+        "unspecified_count",
+        "allow_pct",
+        "disallow_pct",
+        "unspecified_pct",
+        "llms_txt_checked",
+        "llms_txt_count",
+        "llms_txt_pct"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-31T02:56:41Z",
+      "methodology": {
+        "total_enriched_domains": 3170331,
+        "ai_bots_checked_all": 2309562,
+        "ai_bots_checked_top_10k": 4496,
+        "ai_bots_checked_top_1k": 572,
+        "llms_txt_checked_all": 2446438,
+        "llms_txt_positive_all": 430388,
+        "categories_included": 25,
+        "caveats": [
+          "robots.txt directives are evaluated statically per user-agent rule without WAF/Cloudflare Bot Fight Mode runtime enforcement (which can block crawlers even when robots.txt says allow/unspecified).",
+          "A significant share of /llms.txt positive responses (17.59% overall) reflects soft-200 SPA/CMS fallback pages or Cloudflare managed responses unless filtered by strict Markdown Content-Type and heading heuristics; interpret /llms.txt counts as HTTP-200 non-HTML/text-eligible presence per crawler check, not guaranteed hand-curated llms.txt files.",
+          "Seven canonical AI bots are tracked in domain_tech_cache.ai_bots: GPTBot, ClaudeBot, CCBot, Google-Extended, Applebot-Extended, PerplexityBot, OAI-SearchBot.",
+          "Zero individual domain names, zero PII."
+        ]
+      },
+      "files": {
+        "parquet": {
+          "filename": "ai-crawlers-and-llms-txt-6m-2026-12.parquet",
+          "relative_path": "2026-12/ai-crawlers-and-llms-txt-6m-2026-12.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 10791,
+          "sha256": "83c4e2669477f99c6b7e8ac8dd2c4f67f034887da52ca884aa29f86b46f5461b"
+        },
+        "csv": {
+          "filename": "ai-crawlers-and-llms-txt-6m-2026-12.csv",
+          "relative_path": "2026-12/ai-crawlers-and-llms-txt-6m-2026-12.csv",
+          "format": "csv",
+          "mime": "text/csv",
+          "size_bytes": 46497,
+          "sha256": "476f8af25ba502e4b75b0e4c8651b610bb857bc0afe3d1fc05dc8467fcbf6333"
+        },
+        "csv_gz": {
+          "filename": "ai-crawlers-and-llms-txt-6m-2026-12.csv.gz",
+          "relative_path": "2026-12/ai-crawlers-and-llms-txt-6m-2026-12.csv.gz",
+          "format": "csv.gz",
+          "mime": "application/gzip",
+          "size_bytes": 7693,
+          "sha256": "055d07c828a338d81efbfd767694cdf67671018a7fc8c067e82f83dbd0717c91"
+        }
+      }
     }
   ],
   "archives": [
     {
       "period": "2026-12",
-      "generated_at": "2026-12-31T02:47:02Z",
+      "generated_at": "2026-12-31T02:56:41Z",
       "datasets": [
         {
           "slug": "top-100k-rankings",
@@ -1126,6 +1196,76 @@
               "mime": "application/gzip",
               "size_bytes": 13913,
               "sha256": "9277b6db4bb101ef78223edaeafb52a3f18949ba7d880559fabf4563e3d3a24a"
+            }
+          }
+        },
+        {
+          "slug": "ai-crawlers-and-llms-txt-6m-2026-12",
+          "title": "AI Crawler robots.txt Blocking & /llms.txt Policy Benchmark (2.31M Sites, Dec 2026)",
+          "description": "Aggregate robots.txt allow/disallow/unspecified rates for 7 major AI crawlers (GPTBot, ClaudeBot, CCBot, Google-Extended, Applebot-Extended, PerplexityBot, OAI-SearchBot), selective training-vs-search blocking policies, and /llms.txt responses across 2,309,562 checked domains (3,170,331 enriched) segmented by 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K) and 25 industry categories. Zero PII and zero individual domain names.",
+          "period": "2026-12",
+          "rows": 300,
+          "columns": [
+            "period",
+            "measured_at",
+            "segment_type",
+            "segment_slug",
+            "segment_name",
+            "bot_or_metric",
+            "bot_role",
+            "bots_checked",
+            "allow_count",
+            "disallow_count",
+            "unspecified_count",
+            "allow_pct",
+            "disallow_pct",
+            "unspecified_pct",
+            "llms_txt_checked",
+            "llms_txt_count",
+            "llms_txt_pct"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-31T02:56:41Z",
+          "methodology": {
+            "total_enriched_domains": 3170331,
+            "ai_bots_checked_all": 2309562,
+            "ai_bots_checked_top_10k": 4496,
+            "ai_bots_checked_top_1k": 572,
+            "llms_txt_checked_all": 2446438,
+            "llms_txt_positive_all": 430388,
+            "categories_included": 25,
+            "caveats": [
+              "robots.txt directives are evaluated statically per user-agent rule without WAF/Cloudflare Bot Fight Mode runtime enforcement (which can block crawlers even when robots.txt says allow/unspecified).",
+              "A significant share of /llms.txt positive responses (17.59% overall) reflects soft-200 SPA/CMS fallback pages or Cloudflare managed responses unless filtered by strict Markdown Content-Type and heading heuristics; interpret /llms.txt counts as HTTP-200 non-HTML/text-eligible presence per crawler check, not guaranteed hand-curated llms.txt files.",
+              "Seven canonical AI bots are tracked in domain_tech_cache.ai_bots: GPTBot, ClaudeBot, CCBot, Google-Extended, Applebot-Extended, PerplexityBot, OAI-SearchBot.",
+              "Zero individual domain names, zero PII."
+            ]
+          },
+          "files": {
+            "parquet": {
+              "filename": "ai-crawlers-and-llms-txt-6m-2026-12.parquet",
+              "relative_path": "2026-12/ai-crawlers-and-llms-txt-6m-2026-12.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 10791,
+              "sha256": "83c4e2669477f99c6b7e8ac8dd2c4f67f034887da52ca884aa29f86b46f5461b"
+            },
+            "csv": {
+              "filename": "ai-crawlers-and-llms-txt-6m-2026-12.csv",
+              "relative_path": "2026-12/ai-crawlers-and-llms-txt-6m-2026-12.csv",
+              "format": "csv",
+              "mime": "text/csv",
+              "size_bytes": 46497,
+              "sha256": "476f8af25ba502e4b75b0e4c8651b610bb857bc0afe3d1fc05dc8467fcbf6333"
+            },
+            "csv_gz": {
+              "filename": "ai-crawlers-and-llms-txt-6m-2026-12.csv.gz",
+              "relative_path": "2026-12/ai-crawlers-and-llms-txt-6m-2026-12.csv.gz",
+              "format": "csv.gz",
+              "mime": "application/gzip",
+              "size_bytes": 7693,
+              "sha256": "055d07c828a338d81efbfd767694cdf67671018a7fc8c067e82f83dbd0717c91"
             }
           }
         }
