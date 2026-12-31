@@ -114,6 +114,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
 
 ## Companion Open Tools & Live Access
 
+- **Column-by-Column Schema Dictionary (15 Datasets, 204,172 Rows, 308 Columns):** [`SCHEMA.md`](./SCHEMA.md) (live DuckDB `DESCRIBE` + SHA-256 + 15 copy-paste 1-liners)
 - **10-Query Live-Tested DuckDB SQL Cookbook:** [`queries/README.md`](./queries/README.md) · [`queries/top_10_web_intel_queries.sql`](./queries/top_10_web_intel_queries.sql) (10 reproducible HTTPS Parquet queries executed live across 10 datasets)
 - **Interactive Open-Data Portal (GitHub Pages):** https://tqpqpqp.github.io/sumlator-open-datasets/
 - **Web Datasets & Methodology:** https://sumlator.com/datasets
@@ -146,6 +147,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
   - [1-Click Importable OPML 2.0 Bundle (`sumlator-feeds.opml` — 5 Live RSS Feeds)](https://gist.github.com/tqpqpqp/1b63998405be11406ac002b2c7c39a60)
   - [Vietnamese Developer, SEO & DevOps Web-Intel Cheat Sheet (`14.659` VN Sites, VI)](https://gist.github.com/tqpqpqp/2a4f8645de59cc6dbff21825db0d2d6d)
   - [5 Zero-Login Web Intelligence Workflows (Competitor, B2B, AppSec, Recon, MCP)](https://gist.github.com/tqpqpqp/16caebe0c90a852b4bfc8c56bfc91a78)
+  - [15-Dataset Column-by-Column DuckDB Schema Dictionary (`204,172` Rows, `308` Cols)](https://gist.github.com/tqpqpqp/32587ff51da0748f4ae6fc363d26bde0)
 
 ## Citation
 
