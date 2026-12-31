@@ -140,6 +140,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
   - [6-Client Zero-Auth MCP Setup Pack (Claude Code, Desktop, Cursor, Windsurf, VS Code, Gemini CLI)](https://gist.github.com/tqpqpqp/4b8884ecb35ace6c0479d9505ac42635)
   - [Global 80-TLD Security & Tech Stack Benchmark (19.39M Domains)](https://gist.github.com/tqpqpqp/8af59469c34669f4106436ecf1843aca)
   - [6M DNS, SPF/DMARC & TLS CA Duopoly Cheat Sheet](https://gist.github.com/tqpqpqp/3be946eb302d33c08f6309d09b5b8a41)
+  - [1-Year Tech Migrations & E-Commerce Security Benchmark (3.80M Sites)](https://gist.github.com/tqpqpqp/1cf13ace84fb0e2beda9d7b229655d0e)
 
 ## Citation
 
