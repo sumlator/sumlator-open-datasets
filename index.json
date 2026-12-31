@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T13:45:00Z",
+  "generated_at": "2026-12-31T15:30:00Z",
   "period": "2026-12",
   "latest_period": "2026-12",
   "license": "CC BY 4.0",
@@ -1335,12 +1335,165 @@
           "sha256": "8b0d25dd3434ed8f9eefea2966d594ecd2cae6791647e5ab7f4ea8ea59249a7e"
         }
       }
+    },
+    {
+      "slug": "infra-spof-concentration-6m-2026-12",
+      "title": "Global 4-Layer Web Infrastructure Single-Point-of-Failure (SPOF) & Vendor Concentration Index (6.58M Domains, Dec 2026)",
+      "description": "Herfindahl-Hirschman Index (HHI), dual-layer Cloudflare/AWS SPOF rates, enterprise email duopoly splits (Microsoft 365 vs Google Workspace), and US Big-4 dependency across 4 independent infrastructure layers (DNS, Hosting, Email, TLS CA) over 6,575,053 DNS-probed domains (517,720 domains with all 4 layers classified). Provides 85 rows × 39 typed columns across 4 tidy record_type views: country_spof (40), industry_spof (30), layer_correlation (10), and rank_tier_spof (5). Strictly aggregate; zero PII and zero domain lists.",
+      "period": "2026-12",
+      "rows": 85,
+      "columns": [
+        "record_type",
+        "cohort_key",
+        "cohort_label",
+        "total_dns_domains",
+        "dns_classified_n",
+        "host_classified_n",
+        "email_classified_n",
+        "tls_classified_n",
+        "all4_classified_n",
+        "dns_hhi",
+        "dns_top1_provider",
+        "dns_cr1_pct",
+        "dns_cr3_pct",
+        "host_hhi",
+        "host_top1_provider",
+        "host_cr1_pct",
+        "host_cr3_pct",
+        "email_hhi",
+        "email_top1_provider",
+        "email_cr1_pct",
+        "email_cr3_pct",
+        "tls_hhi",
+        "tls_top1_provider",
+        "tls_cr1_pct",
+        "tls_cr3_pct",
+        "mean_4layer_hhi",
+        "email_m365_pct",
+        "email_gws_pct",
+        "email_duopoly_pct",
+        "cf_dns_and_host_spof_pct",
+        "aws_dns_and_host_spof_pct",
+        "big4_any_layer_all4_pct",
+        "big4_2plus_layers_all4_pct",
+        "zero_big4_sovereign_all4_pct",
+        "corr_pair_n",
+        "corr_p_target_given_source_pct",
+        "corr_p_source_given_target_pct",
+        "corr_lift",
+        "notes"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-31T14:42:25Z",
+      "methodology": {
+        "total_dns_signals_scanned": 6575053,
+        "all4_layers_classified_domains": 517720,
+        "us_big4_any_layer_all4_pct": 94.2,
+        "cf_dns_and_host_spof_domains": 1075928,
+        "zero_pii": true,
+        "zero_domain_names": true,
+        "zero_per_cve_domain_lists": true,
+        "cwe_1236_formula_safe": true,
+        "caveats": [
+          "HHI is computed on the 0-10,000 scale over classified providers per layer (DOJ/FTC highly concentrated threshold > 2,500).",
+          "country_spof uses authoritative non-Anycast primary_country attribution rather than raw IP geolocation.",
+          "all4_classified_n is small in top_1k (3) and top_10k (31); use top_100k (3,334), top_1m (26,992), all_dns_corpus (517,720), and country/industry cohorts for 4-layer Big-4 dependency."
+        ]
+      },
+      "files": {
+        "parquet": {
+          "filename": "infra-spof-concentration-6m-2026-12.parquet",
+          "relative_path": "2026-12/infra-spof-concentration-6m-2026-12.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 18185,
+          "sha256": "3bbd8c8762a932ad4d9ae9331f013968639459dc7fb9787ea06fae193d3d794d"
+        },
+        "csv": {
+          "filename": "infra-spof-concentration-6m-2026-12.csv",
+          "relative_path": "2026-12/infra-spof-concentration-6m-2026-12.csv",
+          "format": "csv",
+          "mime": "text/csv",
+          "size_bytes": 22468,
+          "sha256": "aa335aa6a4933987143c870d7a3dc5c24bb2fb6a9f20a61f2edd11a2bf1c75e2"
+        }
+      }
+    },
+    {
+      "slug": "gdpr-cmp-analytics-adtech-density-4m-2026-12",
+      "title": "Global Analytics, Ad-Tech & Cookie Consent CMP Privacy-Compliance Benchmark (4.37M Reachable Sites, Dec 2026)",
+      "description": "Empirical privacy-compliance and tracker-density benchmark across 4,370,250 live reachable websites (HTTP 200-399) spanning 6 regulatory jurisdictions (EU/EEA GDPR, UK GDPR, US, APAC, LATAM, RoW), 40 non-Anycast countries, 30 industries, 5 rank tiers, and 9 CMP vendors. Measures the 11.4x EU-vs-APAC CMP divide, 67.0% EU pre-consent static GA/GTM presence (with Consent Mode v2 runtime caveat), DACH/France privacy-first analytics surge (Matomo/Plausible/Umami/Fathom/PostHog), OneTrust Top-10K dominance, and 58x programmatic SSP gap between news and government. Provides 90 rows × 25 typed columns. Strictly aggregate; zero PII and zero domain lists.",
+      "period": "2026-12",
+      "rows": 90,
+      "columns": [
+        "record_type",
+        "cohort_key",
+        "cohort_label",
+        "jurisdiction_group",
+        "reachable_sites",
+        "top_10k_sites",
+        "ga_or_gtm_pct",
+        "any_mainstream_analytics_pct",
+        "privacy_first_analytics_pct",
+        "matomo_pct",
+        "plausible_pct",
+        "any_ad_network_pct",
+        "programmatic_ssp_pct",
+        "meta_pixel_pct",
+        "mean_ad_networks_on_ad_sites",
+        "any_cmp_pct",
+        "top_cmp_vendor",
+        "top_cmp_share_of_cmp_pct",
+        "cmp_with_raw_ga_gtm_pct",
+        "trackers_without_cmp_pct",
+        "median_page_kb",
+        "eu_eea_share_pct",
+        "us_share_pct",
+        "median_global_rank",
+        "notes"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-31T15:01:05Z",
+      "methodology": {
+        "total_reachable_sites": 4370250,
+        "eu_eea_cmp_pct": 15.84,
+        "apac_cmp_pct": 1.39,
+        "eu_cmp_with_raw_ga_gtm_pct": 67.0,
+        "zero_pii": true,
+        "zero_domain_names": true,
+        "zero_per_cve_domain_lists": true,
+        "cwe_1236_formula_safe": true,
+        "caveats": [
+          "cmp_with_raw_ga_gtm_pct measures static initial-HTML presence of GA/GTM tags; sites may still use Google Consent Mode v2 default-denied gating at JS runtime.",
+          "country_privacy_index uses authoritative non-Anycast primary_country attribution."
+        ]
+      },
+      "files": {
+        "parquet": {
+          "filename": "gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet",
+          "relative_path": "2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 12308,
+          "sha256": "cb3ad85d2fe8fd002ac1d44f296c326670d109b64faf0a9963ebd7d2c5f9b5c4"
+        },
+        "csv": {
+          "filename": "gdpr-cmp-analytics-adtech-density-4m-2026-12.csv",
+          "relative_path": "2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.csv",
+          "format": "csv",
+          "mime": "text/csv",
+          "size_bytes": 15647,
+          "sha256": "debc72f47e8d205c6e98456566191e1ae13d2713da4b6a405e128dfcee08e6a2"
+        }
+      }
     }
   ],
   "archives": [
     {
       "period": "2026-12",
-      "generated_at": "2026-12-31T13:45:00Z",
+      "generated_at": "2026-12-31T15:30:00Z",
       "datasets": [
         {
           "slug": "top-100k-rankings",
@@ -2668,6 +2821,159 @@
               "mime": "text/csv",
               "size_bytes": 46980,
               "sha256": "8b0d25dd3434ed8f9eefea2966d594ecd2cae6791647e5ab7f4ea8ea59249a7e"
+            }
+          }
+        },
+        {
+          "slug": "infra-spof-concentration-6m-2026-12",
+          "title": "Global 4-Layer Web Infrastructure Single-Point-of-Failure (SPOF) & Vendor Concentration Index (6.58M Domains, Dec 2026)",
+          "description": "Herfindahl-Hirschman Index (HHI), dual-layer Cloudflare/AWS SPOF rates, enterprise email duopoly splits (Microsoft 365 vs Google Workspace), and US Big-4 dependency across 4 independent infrastructure layers (DNS, Hosting, Email, TLS CA) over 6,575,053 DNS-probed domains (517,720 domains with all 4 layers classified). Provides 85 rows × 39 typed columns across 4 tidy record_type views: country_spof (40), industry_spof (30), layer_correlation (10), and rank_tier_spof (5). Strictly aggregate; zero PII and zero domain lists.",
+          "period": "2026-12",
+          "rows": 85,
+          "columns": [
+            "record_type",
+            "cohort_key",
+            "cohort_label",
+            "total_dns_domains",
+            "dns_classified_n",
+            "host_classified_n",
+            "email_classified_n",
+            "tls_classified_n",
+            "all4_classified_n",
+            "dns_hhi",
+            "dns_top1_provider",
+            "dns_cr1_pct",
+            "dns_cr3_pct",
+            "host_hhi",
+            "host_top1_provider",
+            "host_cr1_pct",
+            "host_cr3_pct",
+            "email_hhi",
+            "email_top1_provider",
+            "email_cr1_pct",
+            "email_cr3_pct",
+            "tls_hhi",
+            "tls_top1_provider",
+            "tls_cr1_pct",
+            "tls_cr3_pct",
+            "mean_4layer_hhi",
+            "email_m365_pct",
+            "email_gws_pct",
+            "email_duopoly_pct",
+            "cf_dns_and_host_spof_pct",
+            "aws_dns_and_host_spof_pct",
+            "big4_any_layer_all4_pct",
+            "big4_2plus_layers_all4_pct",
+            "zero_big4_sovereign_all4_pct",
+            "corr_pair_n",
+            "corr_p_target_given_source_pct",
+            "corr_p_source_given_target_pct",
+            "corr_lift",
+            "notes"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-31T14:42:25Z",
+          "methodology": {
+            "total_dns_signals_scanned": 6575053,
+            "all4_layers_classified_domains": 517720,
+            "us_big4_any_layer_all4_pct": 94.2,
+            "cf_dns_and_host_spof_domains": 1075928,
+            "zero_pii": true,
+            "zero_domain_names": true,
+            "zero_per_cve_domain_lists": true,
+            "cwe_1236_formula_safe": true,
+            "caveats": [
+              "HHI is computed on the 0-10,000 scale over classified providers per layer (DOJ/FTC highly concentrated threshold > 2,500).",
+              "country_spof uses authoritative non-Anycast primary_country attribution rather than raw IP geolocation.",
+              "all4_classified_n is small in top_1k (3) and top_10k (31); use top_100k (3,334), top_1m (26,992), all_dns_corpus (517,720), and country/industry cohorts for 4-layer Big-4 dependency."
+            ]
+          },
+          "files": {
+            "parquet": {
+              "filename": "infra-spof-concentration-6m-2026-12.parquet",
+              "relative_path": "2026-12/infra-spof-concentration-6m-2026-12.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 18185,
+              "sha256": "3bbd8c8762a932ad4d9ae9331f013968639459dc7fb9787ea06fae193d3d794d"
+            },
+            "csv": {
+              "filename": "infra-spof-concentration-6m-2026-12.csv",
+              "relative_path": "2026-12/infra-spof-concentration-6m-2026-12.csv",
+              "format": "csv",
+              "mime": "text/csv",
+              "size_bytes": 22468,
+              "sha256": "aa335aa6a4933987143c870d7a3dc5c24bb2fb6a9f20a61f2edd11a2bf1c75e2"
+            }
+          }
+        },
+        {
+          "slug": "gdpr-cmp-analytics-adtech-density-4m-2026-12",
+          "title": "Global Analytics, Ad-Tech & Cookie Consent CMP Privacy-Compliance Benchmark (4.37M Reachable Sites, Dec 2026)",
+          "description": "Empirical privacy-compliance and tracker-density benchmark across 4,370,250 live reachable websites (HTTP 200-399) spanning 6 regulatory jurisdictions (EU/EEA GDPR, UK GDPR, US, APAC, LATAM, RoW), 40 non-Anycast countries, 30 industries, 5 rank tiers, and 9 CMP vendors. Measures the 11.4x EU-vs-APAC CMP divide, 67.0% EU pre-consent static GA/GTM presence (with Consent Mode v2 runtime caveat), DACH/France privacy-first analytics surge (Matomo/Plausible/Umami/Fathom/PostHog), OneTrust Top-10K dominance, and 58x programmatic SSP gap between news and government. Provides 90 rows × 25 typed columns. Strictly aggregate; zero PII and zero domain lists.",
+          "period": "2026-12",
+          "rows": 90,
+          "columns": [
+            "record_type",
+            "cohort_key",
+            "cohort_label",
+            "jurisdiction_group",
+            "reachable_sites",
+            "top_10k_sites",
+            "ga_or_gtm_pct",
+            "any_mainstream_analytics_pct",
+            "privacy_first_analytics_pct",
+            "matomo_pct",
+            "plausible_pct",
+            "any_ad_network_pct",
+            "programmatic_ssp_pct",
+            "meta_pixel_pct",
+            "mean_ad_networks_on_ad_sites",
+            "any_cmp_pct",
+            "top_cmp_vendor",
+            "top_cmp_share_of_cmp_pct",
+            "cmp_with_raw_ga_gtm_pct",
+            "trackers_without_cmp_pct",
+            "median_page_kb",
+            "eu_eea_share_pct",
+            "us_share_pct",
+            "median_global_rank",
+            "notes"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-31T15:01:05Z",
+          "methodology": {
+            "total_reachable_sites": 4370250,
+            "eu_eea_cmp_pct": 15.84,
+            "apac_cmp_pct": 1.39,
+            "eu_cmp_with_raw_ga_gtm_pct": 67.0,
+            "zero_pii": true,
+            "zero_domain_names": true,
+            "zero_per_cve_domain_lists": true,
+            "cwe_1236_formula_safe": true,
+            "caveats": [
+              "cmp_with_raw_ga_gtm_pct measures static initial-HTML presence of GA/GTM tags; sites may still use Google Consent Mode v2 default-denied gating at JS runtime.",
+              "country_privacy_index uses authoritative non-Anycast primary_country attribution."
+            ]
+          },
+          "files": {
+            "parquet": {
+              "filename": "gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet",
+              "relative_path": "2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 12308,
+              "sha256": "cb3ad85d2fe8fd002ac1d44f296c326670d109b64faf0a9963ebd7d2c5f9b5c4"
+            },
+            "csv": {
+              "filename": "gdpr-cmp-analytics-adtech-density-4m-2026-12.csv",
+              "relative_path": "2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.csv",
+              "format": "csv",
+              "mime": "text/csv",
+              "size_bytes": 15647,
+              "sha256": "debc72f47e8d205c6e98456566191e1ae13d2713da4b6a405e128dfcee08e6a2"
             }
           }
         }

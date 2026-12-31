@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 740" width="1240" height="740" role="img" aria-label="Global GDPR Cookie CMP, Privacy-First Analytics and Ad-Tech Density Across 4.37M Reachable Sites">
+  <style>
+    .bg { fill: #ffffff; }
+    .card { fill: #fafafa; stroke: #d4d4d8; stroke-width: 1; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 21px; font-weight: 700; fill: #09090b; }
+    .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 12.5px; fill: #52525b; }
+    .sec-head { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 13.5px; font-weight: 700; fill: #18181b; }
+    .sec-sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 11px; fill: #71717a; }
+    .lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 11.2px; font-weight: 600; fill: #18181b; }
+    .lbl-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.6px; fill: #71717a; }
+    .val { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.2px; font-weight: 600; fill: #18181b; }
+    .axis { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; fill: #71717a; }
+    .footer { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; fill: #52525b; }
+    .grid { stroke: #e4e4e7; stroke-width: 1; }
+    .bar-track { fill: #f4f4f5; }
+    .badge-bg { fill: #f4f4f5; stroke: #d4d4d8; stroke-width: 1; }
+  </style>
+  <rect class="bg" x="0" y="0" width="1240" height="740"/>
+  <rect x="0" y="0" width="1240" height="4" fill="#09090b"/>
+  <text class="title" x="32" y="38">The 11.4x GDPR Divide: Cookie CMPs, Privacy Analytics &amp; Ad-Tech</text>
+  <text class="subtitle" x="32" y="58">N = 4,370,250 reachable websites (HTTP 200-399) | Non-Anycast country attribution | Dataset #20 Milestone (2026-12-31)</text>
+  <rect class="badge-bg" x="955" y="18" width="253" height="44" rx="4"/>
+  <text class="lbl" x="969" y="36">EU/EEA GDPR vs. APAC Gap</text>
+  <text class="lbl-sub" x="969" y="52">CMP 15.8% vs 1.4% | Raw GA w/ CMP 67%</text>
+  <rect class="card" x="32" y="76" width="608" height="616" rx="6"/>
+  <text class="sec-head" x="50" y="102">A. Cookie CMP vs. Privacy-First Analytics Across 12 Countries</text>
+  <text class="sec-sub" x="50" y="119">Black: Cookie CMP % (top local vendor) | Gray: Privacy Analytics % (Matomo/Plausible/Umami)</text>
+  <rect x="50" y="129" width="12" height="9" rx="1" fill="#09090b"/>
+  <text class="axis" x="67" y="138">Cookie CMP % (0-35%)</text>
+  <rect x="215" y="129" width="12" height="9" rx="1" fill="#71717a"/>
+  <text class="axis" x="232" y="138">Privacy-First Analytics %</text>
+  <text class="axis" x="458" y="138">CMP % / PrivAna %</text>
+  <line class="grid" x1="200.0" y1="150" x2="200.0" y2="662"/>
+  <text class="axis" x="200.0" y="678" text-anchor="middle">0%</text>
+  <line class="grid" x1="270.3" y1="150" x2="270.3" y2="662"/>
+  <text class="axis" x="270.3" y="678" text-anchor="middle">10%</text>
+  <line class="grid" x1="340.6" y1="150" x2="340.6" y2="662"/>
+  <text class="axis" x="340.6" y="678" text-anchor="middle">20%</text>
+  <line class="grid" x1="410.9" y1="150" x2="410.9" y2="662"/>
+  <text class="axis" x="410.9" y="678" text-anchor="middle">30%</text>
+  <text class="lbl" x="50" y="169">Italy (IT)</text>
+  <text class="lbl-sub" x="50" y="182">top: Iubenda</text>
+  <rect class="bar-track" x="200" y="159" width="246" height="10" rx="1"/>
+  <rect fill="#09090b" x="200" y="159" width="225.5" height="10" rx="1"/>
+  <rect class="bar-track" x="200" y="172" width="246" height="9" rx="1"/>
+  <rect fill="#71717a" x="200" y="172" width="35.6" height="9" rx="1"/>
+  <text class="val" x="458" y="175">32.08% /  5.06%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="194" x2="622" y2="194"/>
+  <text class="lbl" x="50" y="211">Denmark (DK)</text>
+  <text class="lbl-sub" x="50" y="224">top: Cookiebot</text>
+  <rect class="bar-track" x="200" y="201" width="246" height="10" rx="1"/>
+  <rect fill="#09090b" x="200" y="201" width="155.3" height="10" rx="1"/>
+  <rect class="bar-track" x="200" y="214" width="246" height="9" rx="1"/>
+  <rect fill="#71717a" x="200" y="214" width="39.7" height="9" rx="1"/>
+  <text class="val" x="458" y="217">22.09% /  5.65%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="236" x2="622" y2="236"/>
+  <text class="lbl" x="50" y="253">Spain (ES)</text>
+  <text class="lbl-sub" x="50" y="266">top: Complianz</text>
+  <rect class="bar-track" x="200" y="243" width="246" height="10" rx="1"/>
+  <rect fill="#09090b" x="200" y="243" width="125.6" height="10" rx="1"/>
+  <rect class="bar-track" x="200" y="256" width="246" height="9" rx="1"/>
+  <rect fill="#71717a" x="200" y="256" width="20.2" height="9" rx="1"/>
+  <text class="val" x="458" y="259">17.87% /  2.87%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="278" x2="622" y2="278"/>
+  <text class="lbl" x="50" y="295">Sweden (SE)</text>
+  <text class="lbl-sub" x="50" y="308">top: Cookiebot</text>
+  <rect class="bar-track" x="200" y="285" width="246" height="10" rx="1"/>
+  <rect fill="#09090b" x="200" y="285" width="119.3" height="10" rx="1"/>
+  <rect class="bar-track" x="200" y="298" width="246" height="9" rx="1"/>
+  <rect fill="#71717a" x="200" y="298" width="31.1" height="9" rx="1"/>
+  <text class="val" x="458" y="301">16.97% /  4.42%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="320" x2="622" y2="320"/>
+  <text class="lbl" x="50" y="337">Germany (DE)</text>
+  <text class="lbl-sub" x="50" y="350">top: Usercentrics</text>
+  <rect class="bar-track" x="200" y="327" width="246" height="10" rx="1"/>
+  <rect fill="#09090b" x="200" y="327" width="118.8" height="10" rx="1"/>
+  <rect class="bar-track" x="200" y="340" width="246" height="9" rx="1"/>
+  <rect fill="#71717a" x="200" y="340" width="71.4" height="9" rx="1"/>
+  <text class="val" x="458" y="343">16.90% / 10.16%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="362" x2="622" y2="362"/>
+  <text class="lbl" x="50" y="379">Austria (AT)</text>
+  <text class="lbl-sub" x="50" y="392">top: Borlabs Cookie</text>
+  <rect class="bar-track" x="200" y="369" width="246" height="10" rx="1"/>
+  <rect fill="#09090b" x="200" y="369" width="113.5" height="10" rx="1"/>
+  <rect class="bar-track" x="200" y="382" width="246" height="9" rx="1"/>
+  <rect fill="#71717a" x="200" y="382" width="109.9" height="9" rx="1"/>
+  <text class="val" x="458" y="385">16.15% / 15.64%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="404" x2="622" y2="404"/>
+  <text class="lbl" x="50" y="421">UK (GB)</text>
+  <text class="lbl-sub" x="50" y="434">top: CookieYes</text>
+  <rect class="bar-track" x="200" y="411" width="246" height="10" rx="1"/>
+  <rect fill="#09090b" x="200" y="411" width="97.3" height="10" rx="1"/>
+  <rect class="bar-track" x="200" y="424" width="246" height="9" rx="1"/>
+  <rect fill="#71717a" x="200" y="424" width="22.1" height="9" rx="1"/>
+  <text class="val" x="458" y="427">13.85% /  3.14%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="446" x2="622" y2="446"/>
+  <text class="lbl" x="50" y="463">France (FR)</text>
+  <text class="lbl-sub" x="50" y="476">top: Complianz</text>
+  <rect class="bar-track" x="200" y="453" width="246" height="10" rx="1"/>
+  <rect fill="#09090b" x="200" y="453" width="73.7" height="10" rx="1"/>
+  <rect class="bar-track" x="200" y="466" width="246" height="9" rx="1"/>
+  <rect fill="#71717a" x="200" y="466" width="70.8" height="9" rx="1"/>
+  <text class="val" x="458" y="469">10.48% / 10.08%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="488" x2="622" y2="488"/>
+  <text class="lbl" x="50" y="505">United States (US)</text>
+  <text class="lbl-sub" x="50" y="518">top: OneTrust</text>
+  <rect class="bar-track" x="200" y="495" width="246" height="10" rx="1"/>
+  <rect fill="#09090b" x="200" y="495" width="52.2" height="10" rx="1"/>
+  <rect class="bar-track" x="200" y="508" width="246" height="9" rx="1"/>
+  <rect fill="#71717a" x="200" y="508" width="16.0" height="9" rx="1"/>
+  <text class="val" x="458" y="511"> 7.42% /  2.28%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="530" x2="622" y2="530"/>
+  <text class="lbl" x="50" y="547">Brazil (BR)</text>
+  <text class="lbl-sub" x="50" y="560">top: CookieYes</text>
+  <rect class="bar-track" x="200" y="537" width="246" height="10" rx="1"/>
+  <rect fill="#09090b" x="200" y="537" width="22.3" height="10" rx="1"/>
+  <rect class="bar-track" x="200" y="550" width="246" height="9" rx="1"/>
+  <rect fill="#71717a" x="200" y="550" width="8.6" height="9" rx="1"/>
+  <text class="val" x="458" y="553"> 3.17% /  1.23%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="572" x2="622" y2="572"/>
+  <text class="lbl" x="50" y="589">Japan (JP)</text>
+  <text class="lbl-sub" x="50" y="602">top: OneTrust</text>
+  <rect class="bar-track" x="200" y="579" width="246" height="10" rx="1"/>
+  <rect fill="#09090b" x="200" y="579" width="6.0" height="10" rx="1"/>
+  <rect class="bar-track" x="200" y="592" width="246" height="9" rx="1"/>
+  <rect fill="#71717a" x="200" y="592" width="3.2" height="9" rx="1"/>
+  <text class="val" x="458" y="595"> 0.86% /  0.45%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="614" x2="622" y2="614"/>
+  <text class="lbl" x="50" y="631">Vietnam (VN)</text>
+  <text class="lbl-sub" x="50" y="644">top: CookieYes</text>
+  <rect class="bar-track" x="200" y="621" width="246" height="10" rx="1"/>
+  <rect fill="#09090b" x="200" y="621" width="4.6" height="10" rx="1"/>
+  <rect class="bar-track" x="200" y="634" width="246" height="9" rx="1"/>
+  <rect fill="#71717a" x="200" y="634" width="5.9" height="9" rx="1"/>
+  <text class="val" x="458" y="637"> 0.66% /  0.84%</text>
+  <rect class="card" x="660" y="76" width="548" height="298" rx="6"/>
+  <text class="sec-head" x="678" y="102">B. Jurisdictions: Trackers Without CMP vs. CMP w/ Raw GA/GTM</text>
+  <text class="sec-sub" x="678" y="119">Black: Trackers w/o CMP % | Gray: CMP sites still embedding GA/GTM in raw HTML %</text>
+  <line class="grid" x1="804.0" y1="136" x2="804.0" y2="342"/>
+  <text class="axis" x="804.0" y="358" text-anchor="middle">0%</text>
+  <line class="grid" x1="863.0" y1="136" x2="863.0" y2="342"/>
+  <text class="axis" x="863.0" y="358" text-anchor="middle">25%</text>
+  <line class="grid" x1="922.0" y1="136" x2="922.0" y2="342"/>
+  <text class="axis" x="922.0" y="358" text-anchor="middle">50%</text>
+  <line class="grid" x1="981.0" y1="136" x2="981.0" y2="342"/>
+  <text class="axis" x="981.0" y="358" text-anchor="middle">75%</text>
+  <line class="grid" x1="1040.0" y1="136" x2="1040.0" y2="342"/>
+  <text class="axis" x="1040.0" y="358" text-anchor="middle">100%</text>
+  <text class="lbl" x="678" y="158">EU/EEA (GDPR)</text>
+  <rect class="bar-track" x="804" y="145" width="236" height="9" rx="1"/>
+  <rect fill="#09090b" x="804" y="145" width="186.8" height="9" rx="1"/>
+  <rect class="bar-track" x="804" y="156" width="236" height="9" rx="1"/>
+  <rect fill="#71717a" x="804" y="156" width="158.1" height="9" rx="1"/>
+  <text class="val" x="1048" y="158">79.2% / 67.0%</text>
+  <text class="lbl" x="678" y="191">UK (UK GDPR)</text>
+  <rect class="bar-track" x="804" y="178" width="236" height="9" rx="1"/>
+  <rect fill="#09090b" x="804" y="178" width="193.4" height="9" rx="1"/>
+  <rect class="bar-track" x="804" y="189" width="236" height="9" rx="1"/>
+  <rect fill="#71717a" x="804" y="189" width="188.7" height="9" rx="1"/>
+  <text class="val" x="1048" y="191">82.0% / 79.9%</text>
+  <text class="lbl" x="678" y="224">United States</text>
+  <rect class="bar-track" x="804" y="211" width="236" height="9" rx="1"/>
+  <rect fill="#09090b" x="804" y="211" width="214.5" height="9" rx="1"/>
+  <rect class="bar-track" x="804" y="222" width="236" height="9" rx="1"/>
+  <rect fill="#71717a" x="804" y="222" width="169.5" height="9" rx="1"/>
+  <text class="val" x="1048" y="224">90.9% / 71.8%</text>
+  <text class="lbl" x="678" y="257">Rest of World</text>
+  <rect class="bar-track" x="804" y="244" width="236" height="9" rx="1"/>
+  <rect fill="#09090b" x="804" y="244" width="221.8" height="9" rx="1"/>
+  <rect class="bar-track" x="804" y="255" width="236" height="9" rx="1"/>
+  <rect fill="#71717a" x="804" y="255" width="180.5" height="9" rx="1"/>
+  <text class="val" x="1048" y="257">94.0% / 76.5%</text>
+  <text class="lbl" x="678" y="290">Latin America</text>
+  <rect class="bar-track" x="804" y="277" width="236" height="9" rx="1"/>
+  <rect fill="#09090b" x="804" y="277" width="225.5" height="9" rx="1"/>
+  <rect class="bar-track" x="804" y="288" width="236" height="9" rx="1"/>
+  <rect fill="#71717a" x="804" y="288" width="181.6" height="9" rx="1"/>
+  <text class="val" x="1048" y="290">95.5% / 77.0%</text>
+  <text class="lbl" x="678" y="323">Asia-Pacific</text>
+  <rect class="bar-track" x="804" y="310" width="236" height="9" rx="1"/>
+  <rect fill="#09090b" x="804" y="310" width="231.6" height="9" rx="1"/>
+  <rect class="bar-track" x="804" y="321" width="236" height="9" rx="1"/>
+  <rect fill="#71717a" x="804" y="321" width="183.9" height="9" rx="1"/>
+  <text class="val" x="1048" y="323">98.1% / 77.9%</text>
+  <rect class="card" x="660" y="392" width="548" height="300" rx="6"/>
+  <text class="sec-head" x="678" y="418">C. Ad-Network &amp; Programmatic SSP Density by Industry</text>
+  <text class="sec-sub" x="678" y="435">Black: Any Ad Network % | Gray: Programmatic SSP % (Daily News = 58x Government SSP)</text>
+  <line class="grid" x1="804.0" y1="448" x2="804.0" y2="660"/>
+  <text class="axis" x="804.0" y="676" text-anchor="middle">0%</text>
+  <line class="grid" x1="863.0" y1="448" x2="863.0" y2="660"/>
+  <text class="axis" x="863.0" y="676" text-anchor="middle">15%</text>
+  <line class="grid" x1="922.0" y1="448" x2="922.0" y2="660"/>
+  <text class="axis" x="922.0" y="676" text-anchor="middle">30%</text>
+  <line class="grid" x1="981.0" y1="448" x2="981.0" y2="660"/>
+  <text class="axis" x="981.0" y="676" text-anchor="middle">45%</text>
+  <line class="grid" x1="1040.0" y1="448" x2="1040.0" y2="660"/>
+  <text class="axis" x="1040.0" y="676" text-anchor="middle">60%</text>
+  <text class="lbl" x="678" y="466">Daily News</text>
+  <rect class="bar-track" x="804" y="454" width="236" height="8" rx="1"/>
+  <rect fill="#09090b" x="804" y="454" width="193.4" height="8" rx="1"/>
+  <rect class="bar-track" x="804" y="464" width="236" height="8" rx="1"/>
+  <rect fill="#71717a" x="804" y="464" width="138.6" height="8" rx="1"/>
+  <text class="val" x="1048" y="466">49.2% / 35.2%</text>
+  <text class="lbl" x="678" y="492">News Media</text>
+  <rect class="bar-track" x="804" y="480" width="236" height="8" rx="1"/>
+  <rect fill="#09090b" x="804" y="480" width="128.0" height="8" rx="1"/>
+  <rect class="bar-track" x="804" y="490" width="236" height="8" rx="1"/>
+  <rect fill="#71717a" x="804" y="490" width="81.0" height="8" rx="1"/>
+  <text class="val" x="1048" y="492">32.5% / 20.6%</text>
+  <text class="lbl" x="678" y="518">Food &amp; Dining</text>
+  <rect class="bar-track" x="804" y="506" width="236" height="8" rx="1"/>
+  <rect fill="#09090b" x="804" y="506" width="95.3" height="8" rx="1"/>
+  <rect class="bar-track" x="804" y="516" width="236" height="8" rx="1"/>
+  <rect fill="#71717a" x="804" y="516" width="29.1" height="8" rx="1"/>
+  <text class="val" x="1048" y="518">24.2% /  7.4%</text>
+  <text class="lbl" x="678" y="544">Travel</text>
+  <rect class="bar-track" x="804" y="532" width="236" height="8" rx="1"/>
+  <rect fill="#09090b" x="804" y="532" width="83.9" height="8" rx="1"/>
+  <rect class="bar-track" x="804" y="542" width="236" height="8" rx="1"/>
+  <rect fill="#71717a" x="804" y="542" width="36.0" height="8" rx="1"/>
+  <text class="val" x="1048" y="544">21.3% /  9.2%</text>
+  <text class="lbl" x="678" y="570">Gaming</text>
+  <rect class="bar-track" x="804" y="558" width="236" height="8" rx="1"/>
+  <rect fill="#09090b" x="804" y="558" width="70.9" height="8" rx="1"/>
+  <rect class="bar-track" x="804" y="568" width="236" height="8" rx="1"/>
+  <rect fill="#71717a" x="804" y="568" width="37.5" height="8" rx="1"/>
+  <text class="val" x="1048" y="570">18.0% /  9.5%</text>
+  <text class="lbl" x="678" y="596">E-Commerce</text>
+  <rect class="bar-track" x="804" y="584" width="236" height="8" rx="1"/>
+  <rect fill="#09090b" x="804" y="584" width="60.6" height="8" rx="1"/>
+  <rect class="bar-track" x="804" y="594" width="236" height="8" rx="1"/>
+  <rect fill="#71717a" x="804" y="594" width="13.0" height="8" rx="1"/>
+  <text class="val" x="1048" y="596">15.4% /  3.3%</text>
+  <text class="lbl" x="678" y="622">Developer Tools</text>
+  <rect class="bar-track" x="804" y="610" width="236" height="8" rx="1"/>
+  <rect fill="#09090b" x="804" y="610" width="31.5" height="8" rx="1"/>
+  <rect class="bar-track" x="804" y="620" width="236" height="8" rx="1"/>
+  <rect fill="#71717a" x="804" y="620" width="12.9" height="8" rx="1"/>
+  <text class="val" x="1048" y="622"> 8.0% /  3.3%</text>
+  <text class="lbl" x="678" y="648">Government</text>
+  <rect class="bar-track" x="804" y="636" width="236" height="8" rx="1"/>
+  <rect fill="#09090b" x="804" y="636" width="16.6" height="8" rx="1"/>
+  <rect class="bar-track" x="804" y="646" width="236" height="8" rx="1"/>
+  <rect fill="#71717a" x="804" y="646" width="2.4" height="8" rx="1"/>
+  <text class="val" x="1048" y="648"> 4.2% /  0.6%</text>
+  <text class="footer" x="32" y="720">Source: Sumlator Open Datasets (gdpr-cmp-analytics-adtech-density-4m-2026-12) | https://sumlator.com/datasets | CC BY 4.0</text>
+  <text class="footer" x="1208" y="720" text-anchor="end">Zero domain lists | Aggregate telemetry only</text>
+</svg>

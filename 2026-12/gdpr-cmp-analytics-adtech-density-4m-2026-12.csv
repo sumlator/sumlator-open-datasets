@@ -1,0 +1,91 @@
+record_type,cohort_key,cohort_label,jurisdiction_group,reachable_sites,top_10k_sites,ga_or_gtm_pct,any_mainstream_analytics_pct,privacy_first_analytics_pct,matomo_pct,plausible_pct,any_ad_network_pct,programmatic_ssp_pct,meta_pixel_pct,mean_ad_networks_on_ad_sites,any_cmp_pct,top_cmp_vendor,top_cmp_share_of_cmp_pct,cmp_with_raw_ga_gtm_pct,trackers_without_cmp_pct,median_page_kb,eu_eea_share_pct,us_share_pct,median_global_rank,notes
+region_privacy_summary,EU_EEA_GDPR,EU/EEA (GDPR — 30 Countries),EU_EEA_GDPR,590264,992,49.04,50.19,6.6,5.1,0.47,14.43,5.04,10.64,1.9,15.84,Cookiebot,24.49,67.01,79.15,100.5,,,,non_anycast_primary_country
+region_privacy_summary,UK_UKGDPR,United Kingdom (UK GDPR),UK_UKGDPR,104465,327,59.36,61.48,3.14,1.19,0.7,15.23,4.95,11.26,1.82,13.85,CookieYes,40.94,79.94,81.96,108.6,,,,non_anycast_primary_country
+region_privacy_summary,US,United States (CCPA/State Patchwork),US,262374,3635,57.44,60.16,2.28,0.75,0.42,17.5,5.48,12.04,1.94,7.42,OneTrust,33.45,71.82,90.88,58.3,,,,non_anycast_primary_country
+region_privacy_summary,APAC,Asia-Pacific (APAC),APAC,444912,1058,54.66,55.68,1.01,0.44,0.11,17.87,5.52,12.58,1.61,1.39,CookieYes,35.21,77.91,98.13,52.9,,,,non_anycast_primary_country
+region_privacy_summary,LATAM,Latin America (LATAM),LATAM,112982,207,47.1,48.29,1.29,0.57,0.1,19.42,6.49,14.04,1.84,2.91,CookieYes,41.43,76.97,95.53,55.5,,,,non_anycast_primary_country
+region_privacy_summary,REST_OF_WORLD,Rest of World,REST_OF_WORLD,245468,454,45.92,47.62,1.97,1.2,0.17,14.6,5.08,10.35,1.82,3.84,CookieYes,37.38,76.48,93.97,87.9,,,,non_anycast_primary_country
+rank_tier_tracker_skew,top_1k,Top 1K,GLOBAL,726,726,31.82,34.85,0.55,0.0,0.0,0.14,0.0,1.38,2.0,4.55,OneTrust,87.88,63.64,90.95,1.0,,,,canonical_global_rank
+rank_tier_tracker_skew,top_10k,Top 10K,GLOBAL,7190,7190,40.46,44.2,2.35,1.28,0.38,1.2,0.71,3.17,3.66,7.39,OneTrust,71.37,65.73,87.94,30.6,,,,canonical_global_rank
+rank_tier_tracker_skew,top_100k,Top 100K,GLOBAL,73087,7190,44.88,48.63,2.83,1.7,0.49,10.33,5.76,6.18,1.92,9.64,OneTrust,50.94,58.79,87.31,46.9,,,,canonical_global_rank
+rank_tier_tracker_skew,top_1m,Top 1M,GLOBAL,780233,7190,39.95,42.04,2.56,1.41,0.34,13.21,4.2,8.07,1.66,6.27,OneTrust,28.64,62.74,90.45,47.0,,,,canonical_global_rank
+rank_tier_tracker_skew,all_reachable,All Reachable (4.37M),GLOBAL,4370250,7190,36.97,38.04,3.06,1.78,0.28,11.44,4.37,7.48,1.84,5.49,CookieYes,27.66,68.96,90.33,73.4,,,,canonical_global_rank
+country_privacy_index,US,US,US,262374,3635,57.44,60.16,2.28,0.75,0.42,17.5,5.48,12.04,1.94,7.42,OneTrust,33.45,71.82,90.88,58.3,,,,non_anycast_primary_country
+country_privacy_index,DE,DE,EU_EEA_GDPR,140713,333,30.83,32.04,10.16,8.67,0.36,8.61,3.78,4.92,1.98,16.9,Usercentrics,26.35,52.18,73.15,103.3,,,,non_anycast_primary_country
+country_privacy_index,JP,JP,APAC,131944,244,73.01,73.58,0.45,0.31,0.03,16.29,5.51,9.98,1.65,0.86,OneTrust,51.81,80.62,99.06,50.9,,,,non_anycast_primary_country
+country_privacy_index,GB,GB,UK_UKGDPR,104465,327,59.36,61.48,3.14,1.19,0.7,15.23,4.95,11.26,1.82,13.85,CookieYes,40.94,79.94,81.96,108.6,,,,non_anycast_primary_country
+country_privacy_index,FR,FR,EU_EEA_GDPR,97092,184,47.71,48.81,10.08,8.25,0.53,12.63,5.13,7.52,2.23,10.48,Complianz,43.22,69.86,85.41,109.3,,,,non_anycast_primary_country
+country_privacy_index,IN,IN,APAC,95650,326,49.42,50.69,1.51,0.49,0.23,19.39,6.79,10.49,1.64,2.49,CookieYes,41.32,78.78,96.34,66.0,,,,non_anycast_primary_country
+country_privacy_index,BR,BR,LATAM,66551,139,43.18,44.03,1.23,0.62,0.1,18.32,6.49,12.46,1.83,3.17,CookieYes,49.29,79.21,94.6,48.4,,,,non_anycast_primary_country
+country_privacy_index,RU,RU,REST_OF_WORLD,59745,196,21.05,24.45,0.63,0.35,0.02,8.43,4.83,2.69,2.58,0.27,CookieYes,42.07,43.29,99.47,90.3,,,,non_anycast_primary_country
+country_privacy_index,ID,ID,APAC,58488,66,38.71,39.44,0.87,0.38,0.07,22.92,4.09,19.73,1.48,0.95,CookieYes,33.21,72.17,98.52,77.6,,,,non_anycast_primary_country
+country_privacy_index,NL,NL,EU_EEA_GDPR,50219,53,60.39,61.72,3.88,2.25,0.56,11.13,3.76,8.82,1.65,13.26,Cookiebot,40.08,75.34,83.7,113.0,,,,non_anycast_primary_country
+country_privacy_index,ES,ES,EU_EEA_GDPR,46660,100,58.08,59.26,2.87,1.76,0.27,15.94,6.79,10.41,2.08,17.87,Complianz,36.46,76.47,77.38,131.0,,,,non_anycast_primary_country
+country_privacy_index,IT,IT,EU_EEA_GDPR,45830,91,56.36,57.5,5.06,4.12,0.28,18.1,6.0,13.74,2.16,32.08,Iubenda,54.01,71.07,60.73,115.7,,,,non_anycast_primary_country
+country_privacy_index,CA,CA,REST_OF_WORLD,44426,99,64.28,65.96,2.23,1.15,0.25,14.99,4.15,14.23,1.8,7.91,CookieYes,46.02,81.34,90.15,129.5,,,,non_anycast_primary_country
+country_privacy_index,AU,AU,APAC,37638,66,67.63,70.33,1.57,0.66,0.19,17.7,4.21,19.83,1.46,2.14,CookieYes,36.52,78.63,97.54,160.6,,,,non_anycast_primary_country
+country_privacy_index,PL,PL,EU_EEA_GDPR,30583,45,60.55,61.46,2.04,1.25,0.12,21.55,7.18,17.44,1.92,12.07,CookieYes,40.54,78.29,84.88,112.0,,,,non_anycast_primary_country
+country_privacy_index,CZ,CZ,EU_EEA_GDPR,25717,21,60.77,61.4,2.68,1.89,0.23,24.6,5.53,20.52,1.55,8.44,Complianz,48.16,75.53,90.01,87.1,,,,non_anycast_primary_country
+country_privacy_index,CH,CH,REST_OF_WORLD,22843,27,51.43,52.37,8.35,6.67,0.78,8.19,2.41,7.37,1.63,12.63,CookieYes,22.54,71.12,82.85,101.1,,,,non_anycast_primary_country
+country_privacy_index,TR,TR,REST_OF_WORLD,21691,30,49.96,50.66,1.1,0.37,0.08,18.51,7.3,10.84,1.7,2.08,CookieYes,41.91,75.61,96.99,94.4,,,,non_anycast_primary_country
+country_privacy_index,SE,SE,EU_EEA_GDPR,20296,31,53.47,54.58,4.42,2.67,0.74,13.2,4.34,11.55,1.7,16.97,Cookiebot,45.66,70.74,78.21,116.6,,,,non_anycast_primary_country
+country_privacy_index,KR,KR,APAC,19037,49,42.73,43.23,0.66,0.41,0.05,17.4,9.04,9.09,1.74,0.49,OneTrust,42.55,70.21,99.25,53.9,,,,non_anycast_primary_country
+country_privacy_index,VN,VN,APAC,16023,36,54.71,55.11,0.84,0.27,0.03,19.82,5.24,15.94,1.51,0.66,CookieYes,37.74,75.47,99.13,109.7,,,,non_anycast_primary_country
+country_privacy_index,MX,MX,LATAM,14845,34,51.89,53.98,1.74,0.69,0.17,22.12,8.64,14.19,2.11,3.4,OneTrust,31.09,77.03,95.26,83.8,,,,non_anycast_primary_country
+country_privacy_index,AT,AT,EU_EEA_GDPR,14399,18,30.68,31.5,15.64,14.06,0.47,7.5,2.69,6.24,1.71,16.15,Borlabs Cookie,23.47,53.96,73.38,110.8,,,,non_anycast_primary_country
+country_privacy_index,TH,TH,APAC,14245,22,39.59,40.18,0.7,0.29,0.04,11.91,3.22,9.36,1.59,1.84,CookieYes,45.42,80.15,96.58,56.2,,,,non_anycast_primary_country
+country_privacy_index,UA,UA,REST_OF_WORLD,13873,11,69.02,69.69,0.76,0.35,0.06,29.85,8.59,22.57,1.67,1.36,CookieYes,32.8,71.96,98.59,121.9,,,,non_anycast_primary_country
+country_privacy_index,BE,BE,EU_EEA_GDPR,12985,19,57.49,58.91,7.32,4.01,1.14,11.03,2.93,9.77,1.57,14.83,Complianz,29.18,74.2,81.28,90.9,,,,non_anycast_primary_country
+country_privacy_index,DK,DK,EU_EEA_GDPR,12406,11,50.63,52.54,5.65,2.84,1.63,15.6,4.81,14.92,1.88,22.09,Cookiebot,61.46,61.9,73.13,130.1,,,,non_anycast_primary_country
+country_privacy_index,CN,CN,APAC,12323,195,17.37,19.4,2.35,0.77,0.09,7.06,4.51,0.81,1.59,0.55,OneTrust,64.71,57.35,98.46,48.3,,,,non_anycast_primary_country
+country_privacy_index,FI,FI,EU_EEA_GDPR,11793,11,54.3,55.78,6.51,4.54,0.95,13.21,4.21,11.91,1.77,23.15,Cookiebot,54.76,69.89,71.1,112.2,,,,non_anycast_primary_country
+country_privacy_index,AR,AR,LATAM,11022,15,57.72,58.59,1.08,0.34,0.05,26.46,6.48,23.49,1.61,1.46,OneTrust,47.2,72.67,98.25,91.8,,,,non_anycast_primary_country
+country_privacy_index,RO,RO,EU_EEA_GDPR,10123,7,56.69,58.07,1.59,0.86,0.06,27.34,8.18,20.92,1.82,12.86,CookieYes,38.48,71.66,84.38,131.4,,,,non_anycast_primary_country
+country_privacy_index,TW,TW,APAC,10105,8,56.15,56.92,1.49,0.9,0.01,24.34,8.86,17.47,1.83,0.69,OneTrust,45.71,81.43,99.06,58.2,,,,non_anycast_primary_country
+country_privacy_index,HU,HU,EU_EEA_GDPR,10027,7,61.12,61.88,1.33,0.87,0.1,29.3,6.41,25.48,1.61,9.55,CookieYes,42.07,77.66,88.31,102.3,,,,non_anycast_primary_country
+country_privacy_index,PH,PH,APAC,9936,5,27.75,28.29,1.0,0.52,0.11,11.61,4.39,7.37,2.04,1.7,CookieYes,46.75,69.23,95.9,35.5,,,,non_anycast_primary_country
+country_privacy_index,GR,GR,EU_EEA_GDPR,9852,8,61.35,62.03,1.5,1.08,0.05,23.82,9.3,16.52,2.01,12.8,CookieYes,46.95,77.16,84.53,145.2,,,,non_anycast_primary_country
+country_privacy_index,NO,NO,EU_EEA_GDPR,8985,11,51.91,53.38,7.65,2.69,2.75,12.69,4.63,10.8,1.59,14.26,Cookiebot,48.32,70.18,80.96,109.1,,,,non_anycast_primary_country
+country_privacy_index,PK,PK,APAC,8822,5,36.17,37.58,0.67,0.17,0.08,17.72,5.21,10.59,1.62,0.97,CookieYes,53.49,84.88,98.01,136.0,,,,non_anycast_primary_country
+country_privacy_index,ZA,ZA,REST_OF_WORLD,8713,6,60.0,61.75,1.56,0.93,0.16,17.02,5.6,13.65,1.77,6.45,CookieYes,45.73,83.81,91.35,100.0,,,,non_anycast_primary_country
+country_privacy_index,IR,IR,REST_OF_WORLD,8337,13,25.15,25.94,1.99,1.38,0.07,1.36,0.58,0.55,1.58,0.11,Complianz,33.33,66.67,99.72,91.7,,,,non_anycast_primary_country
+country_privacy_index,MY,MY,APAC,8059,13,48.0,48.85,1.45,1.05,0.04,18.13,5.25,15.13,1.83,1.25,OneTrust,39.6,78.22,98.1,105.4,,,,non_anycast_primary_country
+industry_tracker_density,d2c-retail,d2c-retail,GLOBAL,123391,38,45.75,51.77,1.41,0.77,0.14,11.21,1.98,12.37,1.36,7.25,CookieYes,31.39,65.02,89.95,272.1,,,,domain_categories
+industry_tracker_density,ecommerce,ecommerce,GLOBAL,72818,104,55.41,57.77,1.96,1.21,0.16,15.41,3.3,16.92,1.38,9.26,CookieYes,32.76,71.56,88.46,205.2,,,,domain_categories
+industry_tracker_density,education,education,GLOBAL,68388,386,48.83,49.61,2.7,1.76,0.24,11.87,3.06,10.56,1.53,5.47,CookieYes,33.37,72.3,92.17,88.7,,,,domain_categories
+industry_tracker_density,saas-b2b,saas-b2b,GLOBAL,51023,179,41.38,44.9,6.71,2.73,0.88,14.02,5.19,8.33,1.64,4.41,CookieYes,30.96,69.66,93.15,102.3,,,,domain_categories
+industry_tracker_density,healthcare,healthcare,GLOBAL,41607,51,55.94,57.34,2.82,1.77,0.29,11.79,3.99,9.57,1.77,8.95,CookieYes,30.09,72.78,88.56,120.1,,,,domain_categories
+industry_tracker_density,food-dining,food-dining,GLOBAL,34867,30,58.3,58.84,2.19,1.14,0.36,24.22,7.41,12.86,2.12,8.17,CookieYes,26.51,72.51,90.25,109.2,,,,domain_categories
+industry_tracker_density,government,government,GLOBAL,34603,257,32.59,33.02,7.27,6.55,0.12,4.23,0.61,3.99,1.4,3.52,Complianz,41.05,47.95,94.99,79.8,,,,domain_categories
+industry_tracker_density,entertainment,entertainment,GLOBAL,25884,86,49.71,50.55,4.2,2.68,0.48,14.38,4.61,11.71,1.88,8.95,CookieYes,29.48,66.47,88.51,127.2,,,,domain_categories
+industry_tracker_density,business-services,business-services,GLOBAL,23398,79,64.91,66.29,4.3,2.57,0.49,12.14,2.44,13.95,1.33,11.15,CookieYes,33.67,77.68,86.69,146.5,,,,domain_categories
+industry_tracker_density,news-media,news-media,GLOBAL,22719,198,45.75,46.91,2.55,1.35,0.22,32.54,20.6,6.82,2.9,4.37,CookieYes,29.84,71.88,93.63,89.1,,,,domain_categories
+industry_tracker_density,finance,finance,GLOBAL,21784,105,55.37,58.05,2.24,1.01,0.35,12.95,4.47,9.63,1.6,10.11,OneTrust,27.6,71.54,87.14,97.8,,,,domain_categories
+industry_tracker_density,daily-news,daily-news,GLOBAL,18958,290,58.96,59.61,3.02,1.51,0.47,49.18,35.24,9.98,3.5,7.05,OneTrust,44.88,63.13,91.44,119.0,,,,domain_categories
+industry_tracker_density,nonprofit,nonprofit,GLOBAL,18459,12,32.07,32.44,6.3,4.85,0.26,5.46,1.22,5.74,1.26,10.39,Complianz,29.26,44.6,85.99,98.4,,,,domain_categories
+industry_tracker_density,travel,travel,GLOBAL,14275,38,58.64,59.27,2.17,1.4,0.14,21.33,9.15,13.87,1.82,6.86,CookieYes,23.8,77.53,91.21,105.9,,,,domain_categories
+industry_tracker_density,cloud-infrastructure,cloud-infrastructure,GLOBAL,12681,143,42.44,43.36,3.23,1.75,0.28,9.75,4.26,5.71,1.55,5.03,CookieYes,35.27,66.77,92.38,46.9,,,,domain_categories
+industry_tracker_density,charities-foundations,charities-foundations,GLOBAL,12188,18,53.64,54.15,5.77,3.95,0.74,8.3,1.46,10.03,1.24,14.62,CookieYes,31.37,67.62,81.68,115.9,,,,domain_categories
+industry_tracker_density,hotels-lodging,hotels-lodging,GLOBAL,11902,8,63.01,63.75,2.13,1.66,0.07,12.7,3.22,12.58,1.45,11.24,Cookiebot,24.14,79.52,86.19,110.4,,,,domain_categories
+industry_tracker_density,gaming,gaming,GLOBAL,10740,36,26.03,26.5,3.32,1.73,0.22,18.03,9.53,3.5,2.54,2.13,CookieYes,32.75,63.76,95.68,72.0,,,,domain_categories
+industry_tracker_density,real-estate,real-estate,GLOBAL,9430,11,56.57,57.84,2.65,1.21,0.17,15.68,4.75,12.91,1.67,6.64,CookieYes,30.83,75.56,91.44,97.8,,,,domain_categories
+industry_tracker_density,fitness-wellness,fitness-wellness,GLOBAL,9298,26,50.27,51.4,2.2,1.04,0.35,17.03,5.42,14.72,1.81,8.25,CookieYes,25.16,71.97,88.64,110.7,,,,domain_categories
+industry_tracker_density,law-firms,law-firms,GLOBAL,8805,2,67.18,68.18,3.28,1.89,0.32,10.1,2.59,11.52,1.38,10.43,CookieYes,37.91,80.28,87.68,142.7,,,,domain_categories
+industry_tracker_density,automotive,automotive,GLOBAL,7708,16,48.7,50.9,2.11,0.83,0.16,13.0,4.62,9.94,1.61,7.55,CookieYes,30.41,75.95,88.71,110.1,,,,domain_categories
+industry_tracker_density,sports,sports,GLOBAL,6820,17,49.69,50.0,1.63,0.97,0.13,19.18,6.88,12.04,2.23,4.33,OneTrust,32.2,61.36,94.57,122.6,,,,domain_categories
+industry_tracker_density,apparel-luxury,apparel-luxury,GLOBAL,6364,4,47.12,53.16,1.18,0.55,0.2,16.59,2.72,17.87,1.32,6.11,CookieYes,22.37,59.13,92.41,244.2,,,,domain_categories
+industry_tracker_density,logistics-shipping,logistics-shipping,GLOBAL,5767,12,38.06,39.6,2.03,1.28,0.17,7.4,2.76,5.76,1.61,7.94,CookieYes,27.07,72.93,85.0,72.1,,,,domain_categories
+industry_tracker_density,property-listings,property-listings,GLOBAL,5004,5,59.51,60.23,6.14,1.16,0.16,15.83,3.82,16.51,1.3,6.25,CookieYes,22.68,77.32,92.26,161.3,,,,domain_categories
+industry_tracker_density,banking,banking,GLOBAL,4252,38,55.08,58.75,1.36,0.92,0.19,12.09,3.81,11.1,1.54,8.89,OneTrust,36.51,68.52,88.8,95.8,,,,domain_categories
+industry_tracker_density,ai-platforms,ai-platforms,GLOBAL,4183,54,46.23,47.91,5.31,0.96,1.24,11.09,5.19,6.34,1.77,4.64,CookieYes,35.57,65.46,93.63,104.8,,,,domain_categories
+industry_tracker_density,developer-tools,developer-tools,GLOBAL,3953,125,28.51,29.5,7.51,2.68,1.77,8.02,3.29,3.34,1.43,4.22,OneTrust,35.93,68.86,91.04,39.1,,,,domain_categories
+industry_tracker_density,apis-sdks,apis-sdks,GLOBAL,3951,44,34.27,35.36,9.24,0.71,1.75,6.18,2.48,4.13,1.66,2.58,CookieYes,26.47,71.57,95.0,83.3,,,,domain_categories
+cmp_vendor_footprint,cookieyes,CookieYes,top_country=GB,66325,43,,,,,,15.84,,,,,,,73.84,,,51.42,14.52,3557842,country_classified_n=38118; uk_share_pct=15.54
+cmp_vendor_footprint,complianz,Complianz,top_country=FR,47788,1,,,,,,10.77,,,,,,,66.81,,,75.68,5.73,4469636,country_classified_n=26737; uk_share_pct=6.59
+cmp_vendor_footprint,cookiebot,Cookiebot,top_country=DE,44116,48,,,,,,13.56,,,,,,,69.61,,,74.11,8.25,2827120,country_classified_n=30894; uk_share_pct=9.86
+cmp_vendor_footprint,onetrust,OneTrust,top_country=US,29876,379,,,,,,17.36,,,,,,,65.62,,,31.37,35.29,1233198,country_classified_n=18454; uk_share_pct=11.75
+cmp_vendor_footprint,iubenda,Iubenda,top_country=IT,17457,11,,,,,,19.21,,,,,,,72.27,,,82.74,6.28,3497416,country_classified_n=11568; uk_share_pct=5.47
+cmp_vendor_footprint,usercentrics,Usercentrics,top_country=DE,17101,17,,,,,,10.19,,,,,,,57.21,,,79.88,7.95,2965919,country_classified_n=10810; uk_share_pct=4.18
+cmp_vendor_footprint,borlabs-cookie,Borlabs Cookie,top_country=DE,10154,0,,,,,,4.63,,,,,,,61.65,,,95.31,0.25,4126038,country_classified_n=6061; uk_share_pct=0.74
+cmp_vendor_footprint,termly,Termly,top_country=US,6222,3,,,,,,15.2,,,,,,,77.35,,,14.77,56.72,2974182,country_classified_n=3066; uk_share_pct=16.31
+cmp_vendor_footprint,didomi,Didomi,top_country=FR,2035,30,,,,,,37.94,,,,,,,79.02,,,77.18,3.3,3166426,country_classified_n=1271; uk_share_pct=4.48

@@ -1,17 +1,17 @@
 # Sumlator Open Datasets (`v2026.12`) — Live-Introspected Schema & Row-Count Dictionary
 
-> **100% Machine-Introspected (`2026-12-31`):** Every column name, DuckDB data type, row count, SHA-256 digest, and Parquet byte size below was generated directly by running `DESCRIBE`, `COUNT(*)`, and HTTP `HEAD` live over HTTPS against all **18/18** ZSTD Parquet files listed in [`index.json`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/index.json).
-> **License:** CC BY 4.0 · **Integrity:** `48` SHA-256 checksums in [`2026-12/SHA256SUMS.txt`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/SHA256SUMS.txt) · **Zero PII & Strict Anti-Weaponization:** Aggregate telemetry or public Top-100K rankings only — **zero personal emails, zero phone numbers, zero per-CVE domain target lists**.
+> **100% Machine-Introspected (`2026-12-31`):** Every column name, DuckDB data type, row count, SHA-256 digest, and Parquet byte size below was generated directly by running `DESCRIBE`, `COUNT(*)`, and HTTP `HEAD` live over HTTPS against all **20/20** ZSTD Parquet files listed in [`index.json`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/index.json).
+> **License:** CC BY 4.0 · **Integrity:** `52` SHA-256 checksums in [`2026-12/SHA256SUMS.txt`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/SHA256SUMS.txt) · **Zero PII & Strict Anti-Weaponization:** Aggregate telemetry or public Top-100K rankings only — **zero personal emails, zero phone numbers, zero per-CVE domain target lists**.
 > **Portal:** https://tqpqpqp.github.io/sumlator-open-datasets/ · **Repository:** https://github.com/tqpqpqp/sumlator-open-datasets · **10-Query Cookbook:** [`queries/top_10_web_intel_queries.sql`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/queries/top_10_web_intel_queries.sql) · **Citation:** [`CITATION.cff`](https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/CITATION.cff)
 
 ---
 
-## 1. Master Inventory Across All 18 Parquet Datasets (`v2026.12`)
+## 1. Master Inventory Across All 20 Parquet Datasets (`v2026.12`)
 
-- **Total Datasets:** `18` ZSTD Parquet files (paired with CWE-1236 sanitized `.csv.gz` mirrors)
-- **Total Rows:** `205,392`
-- **Total Columns Described:** `397`
-- **Total Compressed Parquet Footprint:** `5.63 MB` (`5,898,810` bytes)
+- **Total Datasets:** `20` ZSTD Parquet files (paired with CWE-1236 sanitized `.csv.gz` mirrors)
+- **Total Rows:** `205,567`
+- **Total Columns Described:** `461`
+- **Total Compressed Parquet Footprint:** `5.65 MB` (`5,929,303` bytes)
 
 | # | Parquet File | Live Rows | Cols | Parquet Size | Direct Raw HTTPS Parquet (`200`) |
 |---:|---|---:|---:|---:|---|
@@ -33,10 +33,12 @@
 | **16** | [`hosting-asn-security-posture-6m-2026-12.parquet`](#dataset-16-hosting-asn-security-posture-6m-2026-12-parquet) | `500` | `23` | `37.2 KB` | `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.parquet` |
 | **17** | [`web-tech-cooccurrence-gravity-4m-2026-12.parquet`](#dataset-17-web-tech-cooccurrence-gravity-4m-2026-12-parquet) | `500` | `29` | `42.7 KB` | `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/web-tech-cooccurrence-gravity-4m-2026-12.parquet` |
 | **18** | [`multisource-web-ranking-divergence-19m-2026-12.parquet`](#dataset-18-multisource-web-ranking-divergence-19m-2026-12-parquet) | `220` | `37` | `21.4 KB` | `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/multisource-web-ranking-divergence-19m-2026-12.parquet` |
+| **19** | [`infra-spof-concentration-6m-2026-12.parquet`](#dataset-19-infra-spof-concentration-6m-2026-12-parquet) | `85` | `39` | `17.8 KB` | `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/infra-spof-concentration-6m-2026-12.parquet` |
+| **20** | [`gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet`](#dataset-20-gdpr-cmp-analytics-adtech-density-4m-2026-12-parquet) | `90` | `25` | `12.0 KB` | `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet` |
 
 ---
 
-## 2. Column-by-Column DuckDB Schemas (All 18 Datasets)
+## 2. Column-by-Column DuckDB Schemas (All 20 Datasets)
 
 ### Dataset 1: `top-100k-rankings.parquet`
 
@@ -685,6 +687,98 @@ duckdb -c "SELECT tech_a_name, tech_b_name, cooccurrence_sites, lift, elite_dens
 
 ```bash
 duckdb -c "SELECT source_a, source_b, tier, jaccard_pct, overlap_coeff_pct, spearman_rho FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/multisource-web-ranking-divergence-19m-2026-12.parquet') WHERE record_type = 'pairwise_divergence' AND tier = 'top_100k' ORDER BY jaccard_pct DESC LIMIT 10;"
+```
+
+### Dataset 19: `infra-spof-concentration-6m-2026-12.parquet`
+
+*Global 4-layer web infrastructure SPOF & vendor concentration index across `6,575,053` DNS-probed domains (`517,720` domains with all 4 layers classified: DNS, Hosting, Email, TLS CA) across 4 tidy `record_type` views (`country_spof`, `industry_spof`, `layer_correlation`, `rank_tier_spof`). Zero PII and zero individual domain names.*
+
+- **Live Rows:** `85` · **Columns:** `39` · **Parquet Size:** `17.8 KB` (`18,185` B) · **SHA-256:** `3bbd8c8762a932ad4d9ae9331f013968639459dc7fb9787ea06fae193d3d794d`
+- **Direct Parquet URL:** `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/infra-spof-concentration-6m-2026-12.parquet`
+
+| # | Column Name | DuckDB Type | Nullable |
+|---:|---|---|---|
+| 1 | `record_type` | `VARCHAR` | `YES` |
+| 2 | `cohort_key` | `VARCHAR` | `YES` |
+| 3 | `cohort_label` | `VARCHAR` | `YES` |
+| 4 | `total_dns_domains` | `BIGINT` | `YES` |
+| 5 | `dns_classified_n` | `BIGINT` | `YES` |
+| 6 | `host_classified_n` | `BIGINT` | `YES` |
+| 7 | `email_classified_n` | `BIGINT` | `YES` |
+| 8 | `tls_classified_n` | `BIGINT` | `YES` |
+| 9 | `all4_classified_n` | `BIGINT` | `YES` |
+| 10 | `dns_hhi` | `INTEGER` | `YES` |
+| 11 | `dns_top1_provider` | `VARCHAR` | `YES` |
+| 12 | `dns_cr1_pct` | `DOUBLE` | `YES` |
+| 13 | `dns_cr3_pct` | `DOUBLE` | `YES` |
+| 14 | `host_hhi` | `INTEGER` | `YES` |
+| 15 | `host_top1_provider` | `VARCHAR` | `YES` |
+| 16 | `host_cr1_pct` | `DOUBLE` | `YES` |
+| 17 | `host_cr3_pct` | `DOUBLE` | `YES` |
+| 18 | `email_hhi` | `INTEGER` | `YES` |
+| 19 | `email_top1_provider` | `VARCHAR` | `YES` |
+| 20 | `email_cr1_pct` | `DOUBLE` | `YES` |
+| 21 | `email_cr3_pct` | `DOUBLE` | `YES` |
+| 22 | `tls_hhi` | `INTEGER` | `YES` |
+| 23 | `tls_top1_provider` | `VARCHAR` | `YES` |
+| 24 | `tls_cr1_pct` | `DOUBLE` | `YES` |
+| 25 | `tls_cr3_pct` | `DOUBLE` | `YES` |
+| 26 | `mean_4layer_hhi` | `INTEGER` | `YES` |
+| 27 | `email_m365_pct` | `DOUBLE` | `YES` |
+| 28 | `email_gws_pct` | `DOUBLE` | `YES` |
+| 29 | `email_duopoly_pct` | `DOUBLE` | `YES` |
+| 30 | `cf_dns_and_host_spof_pct` | `DOUBLE` | `YES` |
+| 31 | `aws_dns_and_host_spof_pct` | `DOUBLE` | `YES` |
+| 32 | `big4_any_layer_all4_pct` | `DOUBLE` | `YES` |
+| 33 | `big4_2plus_layers_all4_pct` | `DOUBLE` | `YES` |
+| 34 | `zero_big4_sovereign_all4_pct` | `DOUBLE` | `YES` |
+| 35 | `corr_pair_n` | `BIGINT` | `YES` |
+| 36 | `corr_p_target_given_source_pct` | `DOUBLE` | `YES` |
+| 37 | `corr_p_source_given_target_pct` | `DOUBLE` | `YES` |
+| 38 | `corr_lift` | `DOUBLE` | `YES` |
+| 39 | `notes` | `VARCHAR` | `YES` |
+
+```bash
+duckdb -c "SELECT cohort_key, total_dns_domains, dns_hhi, host_hhi, cf_dns_and_host_spof_pct, big4_any_layer_all4_pct FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/infra-spof-concentration-6m-2026-12.parquet') WHERE record_type = 'industry_spof' ORDER BY mean_4layer_hhi DESC LIMIT 10;"
+```
+
+### Dataset 20: `gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet`
+
+*Global analytics, ad-tech & Cookie Consent CMP privacy-compliance benchmark across `4,370,250` live reachable websites spanning 6 regulatory jurisdictions, 40 non-Anycast countries, 30 industries, 5 rank tiers, and 9 CMP vendors across 5 tidy `record_type` views (`country_privacy_index`, `industry_tracker_density`, `cmp_vendor_footprint`, `region_privacy_summary`, `rank_tier_tracker_skew`). Zero PII and zero individual domain names.*
+
+- **Live Rows:** `90` · **Columns:** `25` · **Parquet Size:** `12.0 KB` (`12,308` B) · **SHA-256:** `cb3ad85d2fe8fd002ac1d44f296c326670d109b64faf0a9963ebd7d2c5f9b5c4`
+- **Direct Parquet URL:** `https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet`
+
+| # | Column Name | DuckDB Type | Nullable |
+|---:|---|---|---|
+| 1 | `record_type` | `VARCHAR` | `YES` |
+| 2 | `cohort_key` | `VARCHAR` | `YES` |
+| 3 | `cohort_label` | `VARCHAR` | `YES` |
+| 4 | `jurisdiction_group` | `VARCHAR` | `YES` |
+| 5 | `reachable_sites` | `BIGINT` | `YES` |
+| 6 | `top_10k_sites` | `INTEGER` | `YES` |
+| 7 | `ga_or_gtm_pct` | `DOUBLE` | `YES` |
+| 8 | `any_mainstream_analytics_pct` | `DOUBLE` | `YES` |
+| 9 | `privacy_first_analytics_pct` | `DOUBLE` | `YES` |
+| 10 | `matomo_pct` | `DOUBLE` | `YES` |
+| 11 | `plausible_pct` | `DOUBLE` | `YES` |
+| 12 | `any_ad_network_pct` | `DOUBLE` | `YES` |
+| 13 | `programmatic_ssp_pct` | `DOUBLE` | `YES` |
+| 14 | `meta_pixel_pct` | `DOUBLE` | `YES` |
+| 15 | `mean_ad_networks_on_ad_sites` | `DOUBLE` | `YES` |
+| 16 | `any_cmp_pct` | `DOUBLE` | `YES` |
+| 17 | `top_cmp_vendor` | `VARCHAR` | `YES` |
+| 18 | `top_cmp_share_of_cmp_pct` | `DOUBLE` | `YES` |
+| 19 | `cmp_with_raw_ga_gtm_pct` | `DOUBLE` | `YES` |
+| 20 | `trackers_without_cmp_pct` | `DOUBLE` | `YES` |
+| 21 | `median_page_kb` | `DOUBLE` | `YES` |
+| 22 | `eu_eea_share_pct` | `DOUBLE` | `YES` |
+| 23 | `us_share_pct` | `DOUBLE` | `YES` |
+| 24 | `median_global_rank` | `INTEGER` | `YES` |
+| 25 | `notes` | `VARCHAR` | `YES` |
+
+```bash
+duckdb -c "SELECT cohort_key, jurisdiction_group, any_cmp_pct, top_cmp_vendor, privacy_first_analytics_pct, any_ad_network_pct FROM read_parquet('https://raw.githubusercontent.com/tqpqpqp/sumlator-open-datasets/main/2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet') WHERE record_type = 'country_privacy_index' ORDER BY any_cmp_pct DESC LIMIT 10;"
 ```
 
 ---

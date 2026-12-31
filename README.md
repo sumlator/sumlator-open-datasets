@@ -1,12 +1,14 @@
 # Sumlator Open Web Infrastructure Datasets (CC BY 4.0)
 
+[![Hugging Face Datasets](https://img.shields.io/badge/Hugging%20Face-20%20CC%20BY%204.0%20Datasets-18181b?style=flat-square)](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets) [![DuckDB Cookbook](https://img.shields.io/badge/DuckDB-SQL%20Cookbook-18181b?style=flat-square)](https://tqpqpqp.github.io/sumlator-duckdb-cookbook/)
+
 Open, reproducible Apache Parquet (ZSTD), CSV (UTF-8, CWE-1236 safe), and gzipped CSV snapshots of global web infrastructure, multi-source domain rankings, technology stacks, aggregate web CVE exposure telemetry, DNS/email/TLS CA ecosystems, security headers, website categories, brand ownership signal clusters, and AI crawler policies — exported from [Sumlator](https://sumlator.com/datasets).
 
 All files in this repository are licensed under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)**.
 
 ---
 
-## Latest Snapshot (`2026-12` — 18 Datasets)
+## Latest Snapshot (`2026-12` — 20 Datasets)
 
 | Dataset | Format | Rows | What's Inside |
 |---|---|---:|---|
@@ -26,6 +28,8 @@ All files in this repository are licensed under **[Creative Commons Attribution 
 | `2026-12/hosting-asn-security-posture-6m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 500 | Top 500 global hosting providers & ASNs (`3.43M` reachable sites / `91.49%` coverage, `5,537` Top 10K): HSTS, CSP, HTTP/3, TLS, IPv6, SPF, DMARC, Grade A/A+, GPTBot blocking & composite `security_index_score` across `CDN-Edge`, `Hyperscaler`, `Managed-Platform`, `Dedicated-VPS`, `Shared-Hosting` & `Telco-ISP` (**zero PII / zero domains / zero per-CVE lists**) |
 | `2026-12/web-tech-cooccurrence-gravity-4m-2026-12` | `.parquet`, `.csv` | 500 | Top 500 cross-layer web tech stack co-occurrence pairs (`4.26M` reachable sites, `117` techs × `10` layers, cutoff `>= 9,872` sites): conditional probabilities `P(B|A)`/`P(A|B)`, Lift, PMI (bits), gravity asymmetry, Top-10K elite density, HSTS/CSP/Grade A+/HTTP/3 defaults, and explicit `signal_class` hygiene labels (**zero PII / zero domains / zero per-CVE lists**) |
 | `2026-12/multisource-web-ranking-divergence-19m-2026-12` | `.parquet`, `.csv` | 220 | Multi-source web authority & ranking divergence across all 9 global lists (`19.39M` apex domains, `431,637` Top-100K union, only `1,183` / `0.27%` in all 9): pairwise Jaccard, Overlap Coeff, Spearman `rho`, rank gaps, consensus distribution & TLD/industry/tech-stack blind spots up to `35.2x` (**zero PII / zero domains / zero per-CVE lists**) |
+| `2026-12/infra-spof-concentration-6m-2026-12` | `.parquet`, `.csv` | 85 | Global 4-layer web infrastructure SPOF & vendor concentration index across `6.58M` DNS-probed domains (`517,720` all-4-layer classified): `94.2%–97.5%` US Big-4 dependency, `44.4%` (`1.08M`) Cloudflare DNS+Host dual-layer SPOF, HHI across DNS/Hosting/Email/TLS CA, and M365 vs Google Workspace splits (**zero PII / zero domains / zero per-CVE lists**) |
+| `2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12` | `.parquet`, `.csv` | 90 | Global analytics, ad-tech & Cookie Consent CMP privacy-compliance benchmark across `4.37M` reachable sites: `11.4x` EU-vs-APAC CMP divide (`IT 32.08%` vs `KR 0.49%`), `67.0%` EU static GA/GTM presence (Consent Mode v2 caveat), DACH/FR privacy-first analytics surge (`AT 15.64%`), OneTrust Top-10K lead & `58x` news-vs-gov SSP gap (**zero PII / zero domains / zero per-CVE lists**) |
 | `2026-12/security-headers-and-email-auth` | `.parquet`, `.csv.gz` | 68 | SPF, DMARC, DNSSEC, IPv6, CAA, HSTS, CSP, and Security Grade (`A+..F`) adoption breakdowns across rank tiers |
 | `2026-12/ai-bot-blocking-and-llms-txt` | `.parquet`, `.csv.gz` | 28 | `robots.txt` allow/disallow statistics for 7 major AI crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `CCBot`, `OAI-SearchBot`, `Applebot-Extended`) and `/llms.txt` adoption |
 
@@ -111,6 +115,8 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
 - **[Global Hosting & ASN Security Posture Across Top 500 ASNs (`3.43M` Reachable Sites)](./charts/hosting-asn-security-posture-6m.svg)**
 - **[Web Tech Stack Co-Occurrence, Infrastructure Gravity & Security Defaults (`4.26M` Sites, Top 500 Pairs)](./charts/web-tech-cooccurrence-gravity-4m.svg)**
 - **[Multi-Source Web Ranking Divergence Across 9 Global Lists (`19.39M` Domains, 9×9 Jaccard Heatmap)](./charts/multisource-web-ranking-divergence-19m.svg)**
+- **[Global 4-Layer Web Infrastructure SPOF & US Big-4 Concentration (`6.58M` Domains)](./charts/infra-spof-concentration-6m.svg)**
+- **[Global GDPR Cookie CMP, Privacy-First Analytics & Ad-Tech SSP Density (`4.37M` Sites)](./charts/gdpr-cmp-analytics-adtech-density-4m.svg)**
 
 ![Web CVE OS-Backport Noise](./charts/cve-backporting-noise-6m.svg)
 ![DNS Email CA Enterprise Skew](./charts/dns-email-ca-enterprise-skew-6m.svg)
@@ -120,7 +126,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
 
 ## Companion Open Tools & Live Access
 
-- **Column-by-Column Schema Dictionary (18 Datasets, 205,392 Rows, 397 Columns):** [`SCHEMA.md`](./SCHEMA.md) (live DuckDB `DESCRIBE` + SHA-256 + 18 copy-paste 1-liners)
+- **Column-by-Column Schema Dictionary (20 Datasets, 205,567 Rows, 461 Columns):** [`SCHEMA.md`](./SCHEMA.md) (live DuckDB `DESCRIBE` + SHA-256 + 20 copy-paste 1-liners)
 - **10-Query Live-Tested DuckDB SQL Cookbook:** [`queries/README.md`](./queries/README.md) · [`queries/top_10_web_intel_queries.sql`](./queries/top_10_web_intel_queries.sql) (10 reproducible HTTPS Parquet queries executed live across 10 datasets)
 - **Interactive Open-Data Portal (GitHub Pages):** https://tqpqpqp.github.io/sumlator-open-datasets/
 - **Web Datasets & Methodology:** https://sumlator.com/datasets
@@ -159,6 +165,8 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
   - [500-ASN Global Hosting & Cloud Security Posture Benchmark (`3.43M` Reachable Sites, DuckDB SQL)](https://gist.github.com/tqpqpqp/5a9307bed0df9393e8fa88879927ba68)
   - [Web Tech Stack Co-Occurrence, Infrastructure Gravity & Security Defaults (`4.26M` Sites, Top 500 Pairs)](https://gist.github.com/tqpqpqp/4758bdc1784d26db1b8a22f2d77538b5)
   - [Multi-Source Web Authority & Ranking Divergence Across 9 Global Lists (`19.39M` Domains)](https://gist.github.com/tqpqpqp/b2859a47434fe9091ec80e2706f23c90)
+  - [Global 4-Layer Web Infrastructure SPOF & Vendor Concentration Index (`6.58M` Domains)](https://gist.github.com/tqpqpqp/cd2d03ad6f4eca27968608072b796a11)
+  - [Global GDPR Cookie CMP, Privacy-First Analytics & Ad-Tech Density (`4.37M` Sites)](https://gist.github.com/tqpqpqp/a01f8ab37070a40c95dcff550e7b3bed)
 
 ## Citation
 

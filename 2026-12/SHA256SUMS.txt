@@ -46,3 +46,7 @@ d3f12f0254077c893cf1bf374c8941337fe3c629da0c15feaf8e90691dfc5faa  hosting-asn-se
 83cfcf0dd551d2475cb9c1eedbf722c244a35bf6974a7bb69ddd6cb63738a9dd  web-tech-cooccurrence-gravity-4m-2026-12.csv
 705df57b5262101070584ed0df518fbda2143da29100f4994d7732b05697db55  multisource-web-ranking-divergence-19m-2026-12.parquet
 8b0d25dd3434ed8f9eefea2966d594ecd2cae6791647e5ab7f4ea8ea59249a7e  multisource-web-ranking-divergence-19m-2026-12.csv
+3bbd8c8762a932ad4d9ae9331f013968639459dc7fb9787ea06fae193d3d794d  infra-spof-concentration-6m-2026-12.parquet
+aa335aa6a4933987143c870d7a3dc5c24bb2fb6a9f20a61f2edd11a2bf1c75e2  infra-spof-concentration-6m-2026-12.csv
+cb3ad85d2fe8fd002ac1d44f296c326670d109b64faf0a9963ebd7d2c5f9b5c4  gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet
+debc72f47e8d205c6e98456566191e1ae13d2713da4b6a405e128dfcee08e6a2  gdpr-cmp-analytics-adtech-density-4m-2026-12.csv

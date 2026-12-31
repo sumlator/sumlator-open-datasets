@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 740" width="1240" height="740" role="img" aria-label="Global 4-Layer Web Infrastructure SPOF and Vendor Concentration Index Across 6.58M Domains">
+  <style>
+    .bg { fill: #ffffff; }
+    .card { fill: #fafafa; stroke: #d4d4d8; stroke-width: 1; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 21px; font-weight: 700; fill: #09090b; }
+    .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 12.5px; fill: #52525b; }
+    .sec-head { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 13.5px; font-weight: 700; fill: #18181b; }
+    .sec-sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 11px; fill: #71717a; }
+    .lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 11.5px; font-weight: 600; fill: #18181b; }
+    .lbl-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.8px; fill: #71717a; }
+    .val { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 600; fill: #18181b; }
+    .axis { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; fill: #71717a; }
+    .footer { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; fill: #52525b; }
+    .grid { stroke: #e4e4e7; stroke-width: 1; }
+    .base-line { stroke: #09090b; stroke-width: 1.2; stroke-dasharray: 4 3; }
+    .bar-track { fill: #f4f4f5; }
+    .badge-bg { fill: #f4f4f5; stroke: #d4d4d8; stroke-width: 1; }
+  </style>
+  <rect class="bg" x="0" y="0" width="1240" height="740"/>
+  <rect x="0" y="0" width="1240" height="4" fill="#09090b"/>
+  <text class="title" x="32" y="38">4-Layer Web Infrastructure SPOF &amp; US Big-4 Dependency Index</text>
+  <text class="subtitle" x="32" y="58">6,575,053 DNS-probed domains (DNS x Hosting x Email x TLS CA) | 517,720 fully 4-layer classified | Snapshot: 2026-12-31</text>
+  <rect class="badge-bg" x="955" y="18" width="253" height="44" rx="4"/>
+  <text class="lbl" x="969" y="36">Global 4-Layer SPOF Baselines</text>
+  <text class="lbl-sub" x="969" y="52">94.2% Big-4 (97.5% 100K) | 44.4% CF D+H</text>
+  <rect class="card" x="32" y="76" width="608" height="616" rx="6"/>
+  <text class="sec-head" x="50" y="102">A. 4-Layer Mean HHI &amp; Cloudflare DNS+Host SPOF by Industry</text>
+  <text class="sec-sub" x="50" y="119">Black: Mean 4-Layer HHI (DOJ/FTC &gt;2,500 = Highly Concentrated) | Gray: CF DNS+Host SPOF %</text>
+  <rect x="50" y="129" width="12" height="9" rx="1" fill="#09090b"/>
+  <text class="axis" x="67" y="138">Mean 4-Layer HHI (0-6,000)</text>
+  <rect x="242" y="129" width="12" height="9" rx="1" fill="#71717a"/>
+  <text class="axis" x="259" y="138">CF DNS+Host SPOF % (0-100%)</text>
+  <text class="axis" x="470" y="138">Mean HHI / CF SPOF</text>
+  <line class="grid" x1="190.0" y1="152" x2="190.0" y2="662"/>
+  <text class="axis" x="190.0" y="678" text-anchor="middle">0</text>
+  <line class="grid" x1="257.0" y1="152" x2="257.0" y2="662"/>
+  <text class="axis" x="257.0" y="678" text-anchor="middle">1,500</text>
+  <line class="grid" x1="324.0" y1="152" x2="324.0" y2="662"/>
+  <text class="axis" x="324.0" y="678" text-anchor="middle">3,000</text>
+  <line class="grid" x1="391.0" y1="152" x2="391.0" y2="662"/>
+  <text class="axis" x="391.0" y="678" text-anchor="middle">4,500</text>
+  <line class="grid" x1="458.0" y1="152" x2="458.0" y2="662"/>
+  <text class="axis" x="458.0" y="678" text-anchor="middle">6,000</text>
+  <line class="base-line" x1="301.7" y1="152" x2="301.7" y2="662"/>
+  <text class="axis" x="305.7" y="162">DOJ 2,500</text>
+  <text class="lbl" x="50" y="180">Gaming</text>
+  <text class="lbl-sub" x="50" y="194">n=10,319 | Big4 94.8%</text>
+  <rect class="bar-track" x="190" y="169" width="268" height="12" rx="1"/>
+  <rect fill="#09090b" x="190" y="169" width="205.5" height="12" rx="1"/>
+  <rect class="bar-track" x="190" y="184" width="268" height="10" rx="1"/>
+  <rect fill="#71717a" x="190" y="184" width="204.6" height="10" rx="1"/>
+  <text class="val" x="468" y="187">4,600 / 76.4%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="210" x2="622" y2="210"/>
+  <text class="lbl" x="50" y="229">Sports</text>
+  <text class="lbl-sub" x="50" y="243">n=6,517 | Big4 97.9%</text>
+  <rect class="bar-track" x="190" y="218" width="268" height="12" rx="1"/>
+  <rect fill="#09090b" x="190" y="218" width="203.8" height="12" rx="1"/>
+  <rect class="bar-track" x="190" y="233" width="268" height="10" rx="1"/>
+  <rect fill="#71717a" x="190" y="233" width="190.7" height="10" rx="1"/>
+  <text class="val" x="468" y="236">4,562 / 71.1%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="259" x2="622" y2="259"/>
+  <text class="lbl" x="50" y="278">SaaS B2B</text>
+  <text class="lbl-sub" x="50" y="292">n=49,138 | Big4 97.8%</text>
+  <rect class="bar-track" x="190" y="267" width="268" height="12" rx="1"/>
+  <rect fill="#09090b" x="190" y="267" width="186.1" height="12" rx="1"/>
+  <rect class="bar-track" x="190" y="282" width="268" height="10" rx="1"/>
+  <rect fill="#71717a" x="190" y="282" width="162.3" height="10" rx="1"/>
+  <text class="val" x="468" y="285">4,167 / 60.6%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="308" x2="622" y2="308"/>
+  <text class="lbl" x="50" y="327">D2C Retail</text>
+  <text class="lbl-sub" x="50" y="341">n=115,109 | Big4 98.2%</text>
+  <rect class="bar-track" x="190" y="316" width="268" height="12" rx="1"/>
+  <rect fill="#09090b" x="190" y="316" width="197.5" height="12" rx="1"/>
+  <rect class="bar-track" x="190" y="331" width="268" height="10" rx="1"/>
+  <rect fill="#71717a" x="190" y="331" width="81.5" height="10" rx="1"/>
+  <text class="val" x="468" y="334">4,422 / 30.4%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="357" x2="622" y2="357"/>
+  <text class="lbl" x="50" y="376">Daily News</text>
+  <text class="lbl-sub" x="50" y="390">n=18,453 | Big4 97.4%</text>
+  <rect class="bar-track" x="190" y="365" width="268" height="12" rx="1"/>
+  <rect fill="#09090b" x="190" y="365" width="163.9" height="12" rx="1"/>
+  <rect class="bar-track" x="190" y="380" width="268" height="10" rx="1"/>
+  <rect fill="#71717a" x="190" y="380" width="165.8" height="10" rx="1"/>
+  <text class="val" x="468" y="383">3,669 / 61.9%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="406" x2="622" y2="406"/>
+  <text class="lbl" x="50" y="425">APIs &amp; SDKs</text>
+  <text class="lbl-sub" x="50" y="439">n=3,839 | Big4 95.3%</text>
+  <rect class="bar-track" x="190" y="414" width="268" height="12" rx="1"/>
+  <rect fill="#09090b" x="190" y="414" width="159.1" height="12" rx="1"/>
+  <rect class="bar-track" x="190" y="429" width="268" height="10" rx="1"/>
+  <rect fill="#71717a" x="190" y="429" width="128.6" height="10" rx="1"/>
+  <text class="val" x="468" y="432">3,562 / 48.0%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="455" x2="622" y2="455"/>
+  <text class="lbl" x="50" y="474">AI Platforms</text>
+  <text class="lbl-sub" x="50" y="488">n=4,033 | Big4 95.4%</text>
+  <rect class="bar-track" x="190" y="463" width="268" height="12" rx="1"/>
+  <rect fill="#09090b" x="190" y="463" width="146.2" height="12" rx="1"/>
+  <rect class="bar-track" x="190" y="478" width="268" height="10" rx="1"/>
+  <rect fill="#71717a" x="190" y="478" width="118.6" height="10" rx="1"/>
+  <text class="val" x="468" y="481">3,274 / 44.3%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="504" x2="622" y2="504"/>
+  <text class="lbl" x="50" y="523">Finance</text>
+  <text class="lbl-sub" x="50" y="537">n=20,835 | Big4 95.8%</text>
+  <rect class="bar-track" x="190" y="512" width="268" height="12" rx="1"/>
+  <rect fill="#09090b" x="190" y="512" width="132.1" height="12" rx="1"/>
+  <rect class="bar-track" x="190" y="527" width="268" height="10" rx="1"/>
+  <rect fill="#71717a" x="190" y="527" width="119.8" height="10" rx="1"/>
+  <text class="val" x="468" y="530">2,957 / 44.7%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="553" x2="622" y2="553"/>
+  <text class="lbl" x="50" y="572">Government</text>
+  <text class="lbl-sub" x="50" y="586">n=59,280 | Big4 95.0%</text>
+  <rect class="bar-track" x="190" y="561" width="268" height="12" rx="1"/>
+  <rect fill="#09090b" x="190" y="561" width="122.3" height="12" rx="1"/>
+  <rect class="bar-track" x="190" y="576" width="268" height="10" rx="1"/>
+  <rect fill="#71717a" x="190" y="576" width="94.9" height="10" rx="1"/>
+  <text class="val" x="468" y="579">2,738 / 35.4%</text>
+  <line stroke="#f4f4f5" stroke-width="1" x1="48" y1="602" x2="622" y2="602"/>
+  <text class="lbl" x="50" y="621">Banking</text>
+  <text class="lbl-sub" x="50" y="635">n=4,126 | Big4 92.8%</text>
+  <rect class="bar-track" x="190" y="610" width="268" height="12" rx="1"/>
+  <rect fill="#09090b" x="190" y="610" width="96.0" height="12" rx="1"/>
+  <rect class="bar-track" x="190" y="625" width="268" height="10" rx="1"/>
+  <rect fill="#71717a" x="190" y="625" width="86.3" height="10" rx="1"/>
+  <text class="val" x="468" y="628">2,150 / 32.2%</text>
+  <rect class="card" x="660" y="76" width="548" height="298" rx="6"/>
+  <text class="sec-head" x="678" y="102">B. The Great Email Split: Microsoft 365 vs. Google Workspace</text>
+  <text class="sec-sub" x="678" y="119">Regulated institutions run M365 (black); AI/SaaS/APIs run Google Workspace (gray)</text>
+  <line class="grid" x1="816.0" y1="134" x2="816.0" y2="342"/>
+  <text class="axis" x="816.0" y="358" text-anchor="middle">0%</text>
+  <line class="grid" x1="893.3" y1="134" x2="893.3" y2="342"/>
+  <text class="axis" x="893.3" y="358" text-anchor="middle">25%</text>
+  <line class="grid" x1="970.7" y1="134" x2="970.7" y2="342"/>
+  <text class="axis" x="970.7" y="358" text-anchor="middle">50%</text>
+  <line class="grid" x1="1048.0" y1="134" x2="1048.0" y2="342"/>
+  <text class="axis" x="1048.0" y="358" text-anchor="middle">75%</text>
+  <text class="lbl" x="678" y="152.0">Government</text>
+  <rect class="bar-track" x="816" y="140.0" width="232" height="8" rx="1"/>
+  <rect fill="#09090b" x="816" y="140.0" width="188.8" height="8" rx="1"/>
+  <rect class="bar-track" x="816" y="150.0" width="232" height="8" rx="1"/>
+  <rect fill="#71717a" x="816" y="150.0" width="63.7" height="8" rx="1"/>
+  <text class="val" x="1056" y="152.0">61.0% / 20.6%</text>
+  <text class="lbl" x="678" y="177.5">Banking</text>
+  <rect class="bar-track" x="816" y="165.5" width="232" height="8" rx="1"/>
+  <rect fill="#09090b" x="816" y="165.5" width="145.5" height="8" rx="1"/>
+  <rect class="bar-track" x="816" y="175.5" width="232" height="8" rx="1"/>
+  <rect fill="#71717a" x="816" y="175.5" width="35.2" height="8" rx="1"/>
+  <text class="val" x="1056" y="177.5">47.0% / 11.4%</text>
+  <text class="lbl" x="678" y="203.0">Law Firms</text>
+  <rect class="bar-track" x="816" y="191.0" width="232" height="8" rx="1"/>
+  <rect fill="#09090b" x="816" y="191.0" width="159.4" height="8" rx="1"/>
+  <rect class="bar-track" x="816" y="201.0" width="232" height="8" rx="1"/>
+  <rect fill="#71717a" x="816" y="201.0" width="67.6" height="8" rx="1"/>
+  <text class="val" x="1056" y="203.0">51.5% / 21.9%</text>
+  <text class="lbl" x="678" y="228.5">Finance</text>
+  <rect class="bar-track" x="816" y="216.5" width="232" height="8" rx="1"/>
+  <rect fill="#09090b" x="816" y="216.5" width="136.5" height="8" rx="1"/>
+  <rect class="bar-track" x="816" y="226.5" width="232" height="8" rx="1"/>
+  <rect fill="#71717a" x="816" y="226.5" width="96.3" height="8" rx="1"/>
+  <text class="val" x="1056" y="228.5">44.1% / 31.1%</text>
+  <text class="lbl" x="678" y="254.0">SaaS B2B</text>
+  <rect class="bar-track" x="816" y="242.0" width="232" height="8" rx="1"/>
+  <rect fill="#09090b" x="816" y="242.0" width="45.8" height="8" rx="1"/>
+  <rect class="bar-track" x="816" y="252.0" width="232" height="8" rx="1"/>
+  <rect fill="#71717a" x="816" y="252.0" width="173.8" height="8" rx="1"/>
+  <text class="val" x="1056" y="254.0">14.8% / 56.2%</text>
+  <text class="lbl" x="678" y="279.5">AI Platforms</text>
+  <rect class="bar-track" x="816" y="267.5" width="232" height="8" rx="1"/>
+  <rect fill="#09090b" x="816" y="267.5" width="39.0" height="8" rx="1"/>
+  <rect class="bar-track" x="816" y="277.5" width="232" height="8" rx="1"/>
+  <rect fill="#71717a" x="816" y="277.5" width="167.9" height="8" rx="1"/>
+  <text class="val" x="1056" y="279.5">12.6% / 54.3%</text>
+  <text class="lbl" x="678" y="305.0">Developer Tools</text>
+  <rect class="bar-track" x="816" y="293.0" width="232" height="8" rx="1"/>
+  <rect fill="#09090b" x="816" y="293.0" width="33.9" height="8" rx="1"/>
+  <rect class="bar-track" x="816" y="303.0" width="232" height="8" rx="1"/>
+  <rect fill="#71717a" x="816" y="303.0" width="144.3" height="8" rx="1"/>
+  <text class="val" x="1056" y="305.0">10.9% / 46.7%</text>
+  <text class="lbl" x="678" y="330.5">APIs &amp; SDKs</text>
+  <rect class="bar-track" x="816" y="318.5" width="232" height="8" rx="1"/>
+  <rect fill="#09090b" x="816" y="318.5" width="18.2" height="8" rx="1"/>
+  <rect class="bar-track" x="816" y="328.5" width="232" height="8" rx="1"/>
+  <rect fill="#71717a" x="816" y="328.5" width="170.2" height="8" rx="1"/>
+  <text class="val" x="1056" y="330.5"> 5.9% / 55.0%</text>
+  <rect class="card" x="660" y="392" width="548" height="300" rx="6"/>
+  <text class="sec-head" x="678" y="418">C. US Big-4 Dependency vs. Zero-Big-4 Sovereignty by Country</text>
+  <text class="sec-sub" x="678" y="435">% of 4-layer classified domains (non-Anycast primary_country) touching &gt;=1 Big-4 vendor</text>
+  <line class="grid" x1="816.0" y1="448" x2="816.0" y2="660"/>
+  <text class="axis" x="816.0" y="676" text-anchor="middle">0%</text>
+  <line class="grid" x1="874.0" y1="448" x2="874.0" y2="660"/>
+  <text class="axis" x="874.0" y="676" text-anchor="middle">25%</text>
+  <line class="grid" x1="932.0" y1="448" x2="932.0" y2="660"/>
+  <text class="axis" x="932.0" y="676" text-anchor="middle">50%</text>
+  <line class="grid" x1="990.0" y1="448" x2="990.0" y2="660"/>
+  <text class="axis" x="990.0" y="676" text-anchor="middle">75%</text>
+  <line class="grid" x1="1048.0" y1="448" x2="1048.0" y2="660"/>
+  <text class="axis" x="1048.0" y="676" text-anchor="middle">100%</text>
+  <text class="lbl" x="678" y="465.0">Japan (JP)</text>
+  <rect class="bar-track" x="816" y="454.0" width="232" height="14" rx="2"/>
+  <rect fill="#09090b" x="816" y="454.0" width="230.1" height="14" rx="2"/>
+  <text class="val" x="1056" y="465.0"> 99.2% (Sov  0.8%)</text>
+  <text class="lbl" x="678" y="488.0">Sweden (SE)</text>
+  <rect class="bar-track" x="816" y="477.0" width="232" height="14" rx="2"/>
+  <rect fill="#09090b" x="816" y="477.0" width="229.7" height="14" rx="2"/>
+  <text class="val" x="1056" y="488.0"> 99.0% (Sov  1.0%)</text>
+  <text class="lbl" x="678" y="511.0">Netherlands (NL)</text>
+  <rect class="bar-track" x="816" y="500.0" width="232" height="14" rx="2"/>
+  <rect fill="#09090b" x="816" y="500.0" width="229.3" height="14" rx="2"/>
+  <text class="val" x="1056" y="511.0"> 98.8% (Sov  1.2%)</text>
+  <text class="lbl" x="678" y="534.0">Brazil (BR)</text>
+  <rect class="bar-track" x="816" y="523.0" width="232" height="14" rx="2"/>
+  <rect fill="#09090b" x="816" y="523.0" width="227.2" height="14" rx="2"/>
+  <text class="val" x="1056" y="534.0"> 97.9% (Sov  2.1%)</text>
+  <text class="lbl" x="678" y="557.0">Vietnam (VN)</text>
+  <rect class="bar-track" x="816" y="546.0" width="232" height="14" rx="2"/>
+  <rect fill="#09090b" x="816" y="546.0" width="225.8" height="14" rx="2"/>
+  <text class="val" x="1056" y="557.0"> 97.3% (Sov  2.7%)</text>
+  <text class="lbl" x="678" y="580.0">United States (US)</text>
+  <rect class="bar-track" x="816" y="569.0" width="232" height="14" rx="2"/>
+  <rect fill="#09090b" x="816" y="569.0" width="223.3" height="14" rx="2"/>
+  <text class="val" x="1056" y="580.0"> 96.2% (Sov  3.8%)</text>
+  <text class="lbl" x="678" y="603.0">Germany (DE)</text>
+  <rect class="bar-track" x="816" y="592.0" width="232" height="14" rx="2"/>
+  <rect fill="#52525b" x="816" y="592.0" width="206.5" height="14" rx="2"/>
+  <text class="val" x="1056" y="603.0"> 89.0% (Sov 11.0%)</text>
+  <text class="lbl" x="678" y="626.0">China (CN)</text>
+  <rect class="bar-track" x="816" y="615.0" width="232" height="14" rx="2"/>
+  <rect fill="#52525b" x="816" y="615.0" width="153.7" height="14" rx="2"/>
+  <text class="val" x="1056" y="626.0"> 66.2% (Sov 33.8%)</text>
+  <text class="lbl" x="678" y="649.0">Russia (RU)</text>
+  <rect class="bar-track" x="816" y="638.0" width="232" height="14" rx="2"/>
+  <rect fill="#a1a1aa" x="816" y="638.0" width="63.0" height="14" rx="2"/>
+  <text class="val" x="1056" y="649.0"> 27.2% (Sov 72.8%)</text>
+  <text class="footer" x="32" y="720">Source: Sumlator Open Datasets (infra-spof-concentration-6m-2026-12) | https://sumlator.com/datasets | CC BY 4.0</text>
+  <text class="footer" x="1208" y="720" text-anchor="end">Zero domain lists | Aggregate telemetry only</text>
+</svg>
