@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T02:56:41Z",
+  "generated_at": "2026-12-31T03:04:10Z",
   "period": "2026-12",
   "latest_period": "2026-12",
   "license": "CC BY 4.0",
@@ -634,12 +634,82 @@
           "sha256": "055d07c828a338d81efbfd767694cdf67671018a7fc8c067e82f83dbd0717c91"
         }
       }
+    },
+    {
+      "slug": "modern-web-protocols-and-frameworks-6m-2026-12",
+      "title": "Modern Web Protocols (HTTP/3, IPv6, HSTS, CSP, DNSSEC) & Framework Adoption by Rank Tier (Dec 2026)",
+      "description": "Aggregate adoption of modern web transport/security protocols (HTTP/3, IPv6, HSTS, CSP, Valid TLS, Security Grade A/A+, DNSSEC, CAA) and 19 major web frameworks/CMS (Next.js, React, Vue.js, Astro, Nuxt, Svelte, Angular, Tailwind CSS, Laravel, Django, Rails, WordPress, Shopify, Webflow, jQuery, Bootstrap) across 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K). Denominators: 3,772,348 reachable HTTP sites, 3,995,219 resolved DNS domains, 9,600 DNSSEC/CAA checks. Zero PII / zero domains.",
+      "period": "2026-12",
+      "rows": 150,
+      "columns": [
+        "period",
+        "measured_at",
+        "category",
+        "slug",
+        "name",
+        "denominator_basis",
+        "rank_tier",
+        "rank_tier_label",
+        "checked_sites",
+        "adopted_sites",
+        "adoption_pct",
+        "top_10k_vs_all_ratio",
+        "top_1k_vs_all_ratio"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-31T03:04:10Z",
+      "methodology": {
+        "http_2xx_3xx_all": 3772348,
+        "dns_status_ok_all": 3995219,
+        "dnssec_checked_all": 9600,
+        "metrics_count": 30,
+        "rank_tiers": [
+          "all",
+          "top_1m",
+          "top_100k",
+          "top_10k",
+          "top_1k"
+        ],
+        "caveats": [
+          "HTTP/3 (Alt-Svc h3) is measured across 3,772,348 reachable 2xx/3xx sites (41.73% overall, 34.73% Top 1M), but Top 10K/Top 1K crawl records in domain_search_docs largely predate Alt-Svc HTTP/3 header extraction (causing an artificial 0.16%/0.0% drop in Top 10K/1K \u2014 do not interpret Top-10K http-3 as real enterprise HTTP/3 abandonment).",
+          "HSTS, CSP, and Grade A/A+ are reported under BOTH domain_search_docs (3.76M corpus baseline) and domain_tech_cache_top_tiers (full deep-enriched Top 1K n=788 and Top 10K n=6,580) because early Top-10K search_docs rows predate has_hsts/has_csp columns.",
+          "Framework detection is passive HTML/header/script fingerprinting; server-rendered apps stripping framework markers are lower-bounded.",
+          "Zero individual domain names, zero PII."
+        ]
+      },
+      "files": {
+        "parquet": {
+          "filename": "modern-web-protocols-and-frameworks-6m-2026-12.parquet",
+          "relative_path": "2026-12/modern-web-protocols-and-frameworks-6m-2026-12.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 6351,
+          "sha256": "c5d3a064522d2c691884e18a210a95071d3627a55ddce7dcbf1318406fed4468"
+        },
+        "csv": {
+          "filename": "modern-web-protocols-and-frameworks-6m-2026-12.csv",
+          "relative_path": "2026-12/modern-web-protocols-and-frameworks-6m-2026-12.csv",
+          "format": "csv",
+          "mime": "text/csv",
+          "size_bytes": 23942,
+          "sha256": "134e6c9c85be665f9d63187295414cad5a4d2e1c5312a74234ac5db389972cd5"
+        },
+        "csv_gz": {
+          "filename": "modern-web-protocols-and-frameworks-6m-2026-12.csv.gz",
+          "relative_path": "2026-12/modern-web-protocols-and-frameworks-6m-2026-12.csv.gz",
+          "format": "csv.gz",
+          "mime": "application/gzip",
+          "size_bytes": 2674,
+          "sha256": "2de5dc475189f40032a832af9f9d5b91f47f68a160e1ed570591c4d7c2749faa"
+        }
+      }
     }
   ],
   "archives": [
     {
       "period": "2026-12",
-      "generated_at": "2026-12-31T02:56:41Z",
+      "generated_at": "2026-12-31T03:04:10Z",
       "datasets": [
         {
           "slug": "top-100k-rankings",
@@ -1266,6 +1336,76 @@
               "mime": "application/gzip",
               "size_bytes": 7693,
               "sha256": "055d07c828a338d81efbfd767694cdf67671018a7fc8c067e82f83dbd0717c91"
+            }
+          }
+        },
+        {
+          "slug": "modern-web-protocols-and-frameworks-6m-2026-12",
+          "title": "Modern Web Protocols (HTTP/3, IPv6, HSTS, CSP, DNSSEC) & Framework Adoption by Rank Tier (Dec 2026)",
+          "description": "Aggregate adoption of modern web transport/security protocols (HTTP/3, IPv6, HSTS, CSP, Valid TLS, Security Grade A/A+, DNSSEC, CAA) and 19 major web frameworks/CMS (Next.js, React, Vue.js, Astro, Nuxt, Svelte, Angular, Tailwind CSS, Laravel, Django, Rails, WordPress, Shopify, Webflow, jQuery, Bootstrap) across 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K). Denominators: 3,772,348 reachable HTTP sites, 3,995,219 resolved DNS domains, 9,600 DNSSEC/CAA checks. Zero PII / zero domains.",
+          "period": "2026-12",
+          "rows": 150,
+          "columns": [
+            "period",
+            "measured_at",
+            "category",
+            "slug",
+            "name",
+            "denominator_basis",
+            "rank_tier",
+            "rank_tier_label",
+            "checked_sites",
+            "adopted_sites",
+            "adoption_pct",
+            "top_10k_vs_all_ratio",
+            "top_1k_vs_all_ratio"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-31T03:04:10Z",
+          "methodology": {
+            "http_2xx_3xx_all": 3772348,
+            "dns_status_ok_all": 3995219,
+            "dnssec_checked_all": 9600,
+            "metrics_count": 30,
+            "rank_tiers": [
+              "all",
+              "top_1m",
+              "top_100k",
+              "top_10k",
+              "top_1k"
+            ],
+            "caveats": [
+              "HTTP/3 (Alt-Svc h3) is measured across 3,772,348 reachable 2xx/3xx sites (41.73% overall, 34.73% Top 1M), but Top 10K/Top 1K crawl records in domain_search_docs largely predate Alt-Svc HTTP/3 header extraction (causing an artificial 0.16%/0.0% drop in Top 10K/1K \u2014 do not interpret Top-10K http-3 as real enterprise HTTP/3 abandonment).",
+              "HSTS, CSP, and Grade A/A+ are reported under BOTH domain_search_docs (3.76M corpus baseline) and domain_tech_cache_top_tiers (full deep-enriched Top 1K n=788 and Top 10K n=6,580) because early Top-10K search_docs rows predate has_hsts/has_csp columns.",
+              "Framework detection is passive HTML/header/script fingerprinting; server-rendered apps stripping framework markers are lower-bounded.",
+              "Zero individual domain names, zero PII."
+            ]
+          },
+          "files": {
+            "parquet": {
+              "filename": "modern-web-protocols-and-frameworks-6m-2026-12.parquet",
+              "relative_path": "2026-12/modern-web-protocols-and-frameworks-6m-2026-12.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 6351,
+              "sha256": "c5d3a064522d2c691884e18a210a95071d3627a55ddce7dcbf1318406fed4468"
+            },
+            "csv": {
+              "filename": "modern-web-protocols-and-frameworks-6m-2026-12.csv",
+              "relative_path": "2026-12/modern-web-protocols-and-frameworks-6m-2026-12.csv",
+              "format": "csv",
+              "mime": "text/csv",
+              "size_bytes": 23942,
+              "sha256": "134e6c9c85be665f9d63187295414cad5a4d2e1c5312a74234ac5db389972cd5"
+            },
+            "csv_gz": {
+              "filename": "modern-web-protocols-and-frameworks-6m-2026-12.csv.gz",
+              "relative_path": "2026-12/modern-web-protocols-and-frameworks-6m-2026-12.csv.gz",
+              "format": "csv.gz",
+              "mime": "application/gzip",
+              "size_bytes": 2674,
+              "sha256": "2de5dc475189f40032a832af9f9d5b91f47f68a160e1ed570591c4d7c2749faa"
             }
           }
         }
