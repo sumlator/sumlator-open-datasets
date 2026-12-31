@@ -1,21 +1,24 @@
 # Sumlator Open Web Infrastructure Datasets (CC BY 4.0)
 
-Open, reproducible Parquet and gzipped CSV snapshots of global web infrastructure, multi-source domain rankings, technology stacks, security headers, DNS/email authentication, and AI crawler policies — exported from [Sumlator](https://sumlator.com/datasets).
+Open, reproducible Apache Parquet (ZSTD), CSV (UTF-8, CWE-1236 safe), and gzipped CSV snapshots of global web infrastructure, multi-source domain rankings, technology stacks, aggregate web CVE exposure telemetry, DNS/email/TLS CA ecosystems, security headers, website categories, brand ownership signal clusters, and AI crawler policies — exported from [Sumlator](https://sumlator.com/datasets).
 
 All files in this repository are licensed under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)**.
 
 ---
 
-## Latest Snapshot (`2026-12`)
+## Latest Snapshot (`2026-12` — 7 Datasets)
 
 | Dataset | Format | Rows | What's Inside |
 |---|---|---:|---|
 | `2026-12/top-100k-rankings` | `.parquet`, `.csv.gz` | 100,000 | Multi-source consensus global ranks (CrUX across 238 countries, Cloudflare Radar, Tranco, Majestic, Cisco Umbrella, Open PageRank, Host.io, Common Crawl), TLD, country, PageRank, and deltas |
-| `2026-12/top-100k-tech-stack` | `.parquet`, `.csv.gz` | ~100,000 | Detected technologies, CDN/hosting/CMS stacks, HTTP protocol, and TLS issuer across top ranked domains |
-| `2026-12/security-headers-and-email-auth` | `.parquet`, `.csv.gz` | Aggregate | SPF, DMARC, BIMI, IPv6, HSTS, CSP, and Security Grade adoption breakdowns |
-| `2026-12/ai-bot-blocking-and-llms-txt` | `.parquet`, `.csv.gz` | Aggregate | `robots.txt` allow/disallow statistics for major AI crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, etc.) and `/llms.txt` adoption |
+| `2026-12/top-100k-tech-stack` | `.parquet`, `.csv.gz` | 100,000 | Detected technologies, CDN/hosting/CMS stacks, HTTP protocol, and TLS issuer across top ranked domains |
+| `2026-12/web-cve-exposure-aggregate-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 1,491 | Aggregate passive web CVE exposure counts across 6.61M+ crawled domains (1.96M+ versioned), separating High-Confidence app/CMS/JS CVEs from OS-backport Advisories, with CISA KEV, CVSS, EPSS, and version/country/ASN distributions (**strict aggregate only — zero domain target lists**) |
+| `2026-12/dns-email-ca-ecosystems-6m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 691 | Provider market share across DNS, Email, TLS Certificate Authorities (4.06M HTTPS sites), CDN, Hosting, SPF Senders, and TXT SaaS verifications plus SPF/DMARC/BIMI/IPv6 adoption across 6.01M probed domains (All / Top 1M / Top 100K / Top 10K) |
+| `2026-12/category-and-ownership-clusters-summary-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 119 | Aggregate stats for 1.09M multi-label website industry categorizations (107 categories) and 4.67M brand ownership signal clusters (**zero PII, zero raw tracker IDs, zero emails**) |
+| `2026-12/security-headers-and-email-auth` | `.parquet`, `.csv.gz` | 68 | SPF, DMARC, DNSSEC, IPv6, CAA, HSTS, CSP, and Security Grade (`A+..F`) adoption breakdowns across rank tiers |
+| `2026-12/ai-bot-blocking-and-llms-txt` | `.parquet`, `.csv.gz` | 28 | `robots.txt` allow/disallow statistics for 7 major AI crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `CCBot`, `OAI-SearchBot`, `Applebot-Extended`) and `/llms.txt` adoption |
 
-Full machine-readable metadata and column schemas are in [`index.json`](./index.json).
+Full machine-readable metadata, methodology caveats, SHA-256 digests, and column schemas are in [`index.json`](./index.json) and [`2026-12/SHA256SUMS.txt`](./2026-12/SHA256SUMS.txt).
 
 ---
 
@@ -23,11 +26,12 @@ Full machine-readable metadata and column schemas are in [`index.json`](./index.
 
 These monthly open snapshots are derived from the wider live Sumlator corpus:
 - **19.39M+** ranked domains across 9 public sources
-- **6.59M+** passively crawled websites (`1.96M` with extracted software versions)
-- **5.99M+** DNS / MX / SPF / DMARC / IPv6 records (`SPF 36.4%`, `DMARC 25.3%`, `IPv6 21.4%`, `BIMI 0.03%`)
-- **4.01M+** TLS certificate issuers (`Let's Encrypt 61.26%`, `Google Trust Services 25.77%`, `Sectigo 2.67%`, `Amazon 2.35%`, `DigiCert 2.21%`)
+- **6.61M+** passively crawled websites (`1.96M+` with extracted software versions)
+- **6.01M+** probed DNS / MX / SPF / DMARC / IPv6 records (`3.96M` `dns_status=ok`; dual denominators reported)
+- **4.06M+** HTTPS TLS certificate issuers (`Let's Encrypt`, `Google Trust Services`, `Sectigo`, `Amazon`, `DigiCert`)
 - **126.1M-domain / 1.53B-edge** Common Crawl quarterly web graph (compiled into an 18.4 GB read-only binary CSR)
-- **6,824** web-relevant CVEs (`16,654` version rules, explicitly separating High-Confidence app/CMS/JS exposure from OS-backport advisories; zero per-CVE target lists published)
+- **6,824** web-relevant CVEs (`16,654` version rules; `73.59%` OS-backport Advisory vs `26.41%` High-Confidence — zero per-CVE domain target lists published)
+- **1.09M** website category classifications and **4.67M** aggregate ownership signals (zero PII)
 
 ---
 
@@ -36,12 +40,31 @@ These monthly open snapshots are derived from the wider live Sumlator corpus:
 Query directly without downloading the full archive:
 
 ```sql
--- DuckDB
+-- 1. Top US domains from consensus rankings
 SELECT domain, global_rank, primary_country, pagerank
 FROM read_parquet('2026-12/top-100k-rankings.parquet')
 WHERE primary_country = 'US'
 ORDER BY global_rank ASC
 LIMIT 20;
+
+-- 2. High-Confidence vs OS-Backport Advisory CVE Exposure
+SELECT
+  confidence_tier,
+  COUNT(DISTINCT cve_id) AS distinct_cves,
+  COUNT(DISTINCT cve_id) FILTER (WHERE is_kev) AS kev_cves,
+  SUM(affected_sites) AS total_site_matches,
+  ROUND(SUM(affected_sites) * 100.0 / SUM(SUM(affected_sites)) OVER (), 2) AS share_pct
+FROM read_parquet('2026-12/web-cve-exposure-aggregate-2026-12.parquet')
+GROUP BY confidence_tier
+ORDER BY total_site_matches DESC;
+
+-- 3. Enterprise Skew: Top 10K vs All across DNS, Email, CA & CDN
+SELECT ecosystem, name, all_pct, top_10k_pct, top_10k_vs_all_ratio
+FROM read_parquet('2026-12/dns-email-ca-ecosystems-6m-2026-12.parquet')
+WHERE ecosystem IN ('dns_provider', 'email_provider', 'ca_issuer', 'cdn_provider')
+  AND all_count >= 10000
+ORDER BY top_10k_vs_all_ratio DESC
+LIMIT 15;
 ```
 
 ```python
@@ -49,6 +72,12 @@ import pandas as pd
 
 df = pd.read_parquet("2026-12/top-100k-rankings.parquet")
 print(df.head(10)[["global_rank", "domain", "tld", "pagerank"]])
+```
+
+Verify file integrity:
+
+```bash
+cd 2026-12 && sha256sum -c SHA256SUMS.txt
 ```
 
 ---
@@ -62,6 +91,10 @@ print(df.head(10)[["global_rank", "domain", "tld", "pagerank"]])
 - **Ecosystem Market Share:** https://sumlator.com/email · https://sumlator.com/dns · https://sumlator.com/ca
 - **Official MCP Server (20 zero-auth read-only tools):** https://github.com/tqpqpqp/sumlator-mcp (`https://sumlator.com/mcp`)
 - **CLI:** https://github.com/tqpqpqp/sumlator-cli
+- **Benchmark DuckDB Recipes (Gists):**
+  - [Web CVE Backporting Telemetry](https://gist.github.com/tqpqpqp/67ce57329e8785bcfe1349ac07323a13)
+  - [6.01M DNS / Email Auth / 4.06M TLS CA Benchmark](https://gist.github.com/tqpqpqp/f4d511d714a1584e3ec7512926c1ea74)
+  - [126.1M Backlinks CSR + Categories & Ownership Clusters](https://gist.github.com/tqpqpqp/417197a30acb94bd4cf20ebb632a0c92)
 
 ## Citation
 
