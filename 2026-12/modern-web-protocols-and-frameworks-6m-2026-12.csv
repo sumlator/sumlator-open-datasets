@@ -1,0 +1,151 @@
+period,measured_at,category,slug,name,denominator_basis,rank_tier,rank_tier_label,checked_sites,adopted_sites,adoption_pct,top_10k_vs_all_ratio,top_1k_vs_all_ratio
+2026-12,2026-12-31T03:04:10Z,security_protocol,hsts,HSTS,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3757791,1293133,34.412,1.465,1.19
+2026-12,2026-12-31T03:04:10Z,security_protocol,hsts,HSTS,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",708985,278647,39.302,1.465,1.19
+2026-12,2026-12-31T03:04:10Z,security_protocol,hsts,HSTS,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",60735,32017,52.716,1.465,1.19
+2026-12,2026-12-31T03:04:10Z,security_protocol,hsts,HSTS,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",1212,611,50.413,1.465,1.19
+2026-12,2026-12-31T03:04:10Z,security_protocol,hsts,HSTS,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",83,34,40.964,1.465,1.19
+2026-12,2026-12-31T03:04:10Z,security_protocol,csp,Content-Security-Policy (CSP),domain_search_docs_http_2xx_3xx,all,All Checked Domains,3757791,635134,16.902,1.499,1.426
+2026-12,2026-12-31T03:04:10Z,security_protocol,csp,Content-Security-Policy (CSP),domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",708985,157160,22.167,1.499,1.426
+2026-12,2026-12-31T03:04:10Z,security_protocol,csp,Content-Security-Policy (CSP),domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",60735,18385,30.271,1.499,1.426
+2026-12,2026-12-31T03:04:10Z,security_protocol,csp,Content-Security-Policy (CSP),domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",1212,307,25.33,1.499,1.426
+2026-12,2026-12-31T03:04:10Z,security_protocol,csp,Content-Security-Policy (CSP),domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",83,20,24.096,1.499,1.426
+2026-12,2026-12-31T03:04:10Z,security_protocol,tls_valid,Valid HTTPS TLS Certificate,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3181310,3035166,95.406,0.959,1.048
+2026-12,2026-12-31T03:04:10Z,security_protocol,tls_valid,Valid HTTPS TLS Certificate,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",303244,293307,96.723,0.959,1.048
+2026-12,2026-12-31T03:04:10Z,security_protocol,tls_valid,Valid HTTPS TLS Certificate,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",5170,4929,95.338,0.959,1.048
+2026-12,2026-12-31T03:04:10Z,security_protocol,tls_valid,Valid HTTPS TLS Certificate,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",47,43,91.489,0.959,1.048
+2026-12,2026-12-31T03:04:10Z,security_protocol,tls_valid,Valid HTTPS TLS Certificate,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",8,8,100.0,0.959,1.048
+2026-12,2026-12-31T03:04:10Z,security_protocol,security_grade_a_plus_or_a,Security Grade A or A+,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3757791,618771,16.466,1.363,1.171
+2026-12,2026-12-31T03:04:10Z,security_protocol,security_grade_a_plus_or_a,Security Grade A or A+,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",708985,155441,21.924,1.363,1.171
+2026-12,2026-12-31T03:04:10Z,security_protocol,security_grade_a_plus_or_a,Security Grade A or A+,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",60735,17641,29.046,1.363,1.171
+2026-12,2026-12-31T03:04:10Z,security_protocol,security_grade_a_plus_or_a,Security Grade A or A+,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",1212,272,22.442,1.363,1.171
+2026-12,2026-12-31T03:04:10Z,security_protocol,security_grade_a_plus_or_a,Security Grade A or A+,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",83,16,19.277,1.363,1.171
+2026-12,2026-12-31T03:04:10Z,transport_protocol,ipv6,IPv6 (AAAA),domain_dns_signals_status_ok,all,All Checked Domains,3995219,1300010,32.539,0.955,1.017
+2026-12,2026-12-31T03:04:10Z,transport_protocol,ipv6,IPv6 (AAAA),domain_dns_signals_status_ok,top_1m,"Top 1,000,000 Domains",289765,89860,31.011,0.955,1.017
+2026-12,2026-12-31T03:04:10Z,transport_protocol,ipv6,IPv6 (AAAA),domain_dns_signals_status_ok,top_100k,"Top 100,000 Domains",106943,32836,30.704,0.955,1.017
+2026-12,2026-12-31T03:04:10Z,transport_protocol,ipv6,IPv6 (AAAA),domain_dns_signals_status_ok,top_10k,"Top 10,000 Domains",10459,3250,31.074,0.955,1.017
+2026-12,2026-12-31T03:04:10Z,transport_protocol,ipv6,IPv6 (AAAA),domain_dns_signals_status_ok,top_1k,"Top 1,000 Domains",1009,334,33.102,0.955,1.017
+2026-12,2026-12-31T03:04:10Z,dns_security,dnssec,DNSSEC,domain_tech_cache_checked,all,All Checked Domains,9600,1471,15.323,1.013,1.059
+2026-12,2026-12-31T03:04:10Z,dns_security,dnssec,DNSSEC,domain_tech_cache_checked,top_1m,"Top 1,000,000 Domains",9591,1469,15.316,1.013,1.059
+2026-12,2026-12-31T03:04:10Z,dns_security,dnssec,DNSSEC,domain_tech_cache_checked,top_100k,"Top 100,000 Domains",9551,1464,15.328,1.013,1.059
+2026-12,2026-12-31T03:04:10Z,dns_security,dnssec,DNSSEC,domain_tech_cache_checked,top_10k,"Top 10,000 Domains",7781,1208,15.525,1.013,1.059
+2026-12,2026-12-31T03:04:10Z,dns_security,dnssec,DNSSEC,domain_tech_cache_checked,top_1k,"Top 1,000 Domains",961,156,16.233,1.013,1.059
+2026-12,2026-12-31T03:04:10Z,dns_security,caa,DNS CAA Record,domain_tech_cache_checked,all,All Checked Domains,9600,2022,21.062,1.107,1.685
+2026-12,2026-12-31T03:04:10Z,dns_security,caa,DNS CAA Record,domain_tech_cache_checked,top_1m,"Top 1,000,000 Domains",9591,2022,21.082,1.107,1.685
+2026-12,2026-12-31T03:04:10Z,dns_security,caa,DNS CAA Record,domain_tech_cache_checked,top_100k,"Top 100,000 Domains",9551,2014,21.087,1.107,1.685
+2026-12,2026-12-31T03:04:10Z,dns_security,caa,DNS CAA Record,domain_tech_cache_checked,top_10k,"Top 10,000 Domains",7781,1814,23.313,1.107,1.685
+2026-12,2026-12-31T03:04:10Z,dns_security,caa,DNS CAA Record,domain_tech_cache_checked,top_1k,"Top 1,000 Domains",961,341,35.484,1.107,1.685
+2026-12,2026-12-31T03:04:10Z,transport_protocol,http-3,HTTP/3 (Alt-Svc h3),domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,1574112,41.728,0.004,0.0
+2026-12,2026-12-31T03:04:10Z,transport_protocol,http-3,HTTP/3 (Alt-Svc h3),domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,251282,34.732,0.004,0.0
+2026-12,2026-12-31T03:04:10Z,transport_protocol,http-3,HTTP/3 (Alt-Svc h3),domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,2438,3.31,0.004,0.0
+2026-12,2026-12-31T03:04:10Z,transport_protocol,http-3,HTTP/3 (Alt-Svc h3),domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,12,0.16,0.004,0.0
+2026-12,2026-12-31T03:04:10Z,transport_protocol,http-3,HTTP/3 (Alt-Svc h3),domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,0,0.0,0.004,0.0
+2026-12,2026-12-31T03:04:10Z,frontend_framework,next-js,Next.js,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,157105,4.165,2.797,3.35
+2026-12,2026-12-31T03:04:10Z,frontend_framework,next-js,Next.js,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,44707,6.179,2.797,3.35
+2026-12,2026-12-31T03:04:10Z,frontend_framework,next-js,Next.js,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,7288,9.895,2.797,3.35
+2026-12,2026-12-31T03:04:10Z,frontend_framework,next-js,Next.js,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,872,11.65,2.797,3.35
+2026-12,2026-12-31T03:04:10Z,frontend_framework,next-js,Next.js,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,102,13.953,2.797,3.35
+2026-12,2026-12-31T03:04:10Z,frontend_framework,next-js-app-router,Next.js App Router,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,65888,1.747,0.329,0.313
+2026-12,2026-12-31T03:04:10Z,frontend_framework,next-js-app-router,Next.js App Router,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,14733,2.036,0.329,0.313
+2026-12,2026-12-31T03:04:10Z,frontend_framework,next-js-app-router,Next.js App Router,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,941,1.278,0.329,0.313
+2026-12,2026-12-31T03:04:10Z,frontend_framework,next-js-app-router,Next.js App Router,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,43,0.574,0.329,0.313
+2026-12,2026-12-31T03:04:10Z,frontend_framework,next-js-app-router,Next.js App Router,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,4,0.547,0.329,0.313
+2026-12,2026-12-31T03:04:10Z,frontend_framework,react,React,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,180453,4.784,0.729,0.715
+2026-12,2026-12-31T03:04:10Z,frontend_framework,react,React,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,53400,7.381,0.729,0.715
+2026-12,2026-12-31T03:04:10Z,frontend_framework,react,React,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,7948,10.792,0.729,0.715
+2026-12,2026-12-31T03:04:10Z,frontend_framework,react,React,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,261,3.487,0.729,0.715
+2026-12,2026-12-31T03:04:10Z,frontend_framework,react,React,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,25,3.42,0.729,0.715
+2026-12,2026-12-31T03:04:10Z,frontend_framework,vue-js,Vue.js,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,51416,1.363,1.911,1.707
+2026-12,2026-12-31T03:04:10Z,frontend_framework,vue-js,Vue.js,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,14610,2.019,1.911,1.707
+2026-12,2026-12-31T03:04:10Z,frontend_framework,vue-js,Vue.js,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,2101,2.853,1.911,1.707
+2026-12,2026-12-31T03:04:10Z,frontend_framework,vue-js,Vue.js,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,195,2.605,1.911,1.707
+2026-12,2026-12-31T03:04:10Z,frontend_framework,vue-js,Vue.js,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,17,2.326,1.911,1.707
+2026-12,2026-12-31T03:04:10Z,frontend_framework,astro,Astro,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,46180,1.224,1.157,1.342
+2026-12,2026-12-31T03:04:10Z,frontend_framework,astro,Astro,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,8935,1.235,1.157,1.342
+2026-12,2026-12-31T03:04:10Z,frontend_framework,astro,Astro,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,1208,1.64,1.157,1.342
+2026-12,2026-12-31T03:04:10Z,frontend_framework,astro,Astro,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,106,1.416,1.157,1.342
+2026-12,2026-12-31T03:04:10Z,frontend_framework,astro,Astro,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,12,1.642,1.157,1.342
+2026-12,2026-12-31T03:04:10Z,frontend_framework,nuxt,Nuxt,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,33601,0.891,2.249,2.149
+2026-12,2026-12-31T03:04:10Z,frontend_framework,nuxt,Nuxt,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,10528,1.455,2.249,2.149
+2026-12,2026-12-31T03:04:10Z,frontend_framework,nuxt,Nuxt,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,1568,2.129,2.249,2.149
+2026-12,2026-12-31T03:04:10Z,frontend_framework,nuxt,Nuxt,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,150,2.004,2.249,2.149
+2026-12,2026-12-31T03:04:10Z,frontend_framework,nuxt,Nuxt,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,14,1.915,2.249,2.149
+2026-12,2026-12-31T03:04:10Z,frontend_framework,svelte,Svelte,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,8065,0.214,1.874,1.28
+2026-12,2026-12-31T03:04:10Z,frontend_framework,svelte,Svelte,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,2236,0.309,1.874,1.28
+2026-12,2026-12-31T03:04:10Z,frontend_framework,svelte,Svelte,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,301,0.409,1.874,1.28
+2026-12,2026-12-31T03:04:10Z,frontend_framework,svelte,Svelte,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,30,0.401,1.874,1.28
+2026-12,2026-12-31T03:04:10Z,frontend_framework,svelte,Svelte,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,2,0.274,1.874,1.28
+2026-12,2026-12-31T03:04:10Z,frontend_framework,sveltekit,SvelteKit,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,6603,0.175,1.834,0.783
+2026-12,2026-12-31T03:04:10Z,frontend_framework,sveltekit,SvelteKit,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,1623,0.224,1.834,0.783
+2026-12,2026-12-31T03:04:10Z,frontend_framework,sveltekit,SvelteKit,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,218,0.296,1.834,0.783
+2026-12,2026-12-31T03:04:10Z,frontend_framework,sveltekit,SvelteKit,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,24,0.321,1.834,0.783
+2026-12,2026-12-31T03:04:10Z,frontend_framework,sveltekit,SvelteKit,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,1,0.137,1.834,0.783
+2026-12,2026-12-31T03:04:10Z,frontend_framework,angular,Angular,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,8993,0.238,2.693,2.298
+2026-12,2026-12-31T03:04:10Z,frontend_framework,angular,Angular,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,3046,0.421,2.693,2.298
+2026-12,2026-12-31T03:04:10Z,frontend_framework,angular,Angular,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,479,0.65,2.693,2.298
+2026-12,2026-12-31T03:04:10Z,frontend_framework,angular,Angular,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,48,0.641,2.693,2.298
+2026-12,2026-12-31T03:04:10Z,frontend_framework,angular,Angular,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,4,0.547,2.693,2.298
+2026-12,2026-12-31T03:04:10Z,build_tool,vite,Vite,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,23856,0.632,0.253,0.217
+2026-12,2026-12-31T03:04:10Z,build_tool,vite,Vite,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,10133,1.401,0.253,0.217
+2026-12,2026-12-31T03:04:10Z,build_tool,vite,Vite,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,377,0.512,0.253,0.217
+2026-12,2026-12-31T03:04:10Z,build_tool,vite,Vite,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,12,0.16,0.253,0.217
+2026-12,2026-12-31T03:04:10Z,build_tool,vite,Vite,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,1,0.137,0.253,0.217
+2026-12,2026-12-31T03:04:10Z,css_framework,tailwind-css,Tailwind CSS,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,58505,1.551,0.663,0.0
+2026-12,2026-12-31T03:04:10Z,css_framework,tailwind-css,Tailwind CSS,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,9699,1.341,0.663,0.0
+2026-12,2026-12-31T03:04:10Z,css_framework,tailwind-css,Tailwind CSS,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,759,1.031,0.663,0.0
+2026-12,2026-12-31T03:04:10Z,css_framework,tailwind-css,Tailwind CSS,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,77,1.029,0.663,0.0
+2026-12,2026-12-31T03:04:10Z,css_framework,tailwind-css,Tailwind CSS,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,0,0.0,0.663,0.0
+2026-12,2026-12-31T03:04:10Z,css_framework,bootstrap,Bootstrap,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,484302,12.838,0.406,0.213
+2026-12,2026-12-31T03:04:10Z,css_framework,bootstrap,Bootstrap,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,127297,17.595,0.406,0.213
+2026-12,2026-12-31T03:04:10Z,css_framework,bootstrap,Bootstrap,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,6675,9.063,0.406,0.213
+2026-12,2026-12-31T03:04:10Z,css_framework,bootstrap,Bootstrap,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,390,5.21,0.406,0.213
+2026-12,2026-12-31T03:04:10Z,css_framework,bootstrap,Bootstrap,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,20,2.736,0.406,0.213
+2026-12,2026-12-31T03:04:10Z,legacy_js,jquery,jQuery,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,1624941,43.075,0.525,0.41
+2026-12,2026-12-31T03:04:10Z,legacy_js,jquery,jQuery,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,255434,35.306,0.525,0.41
+2026-12,2026-12-31T03:04:10Z,legacy_js,jquery,jQuery,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,21774,29.564,0.525,0.41
+2026-12,2026-12-31T03:04:10Z,legacy_js,jquery,jQuery,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,1694,22.632,0.525,0.41
+2026-12,2026-12-31T03:04:10Z,legacy_js,jquery,jQuery,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,129,17.647,0.525,0.41
+2026-12,2026-12-31T03:04:10Z,backend_framework,laravel,Laravel,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,34361,0.911,0.425,0.6
+2026-12,2026-12-31T03:04:10Z,backend_framework,laravel,Laravel,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,10559,1.459,0.425,0.6
+2026-12,2026-12-31T03:04:10Z,backend_framework,laravel,Laravel,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,679,0.922,0.425,0.6
+2026-12,2026-12-31T03:04:10Z,backend_framework,laravel,Laravel,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,29,0.387,0.425,0.6
+2026-12,2026-12-31T03:04:10Z,backend_framework,laravel,Laravel,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,4,0.547,0.425,0.6
+2026-12,2026-12-31T03:04:10Z,backend_framework,django,Django,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,8336,0.221,1.937,0.0
+2026-12,2026-12-31T03:04:10Z,backend_framework,django,Django,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,2645,0.366,1.937,0.0
+2026-12,2026-12-31T03:04:10Z,backend_framework,django,Django,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,391,0.531,1.937,0.0
+2026-12,2026-12-31T03:04:10Z,backend_framework,django,Django,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,32,0.428,1.937,0.0
+2026-12,2026-12-31T03:04:10Z,backend_framework,django,Django,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,0,0.0,1.937,0.0
+2026-12,2026-12-31T03:04:10Z,backend_framework,ruby-on-rails,Ruby on Rails,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,31247,0.828,1.146,0.0
+2026-12,2026-12-31T03:04:10Z,backend_framework,ruby-on-rails,Ruby on Rails,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,7308,1.01,1.146,0.0
+2026-12,2026-12-31T03:04:10Z,backend_framework,ruby-on-rails,Ruby on Rails,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,852,1.157,1.146,0.0
+2026-12,2026-12-31T03:04:10Z,backend_framework,ruby-on-rails,Ruby on Rails,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,71,0.949,1.146,0.0
+2026-12,2026-12-31T03:04:10Z,backend_framework,ruby-on-rails,Ruby on Rails,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,0,0.0,1.146,0.0
+2026-12,2026-12-31T03:04:10Z,cms_platform,wordpress,WordPress,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,1178212,31.233,0.366,0.315
+2026-12,2026-12-31T03:04:10Z,cms_platform,wordpress,WordPress,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,154393,21.34,0.366,0.315
+2026-12,2026-12-31T03:04:10Z,cms_platform,wordpress,WordPress,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,12172,16.527,0.366,0.315
+2026-12,2026-12-31T03:04:10Z,cms_platform,wordpress,WordPress,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,856,11.436,0.366,0.315
+2026-12,2026-12-31T03:04:10Z,cms_platform,wordpress,WordPress,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,72,9.85,0.366,0.315
+2026-12,2026-12-31T03:04:10Z,cms_platform,shopify,Shopify,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,84628,2.243,0.209,0.305
+2026-12,2026-12-31T03:04:10Z,cms_platform,shopify,Shopify,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,19739,2.728,0.209,0.305
+2026-12,2026-12-31T03:04:10Z,cms_platform,shopify,Shopify,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,1164,1.58,0.209,0.305
+2026-12,2026-12-31T03:04:10Z,cms_platform,shopify,Shopify,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,35,0.468,0.209,0.305
+2026-12,2026-12-31T03:04:10Z,cms_platform,shopify,Shopify,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,5,0.684,0.209,0.305
+2026-12,2026-12-31T03:04:10Z,cms_platform,webflow,Webflow,domain_search_docs_http_2xx_3xx,all,All Checked Domains,3772348,39424,1.045,1.7,1.833
+2026-12,2026-12-31T03:04:10Z,cms_platform,webflow,Webflow,domain_search_docs_http_2xx_3xx,top_1m,"Top 1,000,000 Domains",723493,8803,1.217,1.7,1.833
+2026-12,2026-12-31T03:04:10Z,cms_platform,webflow,Webflow,domain_search_docs_http_2xx_3xx,top_100k,"Top 100,000 Domains",73650,1188,1.613,1.7,1.833
+2026-12,2026-12-31T03:04:10Z,cms_platform,webflow,Webflow,domain_search_docs_http_2xx_3xx,top_10k,"Top 10,000 Domains",7485,133,1.777,1.7,1.833
+2026-12,2026-12-31T03:04:10Z,cms_platform,webflow,Webflow,domain_search_docs_http_2xx_3xx,top_1k,"Top 1,000 Domains",731,14,1.915,1.7,1.833
+2026-12,2026-12-31T03:04:10Z,security_protocol_top_tier,hsts_top_tier,HSTS (Top-Tier Deep Enriched),domain_tech_cache_top_tiers,all,All Checked Domains (tech_cache),8104,4519,55.763,1.682,1.91
+2026-12,2026-12-31T03:04:10Z,security_protocol_top_tier,hsts_top_tier,HSTS (Top-Tier Deep Enriched),domain_tech_cache_top_tiers,top_1m,"Top 1,000,000 Domains",8101,4518,55.771,1.682,1.91
+2026-12,2026-12-31T03:04:10Z,security_protocol_top_tier,hsts_top_tier,HSTS (Top-Tier Deep Enriched),domain_tech_cache_top_tiers,top_100k,"Top 100,000 Domains",8080,4514,55.866,1.682,1.91
+2026-12,2026-12-31T03:04:10Z,security_protocol_top_tier,hsts_top_tier,HSTS (Top-Tier Deep Enriched),domain_tech_cache_top_tiers,top_10k,"Top 10,000 Domains",6580,3809,57.888,1.682,1.91
+2026-12,2026-12-31T03:04:10Z,security_protocol_top_tier,hsts_top_tier,HSTS (Top-Tier Deep Enriched),domain_tech_cache_top_tiers,top_1k,"Top 1,000 Domains",788,518,65.736,1.682,1.91
+2026-12,2026-12-31T03:04:10Z,security_protocol_top_tier,csp_top_tier,Content-Security-Policy (Top-Tier Deep Enriched),domain_tech_cache_top_tiers,all,All Checked Domains (tech_cache),8104,2858,35.267,2.138,2.756
+2026-12,2026-12-31T03:04:10Z,security_protocol_top_tier,csp_top_tier,Content-Security-Policy (Top-Tier Deep Enriched),domain_tech_cache_top_tiers,top_1m,"Top 1,000,000 Domains",8101,2857,35.267,2.138,2.756
+2026-12,2026-12-31T03:04:10Z,security_protocol_top_tier,csp_top_tier,Content-Security-Policy (Top-Tier Deep Enriched),domain_tech_cache_top_tiers,top_100k,"Top 100,000 Domains",8080,2857,35.359,2.138,2.756
+2026-12,2026-12-31T03:04:10Z,security_protocol_top_tier,csp_top_tier,Content-Security-Policy (Top-Tier Deep Enriched),domain_tech_cache_top_tiers,top_10k,"Top 10,000 Domains",6580,2378,36.14,2.138,2.756
+2026-12,2026-12-31T03:04:10Z,security_protocol_top_tier,csp_top_tier,Content-Security-Policy (Top-Tier Deep Enriched),domain_tech_cache_top_tiers,top_1k,"Top 1,000 Domains",788,367,46.574,2.138,2.756
+2026-12,2026-12-31T03:04:10Z,security_protocol_top_tier,security_grade_a_top_tier,Security Grade A/A+ (Top-Tier Deep Enriched),domain_tech_cache_top_tiers,all,All Checked Domains (tech_cache),8104,1687,20.817,1.25,1.58
+2026-12,2026-12-31T03:04:10Z,security_protocol_top_tier,security_grade_a_top_tier,Security Grade A/A+ (Top-Tier Deep Enriched),domain_tech_cache_top_tiers,top_1m,"Top 1,000,000 Domains",8101,1687,20.825,1.25,1.58
+2026-12,2026-12-31T03:04:10Z,security_protocol_top_tier,security_grade_a_top_tier,Security Grade A/A+ (Top-Tier Deep Enriched),domain_tech_cache_top_tiers,top_100k,"Top 100,000 Domains",8080,1687,20.879,1.25,1.58
+2026-12,2026-12-31T03:04:10Z,security_protocol_top_tier,security_grade_a_top_tier,Security Grade A/A+ (Top-Tier Deep Enriched),domain_tech_cache_top_tiers,top_10k,"Top 10,000 Domains",6580,1354,20.578,1.25,1.58
+2026-12,2026-12-31T03:04:10Z,security_protocol_top_tier,security_grade_a_top_tier,Security Grade A/A+ (Top-Tier Deep Enriched),domain_tech_cache_top_tiers,top_1k,"Top 1,000 Domains",788,205,26.015,1.25,1.58
