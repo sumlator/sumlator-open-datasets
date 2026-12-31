@@ -6,7 +6,7 @@ All files in this repository are licensed under **[Creative Commons Attribution 
 
 ---
 
-## Latest Snapshot (`2026-12` — 9 Datasets)
+## Latest Snapshot (`2026-12` — 10 Datasets)
 
 | Dataset | Format | Rows | What's Inside |
 |---|---|---:|---|
@@ -17,6 +17,7 @@ All files in this repository are licensed under **[Creative Commons Attribution 
 | `2026-12/category-and-ownership-clusters-summary-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 119 | Aggregate stats for 1.09M multi-label website industry categorizations (107 categories) and 4.67M brand ownership signal clusters (**zero PII, zero raw tracker IDs, zero emails**) |
 | `2026-12/web-tech-stack-and-security-posture-6m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 358 | Aggregate HTTP security header posture (Grades A+..F, HSTS, CSP, TLS validity) across 57 major CMS/frameworks/CDNs (6.62M crawled / 3.74M graded) + Top 300 tech market share (**zero PII / zero domains**) |
 | `2026-12/ai-crawlers-and-llms-txt-6m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 300 | Aggregate `robots.txt` blocking rates for 7 major AI crawlers (`GPTBot`, `ClaudeBot`, `CCBot`, `Google-Extended`, `Applebot-Extended`, `PerplexityBot`, `OAI-SearchBot`) and `/llms.txt` across 2.31M checked domains by 5 rank tiers (All..Top 1K) & 25 industry categories (**zero PII / zero domains**) |
+| `2026-12/modern-web-protocols-and-frameworks-6m-2026-12` | `.parquet`, `.csv`, `.csv.gz` | 150 | Aggregate adoption of HTTP/3, IPv6, HSTS, CSP, DNSSEC, CAA, and 19 major frameworks/CMS (`Next.js`, `React`, `Vue`, `Astro`, `Nuxt`, `Svelte`, `Angular`, `Laravel`, `Django`, `Rails`, `WordPress`, `Shopify`, `Webflow`) across 5 rank tiers (`All`..`Top 1K`; **zero PII / zero domains**) |
 | `2026-12/security-headers-and-email-auth` | `.parquet`, `.csv.gz` | 68 | SPF, DMARC, DNSSEC, IPv6, CAA, HSTS, CSP, and Security Grade (`A+..F`) adoption breakdowns across rank tiers |
 | `2026-12/ai-bot-blocking-and-llms-txt` | `.parquet`, `.csv.gz` | 28 | `robots.txt` allow/disallow statistics for 7 major AI crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `CCBot`, `OAI-SearchBot`, `Applebot-Extended`) and `/llms.txt` adoption |
 
@@ -93,6 +94,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
 - **[126.1M-Domain / 1.53B-Edge Common Crawl Backlinks CSR Benchmarks](./charts/backlinks-126m-csr-benchmarks.svg)**
 - **[Brand Ownership Signal Precision vs Mega-Hub Leakage (`4.67M` Signals)](./charts/ownership-signal-precision-4m.svg)**
 - **[AI Crawler Blocking & Training-vs-Search Split (`2.31M` Checked Domains)](./charts/ai-crawler-blocking-6m.svg)**
+- **[Modern Web Protocols & Framework Adoption by Rank Tier (`3.77M` HTTP Sites)](./charts/modern-web-protocols-frameworks-6m.svg)**
 
 ![Web CVE OS-Backport Noise](./charts/cve-backporting-noise-6m.svg)
 ![DNS Email CA Enterprise Skew](./charts/dns-email-ca-enterprise-skew-6m.svg)
@@ -114,6 +116,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
   - [6.01M DNS / Email Auth / 4.06M TLS CA Benchmark](https://gist.github.com/tqpqpqp/f4d511d714a1584e3ec7512926c1ea74)
   - [126.1M Backlinks CSR + Categories & Ownership Clusters](https://gist.github.com/tqpqpqp/417197a30acb94bd4cf20ebb632a0c92)
   - [AI Crawler Blocking & Training-vs-Search Split (2.31M Sites)](https://gist.github.com/tqpqpqp/5e6ac5387baf800dc44669706a6a17d3)
+  - [Modern Web Protocols & Framework Adoption (Next.js vs WordPress in Top 10K)](https://gist.github.com/tqpqpqp/3276e13a80e3c0b6bdbf46339609dea7)
 
 ## Citation
 
