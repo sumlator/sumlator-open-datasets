@@ -1,0 +1,229 @@
+period,measured_at,record_type,group_category,slug,name,rank_tier,checked_sites,adopted_sites,adoption_pct,top_10k_vs_all_ratio,top_1k_vs_all_ratio,graded_or_distinct_sites,grade_a_or_aplus_pct,hsts_pct,csp_pct,http3_pct,avg_techs_per_site,mig_before_sites,mig_after_sites,mig_joined_sites,mig_left_sites,mig_net_change,mig_retention_pct,mig_joined_top10k,mig_left_top10k
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,wordpress,WordPress,all,3801297,1188374,31.262,0.366,0.315,1186424,12.74,23.57,14.92,45.54,17.23,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,wordpress,WordPress,top_1m,723493,154393,21.34,0.366,0.315,152444,19.27,32.58,19.62,37.01,16.53,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,wordpress,WordPress,top_100k,73650,12172,16.527,0.366,0.315,10478,26.85,45.68,24.52,3.26,14.02,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,wordpress,WordPress,top_10k,7485,856,11.436,0.366,0.315,88,25.0,54.55,28.41,0.23,7.47,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,wordpress,WordPress,top_1k,731,72,9.85,0.366,0.315,6,16.67,33.33,33.33,0.0,5.36,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,woocommerce,WooCommerce,all,3801297,162220,4.267,0.075,0.0,162143,12.26,21.5,18.67,52.2,22.18,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,woocommerce,WooCommerce,top_1m,723493,15773,2.18,0.075,0.0,15696,17.09,27.32,21.43,50.16,21.38,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,woocommerce,WooCommerce,top_100k,73650,451,0.612,0.075,0.0,395,27.34,42.53,22.53,4.43,18.95,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,woocommerce,WooCommerce,top_10k,7485,24,0.321,0.075,0.0,0,,,,0.0,8.88,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,woocommerce,WooCommerce,top_1k,731,0,0.0,0.075,0.0,0,,,,,,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,shopify,Shopify,all,3801297,85271,2.243,0.209,0.305,85188,89.31,93.28,91.24,89.52,12.63,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,shopify,Shopify,top_1m,723493,19739,2.728,0.209,0.305,19656,91.5,97.23,95.19,67.84,10.93,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,shopify,Shopify,top_100k,73650,1164,1.58,0.209,0.305,1088,87.04,97.79,94.39,11.17,10.18,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,shopify,Shopify,top_10k,7485,35,0.468,0.209,0.305,6,100.0,100.0,100.0,0.0,6.11,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,shopify,Shopify,top_1k,731,5,0.684,0.209,0.305,1,100.0,100.0,100.0,0.0,6.2,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,squarespace,Squarespace,all,3801297,67403,1.773,0.076,0.231,67391,0.17,96.67,0.21,4.03,8.71,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,squarespace,Squarespace,top_1m,723493,3575,0.494,0.076,0.231,3563,0.51,96.15,0.53,5.54,9.16,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,squarespace,Squarespace,top_100k,73650,123,0.167,0.076,0.231,111,0.9,97.3,0.9,1.63,8.15,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,squarespace,Squarespace,top_10k,7485,10,0.134,0.076,0.231,2,0.0,100.0,0.0,0.0,4.4,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,squarespace,Squarespace,top_1k,731,3,0.41,0.076,0.231,1,0.0,100.0,0.0,0.0,2.67,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,magento,Magento,all,3801297,57496,1.513,0.053,0.091,57483,5.11,80.73,6.44,17.69,9.87,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,magento,Magento,top_1m,723493,6401,0.885,0.053,0.091,6388,19.74,70.24,22.96,23.26,10.15,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,magento,Magento,top_100k,73650,291,0.395,0.053,0.091,280,29.29,77.5,33.21,5.15,9.44,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,magento,Magento,top_10k,7485,6,0.08,0.053,0.091,2,50.0,100.0,50.0,0.0,7.0,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,magento,Magento,top_1k,731,1,0.137,0.053,0.091,1,0.0,100.0,0.0,0.0,6.0,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,drupal,Drupal,all,3801297,51202,1.347,3.719,3.047,50554,25.51,49.48,22.42,17.84,9.87,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,drupal,Drupal,top_1m,723493,15749,2.177,3.719,3.047,15102,31.79,58.54,27.87,11.44,9.34,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,drupal,Drupal,top_100k,73650,3212,4.361,3.719,3.047,2576,35.4,67.39,30.94,1.06,8.31,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,drupal,Drupal,top_10k,7485,375,5.01,3.719,3.047,22,31.82,63.64,27.27,0.0,5.69,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,drupal,Drupal,top_1k,731,30,4.104,3.719,3.047,0,,,,0.0,4.57,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,wix,Wix,all,3801297,43142,1.135,0.118,0.241,43128,0.52,96.46,0.57,96.44,9.4,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,wix,Wix,top_1m,723493,2366,0.327,0.118,0.241,2352,1.49,95.96,1.32,82.38,8.14,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,wix,Wix,top_100k,73650,85,0.115,0.118,0.241,72,8.33,97.22,5.56,23.53,6.72,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,wix,Wix,top_10k,7485,10,0.134,0.118,0.241,2,0.0,100.0,0.0,0.0,2.7,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,wix,Wix,top_1k,731,2,0.274,0.118,0.241,0,,,,0.0,2.0,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,webflow,Webflow,all,3801297,39784,1.047,1.697,1.829,39607,36.37,87.41,37.67,82.54,11.09,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,webflow,Webflow,top_1m,723493,8803,1.217,1.697,1.829,8626,41.64,84.72,46.2,59.29,9.81,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,webflow,Webflow,top_100k,73650,1188,1.613,1.697,1.829,1014,47.24,80.97,53.45,8.84,8.34,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,webflow,Webflow,top_10k,7485,133,1.777,1.697,1.829,19,52.63,94.74,57.89,0.0,7.7,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,webflow,Webflow,top_1k,731,14,1.915,1.697,1.829,0,,,,0.0,8.29,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,typo3,TYPO3,all,3801297,31784,0.836,0.528,0.164,31709,25.7,41.73,20.87,6.73,7.17,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,typo3,TYPO3,top_1m,723493,5666,0.783,0.528,0.164,5591,33.73,53.35,29.64,5.44,7.11,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,typo3,TYPO3,top_100k,73650,629,0.854,0.528,0.164,555,38.74,65.05,38.56,0.16,6.35,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,typo3,TYPO3,top_10k,7485,33,0.441,0.528,0.164,5,40.0,40.0,60.0,0.0,4.55,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,typo3,TYPO3,top_1k,731,1,0.137,0.528,0.164,1,100.0,100.0,100.0,0.0,6.0,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,joomla,Joomla,all,3801297,28706,0.755,0.07,0.0,28693,16.21,24.18,11.37,23.52,9.7,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,joomla,Joomla,top_1m,723493,3281,0.453,0.07,0.0,3268,21.79,31.15,13.49,20.42,10.35,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,joomla,Joomla,top_100k,73650,192,0.261,0.07,0.0,179,30.17,37.99,17.88,1.56,10.17,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,joomla,Joomla,top_10k,7485,4,0.053,0.07,0.0,0,,,,0.0,8.0,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,joomla,Joomla,top_1k,731,0,0.0,0.07,0.0,0,,,,,,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,prestashop,PrestaShop,all,3801297,10500,0.276,0.145,0.0,10491,14.3,27.02,13.2,37.97,10.84,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,prestashop,PrestaShop,top_1m,723493,1878,0.26,0.145,0.0,1869,17.23,32.0,15.25,36.16,10.02,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,prestashop,PrestaShop,top_100k,73650,33,0.045,0.145,0.0,24,16.67,33.33,12.5,15.15,8.27,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,prestashop,PrestaShop,top_10k,7485,3,0.04,0.145,0.0,0,,,,0.0,7.67,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,prestashop,PrestaShop,top_1k,731,0,0.0,0.145,0.0,0,,,,,,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,tilda,Tilda,all,3801297,7502,0.197,1.086,0.0,7474,9.58,21.64,9.55,24.09,8.35,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,tilda,Tilda,top_1m,723493,1593,0.22,1.086,0.0,1565,13.55,27.54,12.84,20.34,7.97,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,tilda,Tilda,top_100k,73650,154,0.209,1.086,0.0,133,17.29,32.33,19.55,0.65,7.46,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,tilda,Tilda,top_10k,7485,16,0.214,1.086,0.0,5,20.0,20.0,0.0,0.0,7.19,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,tilda,Tilda,top_1k,731,0,0.0,1.086,0.0,0,,,,,,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,opencart,OpenCart,all,3801297,6101,0.16,0.0,0.0,6100,11.39,26.56,8.52,34.47,11.0,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,opencart,OpenCart,top_1m,723493,1297,0.179,0.0,0.0,1296,12.58,30.17,8.87,31.46,10.63,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,opencart,OpenCart,top_100k,73650,9,0.012,0.0,0.0,9,11.11,22.22,22.22,11.11,7.56,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,opencart,OpenCart,top_10k,7485,0,0.0,0.0,0.0,0,,,,,,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,opencart,OpenCart,top_1k,731,0,0.0,0.0,0.0,0,,,,,,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,bigcommerce,BigCommerce,all,3801297,4731,0.124,0.218,1.105,4730,3.89,94.86,4.99,87.47,16.58,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,bigcommerce,BigCommerce,top_1m,723493,1748,0.242,0.218,1.105,1747,5.15,97.02,6.35,77.12,16.22,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,bigcommerce,BigCommerce,top_100k,73650,50,0.068,0.218,1.105,49,22.45,95.92,18.37,10.0,14.0,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,bigcommerce,BigCommerce,top_10k,7485,2,0.027,0.218,1.105,1,0.0,100.0,0.0,0.0,12.5,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,bigcommerce,BigCommerce,top_1k,731,1,0.137,0.218,1.105,1,0.0,100.0,0.0,0.0,13.0,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,shopware,Shopware,all,3801297,3225,0.085,0.0,0.0,3225,97.98,98.91,7.13,16.31,8.46,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,shopware,Shopware,top_1m,723493,704,0.097,0.0,0.0,704,97.16,98.72,10.65,21.59,9.14,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,shopware,Shopware,top_100k,73650,18,0.024,0.0,0.0,18,94.44,100.0,22.22,0.0,9.5,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,shopware,Shopware,top_10k,7485,0,0.0,0.0,0.0,0,,,,,,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,ecommerce,shopware,Shopware,top_1k,731,0,0.0,0.0,0.0,0,,,,,,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,ghost,Ghost,all,3801297,2813,0.074,0.541,0.0,2806,8.77,28.15,6.74,26.95,9.85,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,ghost,Ghost,top_1m,723493,540,0.075,0.541,0.0,533,8.26,22.33,6.75,18.33,10.22,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,ghost,Ghost,top_100k,73650,61,0.083,0.541,0.0,55,12.73,18.18,10.91,0.0,9.72,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,ghost,Ghost,top_10k,7485,3,0.04,0.541,0.0,1,0.0,0.0,0.0,0.0,6.0,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,platform_tier_stats,cms,ghost,Ghost,top_1k,731,0,0.0,0.541,0.0,0,,,,,,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cdn,cloudflare,Cloudflare,window_all,38395,13979,36.408,,,,,,,,,13268,13979,348,120,228,99.1,7,1
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cdn,google-cloud-cdn,Google Cloud CDN,window_all,38395,844,2.198,,,,,,,,,838,844,29,22,7,85.6,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cdn,bunnycdn,BunnyCDN,window_all,38395,151,0.393,,,,,,,,,96,151,16,9,7,89.6,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cdn,tencent-cloud-cdn,Tencent Cloud CDN,window_all,38395,10,0.026,,,,,,,,,8,10,3,0,3,,1,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cdn,alibaba-cloud-cdn,Alibaba Cloud CDN,window_all,38395,178,0.464,,,,,,,,,180,178,5,4,1,97.8,0,1
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cdn,keycdn,KeyCDN,window_all,38395,46,0.12,,,,,,,,,51,46,1,4,-3,92.2,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cdn,aws-cloudfront,AWS CloudFront,window_all,38395,2978,7.756,,,,,,,,,2957,2978,95,99,-4,96.7,1,3
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cdn,tencent-edgeone,Tencent EdgeOne,window_all,38395,24,0.063,,,,,,,,,30,24,1,5,-4,83.3,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cdn,gocache,GoCache,window_all,38395,11,0.029,,,,,,,,,15,11,0,4,-4,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cdn,azure-front-door,Azure Front Door,window_all,38395,368,0.958,,,,,,,,,372,368,6,14,-8,96.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cdn,hostinger-cdn,Hostinger CDN,window_all,38395,120,0.313,,,,,,,,,137,120,3,20,-17,85.4,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cdn,imperva,Imperva,window_all,38395,177,0.461,,,,,,,,,213,177,0,19,-19,90.6,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cdn,sucuri,Sucuri,window_all,38395,156,0.406,,,,,,,,,179,156,0,21,-21,88.3,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cdn,akamai,Akamai,window_all,38395,131,0.341,,,,,,,,,175,131,0,30,-30,82.9,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cdn,fastly,Fastly,window_all,38395,1366,3.558,,,,,,,,,1559,1366,27,163,-136,89.4,0,4
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,sanity,Sanity,window_all,38395,228,0.594,,,,,,,,,185,228,51,4,47,97.8,2,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,framer,Framer,window_all,38395,196,0.51,,,,,,,,,178,196,26,8,18,95.5,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,payload-cms,Payload CMS,window_all,38395,53,0.138,,,,,,,,,34,53,17,0,17,100.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,webflow,Webflow,window_all,38395,1037,2.701,,,,,,,,,1028,1037,59,48,11,95.2,1,1
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,shopify,Shopify,window_all,38395,796,2.073,,,,,,,,,764,796,10,3,7,99.5,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,hugo,Hugo,window_all,38395,141,0.367,,,,,,,,,135,141,6,1,5,99.3,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,wagtail,Wagtail,window_all,38395,45,0.117,,,,,,,,,42,45,5,0,5,100.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,storyblok,Storyblok,window_all,38395,94,0.245,,,,,,,,,90,94,6,2,4,97.8,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,contentful,Contentful,window_all,38395,196,0.51,,,,,,,,,199,196,8,5,3,97.5,0,1
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,ghost,Ghost,window_all,38395,50,0.13,,,,,,,,,49,50,4,2,2,95.9,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,optimizely-content-management,Optimizely Content Management,window_all,38395,49,0.128,,,,,,,,,48,49,3,1,2,97.9,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,adobe-experience-manager,Adobe Experience Manager,window_all,38395,247,0.643,,,,,,,,,257,247,6,5,1,97.3,0,1
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,blogger,Blogger,window_all,38395,91,0.237,,,,,,,,,93,91,1,0,1,100.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,concrete-cms,Concrete CMS,window_all,38395,25,0.065,,,,,,,,,25,25,1,0,1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,datocms,DatoCMS,window_all,38395,41,0.107,,,,,,,,,41,41,1,0,1,100.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,duda,Duda,window_all,38395,14,0.036,,,,,,,,,38,14,1,0,1,97.4,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,opencart,OpenCart,window_all,38395,33,0.086,,,,,,,,,35,33,1,0,1,97.1,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,plone,Plone,window_all,38395,13,0.034,,,,,,,,,12,13,1,0,1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,hubspot-cms-hub,HubSpot CMS Hub,window_all,38395,409,1.065,,,,,,,,,433,409,14,14,0,96.3,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,magento,Magento,window_all,38395,269,0.701,,,,,,,,,276,269,4,4,0,95.3,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,grav,Grav,window_all,38395,25,0.065,,,,,,,,,25,25,1,1,0,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,umbraco,Umbraco,window_all,38395,74,0.193,,,,,,,,,74,74,1,1,0,98.6,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,bitrix,Bitrix,window_all,38395,228,0.594,,,,,,,,,230,228,3,4,-1,98.3,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,typo3,TYPO3,window_all,38395,399,1.039,,,,,,,,,400,399,2,3,-1,99.2,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,brightspot,Brightspot,window_all,38395,3,0.008,,,,,,,,,4,3,0,1,-1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,prestashop,PrestaShop,window_all,38395,29,0.076,,,,,,,,,30,29,0,1,-1,96.7,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,tumblr,Tumblr,window_all,38395,91,0.237,,,,,,,,,194,91,0,1,-1,99.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,wix,Wix,window_all,38395,156,0.406,,,,,,,,,158,156,5,7,-2,95.6,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,prismic,Prismic,window_all,38395,73,0.19,,,,,,,,,77,73,2,4,-2,94.8,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,datalife-engine,DataLife Engine,window_all,38395,38,0.099,,,,,,,,,40,38,0,2,-2,95.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,jekyll,Jekyll,window_all,38395,33,0.086,,,,,,,,,36,33,0,3,-3,91.7,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,sitefinity,Sitefinity,window_all,38395,57,0.148,,,,,,,,,60,57,0,3,-3,95.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,craft-cms,Craft CMS,window_all,38395,110,0.286,,,,,,,,,114,110,5,9,-4,92.1,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,sitecore,Sitecore,window_all,38395,161,0.419,,,,,,,,,172,161,0,4,-4,97.7,0,1
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,tilda,Tilda,window_all,38395,115,0.3,,,,,,,,,136,115,0,5,-5,96.3,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,joomla,Joomla,window_all,38395,189,0.492,,,,,,,,,196,189,2,8,-6,95.9,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,kentico,Kentico,window_all,38395,59,0.154,,,,,,,,,65,59,1,7,-6,89.2,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,drupal,Drupal,window_all,38395,1320,3.438,,,,,,,,,1357,1320,12,31,-19,97.6,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,cms,wordpress,WordPress,window_all,38395,10481,27.298,,,,,,,,,10579,10481,73,140,-67,98.6,2,1
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,dns,cloudflare,Cloudflare,window_all,38395,0,0.0,,,,,,,,,0,0,6,0,6,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,dns,google-cloud-dns,Google Cloud DNS,window_all,38395,0,0.0,,,,,,,,,0,0,1,0,1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,dns,selectel-ru,selectel.ru,window_all,38395,0,0.0,,,,,,,,,0,0,1,0,1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,dns,dns-made-easy,DNS Made Easy,window_all,38395,0,0.0,,,,,,,,,0,0,0,1,-1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,dns,godaddy,GoDaddy,window_all,38395,0,0.0,,,,,,,,,0,0,0,1,-1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,dns,ru-center,RU-CENTER,window_all,38395,0,0.0,,,,,,,,,0,0,0,1,-1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,dns,aws-route-53,AWS Route 53,window_all,38395,0,0.0,,,,,,,,,0,0,0,5,-5,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,email,barracuda,Barracuda,window_all,38395,0,0.0,,,,,,,,,0,0,1,0,1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,email,esvacloud-com,esvacloud.com,window_all,38395,0,0.0,,,,,,,,,0,0,1,0,1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,email,microsoft-365,Microsoft 365,window_all,38395,0,0.0,,,,,,,,,0,0,1,1,0,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,email,mimecast,Mimecast,window_all,38395,0,0.0,,,,,,,,,0,0,0,1,-1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,email,proofpoint,Proofpoint,window_all,38395,0,0.0,,,,,,,,,0,0,0,1,-1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,vercel,Vercel,window_all,38395,1111,2.894,,,,,,,,,1070,1111,55,16,39,98.5,2,2
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,google-cloud-run,Google Cloud Run,window_all,38395,194,0.505,,,,,,,,,184,194,17,6,11,96.7,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,railway,Railway,window_all,38395,12,0.031,,,,,,,,,8,12,4,0,4,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,render,Render,window_all,38395,11,0.029,,,,,,,,,9,11,3,1,2,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,fly-io,Fly.io,window_all,38395,20,0.052,,,,,,,,,19,20,1,0,1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,optimizely-ab,Optimizely AB,window_all,38395,0,0.0,,,,,,,,,0,0,1,0,1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,azure-app-service,Azure App Service,window_all,38395,432,1.125,,,,,,,,,432,432,4,4,0,99.1,0,1
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,digitalocean-app-platform,DigitalOcean App Platform,window_all,38395,17,0.044,,,,,,,,,17,17,2,2,0,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,wordpress-vip,WordPress VIP,window_all,38395,63,0.164,,,,,,,,,63,63,1,1,0,98.4,0,1
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,github-pages,GitHub Pages,window_all,38395,294,0.766,,,,,,,,,295,294,1,2,-1,99.3,1,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,aws,AWS,window_all,38395,0,0.0,,,,,,,,,0,0,0,1,-1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,hostinger,Hostinger,window_all,38395,216,0.563,,,,,,,,,218,216,5,7,-2,96.8,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,acquia-cloud-platform,Acquia Cloud Platform,window_all,38395,43,0.112,,,,,,,,,47,43,1,3,-2,93.6,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,platform-sh,Platform.sh,window_all,38395,68,0.177,,,,,,,,,70,68,0,2,-2,97.1,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,pantheon,Pantheon,window_all,38395,142,0.37,,,,,,,,,147,142,2,7,-5,95.2,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,netlify,Netlify,window_all,38395,304,0.792,,,,,,,,,310,304,8,14,-6,95.5,2,1
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,firebase-hosting,Firebase Hosting,window_all,38395,83,0.216,,,,,,,,,96,83,1,7,-6,92.7,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,flywheel,Flywheel,window_all,38395,28,0.073,,,,,,,,,34,28,0,6,-6,82.4,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,kinsta,Kinsta,window_all,38395,132,0.344,,,,,,,,,140,132,2,10,-8,92.9,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,hosting,wp-engine,WP Engine,window_all,38395,1431,3.727,,,,,,,,,1450,1431,11,30,-19,97.9,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,analytics,plausible,Plausible,window_all,38395,116,0.302,,,,,,,,,113,116,4,0,4,100.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,analytics,matomo,Matomo,window_all,38395,473,1.232,,,,,,,,,472,473,3,0,3,100.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,analytics,posthog,PostHog,window_all,38395,22,0.057,,,,,,,,,26,22,3,0,3,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,analytics,statcounter,Statcounter,window_all,38395,27,0.07,,,,,,,,,29,27,2,0,2,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,analytics,umami,Umami,window_all,38395,70,0.182,,,,,,,,,71,70,2,0,2,100.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,analytics,adobe-analytics,Adobe Analytics,window_all,38395,158,0.412,,,,,,,,,157,158,1,0,1,100.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,analytics,naver-analytics,Naver Analytics,window_all,38395,42,0.109,,,,,,,,,41,42,1,0,1,100.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,analytics,yandex-metrica,Yandex Metrica,window_all,38395,501,1.305,,,,,,,,,509,501,0,2,-2,99.6,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,analytics,google-analytics,Google Analytics,window_all,38395,1030,2.683,,,,,,,,,1089,1030,0,14,-14,98.7,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,ecommerce,shopify,Shopify,window_all,38395,779,2.029,,,,,,,,,752,779,25,1,24,99.9,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,ecommerce,shopware,Shopware,window_all,38395,44,0.115,,,,,,,,,43,44,1,0,1,100.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,ecommerce,tiendanube,Tiendanube,window_all,38395,7,0.018,,,,,,,,,7,7,1,1,0,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,ecommerce,litium,Litium,window_all,38395,5,0.013,,,,,,,,,6,5,0,1,-1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,ecommerce,opencart,OpenCart,window_all,38395,32,0.083,,,,,,,,,33,32,0,1,-1,97.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,ecommerce,salesforce-commerce-cloud,Salesforce Commerce Cloud,window_all,38395,87,0.227,,,,,,,,,89,87,0,1,-1,98.9,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,ecommerce,oscommerce,osCommerce,window_all,38395,1,0.003,,,,,,,,,3,1,0,2,-2,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,ecommerce,vtex,VTEX,window_all,38395,110,0.286,,,,,,,,,113,110,2,5,-3,95.6,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,ecommerce,woocommerce,WooCommerce,window_all,38395,691,1.8,,,,,,,,,694,691,2,5,-3,99.3,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,ecommerce,bigcommerce,BigCommerce,window_all,38395,181,0.471,,,,,,,,,188,181,0,5,-5,97.3,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,ecommerce,magento,Magento,window_all,38395,263,0.685,,,,,,,,,272,263,0,9,-9,96.7,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,web-server,nginx,Nginx,window_all,38395,8111,21.125,,,,,,,,,7966,8111,361,178,183,97.8,3,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,web-server,litespeed,LiteSpeed,window_all,38395,1413,3.68,,,,,,,,,1334,1413,92,43,49,96.7,1,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,web-server,envoy,Envoy,window_all,38395,413,1.076,,,,,,,,,373,413,40,3,37,99.2,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,web-server,caddy,Caddy,window_all,38395,60,0.156,,,,,,,,,49,60,17,6,11,87.8,1,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,web-server,tengine,Tengine,window_all,38395,97,0.253,,,,,,,,,93,97,11,7,4,92.5,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,web-server,angie,Angie,window_all,38395,40,0.104,,,,,,,,,40,40,6,5,1,87.5,0,1
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,web-server,kestrel,Kestrel,window_all,38395,35,0.091,,,,,,,,,34,35,4,3,1,91.2,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,web-server,gunicorn,Gunicorn,window_all,38395,27,0.07,,,,,,,,,28,27,2,3,-1,,1,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,web-server,cowboy,Cowboy,window_all,38395,2,0.005,,,,,,,,,3,2,0,1,-1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,web-server,jetty,Jetty,window_all,38395,2,0.005,,,,,,,,,3,2,0,1,-1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,web-server,lighttpd,lighttpd,window_all,38395,8,0.021,,,,,,,,,9,8,0,1,-1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,web-server,openresty,OpenResty,window_all,38395,360,0.938,,,,,,,,,338,360,10,12,-2,96.4,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,web-server,microsoft-iis,Microsoft IIS,window_all,38395,910,2.37,,,,,,,,,958,910,11,59,-48,93.8,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,web-server,apache,Apache,window_all,38395,5674,14.778,,,,,,,,,5884,5674,132,364,-232,93.8,0,5
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,astro,Astro,window_all,38395,470,1.224,,,,,,,,,386,470,83,3,80,99.2,5,1
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,next-js,Next.js,window_all,38395,3154,8.215,,,,,,,,,3116,3154,82,54,28,98.3,3,4
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,react-router,React Router,window_all,38395,30,0.078,,,,,,,,,35,30,7,2,5,94.3,1,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,svelte,Svelte,window_all,38395,125,0.326,,,,,,,,,111,125,4,0,4,96.4,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,tanstack-start,TanStack Start,window_all,38395,5,0.013,,,,,,,,,6,5,2,0,2,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,htmx,HTMX,window_all,38395,70,0.182,,,,,,,,,77,70,3,2,1,97.4,0,1
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,qwik,Qwik,window_all,38395,9,0.023,,,,,,,,,8,9,1,0,1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,react,React,window_all,38395,3689,9.608,,,,,,,,,898,3689,6,7,-1,97.4,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,inertia-js,Inertia.js,window_all,38395,33,0.086,,,,,,,,,42,33,3,4,-1,90.5,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,solidjs,SolidJS,window_all,38395,7,0.018,,,,,,,,,10,7,0,1,-1,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,stimulus,Stimulus,window_all,38395,362,0.943,,,,,,,,,362,362,3,5,-2,98.3,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,livewire,Livewire,window_all,38395,56,0.146,,,,,,,,,79,56,2,4,-2,94.9,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,angularjs,AngularJS,window_all,38395,43,0.112,,,,,,,,,46,43,0,3,-3,93.5,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,sveltekit,SvelteKit,window_all,38395,93,0.242,,,,,,,,,100,93,2,6,-4,94.0,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,remix,Remix,window_all,38395,9,0.023,,,,,,,,,19,9,0,5,-5,,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,backbone-js,Backbone.js,window_all,38395,74,0.193,,,,,,,,,90,74,0,7,-7,92.2,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,vue-js,Vue.js,window_all,38395,942,2.453,,,,,,,,,871,942,3,11,-8,94.8,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,alpine-js,Alpine.js,window_all,38395,517,1.347,,,,,,,,,542,517,8,20,-12,95.6,1,2
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,gatsby,Gatsby,window_all,38395,135,0.352,,,,,,,,,158,135,0,20,-20,87.3,0,0
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,angular,Angular,window_all,38395,177,0.461,,,,,,,,,204,177,0,23,-23,88.7,0,1
+2026-12,2026-12-31T03:39:01Z,longitudinal_migration,js-framework,nuxt,Nuxt,window_all,38395,721,1.878,,,,,,,,,749,721,7,39,-32,94.8,0,1
+2026-12,2026-12-31T03:39:01Z,live_changelog_summary,changelog,has_llms_txt,Live Change Signal: has_llms_txt,live_5d,4495,1674,37.24,,,1674,,,,,,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,live_changelog_summary,changelog,gptbot_policy,Live Change Signal: gptbot_policy,live_5d,4495,1379,30.68,,,1378,,,,,,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,live_changelog_summary,changelog,hosting_provider,Live Change Signal: hosting_provider,live_5d,4495,1313,29.21,,,1312,,,,,,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,live_changelog_summary,changelog,dns_provider,Live Change Signal: dns_provider,live_5d,4495,58,1.29,,,58,,,,,,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,live_changelog_summary,changelog,email_provider,Live Change Signal: email_provider,live_5d,4495,32,0.71,,,32,,,,,,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,live_changelog_summary,changelog,security_grade,Live Change Signal: security_grade,live_5d,4495,26,0.58,,,25,,,,,,,,,,,,,
+2026-12,2026-12-31T03:39:01Z,live_changelog_summary,changelog,cdn_provider,Live Change Signal: cdn_provider,live_5d,4495,13,0.29,,,13,,,,,,,,,,,,,
