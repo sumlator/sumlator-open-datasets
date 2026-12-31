@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T03:46:31Z",
+  "generated_at": "2026-12-31T03:55:57Z",
   "period": "2026-12",
   "latest_period": "2026-12",
   "license": "CC BY 4.0",
@@ -1006,12 +1006,98 @@
           "sha256": "87e14e5b0971ab5a67fd4f23fc065f1ebc25d7824d27e23ad5c23b4b3367aacb"
         }
       }
+    },
+    {
+      "slug": "tld-economy-and-security-19m-2026-12",
+      "title": "Global TLD Economy, Elite Density & Web Security Index Across 19.39M Ranked Domains (Dec 2026)",
+      "description": "Global TLD economy, Elite Density (Top 100K/10K share), web security maturity (Grade A/A+, HSTS, CSP, SPF, DMARC), IPv6, HTTP/3, Cloudflare, Next.js, WordPress, Shopify, and AI-bot blocking across 80 IANA root TLDs covering 18,524,061 ranked domains (95.54% of Sumlator's 19.39M catalog) and 3,621,443 reachable crawled sites. Zero PII and zero individual domain names.",
+      "period": "2026-12",
+      "rows": 80,
+      "columns": [
+        "period",
+        "measured_at",
+        "tld",
+        "tld_class",
+        "ranked_domains",
+        "share_of_19m_pct",
+        "top_100k_domains",
+        "top_10k_domains",
+        "top_1k_domains",
+        "elite_density_top_100k_pct",
+        "elite_density_top_10k_pct",
+        "crawled_reachable_sites",
+        "graded_sites",
+        "security_maturity_index",
+        "grade_a_pct",
+        "hsts_pct",
+        "csp_pct",
+        "dns_ok_sites",
+        "spf_pct",
+        "dmarc_pct",
+        "ipv6_pct",
+        "http3_pct",
+        "cloudflare_pct",
+        "nextjs_pct",
+        "wordpress_pct",
+        "shopify_pct",
+        "ai_bots_checked_sites",
+        "gptbot_block_pct",
+        "any_ai_bot_block_pct"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "generated_at": "2026-12-31T03:55:57Z",
+      "methodology": {
+        "total_ranked_domains_in_catalog": 19389409,
+        "total_distinct_root_tlds_in_catalog": 1406,
+        "tlds_included": 80,
+        "ranked_domains_covered_by_80_tlds": 18524061,
+        "crawled_reachable_covered_by_80_tlds": 3621443,
+        "dns_ok_covered_by_80_tlds": 3855256,
+        "ai_bots_checked_covered_by_80_tlds": 2244105,
+        "zero_pii": true,
+        "zero_domain_names": true,
+        "cwe_1236_formula_safe": true,
+        "caveats": [
+          "IANA Root TLD Grouping: Domains are grouped by rightmost DNS label (IANA Root TLD, e.g., .co.uk -> uk, .com.br -> br, .com.au -> au, .com.vn -> vn, .co.jp -> jp, .co.in -> in) so national economies are not artificially fragmented across Public Suffix List second-level registries.",
+          "Top-80 Coverage: Includes the Top 78 IANA Root TLDs by total ranked domains in Sumlator's 19,389,409-domain catalog plus US restricted TLDs .gov (10,626) and .edu (7,067) = exact 80 rows.",
+          "Registry Eligibility & Selection Bias: Restricted registries (.gov, .edu) require verified institutional eligibility and employ dedicated security teams, whereas promotional new gTLDs (.xyz, .top, .online, .shop, .icu) contain high shares of bulk, parked, or low-cost registrations. Always interpret Elite Density (Top 100K % of TLD) and Security Maturity alongside registry policy.",
+          "Separate Verified Denominators: Ranking & Elite Density use the full 19.39M domains table; Security Grade / HSTS / CSP / HTTP/3 / Cloudflare / Next.js / WordPress / Shopify use reachable (HTTP 200-399) domain_search_docs with per-signal checked denominators; SPF / DMARC / IPv6 use resolved domain_dns_signals (dns_status='ok'); AI-bot blocking uses parsed robots.txt in domain_tech_cache. Any percentage with denominator < 50 is emitted as NULL.",
+          "Composite Security Maturity Index: Unweighted mean of five percentages (Grade A/A+ %, HSTS %, CSP %, SPF %, DMARC %), matching Sumlator's Country Web Security Index methodology."
+        ]
+      },
+      "files": {
+        "parquet": {
+          "filename": "tld-economy-and-security-19m-2026-12.parquet",
+          "relative_path": "2026-12/tld-economy-and-security-19m-2026-12.parquet",
+          "format": "parquet",
+          "mime": "application/vnd.apache.parquet",
+          "size_bytes": 13627,
+          "sha256": "7fc2b58e2e45069fc68b09b9eef2c21274c5f93cb003116a22d062a437206c38"
+        },
+        "csv": {
+          "filename": "tld-economy-and-security-19m-2026-12.csv",
+          "relative_path": "2026-12/tld-economy-and-security-19m-2026-12.csv",
+          "format": "csv",
+          "mime": "text/csv",
+          "size_bytes": 14820,
+          "sha256": "ab1f128feb419843b56228ffdd6bd90da0b350d867c2965cc697e8d234e07f70"
+        },
+        "csv_gz": {
+          "filename": "tld-economy-and-security-19m-2026-12.csv.gz",
+          "relative_path": "2026-12/tld-economy-and-security-19m-2026-12.csv.gz",
+          "format": "csv.gz",
+          "mime": "application/gzip",
+          "size_bytes": 6118,
+          "sha256": "d34995b70e52aa7979dddf19ea7e7c1bf72fca0862d6bd13399a277ec7844d54"
+        }
+      }
     }
   ],
   "archives": [
     {
       "period": "2026-12",
-      "generated_at": "2026-12-31T03:46:31Z",
+      "generated_at": "2026-12-31T03:55:57Z",
       "datasets": [
         {
           "slug": "top-100k-rankings",
@@ -2010,6 +2096,92 @@
               "mime": "application/gzip",
               "size_bytes": 6893,
               "sha256": "87e14e5b0971ab5a67fd4f23fc065f1ebc25d7824d27e23ad5c23b4b3367aacb"
+            }
+          }
+        },
+        {
+          "slug": "tld-economy-and-security-19m-2026-12",
+          "title": "Global TLD Economy, Elite Density & Web Security Index Across 19.39M Ranked Domains (Dec 2026)",
+          "description": "Global TLD economy, Elite Density (Top 100K/10K share), web security maturity (Grade A/A+, HSTS, CSP, SPF, DMARC), IPv6, HTTP/3, Cloudflare, Next.js, WordPress, Shopify, and AI-bot blocking across 80 IANA root TLDs covering 18,524,061 ranked domains (95.54% of Sumlator's 19.39M catalog) and 3,621,443 reachable crawled sites. Zero PII and zero individual domain names.",
+          "period": "2026-12",
+          "rows": 80,
+          "columns": [
+            "period",
+            "measured_at",
+            "tld",
+            "tld_class",
+            "ranked_domains",
+            "share_of_19m_pct",
+            "top_100k_domains",
+            "top_10k_domains",
+            "top_1k_domains",
+            "elite_density_top_100k_pct",
+            "elite_density_top_10k_pct",
+            "crawled_reachable_sites",
+            "graded_sites",
+            "security_maturity_index",
+            "grade_a_pct",
+            "hsts_pct",
+            "csp_pct",
+            "dns_ok_sites",
+            "spf_pct",
+            "dmarc_pct",
+            "ipv6_pct",
+            "http3_pct",
+            "cloudflare_pct",
+            "nextjs_pct",
+            "wordpress_pct",
+            "shopify_pct",
+            "ai_bots_checked_sites",
+            "gptbot_block_pct",
+            "any_ai_bot_block_pct"
+          ],
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "generated_at": "2026-12-31T03:55:57Z",
+          "methodology": {
+            "total_ranked_domains_in_catalog": 19389409,
+            "total_distinct_root_tlds_in_catalog": 1406,
+            "tlds_included": 80,
+            "ranked_domains_covered_by_80_tlds": 18524061,
+            "crawled_reachable_covered_by_80_tlds": 3621443,
+            "dns_ok_covered_by_80_tlds": 3855256,
+            "ai_bots_checked_covered_by_80_tlds": 2244105,
+            "zero_pii": true,
+            "zero_domain_names": true,
+            "cwe_1236_formula_safe": true,
+            "caveats": [
+              "IANA Root TLD Grouping: Domains are grouped by rightmost DNS label (IANA Root TLD, e.g., .co.uk -> uk, .com.br -> br, .com.au -> au, .com.vn -> vn, .co.jp -> jp, .co.in -> in) so national economies are not artificially fragmented across Public Suffix List second-level registries.",
+              "Top-80 Coverage: Includes the Top 78 IANA Root TLDs by total ranked domains in Sumlator's 19,389,409-domain catalog plus US restricted TLDs .gov (10,626) and .edu (7,067) = exact 80 rows.",
+              "Registry Eligibility & Selection Bias: Restricted registries (.gov, .edu) require verified institutional eligibility and employ dedicated security teams, whereas promotional new gTLDs (.xyz, .top, .online, .shop, .icu) contain high shares of bulk, parked, or low-cost registrations. Always interpret Elite Density (Top 100K % of TLD) and Security Maturity alongside registry policy.",
+              "Separate Verified Denominators: Ranking & Elite Density use the full 19.39M domains table; Security Grade / HSTS / CSP / HTTP/3 / Cloudflare / Next.js / WordPress / Shopify use reachable (HTTP 200-399) domain_search_docs with per-signal checked denominators; SPF / DMARC / IPv6 use resolved domain_dns_signals (dns_status='ok'); AI-bot blocking uses parsed robots.txt in domain_tech_cache. Any percentage with denominator < 50 is emitted as NULL.",
+              "Composite Security Maturity Index: Unweighted mean of five percentages (Grade A/A+ %, HSTS %, CSP %, SPF %, DMARC %), matching Sumlator's Country Web Security Index methodology."
+            ]
+          },
+          "files": {
+            "parquet": {
+              "filename": "tld-economy-and-security-19m-2026-12.parquet",
+              "relative_path": "2026-12/tld-economy-and-security-19m-2026-12.parquet",
+              "format": "parquet",
+              "mime": "application/vnd.apache.parquet",
+              "size_bytes": 13627,
+              "sha256": "7fc2b58e2e45069fc68b09b9eef2c21274c5f93cb003116a22d062a437206c38"
+            },
+            "csv": {
+              "filename": "tld-economy-and-security-19m-2026-12.csv",
+              "relative_path": "2026-12/tld-economy-and-security-19m-2026-12.csv",
+              "format": "csv",
+              "mime": "text/csv",
+              "size_bytes": 14820,
+              "sha256": "ab1f128feb419843b56228ffdd6bd90da0b350d867c2965cc697e8d234e07f70"
+            },
+            "csv_gz": {
+              "filename": "tld-economy-and-security-19m-2026-12.csv.gz",
+              "relative_path": "2026-12/tld-economy-and-security-19m-2026-12.csv.gz",
+              "format": "csv.gz",
+              "mime": "application/gzip",
+              "size_bytes": 6118,
+              "sha256": "d34995b70e52aa7979dddf19ea7e7c1bf72fca0862d6bd13399a277ec7844d54"
             }
           }
         }
