@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Web Centralization Across 21,176 ASNs and Hosting Sovereignty">
+  <rect x="0" y="0" width="1200" height="675" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#0F172A"/>
+  <rect x="24" y="24" width="1152" height="627" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="56" y="72" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#0F172A">Web Centralization (21,176 ASNs) &amp; Hosting Sovereignty (3.78M Sites)</text>
+  <text x="56" y="100" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Top 10 ASNs serve 49.2% overall and 68.6% of Top 1K (CR25 = 79.1%) · AWS overtakes Cloudflare in Top 1K</text>
+  <rect x="954" y="48" width="190" height="30" rx="4" fill="#0F172A"/>
+  <text x="1049" y="68" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#FFFFFF">CC BY 4.0 · DEC 2026</text>
+  <line x1="56" y1="122" x2="1144" y2="122" stroke="#CBD5E1" stroke-width="1"/>
+
+  <text x="56" y="154" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">1. Cloud Share by Rank Tier (Top-1K Flip)</text>
+  <rect x="56" y="166" width="11" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="72" y="175" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">All (3.78M)</text>
+  <rect x="148" y="166" width="11" height="10" fill="#64748B" rx="1"/>
+  <text x="164" y="175" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">Top 10K (9,452)</text>
+  <rect x="268" y="166" width="11" height="10" fill="#0F172A" rx="1"/>
+  <text x="284" y="175" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">Top 1K (869)</text>
+
+  <text x="56" y="209" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Cloudflare</text>
+  <rect x="192" y="188" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="188" width="282" height="9" fill="#CBD5E1" rx="1"/>
+  <text x="480" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">30.9%</text>
+  <rect x="192" y="201" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="201" width="234" height="9" fill="#64748B" rx="1"/>
+  <text x="432" y="209" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#334155">25.6%</text>
+  <rect x="192" y="214" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="214" width="158" height="9" fill="#0F172A" rx="1"/>
+  <text x="356" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#0F172A">17.3%</text>
+  <text x="56" y="260" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">AWS</text>
+  <rect x="192" y="239" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="239" width="68" height="9" fill="#CBD5E1" rx="1"/>
+  <text x="266" y="247" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">7.4%</text>
+  <rect x="192" y="252" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="252" width="196" height="9" fill="#64748B" rx="1"/>
+  <text x="394" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#334155">21.5%</text>
+  <rect x="192" y="265" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="265" width="225" height="9" fill="#0F172A" rx="1"/>
+  <text x="423" y="273" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#0F172A">24.6%</text>
+  <text x="56" y="311" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Google Cloud</text>
+  <rect x="192" y="290" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="290" width="23" height="9" fill="#CBD5E1" rx="1"/>
+  <text x="221" y="298" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">2.6%</text>
+  <rect x="192" y="303" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="303" width="54" height="9" fill="#64748B" rx="1"/>
+  <text x="252" y="311" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#334155">6.0%</text>
+  <rect x="192" y="316" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="316" width="91" height="9" fill="#0F172A" rx="1"/>
+  <text x="289" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#0F172A">9.9%</text>
+  <text x="56" y="362" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Fastly (AS54113)</text>
+  <rect x="192" y="341" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="341" width="8" height="9" fill="#CBD5E1" rx="1"/>
+  <text x="206" y="349" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">0.9%</text>
+  <rect x="192" y="354" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="354" width="43" height="9" fill="#64748B" rx="1"/>
+  <text x="241" y="362" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#334155">4.7%</text>
+  <rect x="192" y="367" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="367" width="77" height="9" fill="#0F172A" rx="1"/>
+  <text x="275" y="375" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#0F172A">8.4%</text>
+  <text x="56" y="413" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Microsoft Azure</text>
+  <rect x="192" y="392" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="392" width="9" height="9" fill="#CBD5E1" rx="1"/>
+  <text x="207" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">1.0%</text>
+  <rect x="192" y="405" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="405" width="22" height="9" fill="#64748B" rx="1"/>
+  <text x="220" y="413" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#334155">2.4%</text>
+  <rect x="192" y="418" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="418" width="32" height="9" fill="#0F172A" rx="1"/>
+  <text x="230" y="426" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#0F172A">3.5%</text>
+  <text x="56" y="464" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Hetzner</text>
+  <rect x="192" y="443" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="443" width="24" height="9" fill="#CBD5E1" rx="1"/>
+  <text x="222" y="451" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">2.6%</text>
+  <rect x="192" y="456" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="456" width="9" height="9" fill="#64748B" rx="1"/>
+  <text x="207" y="464" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#334155">1.0%</text>
+  <rect x="192" y="469" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="469" width="3" height="9" fill="#0F172A" rx="1"/>
+  <text x="201" y="477" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#0F172A">0.3%</text>
+  <text x="56" y="515" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">OVHcloud</text>
+  <rect x="192" y="494" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="494" width="24" height="9" fill="#CBD5E1" rx="1"/>
+  <text x="222" y="502" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">2.6%</text>
+  <rect x="192" y="507" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="507" width="7" height="9" fill="#64748B" rx="1"/>
+  <text x="205" y="515" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#334155">0.7%</text>
+  <rect x="192" y="520" width="320" height="9" fill="#F1F5F9" rx="1"/>
+  <rect x="192" y="520" width="5" height="9" fill="#0F172A" rx="1"/>
+  <text x="203" y="528" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#0F172A">0.6%</text>
+  <rect x="56" y="550" width="510" height="38" fill="#F8FAFC" stroke="#CBD5E1" rx="3"/>
+  <text x="68" y="573" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#0F172A"><tspan font-weight="700">ASN Concentration:</tspan> Top-10 = 49.2% (All) -&gt; 68.6% (Top 1K) · HHI = 922 -&gt; 821.</text>
+
+  <line x1="598" y1="142" x2="598" y2="588" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="630" y="154" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">2. Domestic Hosting Sovereignty (Ex-CF vs Raw)</text>
+  <rect x="630" y="166" width="11" height="10" fill="#0F172A" rx="1"/>
+  <text x="646" y="175" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A">Ex-Cloudflare (asn &lt;&gt; 13335)</text>
+  <rect x="836" y="166" width="11" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="852" y="175" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">Raw GeoIP (Anycast US skew)</text>
+
+  <text x="630" y="208" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Russia (RU)</text>
+  <rect x="780" y="192" width="290" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="192" width="251" height="11" fill="#0F172A" rx="1"/>
+  <text x="1037" y="201" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">86.4%</text>
+  <rect x="780" y="207" width="290" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="207" width="241" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="1027" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">83.1%</text>
+  <text x="630" y="247" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Germany (DE)</text>
+  <rect x="780" y="231" width="290" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="231" width="231" height="11" fill="#0F172A" rx="1"/>
+  <text x="1017" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">79.7%</text>
+  <rect x="780" y="246" width="290" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="246" width="204" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="990" y="255" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">70.5%</text>
+  <text x="630" y="286" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Japan (JP)</text>
+  <rect x="780" y="270" width="290" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="270" width="226" height="11" fill="#0F172A" rx="1"/>
+  <text x="1012" y="279" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">77.8%</text>
+  <rect x="780" y="285" width="290" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="285" width="207" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="993" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">71.5%</text>
+  <text x="630" y="325" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Poland (PL)</text>
+  <rect x="780" y="309" width="290" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="309" width="215" height="11" fill="#0F172A" rx="1"/>
+  <text x="1001" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">74.2%</text>
+  <rect x="780" y="324" width="290" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="324" width="173" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="959" y="333" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">59.5%</text>
+  <text x="630" y="364" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">France (FR)</text>
+  <rect x="780" y="348" width="290" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="348" width="192" height="11" fill="#0F172A" rx="1"/>
+  <text x="978" y="357" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">66.2%</text>
+  <rect x="780" y="363" width="290" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="363" width="157" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="943" y="372" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">54.1%</text>
+  <text x="630" y="403" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Vietnam (VN)</text>
+  <rect x="780" y="387" width="290" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="387" width="190" height="11" fill="#0F172A" rx="1"/>
+  <text x="976" y="396" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">65.6%</text>
+  <rect x="780" y="402" width="290" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="402" width="109" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="895" y="411" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">37.5%</text>
+  <text x="630" y="442" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Australia (AU)</text>
+  <rect x="780" y="426" width="290" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="426" width="79" height="11" fill="#0F172A" rx="1"/>
+  <text x="865" y="435" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">27.1%</text>
+  <rect x="780" y="441" width="290" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="441" width="50" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="836" y="450" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">17.4%</text>
+  <text x="630" y="481" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">United Kingdom (GB)</text>
+  <rect x="780" y="465" width="290" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="465" width="67" height="11" fill="#0F172A" rx="1"/>
+  <text x="853" y="474" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">23.1%</text>
+  <rect x="780" y="480" width="290" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="480" width="45" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="831" y="489" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">15.5%</text>
+  <text x="630" y="520" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Canada (CA)</text>
+  <rect x="780" y="504" width="290" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="504" width="49" height="11" fill="#0F172A" rx="1"/>
+  <text x="835" y="513" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">16.9%</text>
+  <rect x="780" y="519" width="290" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="519" width="34" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="820" y="528" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">11.8%</text>
+  <text x="630" y="559" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0F172A">India (IN)</text>
+  <rect x="780" y="543" width="290" height="11" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="543" width="33" height="11" fill="#0F172A" rx="1"/>
+  <text x="819" y="552" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#0F172A">11.5%</text>
+  <rect x="780" y="558" width="290" height="10" fill="#F1F5F9" rx="1"/>
+  <rect x="780" y="558" width="21" height="10" fill="#CBD5E1" rx="1"/>
+  <text x="807" y="567" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748B">7.4%</text>
+
+  <line x1="56" y1="606" x2="1144" y2="606" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="56" y="630" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Resolved DNS + GeoIP (Dec 2026). AS13335 isolated to avoid Anycast US bias. Zero PII.</text>
+  <text x="1144" y="630" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0F172A">sumlator.com/atlas · tqpqpqp/sumlator-open-datasets</text>
+</svg>
