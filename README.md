@@ -1,10 +1,18 @@
 # Sumlator Open Web Infrastructure Datasets (CC BY 4.0)
 
-[![Hugging Face 8/8](https://img.shields.io/badge/Hugging%20Face-8%20Repos%20%C2%B7%2020%20Datasets-18181b?style=flat-square)](https://huggingface.co/sumlator) [![Kaggle 8/8](https://img.shields.io/badge/Kaggle-8%20Repos%20%C2%B7%2020%20Datasets-18181b?style=flat-square)](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) [![npm sumlator-mcp](https://img.shields.io/badge/npm-sumlator--mcp%401.7.2-18181b?style=flat-square)](https://www.npmjs.com/package/sumlator-mcp) [![npm sumlator-cli](https://img.shields.io/badge/npm-sumlator--cli%401.2.2-18181b?style=flat-square)](https://www.npmjs.com/package/sumlator-cli) [![GitHub Action](https://img.shields.io/badge/GitHub%20Marketplace-sumlator--security--audit-18181b?style=flat-square)](https://github.com/sumlator/sumlator-security-audit) [![DuckDB Cookbook](https://img.shields.io/badge/DuckDB-SQL%20Cookbook-18181b?style=flat-square)](https://sumlator.github.io/sumlator-duckdb-cookbook/)
+[![Hugging Face 8/8](https://img.shields.io/badge/Hugging%20Face-8%20Repos%20%C2%B7%2020%20Datasets-18181b?style=flat-square)](https://huggingface.co/sumlator) [![Kaggle 8/8](https://img.shields.io/badge/Kaggle-8%20Repos%20%C2%B7%2020%20Datasets-18181b?style=flat-square)](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) [![npm sumlator-mcp](https://img.shields.io/badge/npm-sumlator--mcp%402.0.1-18181b?style=flat-square)](https://www.npmjs.com/package/sumlator-mcp) [![npm sumlator-cli](https://img.shields.io/badge/npm-sumlator--cli%402.0.1-18181b?style=flat-square)](https://www.npmjs.com/package/sumlator-cli) [![GitHub Action](https://img.shields.io/badge/GitHub%20Marketplace-sumlator--security--audit-18181b?style=flat-square)](https://github.com/sumlator/sumlator-security-audit) [![DuckDB Cookbook](https://img.shields.io/badge/DuckDB-SQL%20Cookbook-18181b?style=flat-square)](https://sumlator.github.io/sumlator-duckdb-cookbook/)
 
 Open, reproducible Apache Parquet (ZSTD), CSV (UTF-8, CWE-1236 safe), and gzipped CSV snapshots of global web infrastructure, multi-source domain rankings, technology stacks, aggregate web CVE exposure telemetry, DNS/email/TLS CA ecosystems, security headers, website categories, brand ownership signal clusters, and AI crawler policies — exported from [Sumlator](https://sumlator.com/datasets).
 
 All files in this repository are licensed under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)**.
+
+### Try in 5 Seconds (Zero Download, Zero API Key — Live HTTPS DuckDB)
+
+```bash
+duckdb -c "SELECT tld, ranked_domains, security_maturity_index, nextjs_pct, wordpress_pct FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet') WHERE tld IN ('sg','gov','ai','edu','io','dev','com','xyz') ORDER BY security_maturity_index DESC;"
+```
+
+![Web CVE OS-Backport Noise Across 6.6M Crawled Sites](charts/cve-backporting-noise-6m.svg)
 
 ---
 
