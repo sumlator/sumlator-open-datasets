@@ -41,6 +41,19 @@ claude mcp add --transport http sumlator https://sumlator.com/mcp
 
 ---
 
+## Interactive Python + DuckDB Notebooks (`notebooks/` — Google Colab & Kaggle Ready)
+
+Every notebook below is pre-executed against live Hugging Face ZSTD Parquet files via DuckDB `httpfs` (`0` errors, embedded matplotlib charts & reproducible SQL tables) and works out-of-the-box in **Google Colab** (1-click, zero login to view) or **Kaggle Notebooks** (auto-resolves attached `/kaggle/input/*` datasets):
+
+| Notebook | Datasets Analyzed | Launch & Mirrors |
+|---|---|---|
+| [`01_ai_economy_llms_txt_adoption_3m.ipynb`](notebooks/01_ai_economy_llms_txt_adoption_3m.ipynb) | `ai-economy-index-3m` (`3.45M+` sites) + `ai-crawler-robots-llms-txt-7m` (`2.31M` sites) — rank-tier AI governance cliff, 24-industry training-vs-search split & `/llms.txt` adoption | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/01_ai_economy_llms_txt_adoption_3m.ipynb) · [Kaggle Dataset](https://www.kaggle.com/datasets/sumlator/ai-economy-index-3m) |
+| [`02_email_dns_infrastructure_centralization_7m.ipynb`](notebooks/02_email_dns_infrastructure_centralization_7m.ipynb) | `dns-infrastructure-tech-share-7m` (`79` DNS/edge techs) + `spf-email-senders-share-7m` (`67` SPF senders) across `7.71M` domains — Cloudflare/M365/Google/AWS centralization & enterprise skew | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/02_email_dns_infrastructure_centralization_7m.ipynb) · [Kaggle DNS](https://www.kaggle.com/datasets/sumlator/dns-infrastructure-tech-share-7m) · [Kaggle SPF](https://www.kaggle.com/datasets/sumlator/spf-email-senders-share-7m) |
+| [`03_web_cve_hosting_asn_security_posture.ipynb`](notebooks/03_web_cve_hosting_asn_security_posture.ipynb) | `web-cve-exposure-telemetry` (`1,491` aggregate CVEs, `73.59%` OS-backport noise separation) + `hosting-asn-security-posture-6m` (Top `500` ASNs, `3.43M` sites) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/03_web_cve_hosting_asn_security_posture.ipynb) · [Kaggle CVE](https://www.kaggle.com/datasets/sumlator/web-cve-exposure-telemetry) · [Kaggle ASN](https://www.kaggle.com/datasets/sumlator/hosting-asn-security-posture-6m) |
+| [`04_b2b_saas_dns_txt_verification_share_7m.ipynb`](notebooks/04_b2b_saas_dns_txt_verification_share_7m.ipynb) | `dns-txt-saas-verification-share-7m` (`218` B2B SaaS tools, `5.89M` DNS TXT proofs) joined with `spf-email-senders-share-7m` — Top-10K enterprise skew leaderboard (`Docker 133.7x`, `Fastly 121.4x`, `Wiz 76.5x`) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/04_b2b_saas_dns_txt_verification_share_7m.ipynb) · [Kaggle Dataset](https://www.kaggle.com/datasets/sumlator/dns-txt-saas-verification-share-7m) |
+
+---
+
 ## Latest Snapshot (`2026-12` — 20 Datasets)
 
 | Dataset | Format | Rows | What's Inside |
