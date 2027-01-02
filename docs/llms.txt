@@ -1,11 +1,11 @@
 # Sumlator Open Web Intelligence Datasets (36 CC BY 4.0 Datasets · 11 Public Notebooks)
 
-> 36 CC BY 4.0 Parquet (ZSTD), CSV (CWE-1236 safe), and JSON datasets (209,481 rows, 705 typed columns) + 11 live public Kaggle & Google Colab notebooks (34 charts) uniting all 4 Sumlator pillars: (1) Multi-Source Website Rankings (19.5M+ domains, 9 independent sources, 238 countries), (2) Raw Web Stack Search & Commerce Intelligence (8.9M+ deep-crawled sites, 126.1M backlinks, 9,200+ tech signatures), (3) Global Infrastructure, Protocols & Security Posture (7.7M+ DNS/SPF/DMARC, 201 countries), and (4) AI Economy & `/llms.txt` Governance (4.37M+ sites).
+> Global Website Rankings & Live Web Stack Search. 36 CC BY 4.0 Parquet (ZSTD), CSV (CWE-1236 safe), and JSON datasets (209,481 rows, 705 typed columns) + 11 live public Kaggle & Google Colab notebooks (34 charts) uniting all 4 Sumlator pillars: (1) Multi-Source Website Rankings (19.5M+ domains, 9 independent sources, 238 countries), (2) Raw Web Stack Search & Commerce Intelligence (9.0M+ deep-crawled sites, 126.1M backlinks, 50,000+ tech signatures), (3) Global Infrastructure, Protocols & Security Posture (7.7M+ DNS/SPF/DMARC, 201 countries), and (4) AI Economy & `/llms.txt` Governance (4.37M+ sites).
 
 ## Machine-Readable Discovery & Citation
 - Live 36-Dataset Manifest (`CATALOG.json`): https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/CATALOG.json
 - Full Schema Reference (`DATA_DICTIONARY.md`): https://github.com/sumlator/sumlator-open-datasets/blob/main/2027-01/DATA_DICTIONARY.md
-- CERN Zenodo DOI: https://doi.org/10.5281/zenodo.25889302
+- CERN Zenodo DOI: https://doi.org/10.5281/zenodo.25889301
 - Interactive Web Portal (GitHub Pages): https://sumlator.github.io/sumlator-open-datasets/
 - GitHub Repository: https://github.com/sumlator/sumlator-open-datasets
 
@@ -19,6 +19,7 @@
 ## Interactive Spaces, SDKs & MCP
 - Hugging Face Space — Multi-Source Website Rankings Explorer: https://huggingface.co/spaces/sumlator/website-rankings-explorer
 - Hugging Face Space — Web Stack & Security Analyzer: https://huggingface.co/spaces/sumlator/web-stack-analyzer
+- Hugging Face Space — AI-Readiness & Security Live Audit: https://huggingface.co/spaces/sumlator/ai-readiness-and-security-audit
 - Python SDK (PyPI): `pip install sumlator` (https://pypi.org/project/sumlator/)
 - Official MCP Server (28 zero-auth tools): https://sumlator.com/mcp · https://sumlator.github.io/sumlator-mcp/
 - DuckDB SQL Cookbook: https://sumlator.github.io/sumlator-duckdb-cookbook/
