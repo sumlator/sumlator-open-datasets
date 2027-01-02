@@ -1,0 +1,63 @@
+{
+  "title": "Sumlator Open Web Intelligence Datasets (2027-01): 28 CC BY 4.0 Parquet & CSV Benchmarks",
+  "upload_type": "dataset",
+  "version": "2027.01",
+  "publication_date": "2027-01-02",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Sumlator",
+      "affiliation": "Sumlator (https://sumlator.com)"
+    }
+  ],
+  "description": "<p><strong>Sumlator Open Web Intelligence Datasets (2027-01, CC BY 4.0)</strong> is an open, reproducible collection of <strong>28 ZSTD-compressed Apache Parquet, CWE-1236 formula-safe CSV, and JSON datasets</strong> (plus SHA-256 checksums, 16 monochrome SVG charts, and 6 pre-executed Google Colab &amp; Kaggle DuckDB notebooks) exported from <a href=\"https://sumlator.com/datasets\">Sumlator (sumlator.com)</a>.</p><p>Sumlator unites four open web intelligence pillars:</p><ol><li><strong>Multi-Source Website Rankings (19.5M+ domains / 9 independent sources / 238 countries):</strong> Chrome CrUX, Cloudflare Radar, Tranco, Majestic, Cisco Umbrella, Open PageRank, Common Crawl, Host.io, and BuiltWith.</li><li><strong>Raw Web Stack Search Engine (8.9M+ deep-crawled sites + 126.1M-domain / 1.53B-edge archive):</strong> full-corpus search across HTML, HTTP headers, response bodies, paths, tech signatures, and Schema.org types.</li><li><strong>Tech Stack &amp; Infrastructure Intelligence (9,200+ signatures):</strong> DNS, CDN, cloud, ASN concentration, B2B SaaS DNS TXT verifications, and longitudinal CMS/E-Commerce/CDN migrations.</li><li><strong>Security, OSINT &amp; AI-Readiness:</strong> HTTP security headers across 201 countries, Top-500 TLD security economies, aggregate passive web CVE exposure telemetry (strictly zero domain target lists), SPF/DMARC/TLS/DNSSEC/CAA, and AI crawler robots.txt blocking plus /llms.txt adoption across 102 industries — strictly aggregate, zero PII.</li></ol>",
+  "keywords": [
+    "website rankings",
+    "multi-source domain rankings",
+    "web intelligence",
+    "internet measurement",
+    "open datasets",
+    "Apache Parquet",
+    "DuckDB",
+    "HTTP security headers",
+    "DNS infrastructure",
+    "SPF DMARC email security",
+    "TLD security economy",
+    "AI crawlers",
+    "llms.txt",
+    "web CVE exposure telemetry",
+    "hosting ASN security posture",
+    "CMS ecommerce tech migrations",
+    "B2B SaaS technographics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://sumlator.com/datasets",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://sumlator.com/reports",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/sumlator/sumlator-open-datasets",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/sumlator",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/sumlator",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "All 28 datasets are strictly aggregate measurements (zero PII, zero per-CVE domain target lists). Machine-readable SHA-256 digests are included in SHA256SUMS.txt."
+}

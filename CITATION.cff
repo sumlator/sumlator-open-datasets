@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "If you use Sumlator Open Web Intelligence Datasets, charts, or DuckDB benchmarks in research, journalism, or engineering analysis, please cite them using the metadata below."
+message: "If you use Sumlator Open Web Intelligence Datasets, notebooks, charts, or DuckDB benchmarks in research, journalism, or engineering analysis, please cite them using the metadata below."
 type: dataset
-title: "Sumlator Open Web Intelligence Datasets"
-version: "2026.12"
-date-released: "2026-12-31"
+title: "Sumlator Open Web Intelligence Datasets (28 CC BY 4.0 Parquet & CSV Releases)"
+version: "2027.01"
+date-released: "2027-01-02"
 license: CC-BY-4.0
 repository-code: "https://github.com/sumlator/sumlator-open-datasets"
 url: "https://sumlator.com/datasets"
@@ -11,29 +11,39 @@ authors:
   - name: "Sumlator"
     website: "https://sumlator.com"
 abstract: >-
-  Monthly CC BY 4.0 open archive of 15 ZSTD-compressed Parquet and CSV datasets
-  (with SHA-256 checksums and standalone monochrome SVG charts) measuring global
-  web infrastructure across 19.39M ranked domains, 6.59M crawled websites, 6.0M
-  DNS/email authentication records, 4.0M TLS certificates, 2.31M parsed
-  robots.txt files, and 21,176 Autonomous Systems. Covers TLD economies,
-  cloud/ASN centralization and ex-Cloudflare hosting sovereignty, modern web
-  frameworks and protocols, AI-crawler blocking, aggregate passive CVE exposure
-  (strictly zero domain target lists), DNS/email/CA ecosystems, country web
-  security maturity across 64 nations, CMS/e-commerce migrations, cookie CMPs
-  and analytics, and cross-domain ownership signal precision with zero PII.
+  Open CC BY 4.0 archive of 28 ZSTD-compressed Apache Parquet, CWE-1236
+  formula-safe CSV, and JSON datasets (with SHA-256 digests, 16 standalone
+  monochrome SVG charts, and 6 executable Google Colab & Kaggle DuckDB
+  notebooks) published by Sumlator (sumlator.com) — an Open Web Intelligence
+  platform uniting 4 core pillars: (1) Multi-Source Website Rankings across
+  19.5M+ domains, 9 independent sources (Chrome CrUX, Cloudflare Radar, Tranco,
+  Majestic, Cisco Umbrella, Open PageRank, Common Crawl, Host.io, BuiltWith)
+  and 238 countries; (2) Raw Web Stack Search Engine across 8.9M+ deep-crawled
+  sites and a 126.1M-domain / 1.53B-edge backlink archive; (3) Tech Stack &
+  Infrastructure Intelligence covering 9,200+ signatures, DNS, CDN, email,
+  ASN concentration, and longitudinal CMS/e-commerce migrations; and
+  (4) Security, OSINT & AI-Readiness covering HTTP security headers across 201
+  countries, Top-500 TLD security economies, aggregate passive CVE exposure
+  (strictly zero domain target lists), SPF/DMARC/TLS/DNSSEC/CAA, and AI
+  crawler robots.txt blocking plus /llms.txt adoption across 102 industries
+  with zero PII.
 keywords:
+  - website-rankings
+  - multi-source-domain-rankings
   - web-intelligence
+  - web-stack-search
   - internet-measurement
   - open-datasets
   - parquet
   - duckdb
   - cybersecurity
-  - web-security
+  - http-security-headers
   - dns
-  - dmarc
+  - spf-dmarc
   - tls
   - asn-centralization
   - ai-crawlers
-  - robots-txt
+  - llms-txt
   - tld-analytics
-  - tech-stack
+  - tech-stack-migrations
+  - b2b-saas-technographics

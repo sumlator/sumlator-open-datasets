@@ -1,0 +1,846 @@
+period,window,since_date,until_date,tech_group,record_type,tech_name,tech_slug,from_tech,to_tech,before_sites,after_sites,joined_sites,left_sites,net_change,retention_pct,switch_count,top10k_count,pct_of_left
+2027-01,all,2025-12-04,2027-01-01,cdn,tech_net_flow,Cloudflare,cloudflare,,,13265,13979,348,120,228,99.1,0,6,
+2027-01,all,2025-12-04,2027-01-01,cdn,tech_net_flow,Google Cloud CDN,google-cloud-cdn,,,839,844,29,22,7,85.6,0,0,
+2027-01,all,2025-12-04,2027-01-01,cdn,tech_net_flow,BunnyCDN,bunnycdn,,,96,152,16,9,7,89.6,0,0,
+2027-01,all,2025-12-04,2027-01-01,cdn,tech_net_flow,Tencent Cloud CDN,tencent-cloud-cdn,,,8,10,3,0,3,,0,1,
+2027-01,all,2025-12-04,2027-01-01,cdn,tech_net_flow,Alibaba Cloud CDN,alibaba-cloud-cdn,,,181,179,5,4,1,97.8,0,-1,
+2027-01,all,2025-12-04,2027-01-01,cdn,tech_net_flow,KeyCDN,keycdn,,,51,46,1,4,-3,92.2,0,0,
+2027-01,all,2025-12-04,2027-01-01,cdn,tech_net_flow,AWS CloudFront,aws-cloudfront,,,2957,2979,95,99,-4,96.7,0,-2,
+2027-01,all,2025-12-04,2027-01-01,cdn,tech_net_flow,Tencent EdgeOne,tencent-edgeone,,,30,24,1,5,-4,83.3,0,0,
+2027-01,all,2025-12-04,2027-01-01,cdn,tech_net_flow,GoCache,gocache,,,15,11,0,4,-4,,0,0,
+2027-01,all,2025-12-04,2027-01-01,cdn,tech_net_flow,Azure Front Door,azure-front-door,,,372,368,6,14,-8,96.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,cdn,tech_net_flow,Hostinger CDN,hostinger-cdn,,,137,120,3,20,-17,85.4,0,0,
+2027-01,all,2025-12-04,2027-01-01,cdn,tech_net_flow,Imperva,imperva,,,214,178,0,19,-19,90.7,0,0,
+2027-01,all,2025-12-04,2027-01-01,cdn,tech_net_flow,Sucuri,sucuri,,,179,156,0,21,-21,88.3,0,0,
+2027-01,all,2025-12-04,2027-01-01,cdn,tech_net_flow,Akamai,akamai,,,175,131,0,30,-30,82.9,0,0,
+2027-01,all,2025-12-04,2027-01-01,cdn,tech_net_flow,Fastly,fastly,,,1559,1366,27,163,-136,89.4,0,-4,
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Fastly -> Cloudflare,fastly__to__cloudflare,Fastly,Cloudflare,0,0,0,0,0,,144,3,88.3
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,AWS CloudFront -> Cloudflare,aws-cloudfront__to__cloudflare,AWS CloudFront,Cloudflare,0,0,0,0,0,,81,3,81.8
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Cloudflare -> AWS CloudFront,cloudflare__to__aws-cloudfront,Cloudflare,AWS CloudFront,0,0,0,0,0,,65,0,54.2
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Akamai -> Cloudflare,akamai__to__cloudflare,Akamai,Cloudflare,0,0,0,0,0,,22,0,73.3
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Cloudflare -> Google Cloud CDN,cloudflare__to__google-cloud-cdn,Cloudflare,Google Cloud CDN,0,0,0,0,0,,20,0,16.7
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Hostinger CDN -> Cloudflare,hostinger-cdn__to__cloudflare,Hostinger CDN,Cloudflare,0,0,0,0,0,,20,0,100.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Sucuri -> Cloudflare,sucuri__to__cloudflare,Sucuri,Cloudflare,0,0,0,0,0,,20,0,95.2
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Google Cloud CDN -> Cloudflare,google-cloud-cdn__to__cloudflare,Google Cloud CDN,Cloudflare,0,0,0,0,0,,18,0,81.8
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Cloudflare -> Fastly,cloudflare__to__fastly,Cloudflare,Fastly,0,0,0,0,0,,17,0,14.2
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Fastly -> AWS CloudFront,fastly__to__aws-cloudfront,Fastly,AWS CloudFront,0,0,0,0,0,,14,1,8.6
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Imperva -> Cloudflare,imperva__to__cloudflare,Imperva,Cloudflare,0,0,0,0,0,,14,0,73.7
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Cloudflare -> BunnyCDN,cloudflare__to__bunnycdn,Cloudflare,BunnyCDN,0,0,0,0,0,,12,0,10.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Azure Front Door -> Cloudflare,azure-front-door__to__cloudflare,Azure Front Door,Cloudflare,0,0,0,0,0,,11,0,78.6
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,BunnyCDN -> Cloudflare,bunnycdn__to__cloudflare,BunnyCDN,Cloudflare,0,0,0,0,0,,9,0,100.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Akamai -> AWS CloudFront,akamai__to__aws-cloudfront,Akamai,AWS CloudFront,0,0,0,0,0,,7,0,23.3
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,AWS CloudFront -> Fastly,aws-cloudfront__to__fastly,AWS CloudFront,Fastly,0,0,0,0,0,,6,0,6.1
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,AWS CloudFront -> Azure Front Door,aws-cloudfront__to__azure-front-door,AWS CloudFront,Azure Front Door,0,0,0,0,0,,4,0,4.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,AWS CloudFront -> Google Cloud CDN,aws-cloudfront__to__google-cloud-cdn,AWS CloudFront,Google Cloud CDN,0,0,0,0,0,,4,0,4.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Imperva -> AWS CloudFront,imperva__to__aws-cloudfront,Imperva,AWS CloudFront,0,0,0,0,0,,4,0,21.1
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Tencent EdgeOne -> Alibaba Cloud CDN,tencent-edgeone__to__alibaba-cloud-cdn,Tencent EdgeOne,Alibaba Cloud CDN,0,0,0,0,0,,4,0,80.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Cloudflare -> Hostinger CDN,cloudflare__to__hostinger-cdn,Cloudflare,Hostinger CDN,0,0,0,0,0,,3,0,2.5
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Fastly -> Google Cloud CDN,fastly__to__google-cloud-cdn,Fastly,Google Cloud CDN,0,0,0,0,0,,3,0,1.8
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,GoCache -> Cloudflare,gocache__to__cloudflare,GoCache,Cloudflare,0,0,0,0,0,,3,0,75.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Google Cloud CDN -> AWS CloudFront,google-cloud-cdn__to__aws-cloudfront,Google Cloud CDN,AWS CloudFront,0,0,0,0,0,,3,0,13.6
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,KeyCDN -> Cloudflare,keycdn__to__cloudflare,KeyCDN,Cloudflare,0,0,0,0,0,,3,0,75.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,AWS CloudFront -> BunnyCDN,aws-cloudfront__to__bunnycdn,AWS CloudFront,BunnyCDN,0,0,0,0,0,,2,0,2.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Alibaba Cloud CDN -> Cloudflare,alibaba-cloud-cdn__to__cloudflare,Alibaba Cloud CDN,Cloudflare,0,0,0,0,0,,2,1,50.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Azure Front Door -> AWS CloudFront,azure-front-door__to__aws-cloudfront,Azure Front Door,AWS CloudFront,0,0,0,0,0,,2,0,14.3
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Cloudflare -> Azure Front Door,cloudflare__to__azure-front-door,Cloudflare,Azure Front Door,0,0,0,0,0,,2,0,1.7
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,AWS CloudFront -> Alibaba Cloud CDN,aws-cloudfront__to__alibaba-cloud-cdn,AWS CloudFront,Alibaba Cloud CDN,0,0,0,0,0,,1,0,1.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,AWS CloudFront -> Tencent Cloud CDN,aws-cloudfront__to__tencent-cloud-cdn,AWS CloudFront,Tencent Cloud CDN,0,0,0,0,0,,1,0,1.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Akamai -> Google Cloud CDN,akamai__to__google-cloud-cdn,Akamai,Google Cloud CDN,0,0,0,0,0,,1,0,3.3
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Alibaba Cloud CDN -> Tencent Cloud CDN,alibaba-cloud-cdn__to__tencent-cloud-cdn,Alibaba Cloud CDN,Tencent Cloud CDN,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Alibaba Cloud CDN -> Tencent EdgeOne,alibaba-cloud-cdn__to__tencent-edgeone,Alibaba Cloud CDN,Tencent EdgeOne,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Azure Front Door -> Fastly,azure-front-door__to__fastly,Azure Front Door,Fastly,0,0,0,0,0,,1,0,7.1
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Cloudflare -> Tencent Cloud CDN,cloudflare__to__tencent-cloud-cdn,Cloudflare,Tencent Cloud CDN,0,0,0,0,0,,1,1,0.8
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Fastly -> BunnyCDN,fastly__to__bunnycdn,Fastly,BunnyCDN,0,0,0,0,0,,1,0,0.6
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Fastly -> KeyCDN,fastly__to__keycdn,Fastly,KeyCDN,0,0,0,0,0,,1,0,0.6
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,GoCache -> Google Cloud CDN,gocache__to__google-cloud-cdn,GoCache,Google Cloud CDN,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Google Cloud CDN -> Fastly,google-cloud-cdn__to__fastly,Google Cloud CDN,Fastly,0,0,0,0,0,,1,0,4.5
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Imperva -> Fastly,imperva__to__fastly,Imperva,Fastly,0,0,0,0,0,,1,0,5.3
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,KeyCDN -> BunnyCDN,keycdn__to__bunnycdn,KeyCDN,BunnyCDN,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Sucuri -> Fastly,sucuri__to__fastly,Sucuri,Fastly,0,0,0,0,0,,1,0,4.8
+2027-01,all,2025-12-04,2027-01-01,cdn,pairwise_switch,Tencent EdgeOne -> Cloudflare,tencent-edgeone__to__cloudflare,Tencent EdgeOne,Cloudflare,0,0,0,0,0,,1,0,20.0
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Sanity,sanity,,,185,227,50,4,46,97.8,0,2,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Framer,framer,,,178,196,26,8,18,95.5,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Payload CMS,payload-cms,,,34,54,17,0,17,100.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Webflow,webflow,,,1027,1036,59,47,12,95.3,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Shopify,shopify,,,764,795,10,3,7,99.5,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Hugo,hugo,,,135,141,6,1,5,99.3,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Wagtail,wagtail,,,42,45,5,0,5,100.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Storyblok,storyblok,,,89,94,6,2,4,97.8,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Contentful,contentful,,,201,199,8,5,3,97.5,0,-1,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Squarespace,squarespace,,,136,137,3,0,3,99.3,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Ghost,ghost,,,49,50,4,2,2,95.9,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Optimizely Content Management,optimizely-content-management,,,48,49,3,1,2,97.9,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Adobe Experience Manager,adobe-experience-manager,,,257,247,6,5,1,97.3,0,-1,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Blogger,blogger,,,93,91,1,0,1,100.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Concrete CMS,concrete-cms,,,25,25,1,0,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,DatoCMS,datocms,,,40,40,1,0,1,100.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,OpenCart,opencart,,,35,33,1,0,1,97.1,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Plone,plone,,,12,13,1,0,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,HubSpot CMS Hub,hubspot-cms-hub,,,432,408,14,14,0,96.3,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Grav,grav,,,25,25,1,1,0,,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Umbraco,umbraco,,,73,73,1,1,0,98.6,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Bitrix,bitrix,,,229,227,3,4,-1,98.3,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,TYPO3,typo3,,,400,399,2,3,-1,99.2,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Atlassian Confluence,atlassian-confluence,,,33,0,0,1,-1,93.9,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Brightspot,brightspot,,,4,3,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Tumblr,tumblr,,,194,90,0,1,-1,99.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Wix,wix,,,158,156,5,7,-2,95.6,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Prismic,prismic,,,77,73,2,4,-2,94.8,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,DataLife Engine,datalife-engine,,,40,38,0,2,-2,95.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Magento,magento,,,276,184,1,4,-3,95.3,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Jekyll,jekyll,,,36,33,0,3,-3,91.7,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Sitefinity,sitefinity,,,60,57,0,3,-3,95.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Craft CMS,craft-cms,,,114,110,5,9,-4,92.1,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Sitecore,sitecore,,,172,161,0,4,-4,97.7,0,-1,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Tilda,tilda,,,136,115,0,5,-5,96.3,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Joomla,joomla,,,196,189,2,8,-6,95.9,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Kentico,kentico,,,65,59,1,7,-6,89.2,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,Drupal,drupal,,,1357,1320,13,31,-18,97.6,0,0,
+2027-01,all,2025-12-04,2027-01-01,cms,tech_net_flow,WordPress,wordpress,,,10577,10478,72,139,-67,98.7,0,1,
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Webflow,wordpress__to__webflow,WordPress,Webflow,0,0,0,0,0,,42,1,30.2
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Sanity,wordpress__to__sanity,WordPress,Sanity,0,0,0,0,0,,20,0,14.4
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Drupal -> WordPress,drupal__to__wordpress,Drupal,WordPress,0,0,0,0,0,,18,0,58.1
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Webflow -> Sanity,webflow__to__sanity,Webflow,Sanity,0,0,0,0,0,,18,1,38.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Framer,wordpress__to__framer,WordPress,Framer,0,0,0,0,0,,15,0,10.8
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Payload CMS,wordpress__to__payload-cms,WordPress,Payload CMS,0,0,0,0,0,,9,0,6.5
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Webflow -> WordPress,webflow__to__wordpress,Webflow,WordPress,0,0,0,0,0,,7,0,14.9
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> HubSpot CMS Hub,wordpress__to__hubspot-cms-hub,WordPress,HubSpot CMS Hub,0,0,0,0,0,,7,0,5.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Joomla -> WordPress,joomla__to__wordpress,Joomla,WordPress,0,0,0,0,0,,6,0,75.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Webflow -> Framer,webflow__to__framer,Webflow,Framer,0,0,0,0,0,,6,0,12.8
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Drupal,wordpress__to__drupal,WordPress,Drupal,0,0,0,0,0,,6,0,4.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,HubSpot CMS Hub -> Webflow,hubspot-cms-hub__to__webflow,HubSpot CMS Hub,Webflow,0,0,0,0,0,,5,0,35.7
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,HubSpot CMS Hub -> WordPress,hubspot-cms-hub__to__wordpress,HubSpot CMS Hub,WordPress,0,0,0,0,0,,5,0,35.7
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Webflow -> Payload CMS,webflow__to__payload-cms,Webflow,Payload CMS,0,0,0,0,0,,5,0,10.6
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Wix -> WordPress,wix__to__wordpress,Wix,WordPress,0,0,0,0,0,,5,0,71.4
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Contentful,wordpress__to__contentful,WordPress,Contentful,0,0,0,0,0,,5,0,3.6
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Wix,wordpress__to__wix,WordPress,Wix,0,0,0,0,0,,5,0,3.6
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Adobe Experience Manager,wordpress__to__adobe-experience-manager,WordPress,Adobe Experience Manager,0,0,0,0,0,,4,0,2.9
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Shopify,wordpress__to__shopify,WordPress,Shopify,0,0,0,0,0,,4,0,2.9
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Bitrix -> WordPress,bitrix__to__wordpress,Bitrix,WordPress,0,0,0,0,0,,3,0,75.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Craft CMS -> Webflow,craft-cms__to__webflow,Craft CMS,Webflow,0,0,0,0,0,,3,0,33.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Craft CMS -> WordPress,craft-cms__to__wordpress,Craft CMS,WordPress,0,0,0,0,0,,3,0,33.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Drupal -> Webflow,drupal__to__webflow,Drupal,Webflow,0,0,0,0,0,,3,0,9.7
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Framer -> Sanity,framer__to__sanity,Framer,Sanity,0,0,0,0,0,,3,0,37.5
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Framer -> Webflow,framer__to__webflow,Framer,Webflow,0,0,0,0,0,,3,0,37.5
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,HubSpot CMS Hub -> Sanity,hubspot-cms-hub__to__sanity,HubSpot CMS Hub,Sanity,0,0,0,0,0,,3,0,21.4
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Ghost,wordpress__to__ghost,WordPress,Ghost,0,0,0,0,0,,3,0,2.2
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Hugo,wordpress__to__hugo,WordPress,Hugo,0,0,0,0,0,,3,0,2.2
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Squarespace,wordpress__to__squarespace,WordPress,Squarespace,0,0,0,0,0,,3,0,2.2
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Adobe Experience Manager -> WordPress,adobe-experience-manager__to__wordpress,Adobe Experience Manager,WordPress,0,0,0,0,0,,2,1,40.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Contentful -> Sanity,contentful__to__sanity,Contentful,Sanity,0,0,0,0,0,,2,1,40.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Contentful -> Webflow,contentful__to__webflow,Contentful,Webflow,0,0,0,0,0,,2,0,40.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Craft CMS -> Drupal,craft-cms__to__drupal,Craft CMS,Drupal,0,0,0,0,0,,2,0,22.2
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Kentico -> HubSpot CMS Hub,kentico__to__hubspot-cms-hub,Kentico,HubSpot CMS Hub,0,0,0,0,0,,2,0,28.6
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Kentico -> WordPress,kentico__to__wordpress,Kentico,WordPress,0,0,0,0,0,,2,0,28.6
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Magento -> WordPress,magento__to__wordpress,Magento,WordPress,0,0,0,0,0,,2,0,50.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Prismic -> WordPress,prismic__to__wordpress,Prismic,WordPress,0,0,0,0,0,,2,0,50.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Sanity -> Framer,sanity__to__framer,Sanity,Framer,0,0,0,0,0,,2,0,50.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Shopify -> WordPress,shopify__to__wordpress,Shopify,WordPress,0,0,0,0,0,,2,0,66.7
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Storyblok -> Shopify,storyblok__to__shopify,Storyblok,Shopify,0,0,0,0,0,,2,0,100.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,TYPO3 -> WordPress,typo3__to__wordpress,TYPO3,WordPress,0,0,0,0,0,,2,0,66.7
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Tilda -> Bitrix,tilda__to__bitrix,Tilda,Bitrix,0,0,0,0,0,,2,0,40.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Tilda -> WordPress,tilda__to__wordpress,Tilda,WordPress,0,0,0,0,0,,2,0,40.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Webflow -> Contentful,webflow__to__contentful,Webflow,Contentful,0,0,0,0,0,,2,0,4.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Webflow -> HubSpot CMS Hub,webflow__to__hubspot-cms-hub,Webflow,HubSpot CMS Hub,0,0,0,0,0,,2,0,4.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Webflow -> Storyblok,webflow__to__storyblok,Webflow,Storyblok,0,0,0,0,0,,2,0,4.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Craft CMS,wordpress__to__craft-cms,WordPress,Craft CMS,0,0,0,0,0,,2,0,1.4
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Joomla,wordpress__to__joomla,WordPress,Joomla,0,0,0,0,0,,2,0,1.4
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Storyblok,wordpress__to__storyblok,WordPress,Storyblok,0,0,0,0,0,,2,0,1.4
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Adobe Experience Manager -> Contentful,adobe-experience-manager__to__contentful,Adobe Experience Manager,Contentful,0,0,0,0,0,,1,0,20.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Adobe Experience Manager -> Drupal,adobe-experience-manager__to__drupal,Adobe Experience Manager,Drupal,0,0,0,0,0,,1,0,20.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Adobe Experience Manager -> Shopify,adobe-experience-manager__to__shopify,Adobe Experience Manager,Shopify,0,0,0,0,0,,1,0,20.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Atlassian Confluence -> Drupal,atlassian-confluence__to__drupal,Atlassian Confluence,Drupal,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Bitrix -> OpenCart,bitrix__to__opencart,Bitrix,OpenCart,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Brightspot -> WordPress,brightspot__to__wordpress,Brightspot,WordPress,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Contentful -> WordPress,contentful__to__wordpress,Contentful,WordPress,0,0,0,0,0,,1,0,20.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Craft CMS -> Framer,craft-cms__to__framer,Craft CMS,Framer,0,0,0,0,0,,1,0,11.1
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,DataLife Engine -> Wagtail,datalife-engine__to__wagtail,DataLife Engine,Wagtail,0,0,0,0,0,,1,0,50.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,DataLife Engine -> WordPress,datalife-engine__to__wordpress,DataLife Engine,WordPress,0,0,0,0,0,,1,0,50.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Drupal -> Craft CMS,drupal__to__craft-cms,Drupal,Craft CMS,0,0,0,0,0,,1,0,3.2
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Drupal -> Ghost,drupal__to__ghost,Drupal,Ghost,0,0,0,0,0,,1,0,3.2
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Drupal -> HubSpot CMS Hub,drupal__to__hubspot-cms-hub,Drupal,HubSpot CMS Hub,0,0,0,0,0,,1,0,3.2
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Drupal -> Hugo,drupal__to__hugo,Drupal,Hugo,0,0,0,0,0,,1,0,3.2
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Drupal -> Magento,drupal__to__magento,Drupal,Magento,0,0,0,0,0,,1,0,3.2
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Drupal -> Optimizely Content Management,drupal__to__optimizely-content-management,Drupal,Optimizely Content Management,0,0,0,0,0,,1,0,3.2
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Drupal -> Payload CMS,drupal__to__payload-cms,Drupal,Payload CMS,0,0,0,0,0,,1,0,3.2
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Drupal -> Prismic,drupal__to__prismic,Drupal,Prismic,0,0,0,0,0,,1,0,3.2
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Drupal -> TYPO3,drupal__to__typo3,Drupal,TYPO3,0,0,0,0,0,,1,0,3.2
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Drupal -> Wagtail,drupal__to__wagtail,Drupal,Wagtail,0,0,0,0,0,,1,0,3.2
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Framer -> Payload CMS,framer__to__payload-cms,Framer,Payload CMS,0,0,0,0,0,,1,0,12.5
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Framer -> WordPress,framer__to__wordpress,Framer,WordPress,0,0,0,0,0,,1,0,12.5
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Ghost -> Sanity,ghost__to__sanity,Ghost,Sanity,0,0,0,0,0,,1,0,50.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Ghost -> WordPress,ghost__to__wordpress,Ghost,WordPress,0,0,0,0,0,,1,0,50.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Grav -> WordPress,grav__to__wordpress,Grav,WordPress,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,HubSpot CMS Hub -> Kentico,hubspot-cms-hub__to__kentico,HubSpot CMS Hub,Kentico,0,0,0,0,0,,1,0,7.1
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Hugo -> Shopify,hugo__to__shopify,Hugo,Shopify,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Jekyll -> Sanity,jekyll__to__sanity,Jekyll,Sanity,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Jekyll -> Wagtail,jekyll__to__wagtail,Jekyll,Wagtail,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Jekyll -> Webflow,jekyll__to__webflow,Jekyll,Webflow,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Joomla -> Craft CMS,joomla__to__craft-cms,Joomla,Craft CMS,0,0,0,0,0,,1,0,12.5
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Joomla -> DatoCMS,joomla__to__datocms,Joomla,DatoCMS,0,0,0,0,0,,1,0,12.5
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Kentico -> Sanity,kentico__to__sanity,Kentico,Sanity,0,0,0,0,0,,1,0,14.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Kentico -> Umbraco,kentico__to__umbraco,Kentico,Umbraco,0,0,0,0,0,,1,0,14.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Kentico -> Wagtail,kentico__to__wagtail,Kentico,Wagtail,0,0,0,0,0,,1,0,14.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Magento -> Adobe Experience Manager,magento__to__adobe-experience-manager,Magento,Adobe Experience Manager,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Magento -> HubSpot CMS Hub,magento__to__hubspot-cms-hub,Magento,HubSpot CMS Hub,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Optimizely Content Management -> Storyblok,optimizely-content-management__to__storyblok,Optimizely Content Management,Storyblok,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Prismic -> Payload CMS,prismic__to__payload-cms,Prismic,Payload CMS,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Prismic -> Sanity,prismic__to__sanity,Prismic,Sanity,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Sanity -> Shopify,sanity__to__shopify,Sanity,Shopify,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Sanity -> WordPress,sanity__to__wordpress,Sanity,WordPress,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Shopify -> Wagtail,shopify__to__wagtail,Shopify,Wagtail,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Sitecore -> Adobe Experience Manager,sitecore__to__adobe-experience-manager,Sitecore,Adobe Experience Manager,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Sitecore -> Drupal,sitecore__to__drupal,Sitecore,Drupal,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Sitecore -> Optimizely Content Management,sitecore__to__optimizely-content-management,Sitecore,Optimizely Content Management,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Sitecore -> WordPress,sitecore__to__wordpress,Sitecore,WordPress,0,0,0,0,0,,1,1,25.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Sitefinity -> Drupal,sitefinity__to__drupal,Sitefinity,Drupal,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Sitefinity -> Storyblok,sitefinity__to__storyblok,Sitefinity,Storyblok,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Sitefinity -> WordPress,sitefinity__to__wordpress,Sitefinity,WordPress,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,TYPO3 -> Hugo,typo3__to__hugo,TYPO3,Hugo,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Tilda -> Framer,tilda__to__framer,Tilda,Framer,0,0,0,0,0,,1,0,20.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Tumblr -> WordPress,tumblr__to__wordpress,Tumblr,WordPress,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Umbraco -> WordPress,umbraco__to__wordpress,Umbraco,WordPress,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Webflow -> Craft CMS,webflow__to__craft-cms,Webflow,Craft CMS,0,0,0,0,0,,1,0,2.1
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Webflow -> Drupal,webflow__to__drupal,Webflow,Drupal,0,0,0,0,0,,1,0,2.1
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Webflow -> Grav,webflow__to__grav,Webflow,Grav,0,0,0,0,0,,1,0,2.1
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Webflow -> Hugo,webflow__to__hugo,Webflow,Hugo,0,0,0,0,0,,1,0,2.1
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Webflow -> Shopify,webflow__to__shopify,Webflow,Shopify,0,0,0,0,0,,1,0,2.1
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Wix -> Framer,wix__to__framer,Wix,Framer,0,0,0,0,0,,1,0,14.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,Wix -> HubSpot CMS Hub,wix__to__hubspot-cms-hub,Wix,HubSpot CMS Hub,0,0,0,0,0,,1,0,14.3
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Bitrix,wordpress__to__bitrix,WordPress,Bitrix,0,0,0,0,0,,1,0,0.7
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Blogger,wordpress__to__blogger,WordPress,Blogger,0,0,0,0,0,,1,0,0.7
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Concrete CMS,wordpress__to__concrete-cms,WordPress,Concrete CMS,0,0,0,0,0,,1,0,0.7
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Optimizely Content Management,wordpress__to__optimizely-content-management,WordPress,Optimizely Content Management,0,0,0,0,0,,1,0,0.7
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Plone,wordpress__to__plone,WordPress,Plone,0,0,0,0,0,,1,0,0.7
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> Prismic,wordpress__to__prismic,WordPress,Prismic,0,0,0,0,0,,1,0,0.7
+2027-01,all,2025-12-04,2027-01-01,cms,pairwise_switch,WordPress -> TYPO3,wordpress__to__typo3,WordPress,TYPO3,0,0,0,0,0,,1,0,0.7
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,Cloudflare,cloudflare,,,0,0,8,2,6,,0,1,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,Selectel,selectel,,,0,0,3,0,3,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,Azure DNS,azure-dns,,,0,0,2,0,2,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,Namecheap,namecheap,,,0,0,2,0,2,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,Tencent DNSPod,tencent-dnspod,,,0,0,2,0,2,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,UltraDNS,ultradns,,,0,0,2,1,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,51DNS,51dns,,,0,0,1,0,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,Gabia,gabia,,,0,0,1,0,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,Google Cloud DNS,google-cloud-dns,,,0,0,1,0,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,NameSilo,namesilo,,,0,0,1,0,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,Afternic,afternic,,,0,0,1,1,0,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,Alibaba Cloud DNS,alibaba-cloud-dns,,,0,0,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,Beget,beget,,,0,0,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,DNS Made Easy,dns-made-easy,,,0,0,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,GoDaddy,godaddy,,,0,0,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,dns.com,dns-com,,,0,0,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,dnsever.com,dnsever-com,,,0,0,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,fastdirectadmin.com,fastdirectadmin-com,,,0,0,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,NS1,ns1,,,0,0,1,3,-2,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,RU-CENTER,ru-center,,,0,0,0,2,-2,,0,0,
+2027-01,all,2025-12-04,2027-01-01,dns,tech_net_flow,AWS Route 53,aws-route-53,,,0,0,2,11,-9,,0,-1,
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,AWS Route 53 -> Cloudflare,aws-route-53__to__cloudflare,AWS Route 53,Cloudflare,0,0,0,0,0,,5,1,45.5
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,AWS Route 53 -> Azure DNS,aws-route-53__to__azure-dns,AWS Route 53,Azure DNS,0,0,0,0,0,,2,0,18.2
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,NS1 -> UltraDNS,ns1__to__ultradns,NS1,UltraDNS,0,0,0,0,0,,2,0,66.7
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,RU-CENTER -> Selectel,ru-center__to__selectel,RU-CENTER,Selectel,0,0,0,0,0,,2,0,100.0
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,AWS Route 53 -> Google Cloud DNS,aws-route-53__to__google-cloud-dns,AWS Route 53,Google Cloud DNS,0,0,0,0,0,,1,0,9.1
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,AWS Route 53 -> NS1,aws-route-53__to__ns1,AWS Route 53,NS1,0,0,0,0,0,,1,0,9.1
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,AWS Route 53 -> Namecheap,aws-route-53__to__namecheap,AWS Route 53,Namecheap,0,0,0,0,0,,1,0,9.1
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,AWS Route 53 -> Tencent DNSPod,aws-route-53__to__tencent-dnspod,AWS Route 53,Tencent DNSPod,0,0,0,0,0,,1,0,9.1
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,Afternic -> 51DNS,afternic__to__51dns,Afternic,51DNS,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,Alibaba Cloud DNS -> Tencent DNSPod,alibaba-cloud-dns__to__tencent-dnspod,Alibaba Cloud DNS,Tencent DNSPod,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,Beget -> Selectel,beget__to__selectel,Beget,Selectel,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,Cloudflare -> AWS Route 53,cloudflare__to__aws-route-53,Cloudflare,AWS Route 53,0,0,0,0,0,,1,0,50.0
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,Cloudflare -> Namecheap,cloudflare__to__namecheap,Cloudflare,Namecheap,0,0,0,0,0,,1,0,50.0
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,DNS Made Easy -> Cloudflare,dns-made-easy__to__cloudflare,DNS Made Easy,Cloudflare,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,GoDaddy -> Cloudflare,godaddy__to__cloudflare,GoDaddy,Cloudflare,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,NS1 -> AWS Route 53,ns1__to__aws-route-53,NS1,AWS Route 53,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,UltraDNS -> Cloudflare,ultradns__to__cloudflare,UltraDNS,Cloudflare,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,dns.com -> Afternic,dns-com__to__afternic,dns.com,Afternic,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,dnsever.com -> Gabia,dnsever-com__to__gabia,dnsever.com,Gabia,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,dns,pairwise_switch,fastdirectadmin.com -> NameSilo,fastdirectadmin-com__to__namesilo,fastdirectadmin.com,NameSilo,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,email,tech_net_flow,Barracuda,barracuda,,,0,0,1,0,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,email,tech_net_flow,Hornetsecurity,hornetsecurity,,,0,0,1,0,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,email,tech_net_flow,esvacloud.com,esvacloud-com,,,0,0,1,0,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,email,tech_net_flow,Microsoft 365,microsoft-365,,,0,0,1,1,0,,0,0,
+2027-01,all,2025-12-04,2027-01-01,email,tech_net_flow,Mimecast,mimecast,,,0,0,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,email,tech_net_flow,Proofpoint,proofpoint,,,0,0,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,email,tech_net_flow,iberlayer.com,iberlayer-com,,,0,0,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,email,pairwise_switch,Microsoft 365 -> esvacloud.com,microsoft-365__to__esvacloud-com,Microsoft 365,esvacloud.com,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,email,pairwise_switch,Mimecast -> Microsoft 365,mimecast__to__microsoft-365,Mimecast,Microsoft 365,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,email,pairwise_switch,Proofpoint -> Barracuda,proofpoint__to__barracuda,Proofpoint,Barracuda,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,email,pairwise_switch,iberlayer.com -> Hornetsecurity,iberlayer-com__to__hornetsecurity,iberlayer.com,Hornetsecurity,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Vercel,vercel,,,1069,1110,55,16,39,98.5,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Google Cloud Run,google-cloud-run,,,184,194,17,6,11,96.7,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Railway,railway,,,8,12,4,0,4,,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Render,render,,,9,11,3,1,2,,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Hetzner,hetzner,,,0,0,2,1,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,CLOUD.DOG OU,cloud-dog-ou,,,0,0,1,0,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,DigitalOcean,digitalocean,,,0,0,1,0,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Fly.io,fly-io,,,19,20,1,0,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Google Cloud,google-cloud,,,0,0,1,0,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Optimizely AB,optimizely-ab,,,0,0,1,0,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Azure App Service,azure-app-service,,,432,432,4,4,0,99.1,0,-1,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,DigitalOcean App Platform,digitalocean-app-platform,,,17,17,2,2,0,,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,WordPress VIP,wordpress-vip,,,63,63,1,1,0,98.4,0,-1,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,GitHub Pages,github-pages,,,295,294,1,2,-1,99.3,0,1,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,BARTOSZ WASZAK trading as HOSTEAM S.C. TOMASZ GROSZEWSKI BARTOSZ,bartosz-waszak-trading-as-hosteam-s-c-tomasz-groszewski-bartosz,,,0,0,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,CNSERVERS LLC,cnservers-llc,,,0,0,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Hurricane Electric LLC,hurricane-electric-llc,,,0,0,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Hostinger,hostinger,,,218,216,5,7,-2,96.8,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,AWS,aws,,,0,0,1,3,-2,,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Acquia Cloud Platform,acquia-cloud-platform,,,47,43,1,3,-2,93.6,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Platform.sh,platform-sh,,,70,68,0,2,-2,97.1,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Pantheon,pantheon,,,147,142,2,7,-5,95.2,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Netlify,netlify,,,310,304,8,14,-6,95.5,0,1,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Firebase Hosting,firebase-hosting,,,96,83,1,7,-6,92.7,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Flywheel,flywheel,,,34,28,0,6,-6,82.4,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,Kinsta,kinsta,,,140,132,2,10,-8,92.9,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,tech_net_flow,WP Engine,wp-engine,,,1450,1431,11,30,-19,97.9,0,0,
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,WP Engine -> Vercel,wp-engine__to__vercel,WP Engine,Vercel,0,0,0,0,0,,16,0,53.3
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Netlify -> Vercel,netlify__to__vercel,Netlify,Vercel,0,0,0,0,0,,11,1,78.6
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Firebase Hosting -> Google Cloud Run,firebase-hosting__to__google-cloud-run,Firebase Hosting,Google Cloud Run,0,0,0,0,0,,7,0,100.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Vercel -> Google Cloud Run,vercel__to__google-cloud-run,Vercel,Google Cloud Run,0,0,0,0,0,,7,0,43.8
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Flywheel -> WP Engine,flywheel__to__wp-engine,Flywheel,WP Engine,0,0,0,0,0,,6,0,100.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Kinsta -> Vercel,kinsta__to__vercel,Kinsta,Vercel,0,0,0,0,0,,6,0,60.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Hostinger -> Vercel,hostinger__to__vercel,Hostinger,Vercel,0,0,0,0,0,,5,0,71.4
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Azure App Service -> Vercel,azure-app-service__to__vercel,Azure App Service,Vercel,0,0,0,0,0,,4,1,100.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Google Cloud Run -> Vercel,google-cloud-run__to__vercel,Google Cloud Run,Vercel,0,0,0,0,0,,4,0,66.7
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Pantheon -> Vercel,pantheon__to__vercel,Pantheon,Vercel,0,0,0,0,0,,4,0,57.1
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,WP Engine -> Netlify,wp-engine__to__netlify,WP Engine,Netlify,0,0,0,0,0,,4,0,13.3
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Vercel -> Netlify,vercel__to__netlify,Vercel,Netlify,0,0,0,0,0,,3,2,18.8
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Vercel -> Railway,vercel__to__railway,Vercel,Railway,0,0,0,0,0,,3,0,18.8
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Acquia Cloud Platform -> Azure App Service,acquia-cloud-platform__to__azure-app-service,Acquia Cloud Platform,Azure App Service,0,0,0,0,0,,2,0,66.7
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,GitHub Pages -> Vercel,github-pages__to__vercel,GitHub Pages,Vercel,0,0,0,0,0,,2,0,100.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Kinsta -> WP Engine,kinsta__to__wp-engine,Kinsta,WP Engine,0,0,0,0,0,,2,0,20.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,WP Engine -> Azure App Service,wp-engine__to__azure-app-service,WP Engine,Azure App Service,0,0,0,0,0,,2,0,6.7
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,WP Engine -> Hostinger,wp-engine__to__hostinger,WP Engine,Hostinger,0,0,0,0,0,,2,0,6.7
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,WP Engine -> Kinsta,wp-engine__to__kinsta,WP Engine,Kinsta,0,0,0,0,0,,2,0,6.7
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,WP Engine -> Pantheon,wp-engine__to__pantheon,WP Engine,Pantheon,0,0,0,0,0,,2,0,6.7
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,AWS -> DigitalOcean,aws__to__digitalocean,AWS,DigitalOcean,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,AWS -> Hetzner,aws__to__hetzner,AWS,Hetzner,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,AWS -> Optimizely AB,aws__to__optimizely-ab,AWS,Optimizely AB,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Acquia Cloud Platform -> WP Engine,acquia-cloud-platform__to__wp-engine,Acquia Cloud Platform,WP Engine,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,BARTOSZ WASZAK trading as HOSTEAM S.C. TOMASZ GROSZEWSKI BARTOSZ -> Hetzner,bartosz-waszak-trading-as-hosteam-s-c-tomasz-groszewski-bartosz__to__hetzner,BARTOSZ WASZAK trading as HOSTEAM S.C. TOMASZ GROSZEWSKI BARTOSZ,Hetzner,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,CNSERVERS LLC -> Google Cloud,cnservers-llc__to__google-cloud,CNSERVERS LLC,Google Cloud,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,DigitalOcean App Platform -> Google Cloud Run,digitalocean-app-platform__to__google-cloud-run,DigitalOcean App Platform,Google Cloud Run,0,0,0,0,0,,1,0,50.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,DigitalOcean App Platform -> Vercel,digitalocean-app-platform__to__vercel,DigitalOcean App Platform,Vercel,0,0,0,0,0,,1,0,50.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Google Cloud Run -> Railway,google-cloud-run__to__railway,Google Cloud Run,Railway,0,0,0,0,0,,1,0,16.7
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Google Cloud Run -> WordPress VIP,google-cloud-run__to__wordpress-vip,Google Cloud Run,WordPress VIP,0,0,0,0,0,,1,0,16.7
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Hetzner -> CLOUD.DOG OU,hetzner__to__cloud-dog-ou,Hetzner,CLOUD.DOG OU,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Hostinger -> Firebase Hosting,hostinger__to__firebase-hosting,Hostinger,Firebase Hosting,0,0,0,0,0,,1,0,14.3
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Hostinger -> Netlify,hostinger__to__netlify,Hostinger,Netlify,0,0,0,0,0,,1,0,14.3
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Hurricane Electric LLC -> AWS,hurricane-electric-llc__to__aws,Hurricane Electric LLC,AWS,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Kinsta -> Fly.io,kinsta__to__fly-io,Kinsta,Fly.io,0,0,0,0,0,,1,0,10.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Kinsta -> Hostinger,kinsta__to__hostinger,Kinsta,Hostinger,0,0,0,0,0,,1,0,10.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Netlify -> DigitalOcean App Platform,netlify__to__digitalocean-app-platform,Netlify,DigitalOcean App Platform,0,0,0,0,0,,1,0,7.1
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Netlify -> Google Cloud Run,netlify__to__google-cloud-run,Netlify,Google Cloud Run,0,0,0,0,0,,1,0,7.1
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Netlify -> Hostinger,netlify__to__hostinger,Netlify,Hostinger,0,0,0,0,0,,1,0,7.1
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Pantheon -> Acquia Cloud Platform,pantheon__to__acquia-cloud-platform,Pantheon,Acquia Cloud Platform,0,0,0,0,0,,1,0,14.3
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Pantheon -> Render,pantheon__to__render,Pantheon,Render,0,0,0,0,0,,1,0,14.3
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Pantheon -> WP Engine,pantheon__to__wp-engine,Pantheon,WP Engine,0,0,0,0,0,,1,0,14.3
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Platform.sh -> Vercel,platform-sh__to__vercel,Platform.sh,Vercel,0,0,0,0,0,,1,0,50.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Platform.sh -> WP Engine,platform-sh__to__wp-engine,Platform.sh,WP Engine,0,0,0,0,0,,1,0,50.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Render -> Vercel,render__to__vercel,Render,Vercel,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Vercel -> DigitalOcean App Platform,vercel__to__digitalocean-app-platform,Vercel,DigitalOcean App Platform,0,0,0,0,0,,1,0,6.2
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Vercel -> Hostinger,vercel__to__hostinger,Vercel,Hostinger,0,0,0,0,0,,1,0,6.2
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,Vercel -> Render,vercel__to__render,Vercel,Render,0,0,0,0,0,,1,0,6.2
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,WP Engine -> Google Cloud Run,wp-engine__to__google-cloud-run,WP Engine,Google Cloud Run,0,0,0,0,0,,1,0,3.3
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,WP Engine -> Render,wp-engine__to__render,WP Engine,Render,0,0,0,0,0,,1,0,3.3
+2027-01,all,2025-12-04,2027-01-01,hosting,pairwise_switch,WordPress VIP -> GitHub Pages,wordpress-vip__to__github-pages,WordPress VIP,GitHub Pages,0,0,0,0,0,,1,1,100.0
+2027-01,all,2025-12-04,2027-01-01,analytics,tech_net_flow,Plausible,plausible,,,113,116,4,0,4,100.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,analytics,tech_net_flow,Matomo,matomo,,,467,468,3,0,3,100.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,analytics,tech_net_flow,PostHog,posthog,,,25,21,3,0,3,,0,0,
+2027-01,all,2025-12-04,2027-01-01,analytics,tech_net_flow,Statcounter,statcounter,,,29,27,2,0,2,,0,0,
+2027-01,all,2025-12-04,2027-01-01,analytics,tech_net_flow,Umami,umami,,,71,70,2,0,2,100.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,analytics,tech_net_flow,Adobe Analytics,adobe-analytics,,,157,158,1,0,1,100.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,analytics,tech_net_flow,Naver Analytics,naver-analytics,,,41,42,1,0,1,100.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,analytics,tech_net_flow,Yandex Metrica,yandex-metrica,,,508,499,0,2,-2,99.6,0,0,
+2027-01,all,2025-12-04,2027-01-01,analytics,tech_net_flow,Google Analytics,google-analytics,,,1081,1019,0,14,-14,98.7,0,0,
+2027-01,all,2025-12-04,2027-01-01,analytics,pairwise_switch,Google Analytics -> Plausible,google-analytics__to__plausible,Google Analytics,Plausible,0,0,0,0,0,,4,0,28.6
+2027-01,all,2025-12-04,2027-01-01,analytics,pairwise_switch,Google Analytics -> PostHog,google-analytics__to__posthog,Google Analytics,PostHog,0,0,0,0,0,,3,0,21.4
+2027-01,all,2025-12-04,2027-01-01,analytics,pairwise_switch,Google Analytics -> Matomo,google-analytics__to__matomo,Google Analytics,Matomo,0,0,0,0,0,,2,0,14.3
+2027-01,all,2025-12-04,2027-01-01,analytics,pairwise_switch,Google Analytics -> Statcounter,google-analytics__to__statcounter,Google Analytics,Statcounter,0,0,0,0,0,,2,0,14.3
+2027-01,all,2025-12-04,2027-01-01,analytics,pairwise_switch,Google Analytics -> Adobe Analytics,google-analytics__to__adobe-analytics,Google Analytics,Adobe Analytics,0,0,0,0,0,,1,0,7.1
+2027-01,all,2025-12-04,2027-01-01,analytics,pairwise_switch,Google Analytics -> Naver Analytics,google-analytics__to__naver-analytics,Google Analytics,Naver Analytics,0,0,0,0,0,,1,0,7.1
+2027-01,all,2025-12-04,2027-01-01,analytics,pairwise_switch,Google Analytics -> Umami,google-analytics__to__umami,Google Analytics,Umami,0,0,0,0,0,,1,0,7.1
+2027-01,all,2025-12-04,2027-01-01,analytics,pairwise_switch,Yandex Metrica -> Matomo,yandex-metrica__to__matomo,Yandex Metrica,Matomo,0,0,0,0,0,,1,0,50.0
+2027-01,all,2025-12-04,2027-01-01,analytics,pairwise_switch,Yandex Metrica -> Umami,yandex-metrica__to__umami,Yandex Metrica,Umami,0,0,0,0,0,,1,0,50.0
+2027-01,all,2025-12-04,2027-01-01,ecommerce,tech_net_flow,Shopify,shopify,,,752,779,25,1,24,99.9,0,0,
+2027-01,all,2025-12-04,2027-01-01,ecommerce,tech_net_flow,Shopware,shopware,,,43,44,1,0,1,100.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,ecommerce,tech_net_flow,Tiendanube,tiendanube,,,7,7,1,1,0,,0,0,
+2027-01,all,2025-12-04,2027-01-01,ecommerce,tech_net_flow,Litium,litium,,,6,5,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,ecommerce,tech_net_flow,OpenCart,opencart,,,33,32,0,1,-1,97.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,ecommerce,tech_net_flow,Salesforce Commerce Cloud,salesforce-commerce-cloud,,,89,87,0,1,-1,98.9,0,0,
+2027-01,all,2025-12-04,2027-01-01,ecommerce,tech_net_flow,osCommerce,oscommerce,,,3,1,0,2,-2,,0,0,
+2027-01,all,2025-12-04,2027-01-01,ecommerce,tech_net_flow,VTEX,vtex,,,113,110,2,5,-3,95.6,0,0,
+2027-01,all,2025-12-04,2027-01-01,ecommerce,tech_net_flow,WooCommerce,woocommerce,,,691,688,2,5,-3,99.3,0,0,
+2027-01,all,2025-12-04,2027-01-01,ecommerce,tech_net_flow,BigCommerce,bigcommerce,,,188,181,0,5,-5,97.3,0,0,
+2027-01,all,2025-12-04,2027-01-01,ecommerce,tech_net_flow,Magento,magento,,,191,182,0,9,-9,95.3,0,0,
+2027-01,all,2025-12-04,2027-01-01,ecommerce,pairwise_switch,Magento -> Shopify,magento__to__shopify,Magento,Shopify,0,0,0,0,0,,8,0,88.9
+2027-01,all,2025-12-04,2027-01-01,ecommerce,pairwise_switch,BigCommerce -> Shopify,bigcommerce__to__shopify,BigCommerce,Shopify,0,0,0,0,0,,5,0,100.0
+2027-01,all,2025-12-04,2027-01-01,ecommerce,pairwise_switch,WooCommerce -> Shopify,woocommerce__to__shopify,WooCommerce,Shopify,0,0,0,0,0,,5,0,100.0
+2027-01,all,2025-12-04,2027-01-01,ecommerce,pairwise_switch,VTEX -> Shopify,vtex__to__shopify,VTEX,Shopify,0,0,0,0,0,,4,0,80.0
+2027-01,all,2025-12-04,2027-01-01,ecommerce,pairwise_switch,Litium -> Shopify,litium__to__shopify,Litium,Shopify,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,ecommerce,pairwise_switch,Magento -> VTEX,magento__to__vtex,Magento,VTEX,0,0,0,0,0,,1,0,11.1
+2027-01,all,2025-12-04,2027-01-01,ecommerce,pairwise_switch,OpenCart -> Shopify,opencart__to__shopify,OpenCart,Shopify,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,ecommerce,pairwise_switch,Salesforce Commerce Cloud -> VTEX,salesforce-commerce-cloud__to__vtex,Salesforce Commerce Cloud,VTEX,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,ecommerce,pairwise_switch,Shopify -> WooCommerce,shopify__to__woocommerce,Shopify,WooCommerce,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,ecommerce,pairwise_switch,Tiendanube -> WooCommerce,tiendanube__to__woocommerce,Tiendanube,WooCommerce,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,ecommerce,pairwise_switch,VTEX -> Tiendanube,vtex__to__tiendanube,VTEX,Tiendanube,0,0,0,0,0,,1,0,20.0
+2027-01,all,2025-12-04,2027-01-01,ecommerce,pairwise_switch,osCommerce -> Shopify,oscommerce__to__shopify,osCommerce,Shopify,0,0,0,0,0,,1,0,50.0
+2027-01,all,2025-12-04,2027-01-01,ecommerce,pairwise_switch,osCommerce -> Shopware,oscommerce__to__shopware,osCommerce,Shopware,0,0,0,0,0,,1,0,50.0
+2027-01,all,2025-12-04,2027-01-01,web-server,tech_net_flow,Nginx,nginx,,,7965,8110,361,178,183,97.8,0,3,
+2027-01,all,2025-12-04,2027-01-01,web-server,tech_net_flow,LiteSpeed,litespeed,,,1334,1413,92,43,49,96.7,0,1,
+2027-01,all,2025-12-04,2027-01-01,web-server,tech_net_flow,Envoy,envoy,,,373,413,40,3,37,99.2,0,0,
+2027-01,all,2025-12-04,2027-01-01,web-server,tech_net_flow,Caddy,caddy,,,49,60,17,6,11,87.8,0,1,
+2027-01,all,2025-12-04,2027-01-01,web-server,tech_net_flow,Tengine,tengine,,,93,97,11,7,4,92.5,0,0,
+2027-01,all,2025-12-04,2027-01-01,web-server,tech_net_flow,Apache Tomcat,apache-tomcat,,,15,29,2,0,2,,0,0,
+2027-01,all,2025-12-04,2027-01-01,web-server,tech_net_flow,Angie,angie,,,40,40,6,5,1,87.5,0,-1,
+2027-01,all,2025-12-04,2027-01-01,web-server,tech_net_flow,Kestrel,kestrel,,,34,35,4,3,1,91.2,0,0,
+2027-01,all,2025-12-04,2027-01-01,web-server,tech_net_flow,Gunicorn,gunicorn,,,28,27,2,3,-1,,0,1,
+2027-01,all,2025-12-04,2027-01-01,web-server,tech_net_flow,Cowboy,cowboy,,,3,2,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,web-server,tech_net_flow,Jetty,jetty,,,3,2,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,web-server,tech_net_flow,lighttpd,lighttpd,,,9,8,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,web-server,tech_net_flow,OpenResty,openresty,,,338,360,10,12,-2,96.4,0,0,
+2027-01,all,2025-12-04,2027-01-01,web-server,tech_net_flow,Microsoft IIS,microsoft-iis,,,958,910,11,59,-48,93.8,0,0,
+2027-01,all,2025-12-04,2027-01-01,web-server,tech_net_flow,Apache,apache,,,5883,5656,132,366,-234,93.8,0,-5,
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Apache -> Nginx,apache__to__nginx,Apache,Nginx,0,0,0,0,0,,286,3,78.1
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Nginx -> Apache,nginx__to__apache,Nginx,Apache,0,0,0,0,0,,99,0,55.6
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Apache -> LiteSpeed,apache__to__litespeed,Apache,LiteSpeed,0,0,0,0,0,,54,1,14.8
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Microsoft IIS -> Nginx,microsoft-iis__to__nginx,Microsoft IIS,Nginx,0,0,0,0,0,,33,0,55.9
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Nginx -> LiteSpeed,nginx__to__litespeed,Nginx,LiteSpeed,0,0,0,0,0,,29,0,16.3
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,LiteSpeed -> Nginx,litespeed__to__nginx,LiteSpeed,Nginx,0,0,0,0,0,,27,0,62.8
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Nginx -> Envoy,nginx__to__envoy,Nginx,Envoy,0,0,0,0,0,,26,0,14.6
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Microsoft IIS -> Apache,microsoft-iis__to__apache,Microsoft IIS,Apache,0,0,0,0,0,,13,0,22.0
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,LiteSpeed -> Apache,litespeed__to__apache,LiteSpeed,Apache,0,0,0,0,0,,12,0,27.9
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Apache -> Envoy,apache__to__envoy,Apache,Envoy,0,0,0,0,0,,7,0,1.9
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Nginx -> Caddy,nginx__to__caddy,Nginx,Caddy,0,0,0,0,0,,7,0,3.9
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Apache -> OpenResty,apache__to__openresty,Apache,OpenResty,0,0,0,0,0,,6,0,1.6
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Nginx -> Angie,nginx__to__angie,Nginx,Angie,0,0,0,0,0,,6,0,3.4
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Apache -> Caddy,apache__to__caddy,Apache,Caddy,0,0,0,0,0,,5,0,1.4
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Caddy -> Nginx,caddy__to__nginx,Caddy,Nginx,0,0,0,0,0,,5,0,83.3
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Nginx -> Microsoft IIS,nginx__to__microsoft-iis,Nginx,Microsoft IIS,0,0,0,0,0,,5,0,2.8
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Nginx -> Tengine,nginx__to__tengine,Nginx,Tengine,0,0,0,0,0,,5,0,2.8
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Tengine -> Nginx,tengine__to__nginx,Tengine,Nginx,0,0,0,0,0,,5,0,71.4
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Microsoft IIS -> LiteSpeed,microsoft-iis__to__litespeed,Microsoft IIS,LiteSpeed,0,0,0,0,0,,4,0,6.8
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,OpenResty -> LiteSpeed,openresty__to__litespeed,OpenResty,LiteSpeed,0,0,0,0,0,,4,0,33.3
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,OpenResty -> Tengine,openresty__to__tengine,OpenResty,Tengine,0,0,0,0,0,,4,0,33.3
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Angie -> Caddy,angie__to__caddy,Angie,Caddy,0,0,0,0,0,,3,1,60.0
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Apache -> Microsoft IIS,apache__to__microsoft-iis,Apache,Microsoft IIS,0,0,0,0,0,,3,0,0.8
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Envoy -> Apache,envoy__to__apache,Envoy,Apache,0,0,0,0,0,,3,0,100.0
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Microsoft IIS -> Envoy,microsoft-iis__to__envoy,Microsoft IIS,Envoy,0,0,0,0,0,,3,0,5.1
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Microsoft IIS -> Kestrel,microsoft-iis__to__kestrel,Microsoft IIS,Kestrel,0,0,0,0,0,,3,0,5.1
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Angie -> Nginx,angie__to__nginx,Angie,Nginx,0,0,0,0,0,,2,0,40.0
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Apache -> Apache Tomcat,apache__to__apache-tomcat,Apache,Apache Tomcat,0,0,0,0,0,,2,0,0.5
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Apache -> Gunicorn,apache__to__gunicorn,Apache,Gunicorn,0,0,0,0,0,,2,1,0.5
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Kestrel -> Microsoft IIS,kestrel__to__microsoft-iis,Kestrel,Microsoft IIS,0,0,0,0,0,,2,0,66.7
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,LiteSpeed -> OpenResty,litespeed__to__openresty,LiteSpeed,OpenResty,0,0,0,0,0,,2,0,4.7
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Microsoft IIS -> OpenResty,microsoft-iis__to__openresty,Microsoft IIS,OpenResty,0,0,0,0,0,,2,0,3.4
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,OpenResty -> Apache,openresty__to__apache,OpenResty,Apache,0,0,0,0,0,,2,0,16.7
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,OpenResty -> Envoy,openresty__to__envoy,OpenResty,Envoy,0,0,0,0,0,,2,0,16.7
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Apache -> Tengine,apache__to__tengine,Apache,Tengine,0,0,0,0,0,,1,0,0.3
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Caddy -> Apache,caddy__to__apache,Caddy,Apache,0,0,0,0,0,,1,0,16.7
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Cowboy -> Nginx,cowboy__to__nginx,Cowboy,Nginx,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Gunicorn -> Apache,gunicorn__to__apache,Gunicorn,Apache,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Gunicorn -> Caddy,gunicorn__to__caddy,Gunicorn,Caddy,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Gunicorn -> Nginx,gunicorn__to__nginx,Gunicorn,Nginx,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Jetty -> Apache,jetty__to__apache,Jetty,Apache,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Kestrel -> Envoy,kestrel__to__envoy,Kestrel,Envoy,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,LiteSpeed -> Caddy,litespeed__to__caddy,LiteSpeed,Caddy,0,0,0,0,0,,1,0,2.3
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,LiteSpeed -> Envoy,litespeed__to__envoy,LiteSpeed,Envoy,0,0,0,0,0,,1,0,2.3
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Microsoft IIS -> Tengine,microsoft-iis__to__tengine,Microsoft IIS,Tengine,0,0,0,0,0,,1,0,1.7
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Nginx -> Kestrel,nginx__to__kestrel,Nginx,Kestrel,0,0,0,0,0,,1,0,0.6
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Tengine -> LiteSpeed,tengine__to__litespeed,Tengine,LiteSpeed,0,0,0,0,0,,1,0,14.3
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,Tengine -> Microsoft IIS,tengine__to__microsoft-iis,Tengine,Microsoft IIS,0,0,0,0,0,,1,0,14.3
+2027-01,all,2025-12-04,2027-01-01,web-server,pairwise_switch,lighttpd -> Nginx,lighttpd__to__nginx,lighttpd,Nginx,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,Astro,astro,,,385,469,83,3,80,99.2,0,4,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,Next.js,next-js,,,3115,3153,82,54,28,98.3,0,-1,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,React Router,react-router,,,35,31,7,2,5,94.3,0,1,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,Svelte,svelte,,,111,125,4,0,4,96.4,0,0,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,TanStack Start,tanstack-start,,,6,5,2,0,2,,0,0,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,HTMX,htmx,,,77,69,3,2,1,97.4,0,-1,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,Qwik,qwik,,,8,9,1,0,1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,React,react,,,897,3697,6,7,-1,97.4,0,0,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,Inertia.js,inertia-js,,,36,20,3,4,-1,88.9,0,0,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,SolidJS,solidjs,,,10,7,0,1,-1,,0,0,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,Stimulus,stimulus,,,265,264,3,5,-2,97.7,0,0,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,Livewire,livewire,,,79,56,2,4,-2,94.9,0,0,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,AngularJS,angularjs,,,46,43,0,3,-3,93.5,0,0,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,SvelteKit,sveltekit,,,100,93,2,6,-4,94.0,0,0,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,Remix,remix,,,19,9,0,5,-5,,0,0,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,Backbone.js,backbone-js,,,90,74,0,7,-7,92.2,0,0,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,Vue.js,vue-js,,,871,942,3,11,-8,94.8,0,0,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,Alpine.js,alpine-js,,,542,516,8,20,-12,95.6,0,-1,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,Gatsby,gatsby,,,158,135,0,20,-20,87.3,0,0,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,Angular,angular,,,204,177,0,23,-23,88.7,0,-1,
+2027-01,all,2025-12-04,2027-01-01,js-framework,tech_net_flow,Nuxt,nuxt,,,749,721,7,39,-32,94.8,0,-1,
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Next.js -> Astro,next-js__to__astro,Next.js,Astro,0,0,0,0,0,,41,4,75.9
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Nuxt -> Next.js,nuxt__to__next-js,Nuxt,Next.js,0,0,0,0,0,,18,1,46.2
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Gatsby -> Next.js,gatsby__to__next-js,Gatsby,Next.js,0,0,0,0,0,,16,0,80.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Angular -> Next.js,angular__to__next-js,Angular,Next.js,0,0,0,0,0,,14,0,60.9
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Nuxt -> Astro,nuxt__to__astro,Nuxt,Astro,0,0,0,0,0,,14,0,35.9
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Alpine.js -> Next.js,alpine-js__to__next-js,Alpine.js,Next.js,0,0,0,0,0,,12,1,60.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,React -> Astro,react__to__astro,React,Astro,0,0,0,0,0,,5,0,71.4
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Vue.js -> Astro,vue-js__to__astro,Vue.js,Astro,0,0,0,0,0,,5,0,45.5
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Vue.js -> Next.js,vue-js__to__next-js,Vue.js,Next.js,0,0,0,0,0,,5,0,45.5
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Angular -> Astro,angular__to__astro,Angular,Astro,0,0,0,0,0,,4,0,17.4
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Next.js -> Nuxt,next-js__to__nuxt,Next.js,Nuxt,0,0,0,0,0,,4,0,7.4
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Nuxt -> Alpine.js,nuxt__to__alpine-js,Nuxt,Alpine.js,0,0,0,0,0,,4,0,10.3
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Alpine.js -> Astro,alpine-js__to__astro,Alpine.js,Astro,0,0,0,0,0,,3,1,15.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Astro -> Next.js,astro__to__next-js,Astro,Next.js,0,0,0,0,0,,3,1,100.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Backbone.js -> Astro,backbone-js__to__astro,Backbone.js,Astro,0,0,0,0,0,,3,0,42.9
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Gatsby -> Astro,gatsby__to__astro,Gatsby,Astro,0,0,0,0,0,,3,0,15.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,SvelteKit -> Next.js,sveltekit__to__next-js,SvelteKit,Next.js,0,0,0,0,0,,3,0,50.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Alpine.js -> React,alpine-js__to__react,Alpine.js,React,0,0,0,0,0,,2,0,10.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Alpine.js -> SvelteKit,alpine-js__to__sveltekit,Alpine.js,SvelteKit,0,0,0,0,0,,2,0,10.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Angular -> Vue.js,angular__to__vue-js,Angular,Vue.js,0,0,0,0,0,,2,0,8.7
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Backbone.js -> Next.js,backbone-js__to__next-js,Backbone.js,Next.js,0,0,0,0,0,,2,0,28.6
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Inertia.js -> React,inertia-js__to__react,Inertia.js,React,0,0,0,0,0,,2,0,50.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Next.js -> Alpine.js,next-js__to__alpine-js,Next.js,Alpine.js,0,0,0,0,0,,2,0,3.7
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Next.js -> HTMX,next-js__to__htmx,Next.js,HTMX,0,0,0,0,0,,2,0,3.7
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Next.js -> React Router,next-js__to__react-router,Next.js,React Router,0,0,0,0,0,,2,0,3.7
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Nuxt -> React Router,nuxt__to__react-router,Nuxt,React Router,0,0,0,0,0,,2,0,5.1
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,React -> Svelte,react__to__svelte,React,Svelte,0,0,0,0,0,,2,0,28.6
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,React Router -> Astro,react-router__to__astro,React Router,Astro,0,0,0,0,0,,2,0,100.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Remix -> Next.js,remix__to__next-js,Remix,Next.js,0,0,0,0,0,,2,0,40.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Remix -> React Router,remix__to__react-router,Remix,React Router,0,0,0,0,0,,2,0,40.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Stimulus -> Next.js,stimulus__to__next-js,Stimulus,Next.js,0,0,0,0,0,,2,0,40.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Alpine.js -> Nuxt,alpine-js__to__nuxt,Alpine.js,Nuxt,0,0,0,0,0,,1,0,5.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Angular -> Inertia.js,angular__to__inertia-js,Angular,Inertia.js,0,0,0,0,0,,1,0,4.3
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Angular -> React Router,angular__to__react-router,Angular,React Router,0,0,0,0,0,,1,1,4.3
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Angular -> TanStack Start,angular__to__tanstack-start,Angular,TanStack Start,0,0,0,0,0,,1,0,4.3
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,AngularJS -> Astro,angularjs__to__astro,AngularJS,Astro,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,AngularJS -> HTMX,angularjs__to__htmx,AngularJS,HTMX,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,AngularJS -> Next.js,angularjs__to__next-js,AngularJS,Next.js,0,0,0,0,0,,1,0,33.3
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Backbone.js -> Nuxt,backbone-js__to__nuxt,Backbone.js,Nuxt,0,0,0,0,0,,1,0,14.3
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Backbone.js -> React,backbone-js__to__react,Backbone.js,React,0,0,0,0,0,,1,0,14.3
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Gatsby -> Livewire,gatsby__to__livewire,Gatsby,Livewire,0,0,0,0,0,,1,0,5.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,HTMX -> Alpine.js,htmx__to__alpine-js,HTMX,Alpine.js,0,0,0,0,0,,1,1,50.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,HTMX -> Next.js,htmx__to__next-js,HTMX,Next.js,0,0,0,0,0,,1,0,50.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Inertia.js -> Livewire,inertia-js__to__livewire,Inertia.js,Livewire,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Inertia.js -> Next.js,inertia-js__to__next-js,Inertia.js,Next.js,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Livewire -> Alpine.js,livewire__to__alpine-js,Livewire,Alpine.js,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Livewire -> Inertia.js,livewire__to__inertia-js,Livewire,Inertia.js,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Livewire -> Next.js,livewire__to__next-js,Livewire,Next.js,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Livewire -> Svelte,livewire__to__svelte,Livewire,Svelte,0,0,0,0,0,,1,0,25.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Next.js -> Stimulus,next-js__to__stimulus,Next.js,Stimulus,0,0,0,0,0,,1,0,1.9
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Next.js -> Svelte,next-js__to__svelte,Next.js,Svelte,0,0,0,0,0,,1,0,1.9
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Next.js -> TanStack Start,next-js__to__tanstack-start,Next.js,TanStack Start,0,0,0,0,0,,1,0,1.9
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Nuxt -> Stimulus,nuxt__to__stimulus,Nuxt,Stimulus,0,0,0,0,0,,1,0,2.6
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Remix -> Stimulus,remix__to__stimulus,Remix,Stimulus,0,0,0,0,0,,1,0,20.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,SolidJS -> Next.js,solidjs__to__next-js,SolidJS,Next.js,0,0,0,0,0,,1,0,100.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Stimulus -> Astro,stimulus__to__astro,Stimulus,Astro,0,0,0,0,0,,1,0,20.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Stimulus -> Inertia.js,stimulus__to__inertia-js,Stimulus,Inertia.js,0,0,0,0,0,,1,0,20.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Stimulus -> Vue.js,stimulus__to__vue-js,Stimulus,Vue.js,0,0,0,0,0,,1,0,20.0
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,SvelteKit -> Astro,sveltekit__to__astro,SvelteKit,Astro,0,0,0,0,0,,1,0,16.7
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,SvelteKit -> Nuxt,sveltekit__to__nuxt,SvelteKit,Nuxt,0,0,0,0,0,,1,0,16.7
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,SvelteKit -> Qwik,sveltekit__to__qwik,SvelteKit,Qwik,0,0,0,0,0,,1,0,16.7
+2027-01,all,2025-12-04,2027-01-01,js-framework,pairwise_switch,Vue.js -> React,vue-js__to__react,Vue.js,React,0,0,0,0,0,,1,0,9.1
+2027-01,90d,2026-10-05,2027-01-01,cdn,tech_net_flow,Cloudflare,cloudflare,,,7360,7714,115,27,88,99.6,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cdn,tech_net_flow,AWS CloudFront,aws-cloudfront,,,1602,1609,27,25,2,98.4,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cdn,tech_net_flow,Tencent Cloud CDN,tencent-cloud-cdn,,,6,7,2,0,2,,0,1,
+2027-01,90d,2026-10-05,2027-01-01,cdn,tech_net_flow,Google Cloud CDN,google-cloud-cdn,,,463,418,5,4,1,89.2,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cdn,tech_net_flow,BunnyCDN,bunnycdn,,,59,90,2,1,1,96.6,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cdn,tech_net_flow,Azure Front Door,azure-front-door,,,213,212,2,2,0,99.1,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cdn,tech_net_flow,Alibaba Cloud CDN,alibaba-cloud-cdn,,,88,87,0,1,-1,98.9,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cdn,tech_net_flow,KeyCDN,keycdn,,,18,16,0,3,-3,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cdn,tech_net_flow,Sucuri,sucuri,,,88,84,0,5,-5,94.3,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cdn,tech_net_flow,Hostinger CDN,hostinger-cdn,,,90,84,0,6,-6,93.3,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cdn,tech_net_flow,Imperva,imperva,,,109,93,0,8,-8,92.7,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cdn,tech_net_flow,Akamai,akamai,,,99,75,0,13,-13,86.9,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cdn,tech_net_flow,Fastly,fastly,,,893,790,5,63,-58,92.9,0,-1,
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Fastly -> Cloudflare,fastly__to__cloudflare,Fastly,Cloudflare,0,0,0,0,0,,59,1,93.7
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,AWS CloudFront -> Cloudflare,aws-cloudfront__to__cloudflare,AWS CloudFront,Cloudflare,0,0,0,0,0,,20,0,80.0
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Cloudflare -> AWS CloudFront,cloudflare__to__aws-cloudfront,Cloudflare,AWS CloudFront,0,0,0,0,0,,18,0,66.7
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Akamai -> Cloudflare,akamai__to__cloudflare,Akamai,Cloudflare,0,0,0,0,0,,9,0,69.2
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Imperva -> Cloudflare,imperva__to__cloudflare,Imperva,Cloudflare,0,0,0,0,0,,7,0,87.5
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Hostinger CDN -> Cloudflare,hostinger-cdn__to__cloudflare,Hostinger CDN,Cloudflare,0,0,0,0,0,,6,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Sucuri -> Cloudflare,sucuri__to__cloudflare,Sucuri,Cloudflare,0,0,0,0,0,,5,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Cloudflare -> Fastly,cloudflare__to__fastly,Cloudflare,Fastly,0,0,0,0,0,,4,0,14.8
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Fastly -> AWS CloudFront,fastly__to__aws-cloudfront,Fastly,AWS CloudFront,0,0,0,0,0,,4,0,6.3
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Akamai -> AWS CloudFront,akamai__to__aws-cloudfront,Akamai,AWS CloudFront,0,0,0,0,0,,3,0,23.1
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Cloudflare -> Google Cloud CDN,cloudflare__to__google-cloud-cdn,Cloudflare,Google Cloud CDN,0,0,0,0,0,,3,0,11.1
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Google Cloud CDN -> Cloudflare,google-cloud-cdn__to__cloudflare,Google Cloud CDN,Cloudflare,0,0,0,0,0,,3,0,75.0
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,AWS CloudFront -> Azure Front Door,aws-cloudfront__to__azure-front-door,AWS CloudFront,Azure Front Door,0,0,0,0,0,,2,0,8.0
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Azure Front Door -> Cloudflare,azure-front-door__to__cloudflare,Azure Front Door,Cloudflare,0,0,0,0,0,,2,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,KeyCDN -> Cloudflare,keycdn__to__cloudflare,KeyCDN,Cloudflare,0,0,0,0,0,,2,0,66.7
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,AWS CloudFront -> Fastly,aws-cloudfront__to__fastly,AWS CloudFront,Fastly,0,0,0,0,0,,1,0,4.0
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,AWS CloudFront -> Google Cloud CDN,aws-cloudfront__to__google-cloud-cdn,AWS CloudFront,Google Cloud CDN,0,0,0,0,0,,1,0,4.0
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,AWS CloudFront -> Tencent Cloud CDN,aws-cloudfront__to__tencent-cloud-cdn,AWS CloudFront,Tencent Cloud CDN,0,0,0,0,0,,1,0,4.0
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Akamai -> Google Cloud CDN,akamai__to__google-cloud-cdn,Akamai,Google Cloud CDN,0,0,0,0,0,,1,0,7.7
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Alibaba Cloud CDN -> Cloudflare,alibaba-cloud-cdn__to__cloudflare,Alibaba Cloud CDN,Cloudflare,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,BunnyCDN -> Cloudflare,bunnycdn__to__cloudflare,BunnyCDN,Cloudflare,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Cloudflare -> BunnyCDN,cloudflare__to__bunnycdn,Cloudflare,BunnyCDN,0,0,0,0,0,,1,0,3.7
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Cloudflare -> Tencent Cloud CDN,cloudflare__to__tencent-cloud-cdn,Cloudflare,Tencent Cloud CDN,0,0,0,0,0,,1,1,3.7
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Google Cloud CDN -> AWS CloudFront,google-cloud-cdn__to__aws-cloudfront,Google Cloud CDN,AWS CloudFront,0,0,0,0,0,,1,0,25.0
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,Imperva -> AWS CloudFront,imperva__to__aws-cloudfront,Imperva,AWS CloudFront,0,0,0,0,0,,1,0,12.5
+2027-01,90d,2026-10-05,2027-01-01,cdn,pairwise_switch,KeyCDN -> BunnyCDN,keycdn__to__bunnycdn,KeyCDN,BunnyCDN,0,0,0,0,0,,1,0,33.3
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Sanity,sanity,,,119,126,8,0,8,100.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,HubSpot CMS Hub,hubspot-cms-hub,,,223,220,5,1,4,99.1,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Framer,framer,,,70,73,4,0,4,100.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Hugo,hugo,,,90,95,4,0,4,100.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Webflow,webflow,,,460,463,12,9,3,98.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Payload CMS,payload-cms,,,26,31,3,0,3,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Prismic,prismic,,,40,41,2,0,2,100.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Storyblok,storyblok,,,56,57,2,0,2,100.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Wagtail,wagtail,,,29,29,2,0,2,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Wix,wix,,,96,98,2,0,2,100.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Contentful,contentful,,,101,99,2,1,1,99.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Plone,plone,,,9,10,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Squarespace,squarespace,,,133,133,1,0,1,99.2,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Umbraco,umbraco,,,54,55,1,0,1,100.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Craft CMS,craft-cms,,,64,64,2,2,0,96.9,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Joomla,joomla,,,97,98,1,1,0,99.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Shopify,shopify,,,442,447,1,1,0,99.8,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Adobe Experience Manager,adobe-experience-manager,,,136,130,3,4,-1,96.3,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Magento,magento,,,168,85,0,1,-1,98.2,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Optimizely Content Management,optimizely-content-management,,,33,31,0,1,-1,97.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Sitecore,sitecore,,,92,86,0,1,-1,98.9,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Jekyll,jekyll,,,18,16,0,2,-2,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Kentico,kentico,,,37,35,0,2,-2,94.6,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Sitefinity,sitefinity,,,35,33,0,2,-2,94.3,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,TYPO3,typo3,,,243,241,0,2,-2,99.2,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Tilda,tilda,,,91,77,0,2,-2,97.8,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,Drupal,drupal,,,778,767,5,11,-6,98.6,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,tech_net_flow,WordPress,wordpress,,,5720,5688,14,32,-18,99.4,0,0,
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,WordPress -> Webflow,wordpress__to__webflow,WordPress,Webflow,0,0,0,0,0,,8,0,25.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Drupal -> WordPress,drupal__to__wordpress,Drupal,WordPress,0,0,0,0,0,,7,0,63.6
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,WordPress -> Sanity,wordpress__to__sanity,WordPress,Sanity,0,0,0,0,0,,4,0,12.5
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Webflow -> Sanity,webflow__to__sanity,Webflow,Sanity,0,0,0,0,0,,3,0,33.3
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Webflow -> WordPress,webflow__to__wordpress,Webflow,WordPress,0,0,0,0,0,,2,0,22.2
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,WordPress -> Adobe Experience Manager,wordpress__to__adobe-experience-manager,WordPress,Adobe Experience Manager,0,0,0,0,0,,2,0,6.2
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,WordPress -> Drupal,wordpress__to__drupal,WordPress,Drupal,0,0,0,0,0,,2,0,6.2
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,WordPress -> Framer,wordpress__to__framer,WordPress,Framer,0,0,0,0,0,,2,0,6.2
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,WordPress -> HubSpot CMS Hub,wordpress__to__hubspot-cms-hub,WordPress,HubSpot CMS Hub,0,0,0,0,0,,2,0,6.2
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,WordPress -> Hugo,wordpress__to__hugo,WordPress,Hugo,0,0,0,0,0,,2,0,6.2
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,WordPress -> Payload CMS,wordpress__to__payload-cms,WordPress,Payload CMS,0,0,0,0,0,,2,0,6.2
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,WordPress -> Wix,wordpress__to__wix,WordPress,Wix,0,0,0,0,0,,2,0,6.2
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Adobe Experience Manager -> Contentful,adobe-experience-manager__to__contentful,Adobe Experience Manager,Contentful,0,0,0,0,0,,1,0,25.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Adobe Experience Manager -> Drupal,adobe-experience-manager__to__drupal,Adobe Experience Manager,Drupal,0,0,0,0,0,,1,0,25.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Adobe Experience Manager -> Shopify,adobe-experience-manager__to__shopify,Adobe Experience Manager,Shopify,0,0,0,0,0,,1,0,25.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Adobe Experience Manager -> WordPress,adobe-experience-manager__to__wordpress,Adobe Experience Manager,WordPress,0,0,0,0,0,,1,0,25.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Contentful -> Webflow,contentful__to__webflow,Contentful,Webflow,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Craft CMS -> Drupal,craft-cms__to__drupal,Craft CMS,Drupal,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Craft CMS -> Webflow,craft-cms__to__webflow,Craft CMS,Webflow,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Drupal -> Hugo,drupal__to__hugo,Drupal,Hugo,0,0,0,0,0,,1,0,9.1
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Drupal -> Prismic,drupal__to__prismic,Drupal,Prismic,0,0,0,0,0,,1,0,9.1
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Drupal -> Wagtail,drupal__to__wagtail,Drupal,Wagtail,0,0,0,0,0,,1,0,9.1
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Drupal -> Webflow,drupal__to__webflow,Drupal,Webflow,0,0,0,0,0,,1,0,9.1
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,HubSpot CMS Hub -> Webflow,hubspot-cms-hub__to__webflow,HubSpot CMS Hub,Webflow,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Jekyll -> Sanity,jekyll__to__sanity,Jekyll,Sanity,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Jekyll -> Wagtail,jekyll__to__wagtail,Jekyll,Wagtail,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Joomla -> WordPress,joomla__to__wordpress,Joomla,WordPress,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Kentico -> HubSpot CMS Hub,kentico__to__hubspot-cms-hub,Kentico,HubSpot CMS Hub,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Kentico -> Umbraco,kentico__to__umbraco,Kentico,Umbraco,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Magento -> HubSpot CMS Hub,magento__to__hubspot-cms-hub,Magento,HubSpot CMS Hub,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Optimizely Content Management -> Storyblok,optimizely-content-management__to__storyblok,Optimizely Content Management,Storyblok,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Shopify -> WordPress,shopify__to__wordpress,Shopify,WordPress,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Sitecore -> Adobe Experience Manager,sitecore__to__adobe-experience-manager,Sitecore,Adobe Experience Manager,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Sitefinity -> Drupal,sitefinity__to__drupal,Sitefinity,Drupal,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Sitefinity -> Storyblok,sitefinity__to__storyblok,Sitefinity,Storyblok,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,TYPO3 -> Hugo,typo3__to__hugo,TYPO3,Hugo,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,TYPO3 -> WordPress,typo3__to__wordpress,TYPO3,WordPress,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Tilda -> Framer,tilda__to__framer,Tilda,Framer,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Tilda -> WordPress,tilda__to__wordpress,Tilda,WordPress,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Webflow -> Craft CMS,webflow__to__craft-cms,Webflow,Craft CMS,0,0,0,0,0,,1,0,11.1
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Webflow -> Framer,webflow__to__framer,Webflow,Framer,0,0,0,0,0,,1,0,11.1
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Webflow -> HubSpot CMS Hub,webflow__to__hubspot-cms-hub,Webflow,HubSpot CMS Hub,0,0,0,0,0,,1,0,11.1
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,Webflow -> Payload CMS,webflow__to__payload-cms,Webflow,Payload CMS,0,0,0,0,0,,1,0,11.1
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,WordPress -> Contentful,wordpress__to__contentful,WordPress,Contentful,0,0,0,0,0,,1,0,3.1
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,WordPress -> Craft CMS,wordpress__to__craft-cms,WordPress,Craft CMS,0,0,0,0,0,,1,0,3.1
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,WordPress -> Joomla,wordpress__to__joomla,WordPress,Joomla,0,0,0,0,0,,1,0,3.1
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,WordPress -> Plone,wordpress__to__plone,WordPress,Plone,0,0,0,0,0,,1,0,3.1
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,WordPress -> Prismic,wordpress__to__prismic,WordPress,Prismic,0,0,0,0,0,,1,0,3.1
+2027-01,90d,2026-10-05,2027-01-01,cms,pairwise_switch,WordPress -> Squarespace,wordpress__to__squarespace,WordPress,Squarespace,0,0,0,0,0,,1,0,3.1
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,Cloudflare,cloudflare,,,0,0,8,2,6,,0,1,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,Selectel,selectel,,,0,0,3,0,3,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,Azure DNS,azure-dns,,,0,0,2,0,2,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,Namecheap,namecheap,,,0,0,2,0,2,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,Tencent DNSPod,tencent-dnspod,,,0,0,2,0,2,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,UltraDNS,ultradns,,,0,0,2,1,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,51DNS,51dns,,,0,0,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,Gabia,gabia,,,0,0,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,Google Cloud DNS,google-cloud-dns,,,0,0,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,NameSilo,namesilo,,,0,0,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,Afternic,afternic,,,0,0,1,1,0,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,Alibaba Cloud DNS,alibaba-cloud-dns,,,0,0,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,Beget,beget,,,0,0,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,DNS Made Easy,dns-made-easy,,,0,0,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,GoDaddy,godaddy,,,0,0,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,dns.com,dns-com,,,0,0,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,dnsever.com,dnsever-com,,,0,0,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,fastdirectadmin.com,fastdirectadmin-com,,,0,0,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,NS1,ns1,,,0,0,1,3,-2,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,RU-CENTER,ru-center,,,0,0,0,2,-2,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,dns,tech_net_flow,AWS Route 53,aws-route-53,,,0,0,2,11,-9,,0,-1,
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,AWS Route 53 -> Cloudflare,aws-route-53__to__cloudflare,AWS Route 53,Cloudflare,0,0,0,0,0,,5,1,45.5
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,AWS Route 53 -> Azure DNS,aws-route-53__to__azure-dns,AWS Route 53,Azure DNS,0,0,0,0,0,,2,0,18.2
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,NS1 -> UltraDNS,ns1__to__ultradns,NS1,UltraDNS,0,0,0,0,0,,2,0,66.7
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,RU-CENTER -> Selectel,ru-center__to__selectel,RU-CENTER,Selectel,0,0,0,0,0,,2,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,AWS Route 53 -> Google Cloud DNS,aws-route-53__to__google-cloud-dns,AWS Route 53,Google Cloud DNS,0,0,0,0,0,,1,0,9.1
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,AWS Route 53 -> NS1,aws-route-53__to__ns1,AWS Route 53,NS1,0,0,0,0,0,,1,0,9.1
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,AWS Route 53 -> Namecheap,aws-route-53__to__namecheap,AWS Route 53,Namecheap,0,0,0,0,0,,1,0,9.1
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,AWS Route 53 -> Tencent DNSPod,aws-route-53__to__tencent-dnspod,AWS Route 53,Tencent DNSPod,0,0,0,0,0,,1,0,9.1
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,Afternic -> 51DNS,afternic__to__51dns,Afternic,51DNS,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,Alibaba Cloud DNS -> Tencent DNSPod,alibaba-cloud-dns__to__tencent-dnspod,Alibaba Cloud DNS,Tencent DNSPod,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,Beget -> Selectel,beget__to__selectel,Beget,Selectel,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,Cloudflare -> AWS Route 53,cloudflare__to__aws-route-53,Cloudflare,AWS Route 53,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,Cloudflare -> Namecheap,cloudflare__to__namecheap,Cloudflare,Namecheap,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,DNS Made Easy -> Cloudflare,dns-made-easy__to__cloudflare,DNS Made Easy,Cloudflare,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,GoDaddy -> Cloudflare,godaddy__to__cloudflare,GoDaddy,Cloudflare,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,NS1 -> AWS Route 53,ns1__to__aws-route-53,NS1,AWS Route 53,0,0,0,0,0,,1,0,33.3
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,UltraDNS -> Cloudflare,ultradns__to__cloudflare,UltraDNS,Cloudflare,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,dns.com -> Afternic,dns-com__to__afternic,dns.com,Afternic,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,dnsever.com -> Gabia,dnsever-com__to__gabia,dnsever.com,Gabia,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,dns,pairwise_switch,fastdirectadmin.com -> NameSilo,fastdirectadmin-com__to__namesilo,fastdirectadmin.com,NameSilo,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,email,tech_net_flow,Barracuda,barracuda,,,0,0,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,email,tech_net_flow,Hornetsecurity,hornetsecurity,,,0,0,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,email,tech_net_flow,esvacloud.com,esvacloud-com,,,0,0,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,email,tech_net_flow,Microsoft 365,microsoft-365,,,0,0,1,1,0,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,email,tech_net_flow,Mimecast,mimecast,,,0,0,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,email,tech_net_flow,Proofpoint,proofpoint,,,0,0,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,email,tech_net_flow,iberlayer.com,iberlayer-com,,,0,0,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,email,pairwise_switch,Microsoft 365 -> esvacloud.com,microsoft-365__to__esvacloud-com,Microsoft 365,esvacloud.com,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,email,pairwise_switch,Mimecast -> Microsoft 365,mimecast__to__microsoft-365,Mimecast,Microsoft 365,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,email,pairwise_switch,Proofpoint -> Barracuda,proofpoint__to__barracuda,Proofpoint,Barracuda,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,email,pairwise_switch,iberlayer.com -> Hornetsecurity,iberlayer-com__to__hornetsecurity,iberlayer.com,Hornetsecurity,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,Vercel,vercel,,,533,544,13,3,10,99.4,0,1,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,Hetzner,hetzner,,,0,0,2,1,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,Netlify,netlify,,,189,190,2,1,1,99.5,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,CLOUD.DOG OU,cloud-dog-ou,,,0,0,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,DigitalOcean,digitalocean,,,0,0,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,Google Cloud,google-cloud,,,0,0,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,Google Cloud Run,google-cloud-run,,,97,97,1,0,1,100.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,Optimizely AB,optimizely-ab,,,0,0,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,Railway,railway,,,6,7,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,Hostinger,hostinger,,,122,121,1,2,-1,98.4,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,Pantheon,pantheon,,,98,97,1,2,-1,98.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,BARTOSZ WASZAK trading as HOSTEAM S.C. TOMASZ GROSZEWSKI BARTOSZ,bartosz-waszak-trading-as-hosteam-s-c-tomasz-groszewski-bartosz,,,0,0,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,CNSERVERS LLC,cnservers-llc,,,0,0,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,Hurricane Electric LLC,hurricane-electric-llc,,,0,0,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,Kinsta,kinsta,,,71,70,0,1,-1,98.6,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,Platform.sh,platform-sh,,,31,30,0,1,-1,96.8,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,AWS,aws,,,0,0,1,3,-2,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,WP Engine,wp-engine,,,849,846,5,8,-3,99.1,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,Azure App Service,azure-app-service,,,251,248,0,3,-3,98.8,0,-1,
+2027-01,90d,2026-10-05,2027-01-01,hosting,tech_net_flow,Flywheel,flywheel,,,15,12,0,3,-3,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,WP Engine -> Vercel,wp-engine__to__vercel,WP Engine,Vercel,0,0,0,0,0,,6,0,75.0
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,Azure App Service -> Vercel,azure-app-service__to__vercel,Azure App Service,Vercel,0,0,0,0,0,,3,1,100.0
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,Flywheel -> WP Engine,flywheel__to__wp-engine,Flywheel,WP Engine,0,0,0,0,0,,3,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,AWS -> DigitalOcean,aws__to__digitalocean,AWS,DigitalOcean,0,0,0,0,0,,1,0,33.3
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,AWS -> Hetzner,aws__to__hetzner,AWS,Hetzner,0,0,0,0,0,,1,0,33.3
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,AWS -> Optimizely AB,aws__to__optimizely-ab,AWS,Optimizely AB,0,0,0,0,0,,1,0,33.3
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,BARTOSZ WASZAK trading as HOSTEAM S.C. TOMASZ GROSZEWSKI BARTOSZ -> Hetzner,bartosz-waszak-trading-as-hosteam-s-c-tomasz-groszewski-bartosz__to__hetzner,BARTOSZ WASZAK trading as HOSTEAM S.C. TOMASZ GROSZEWSKI BARTOSZ,Hetzner,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,CNSERVERS LLC -> Google Cloud,cnservers-llc__to__google-cloud,CNSERVERS LLC,Google Cloud,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,Hetzner -> CLOUD.DOG OU,hetzner__to__cloud-dog-ou,Hetzner,CLOUD.DOG OU,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,Hostinger -> Netlify,hostinger__to__netlify,Hostinger,Netlify,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,Hostinger -> Vercel,hostinger__to__vercel,Hostinger,Vercel,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,Hurricane Electric LLC -> AWS,hurricane-electric-llc__to__aws,Hurricane Electric LLC,AWS,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,Kinsta -> Vercel,kinsta__to__vercel,Kinsta,Vercel,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,Netlify -> Vercel,netlify__to__vercel,Netlify,Vercel,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,Pantheon -> Vercel,pantheon__to__vercel,Pantheon,Vercel,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,Pantheon -> WP Engine,pantheon__to__wp-engine,Pantheon,WP Engine,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,Platform.sh -> WP Engine,platform-sh__to__wp-engine,Platform.sh,WP Engine,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,Vercel -> Google Cloud Run,vercel__to__google-cloud-run,Vercel,Google Cloud Run,0,0,0,0,0,,1,0,33.3
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,Vercel -> Hostinger,vercel__to__hostinger,Vercel,Hostinger,0,0,0,0,0,,1,0,33.3
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,Vercel -> Railway,vercel__to__railway,Vercel,Railway,0,0,0,0,0,,1,0,33.3
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,WP Engine -> Netlify,wp-engine__to__netlify,WP Engine,Netlify,0,0,0,0,0,,1,0,12.5
+2027-01,90d,2026-10-05,2027-01-01,hosting,pairwise_switch,WP Engine -> Pantheon,wp-engine__to__pantheon,WP Engine,Pantheon,0,0,0,0,0,,1,0,12.5
+2027-01,90d,2026-10-05,2027-01-01,analytics,tech_net_flow,Plausible,plausible,,,72,75,3,0,3,100.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,analytics,tech_net_flow,Adobe Analytics,adobe-analytics,,,96,97,1,0,1,100.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,analytics,tech_net_flow,Naver Analytics,naver-analytics,,,14,15,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,analytics,tech_net_flow,Statcounter,statcounter,,,18,17,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,analytics,tech_net_flow,Google Analytics,google-analytics,,,611,575,0,6,-6,99.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,analytics,pairwise_switch,Google Analytics -> Plausible,google-analytics__to__plausible,Google Analytics,Plausible,0,0,0,0,0,,3,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,analytics,pairwise_switch,Google Analytics -> Adobe Analytics,google-analytics__to__adobe-analytics,Google Analytics,Adobe Analytics,0,0,0,0,0,,1,0,16.7
+2027-01,90d,2026-10-05,2027-01-01,analytics,pairwise_switch,Google Analytics -> Naver Analytics,google-analytics__to__naver-analytics,Google Analytics,Naver Analytics,0,0,0,0,0,,1,0,16.7
+2027-01,90d,2026-10-05,2027-01-01,analytics,pairwise_switch,Google Analytics -> Statcounter,google-analytics__to__statcounter,Google Analytics,Statcounter,0,0,0,0,0,,1,0,16.7
+2027-01,90d,2026-10-05,2027-01-01,ecommerce,tech_net_flow,Shopify,shopify,,,437,444,8,0,8,100.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,ecommerce,tech_net_flow,BigCommerce,bigcommerce,,,88,86,0,1,-1,98.9,0,0,
+2027-01,90d,2026-10-05,2027-01-01,ecommerce,tech_net_flow,OpenCart,opencart,,,12,11,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,ecommerce,tech_net_flow,osCommerce,oscommerce,,,1,0,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,ecommerce,tech_net_flow,Magento,magento,,,86,84,0,2,-2,97.7,0,0,
+2027-01,90d,2026-10-05,2027-01-01,ecommerce,tech_net_flow,WooCommerce,woocommerce,,,389,386,0,3,-3,99.2,0,0,
+2027-01,90d,2026-10-05,2027-01-01,ecommerce,pairwise_switch,WooCommerce -> Shopify,woocommerce__to__shopify,WooCommerce,Shopify,0,0,0,0,0,,3,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,ecommerce,pairwise_switch,Magento -> Shopify,magento__to__shopify,Magento,Shopify,0,0,0,0,0,,2,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,ecommerce,pairwise_switch,BigCommerce -> Shopify,bigcommerce__to__shopify,BigCommerce,Shopify,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,ecommerce,pairwise_switch,OpenCart -> Shopify,opencart__to__shopify,OpenCart,Shopify,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,ecommerce,pairwise_switch,osCommerce -> Shopify,oscommerce__to__shopify,osCommerce,Shopify,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,web-server,tech_net_flow,Nginx,nginx,,,4267,4342,121,38,83,99.1,0,2,
+2027-01,90d,2026-10-05,2027-01-01,web-server,tech_net_flow,LiteSpeed,litespeed,,,895,928,23,8,15,99.1,0,0,
+2027-01,90d,2026-10-05,2027-01-01,web-server,tech_net_flow,Envoy,envoy,,,195,205,9,0,9,100.0,0,0,
+2027-01,90d,2026-10-05,2027-01-01,web-server,tech_net_flow,Caddy,caddy,,,39,44,7,2,5,94.9,0,0,
+2027-01,90d,2026-10-05,2027-01-01,web-server,tech_net_flow,Angie,angie,,,29,30,3,1,2,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,web-server,tech_net_flow,Apache Tomcat,apache-tomcat,,,6,14,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,web-server,tech_net_flow,OpenResty,openresty,,,183,182,2,3,-1,98.4,0,0,
+2027-01,90d,2026-10-05,2027-01-01,web-server,tech_net_flow,Jetty,jetty,,,2,1,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,web-server,tech_net_flow,Tengine,tengine,,,40,37,0,3,-3,92.5,0,0,
+2027-01,90d,2026-10-05,2027-01-01,web-server,tech_net_flow,Microsoft IIS,microsoft-iis,,,560,540,1,21,-20,96.2,0,0,
+2027-01,90d,2026-10-05,2027-01-01,web-server,tech_net_flow,Apache,apache,,,3307,3221,26,116,-90,96.5,0,-2,
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Apache -> Nginx,apache__to__nginx,Apache,Nginx,0,0,0,0,0,,99,2,85.3
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Nginx -> Apache,nginx__to__apache,Nginx,Apache,0,0,0,0,0,,18,0,47.4
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Microsoft IIS -> Nginx,microsoft-iis__to__nginx,Microsoft IIS,Nginx,0,0,0,0,0,,14,0,66.7
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Apache -> LiteSpeed,apache__to__litespeed,Apache,LiteSpeed,0,0,0,0,0,,11,0,9.5
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Nginx -> LiteSpeed,nginx__to__litespeed,Nginx,LiteSpeed,0,0,0,0,0,,9,0,23.7
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Nginx -> Envoy,nginx__to__envoy,Nginx,Envoy,0,0,0,0,0,,5,0,13.2
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,LiteSpeed -> Nginx,litespeed__to__nginx,LiteSpeed,Nginx,0,0,0,0,0,,4,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Microsoft IIS -> Apache,microsoft-iis__to__apache,Microsoft IIS,Apache,0,0,0,0,0,,4,0,19.0
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,LiteSpeed -> Apache,litespeed__to__apache,LiteSpeed,Apache,0,0,0,0,0,,3,0,37.5
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Nginx -> Angie,nginx__to__angie,Nginx,Angie,0,0,0,0,0,,3,0,7.9
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Nginx -> Caddy,nginx__to__caddy,Nginx,Caddy,0,0,0,0,0,,3,0,7.9
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Apache -> Caddy,apache__to__caddy,Apache,Caddy,0,0,0,0,0,,2,0,1.7
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Apache -> Envoy,apache__to__envoy,Apache,Envoy,0,0,0,0,0,,2,0,1.7
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Caddy -> Nginx,caddy__to__nginx,Caddy,Nginx,0,0,0,0,0,,2,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,OpenResty -> LiteSpeed,openresty__to__litespeed,OpenResty,LiteSpeed,0,0,0,0,0,,2,0,66.7
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Tengine -> Nginx,tengine__to__nginx,Tengine,Nginx,0,0,0,0,0,,2,0,66.7
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Angie -> Caddy,angie__to__caddy,Angie,Caddy,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Apache -> Apache Tomcat,apache__to__apache-tomcat,Apache,Apache Tomcat,0,0,0,0,0,,1,0,0.9
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Apache -> OpenResty,apache__to__openresty,Apache,OpenResty,0,0,0,0,0,,1,0,0.9
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Jetty -> Apache,jetty__to__apache,Jetty,Apache,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,LiteSpeed -> Caddy,litespeed__to__caddy,LiteSpeed,Caddy,0,0,0,0,0,,1,0,12.5
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Microsoft IIS -> Envoy,microsoft-iis__to__envoy,Microsoft IIS,Envoy,0,0,0,0,0,,1,0,4.8
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Microsoft IIS -> LiteSpeed,microsoft-iis__to__litespeed,Microsoft IIS,LiteSpeed,0,0,0,0,0,,1,0,4.8
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Microsoft IIS -> OpenResty,microsoft-iis__to__openresty,Microsoft IIS,OpenResty,0,0,0,0,0,,1,0,4.8
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,OpenResty -> Envoy,openresty__to__envoy,OpenResty,Envoy,0,0,0,0,0,,1,0,33.3
+2027-01,90d,2026-10-05,2027-01-01,web-server,pairwise_switch,Tengine -> Microsoft IIS,tengine__to__microsoft-iis,Tengine,Microsoft IIS,0,0,0,0,0,,1,0,33.3
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,Astro,astro,,,289,309,21,1,20,99.7,0,0,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,Next.js,next-js,,,1600,1617,25,10,15,99.4,0,0,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,React Router,react-router,,,29,21,3,1,2,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,Svelte,svelte,,,64,67,2,0,2,98.4,0,0,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,TanStack Start,tanstack-start,,,6,5,2,0,2,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,Inertia.js,inertia-js,,,19,10,1,0,1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,HTMX,htmx,,,49,42,1,2,-1,95.9,0,-1,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,Backbone.js,backbone-js,,,48,44,0,1,-1,97.9,0,0,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,React,react,,,493,1931,0,1,-1,99.2,0,0,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,Remix,remix,,,7,4,0,1,-1,,0,0,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,SvelteKit,sveltekit,,,54,52,0,1,-1,98.1,0,0,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,Alpine.js,alpine-js,,,304,294,3,5,-2,97.7,0,1,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,Livewire,livewire,,,34,20,0,2,-2,94.1,0,0,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,Gatsby,gatsby,,,77,72,0,3,-3,96.1,0,0,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,Vue.js,vue-js,,,459,485,0,6,-6,96.7,0,0,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,Angular,angular,,,111,97,0,12,-12,89.2,0,0,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,tech_net_flow,Nuxt,nuxt,,,372,362,0,12,-12,96.8,0,0,
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Angular -> Next.js,angular__to__next-js,Angular,Next.js,0,0,0,0,0,,8,0,66.7
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Next.js -> Astro,next-js__to__astro,Next.js,Astro,0,0,0,0,0,,6,0,60.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Nuxt -> Astro,nuxt__to__astro,Nuxt,Astro,0,0,0,0,0,,5,0,41.7
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Alpine.js -> Next.js,alpine-js__to__next-js,Alpine.js,Next.js,0,0,0,0,0,,4,0,80.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Nuxt -> Next.js,nuxt__to__next-js,Nuxt,Next.js,0,0,0,0,0,,4,0,33.3
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Angular -> Astro,angular__to__astro,Angular,Astro,0,0,0,0,0,,3,0,25.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Gatsby -> Next.js,gatsby__to__next-js,Gatsby,Next.js,0,0,0,0,0,,3,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Vue.js -> Astro,vue-js__to__astro,Vue.js,Astro,0,0,0,0,0,,3,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Vue.js -> Next.js,vue-js__to__next-js,Vue.js,Next.js,0,0,0,0,0,,3,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Nuxt -> Alpine.js,nuxt__to__alpine-js,Nuxt,Alpine.js,0,0,0,0,0,,2,0,16.7
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Alpine.js -> Astro,alpine-js__to__astro,Alpine.js,Astro,0,0,0,0,0,,1,0,20.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Angular -> TanStack Start,angular__to__tanstack-start,Angular,TanStack Start,0,0,0,0,0,,1,0,8.3
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Astro -> Next.js,astro__to__next-js,Astro,Next.js,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Backbone.js -> Astro,backbone-js__to__astro,Backbone.js,Astro,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,HTMX -> Alpine.js,htmx__to__alpine-js,HTMX,Alpine.js,0,0,0,0,0,,1,1,50.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,HTMX -> Next.js,htmx__to__next-js,HTMX,Next.js,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Livewire -> Inertia.js,livewire__to__inertia-js,Livewire,Inertia.js,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Livewire -> Svelte,livewire__to__svelte,Livewire,Svelte,0,0,0,0,0,,1,0,50.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Next.js -> HTMX,next-js__to__htmx,Next.js,HTMX,0,0,0,0,0,,1,0,10.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Next.js -> React Router,next-js__to__react-router,Next.js,React Router,0,0,0,0,0,,1,0,10.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Next.js -> Svelte,next-js__to__svelte,Next.js,Svelte,0,0,0,0,0,,1,0,10.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Next.js -> TanStack Start,next-js__to__tanstack-start,Next.js,TanStack Start,0,0,0,0,0,,1,0,10.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Nuxt -> React Router,nuxt__to__react-router,Nuxt,React Router,0,0,0,0,0,,1,0,8.3
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,React -> Astro,react__to__astro,React,Astro,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,React Router -> Astro,react-router__to__astro,React Router,Astro,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,Remix -> React Router,remix__to__react-router,Remix,React Router,0,0,0,0,0,,1,0,100.0
+2027-01,90d,2026-10-05,2027-01-01,js-framework,pairwise_switch,SvelteKit -> Next.js,sveltekit__to__next-js,SvelteKit,Next.js,0,0,0,0,0,,1,0,100.0
