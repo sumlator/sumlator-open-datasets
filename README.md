@@ -18,7 +18,7 @@ Open, reproducible Apache Parquet (ZSTD), CSV (UTF-8, CWE-1236 formula-safe), an
 duckdb -c "SELECT tld, ranked_domains, security_maturity_index, nextjs_pct, wordpress_pct FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet') WHERE tld IN ('sg','gov','ai','edu','io','dev','com','xyz') ORDER BY security_maturity_index DESC;"
 ```
 
-### State of the Live Web (`2027-01`) — 6-Chart Empirical Showcase (44 Datasets · 15 Notebooks)
+### State of the Live Web (`2027-01`) — 8-Chart Empirical Showcase (44 Datasets · 15 Notebooks)
 
 > Reproduced directly from our **44 CC BY 4.0 Parquet datasets** in Flagship Master Notebook 11 ([Kaggle Public](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) · [Open in Colab](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb)) · Full machine-readable manifest: [`2027-01/CATALOG.json`](2027-01/CATALOG.json) · [`2027-01/DATA_DICTIONARY.md`](2027-01/DATA_DICTIONARY.md).
 
@@ -34,6 +34,10 @@ duckdb -c "SELECT tld, ranked_domains, security_maturity_index, nextjs_pct, word
   <tr>
     <td><img alt="Wave 13: CMS/Headless CrUX CWV &amp; Cloud IaaS IPv6 Readiness Across 9.0M+ Sites" src="charts/2027-01/05-cms-and-cloud-paas-9m.png" width="100%" /><br/><sub><b>Wave 13 (`9.0M+` CMS &amp; Cloud IaaS):</b> Real CrUX CWV (<code>Astro 80.4%</code> Desktop, <code>WordPress 57.3%</code> Mobile) &amp; Hyperscaler IPv6 Divide (<code>Cloudflare 81.0%</code> vs <code>AWS 9.1%</code>, <code>GCP 4.8%</code>).</sub></td>
     <td><img alt="Wave 13: Email MX DMARC Enforcement (7.83M DNS) &amp; Schema.org Adoption (8.51M Sites)" src="charts/2027-01/06-email-mx-dmarc-and-schema-org-9m.png" width="100%" /><br/><sub><b>Wave 13 (`7.83M` Email MX &amp; `8.51M` Schema.org):</b> <code>M365 70.9%</code> vs <code>Google Workspace 56.1%</code> dual SPF+DMARC (<code>+14.8pp</code>) &amp; <code>30.16%</code> JSON-LD web coverage (<code>WebSite 82.3%</code>, <code>Organization 65.2%</code>).</sub></td>
+  </tr>
+  <tr>
+    <td><img alt="Wave 14: Marketing CRM/Live Chat &amp; Programmatic AdTech Across 9.0M+ Sites" src="charts/2027-01/07-crm-chat-and-adtech-9m.png" width="100%" /><br/><sub><b>Wave 14 (`9.0M+` CRM/Chat &amp; AdTech):</b> <code>Mailchimp 68K</code>, <code>HubSpot 67K</code>, <code>Klaviyo 48K</code> (<code>Marketo 34.4x</code> Top-10K) &amp; <code>Meta Pixel 303K</code>, <code>AdSense 171K</code>, <code>GAM 73K</code> (<code>Prebid.js 60.3x</code> Top-10K).</sub></td>
+    <td><img alt="Wave 14: Frontend Fonts/CSS/UI Real CrUX CWV &amp; Video Embeds Impact" src="charts/2027-01/08-web-fonts-css-ui-and-video-cwv-9m.png" width="100%" /><br/><sub><b>Wave 14 (`9.0M+` Frontend &amp; Video CWV):</b> Real CrUX Mobile CWV (<code>Alpine 55.4% / 1,569ms</code>, <code>jQuery 50.9%</code>, <code>Tailwind 35.8%</code>, <code>MUI 13.6% / 2,390ms</code>) &amp; Video LCP (<code>Video.js 1,546ms</code> vs <code>YouTube 1,900ms</code> vs <code>Vimeo 2,232ms</code>).</sub></td>
   </tr>
 </table>
 
