@@ -1,0 +1,55 @@
+period,rank_tier,media_slug,media_name,media_category,sites,share_pct,tier_vs_all_skew_x,grade_a_or_aplus_pct,hsts_pct,http3_pct,avg_page_kb,cwv_phone_evaluated,cwv_phone_pass_pct,cwv_phone_lcp_ms,cwv_phone_ttfb_ms,cwv_phone_inp_ms,cwv_phone_cls,cwv_desktop_pass_pct
+2027-01,all,youtube-embed,YouTube Embed,video-embed,243529,3.7239,1.0,15.89,31.78,35.76,148.3,174,50.6,1900.0,692.0,165.0,0.02,62.4
+2027-01,top_1m,youtube-embed,YouTube Embed,video-embed,24988,2.8907,0.78,15.89,31.78,35.76,148.3,174,50.6,1900.0,692.0,165.0,0.02,62.4
+2027-01,top_100k,youtube-embed,YouTube Embed,video-embed,2225,2.4545,0.66,15.89,31.78,35.76,148.3,174,50.6,1900.0,692.0,165.0,0.02,62.4
+2027-01,top_10k,youtube-embed,YouTube Embed,video-embed,189,2.1193,0.57,15.89,31.78,35.76,148.3,174,50.6,1900.0,692.0,165.0,0.02,62.4
+2027-01,all,youtube,YouTube,video-embed,192822,2.9485,1.0,14.56,27.72,35.12,131.9,50,48.0,1974.0,784.0,141.0,0.02,55.8
+2027-01,top_1m,youtube,YouTube,video-embed,19388,2.2429,0.76,14.56,27.72,35.12,131.9,50,48.0,1974.0,784.0,141.0,0.02,55.8
+2027-01,top_100k,youtube,YouTube,video-embed,1433,1.5808,0.54,14.56,27.72,35.12,131.9,50,48.0,1974.0,784.0,141.0,0.02,55.8
+2027-01,top_10k,youtube,YouTube,video-embed,23,0.2579,0.09,14.56,27.72,35.12,131.9,50,48.0,1974.0,784.0,141.0,0.02,55.8
+2027-01,all,vimeo,Vimeo,video-embed,63590,0.9724,1.0,20.55,41.02,38.48,166.1,30,46.7,2232.0,712.0,166.0,0.0,
+2027-01,top_1m,vimeo,Vimeo,video-embed,7453,0.8622,0.89,20.55,41.02,38.48,166.1,30,46.7,2232.0,712.0,166.0,0.0,
+2027-01,top_100k,vimeo,Vimeo,video-embed,770,0.8494,0.87,20.55,41.02,38.48,166.1,30,46.7,2232.0,712.0,166.0,0.0,
+2027-01,top_10k,vimeo,Vimeo,video-embed,38,0.4261,0.44,20.55,41.02,38.48,166.1,30,46.7,2232.0,712.0,166.0,0.0,
+2027-01,all,videojs,VideoJS,video-player,49223,0.7527,1.0,13.81,26.67,33.48,181.2,,,,,,,
+2027-01,top_1m,videojs,VideoJS,video-player,3776,0.4368,0.58,13.81,26.67,33.48,181.2,,,,,,,
+2027-01,top_100k,videojs,VideoJS,video-player,398,0.439,0.58,13.81,26.67,33.48,181.2,,,,,,,
+2027-01,top_10k,videojs,VideoJS,video-player,11,0.1233,0.16,13.81,26.67,33.48,181.2,,,,,,,
+2027-01,top_1k,videojs,VideoJS,video-player,3,0.3517,0.47,13.81,26.67,33.48,181.2,,,,,,,
+2027-01,all,video-js,Video.js,video-player,27821,0.4254,1.0,13.8,30.0,33.47,154.4,38,47.4,1546.0,480.0,150.0,0.03,65.7
+2027-01,top_1m,video-js,Video.js,video-player,2765,0.3199,0.75,13.8,30.0,33.47,154.4,38,47.4,1546.0,480.0,150.0,0.03,65.7
+2027-01,top_100k,video-js,Video.js,video-player,258,0.2846,0.67,13.8,30.0,33.47,154.4,38,47.4,1546.0,480.0,150.0,0.03,65.7
+2027-01,top_10k,video-js,Video.js,video-player,27,0.3028,0.71,13.8,30.0,33.47,154.4,38,47.4,1546.0,480.0,150.0,0.03,65.7
+2027-01,all,wistia,Wistia,video-hosting,5576,0.0853,1.0,40.48,45.56,52.08,172.8,,,,,,,
+2027-01,top_1m,wistia,Wistia,video-hosting,1301,0.1505,1.77,40.48,45.56,52.08,172.8,,,,,,,
+2027-01,top_100k,wistia,Wistia,video-hosting,213,0.235,2.76,40.48,45.56,52.08,172.8,,,,,,,
+2027-01,top_10k,wistia,Wistia,video-hosting,22,0.2467,2.89,40.48,45.56,52.08,172.8,,,,,,,
+2027-01,top_1k,wistia,Wistia,video-hosting,1,0.1172,1.37,40.48,45.56,52.08,172.8,,,,,,,
+2027-01,all,hls-js,HLS.js,streaming-hls,4228,0.0647,1.0,15.06,33.32,51.32,172.5,,,,,,,
+2027-01,top_1m,hls-js,HLS.js,streaming-hls,527,0.061,0.94,15.06,33.32,51.32,172.5,,,,,,,
+2027-01,top_100k,hls-js,HLS.js,streaming-hls,67,0.0739,1.14,15.06,33.32,51.32,172.5,,,,,,,
+2027-01,top_10k,hls-js,HLS.js,streaming-hls,7,0.0785,1.21,15.06,33.32,51.32,172.5,,,,,,,
+2027-01,all,jw-player,JW Player,video-player,3276,0.0501,1.0,17.36,34.66,24.57,112.6,,,,,,,
+2027-01,top_1m,jw-player,JW Player,video-player,740,0.0856,1.71,17.36,34.66,24.57,112.6,,,,,,,
+2027-01,top_100k,jw-player,JW Player,video-player,134,0.1478,2.95,17.36,34.66,24.57,112.6,,,,,,,
+2027-01,top_10k,jw-player,JW Player,video-player,29,0.3252,6.49,17.36,34.66,24.57,112.6,,,,,,,
+2027-01,top_1k,jw-player,JW Player,video-player,9,1.0551,21.06,17.36,34.66,24.57,112.6,,,,,,,
+2027-01,all,plyr,Plyr,video-player,2182,0.0334,1.0,21.36,41.75,42.16,159.9,,,,,,,
+2027-01,top_1m,plyr,Plyr,video-player,381,0.0441,1.32,21.36,41.75,42.16,159.9,,,,,,,
+2027-01,top_100k,plyr,Plyr,video-player,27,0.0298,0.89,21.36,41.75,42.16,159.9,,,,,,,
+2027-01,all,mux,Mux,video-streaming,1732,0.0265,1.0,29.97,81.71,43.07,212.0,,,,,,,
+2027-01,top_1m,mux,Mux,video-streaming,477,0.0552,2.08,29.97,81.71,43.07,212.0,,,,,,,
+2027-01,top_100k,mux,Mux,video-streaming,65,0.0717,2.71,29.97,81.71,43.07,212.0,,,,,,,
+2027-01,top_10k,mux,Mux,video-streaming,10,0.1121,4.23,29.97,81.71,43.07,212.0,,,,,,,
+2027-01,all,cloudflare-stream,Cloudflare Stream,video-streaming,1695,0.0259,1.0,35.82,58.45,57.76,191.3,,,,,,,
+2027-01,top_1m,cloudflare-stream,Cloudflare Stream,video-streaming,321,0.0371,1.43,35.82,58.45,57.76,191.3,,,,,,,
+2027-01,top_100k,cloudflare-stream,Cloudflare Stream,video-streaming,42,0.0463,1.79,35.82,58.45,57.76,191.3,,,,,,,
+2027-01,top_10k,cloudflare-stream,Cloudflare Stream,video-streaming,2,0.0224,0.87,35.82,58.45,57.76,191.3,,,,,,,
+2027-01,all,brightcove,Brightcove,enterprise-video,513,0.0078,1.0,40.31,61.45,14.04,117.8,,,,,,,
+2027-01,top_1m,brightcove,Brightcove,enterprise-video,136,0.0157,2.01,40.31,61.45,14.04,117.8,,,,,,,
+2027-01,top_100k,brightcove,Brightcove,enterprise-video,35,0.0386,4.92,40.31,61.45,14.04,117.8,,,,,,,
+2027-01,top_10k,brightcove,Brightcove,enterprise-video,2,0.0224,2.86,40.31,61.45,14.04,117.8,,,,,,,
+2027-01,top_1k,brightcove,Brightcove,enterprise-video,1,0.1172,14.94,40.31,61.45,14.04,117.8,,,,,,,
+2027-01,all,loom,Loom,video-embed,239,0.0037,1.0,31.38,61.51,50.21,178.2,,,,,,,
+2027-01,top_1m,loom,Loom,video-embed,31,0.0036,0.98,31.38,61.51,50.21,178.2,,,,,,,
+2027-01,top_100k,loom,Loom,video-embed,2,0.0022,0.6,31.38,61.51,50.21,178.2,,,,,,,

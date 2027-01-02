@@ -1,0 +1,322 @@
+period,record_type,cohort_key,tool_slug,tool_name,tool_category,sites,share_pct,tier_vs_all_skew_x,grade_a_or_aplus_pct,hsts_pct,csp_pct,avg_page_kb
+2027-01,rank_tier,all,mailchimp,Mailchimp,email-marketing,68120,1.0416,1.0,17.11,36.88,17.57,160.1
+2027-01,rank_tier,top_1m,mailchimp,Mailchimp,email-marketing,8691,1.0054,0.97,17.11,36.88,17.57,160.1
+2027-01,rank_tier,top_100k,mailchimp,Mailchimp,email-marketing,618,0.6817,0.65,17.11,36.88,17.57,160.1
+2027-01,rank_tier,top_10k,mailchimp,Mailchimp,email-marketing,19,0.2131,0.2,17.11,36.88,17.57,160.1
+2027-01,rank_tier,all,hubspot,HubSpot,marketing-crm,66608,1.0185,1.0,26.42,57.65,36.15,187.7
+2027-01,rank_tier,top_1m,hubspot,HubSpot,marketing-crm,24665,2.8533,2.8,26.42,57.65,36.15,187.7
+2027-01,rank_tier,top_100k,hubspot,HubSpot,marketing-crm,2927,3.2289,3.17,26.42,57.65,36.15,187.7
+2027-01,rank_tier,top_10k,hubspot,HubSpot,marketing-crm,133,1.4914,1.46,26.42,57.65,36.15,187.7
+2027-01,rank_tier,top_1k,hubspot,HubSpot,marketing-crm,7,0.8206,0.81,26.42,57.65,36.15,187.7
+2027-01,rank_tier,all,klaviyo,Klaviyo,email-marketing,48058,0.7349,1.0,77.67,86.48,79.4,307.9
+2027-01,rank_tier,top_1m,klaviyo,Klaviyo,email-marketing,10174,1.177,1.6,77.67,86.48,79.4,307.9
+2027-01,rank_tier,top_100k,klaviyo,Klaviyo,email-marketing,979,1.08,1.47,77.67,86.48,79.4,307.9
+2027-01,rank_tier,top_10k,klaviyo,Klaviyo,email-marketing,15,0.1682,0.23,77.67,86.48,79.4,307.9
+2027-01,rank_tier,all,tawk-to,Tawk.to,live-chat,15420,0.2358,1.0,16.03,30.44,20.14,174.3
+2027-01,rank_tier,top_1m,tawk-to,Tawk.to,live-chat,586,0.0678,0.29,16.03,30.44,20.14,174.3
+2027-01,rank_tier,top_100k,tawk-to,Tawk.to,live-chat,17,0.0188,0.08,16.03,30.44,20.14,174.3
+2027-01,rank_tier,all,shopify-chat,Shopify Chat,live-chat,13877,0.2122,1.0,99.2,99.96,99.95,357.8
+2027-01,rank_tier,top_1m,shopify-chat,Shopify Chat,live-chat,1051,0.1216,0.57,99.2,99.96,99.95,357.8
+2027-01,rank_tier,top_100k,shopify-chat,Shopify Chat,live-chat,23,0.0254,0.12,99.2,99.96,99.95,357.8
+2027-01,rank_tier,all,brevo,Brevo,email-marketing,11913,0.1822,1.0,17.2,32.11,16.76,221.5
+2027-01,rank_tier,top_1m,brevo,Brevo,email-marketing,1442,0.1668,0.92,17.2,32.11,16.76,221.5
+2027-01,rank_tier,top_100k,brevo,Brevo,email-marketing,68,0.075,0.41,17.2,32.11,16.76,221.5
+2027-01,rank_tier,top_10k,brevo,Brevo,email-marketing,2,0.0224,0.12,17.2,32.11,16.76,221.5
+2027-01,rank_tier,all,livechat,LiveChat,live-chat,8789,0.1344,1.0,16.33,35.72,12.88,219.7
+2027-01,rank_tier,top_1m,livechat,LiveChat,live-chat,219,0.0253,0.19,16.33,35.72,12.88,219.7
+2027-01,rank_tier,top_100k,livechat,LiveChat,live-chat,28,0.0309,0.23,16.33,35.72,12.88,219.7
+2027-01,rank_tier,top_10k,livechat,LiveChat,live-chat,5,0.0561,0.42,16.33,35.72,12.88,219.7
+2027-01,rank_tier,top_1k,livechat,LiveChat,live-chat,1,0.1172,0.87,16.33,35.72,12.88,219.7
+2027-01,rank_tier,all,activecampaign,ActiveCampaign,marketing-crm,7613,0.1164,1.0,18.73,34.82,17.77,209.4
+2027-01,rank_tier,top_1m,activecampaign,ActiveCampaign,marketing-crm,697,0.0806,0.69,18.73,34.82,17.77,209.4
+2027-01,rank_tier,top_100k,activecampaign,ActiveCampaign,marketing-crm,32,0.0353,0.3,18.73,34.82,17.77,209.4
+2027-01,rank_tier,top_10k,activecampaign,ActiveCampaign,marketing-crm,3,0.0336,0.29,18.73,34.82,17.77,209.4
+2027-01,rank_tier,all,zendesk,Zendesk,support-chat,7346,0.1123,1.0,28.19,48.55,29.41,209.4
+2027-01,rank_tier,top_1m,zendesk,Zendesk,support-chat,1369,0.1584,1.41,28.19,48.55,29.41,209.4
+2027-01,rank_tier,top_100k,zendesk,Zendesk,support-chat,178,0.1964,1.75,28.19,48.55,29.41,209.4
+2027-01,rank_tier,top_10k,zendesk,Zendesk,support-chat,8,0.0897,0.8,28.19,48.55,29.41,209.4
+2027-01,rank_tier,top_1k,zendesk,Zendesk,support-chat,1,0.1172,1.04,28.19,48.55,29.41,209.4
+2027-01,rank_tier,all,intercom,Intercom,support-chat,5285,0.0808,1.0,23.33,55.71,20.54,212.1
+2027-01,rank_tier,top_1m,intercom,Intercom,support-chat,1096,0.1268,1.57,23.33,55.71,20.54,212.1
+2027-01,rank_tier,top_100k,intercom,Intercom,support-chat,440,0.4854,6.01,23.33,55.71,20.54,212.1
+2027-01,rank_tier,top_10k,intercom,Intercom,support-chat,31,0.3476,4.3,23.33,55.71,20.54,212.1
+2027-01,rank_tier,all,tidio,Tidio,live-chat,4976,0.0761,1.0,26.02,40.86,29.08,227.0
+2027-01,rank_tier,top_1m,tidio,Tidio,live-chat,375,0.0434,0.57,26.02,40.86,29.08,227.0
+2027-01,rank_tier,top_100k,tidio,Tidio,live-chat,11,0.0121,0.16,26.02,40.86,29.08,227.0
+2027-01,rank_tier,all,salesforce,Salesforce,marketing-crm,4467,0.0683,1.0,28.96,49.73,48.01,172.0
+2027-01,rank_tier,top_1m,salesforce,Salesforce,marketing-crm,2143,0.2479,3.63,28.96,49.73,48.01,172.0
+2027-01,rank_tier,top_100k,salesforce,Salesforce,marketing-crm,486,0.5361,7.85,28.96,49.73,48.01,172.0
+2027-01,rank_tier,top_10k,salesforce,Salesforce,marketing-crm,15,0.1682,2.46,28.96,49.73,48.01,172.0
+2027-01,rank_tier,all,zoho-salesiq,Zoho SalesIQ,live-chat,4249,0.065,1.0,21.28,40.03,22.1,202.6
+2027-01,rank_tier,top_1m,zoho-salesiq,Zoho SalesIQ,live-chat,346,0.04,0.62,21.28,40.03,22.1,202.6
+2027-01,rank_tier,top_100k,zoho-salesiq,Zoho SalesIQ,live-chat,29,0.032,0.49,21.28,40.03,22.1,202.6
+2027-01,rank_tier,all,gorgias,Gorgias,support-chat,3785,0.0579,1.0,91.55,98.41,95.46,315.1
+2027-01,rank_tier,top_1m,gorgias,Gorgias,support-chat,1473,0.1704,2.94,91.55,98.41,95.46,315.1
+2027-01,rank_tier,top_100k,gorgias,Gorgias,support-chat,193,0.2129,3.68,91.55,98.41,95.46,315.1
+2027-01,rank_tier,top_10k,gorgias,Gorgias,support-chat,4,0.0449,0.77,91.55,98.41,95.46,315.1
+2027-01,rank_tier,all,jivochat,JivoChat,live-chat,3150,0.0482,1.0,11.62,30.16,13.37,184.2
+2027-01,rank_tier,top_1m,jivochat,JivoChat,live-chat,183,0.0212,0.44,11.62,30.16,13.37,184.2
+2027-01,rank_tier,top_100k,jivochat,JivoChat,live-chat,2,0.0022,0.05,11.62,30.16,13.37,184.2
+2027-01,rank_tier,all,freshdesk,Freshdesk,support-chat,2119,0.0324,1.0,18.81,32.51,20.46,180.9
+2027-01,rank_tier,top_1m,freshdesk,Freshdesk,support-chat,589,0.0681,2.1,18.81,32.51,20.46,180.9
+2027-01,rank_tier,top_100k,freshdesk,Freshdesk,support-chat,348,0.3839,11.85,18.81,32.51,20.46,180.9
+2027-01,rank_tier,top_10k,freshdesk,Freshdesk,support-chat,1,0.0112,0.35,18.81,32.51,20.46,180.9
+2027-01,rank_tier,all,chatwoot,Chatwoot,live-chat,1914,0.0293,1.0,26.1,43.45,21.8,183.1
+2027-01,rank_tier,top_1m,chatwoot,Chatwoot,live-chat,231,0.0267,0.91,26.1,43.45,21.8,183.1
+2027-01,rank_tier,top_100k,chatwoot,Chatwoot,live-chat,10,0.011,0.38,26.1,43.45,21.8,183.1
+2027-01,rank_tier,all,help-scout,Help Scout,support-chat,1737,0.0266,1.0,23.79,42.73,22.98,206.2
+2027-01,rank_tier,top_1m,help-scout,Help Scout,support-chat,603,0.0698,2.63,23.79,42.73,22.98,206.2
+2027-01,rank_tier,top_100k,help-scout,Help Scout,support-chat,363,0.4004,15.08,23.79,42.73,22.98,206.2
+2027-01,rank_tier,top_10k,help-scout,Help Scout,support-chat,5,0.0561,2.11,23.79,42.73,22.98,206.2
+2027-01,rank_tier,all,convertkit,ConvertKit,email-marketing,1550,0.0237,1.0,17.25,45.87,22.8,204.1
+2027-01,rank_tier,top_1m,convertkit,ConvertKit,email-marketing,239,0.0276,1.17,17.25,45.87,22.8,204.1
+2027-01,rank_tier,top_100k,convertkit,ConvertKit,email-marketing,15,0.0165,0.7,17.25,45.87,22.8,204.1
+2027-01,rank_tier,top_10k,convertkit,ConvertKit,email-marketing,1,0.0112,0.47,17.25,45.87,22.8,204.1
+2027-01,rank_tier,all,marketo,Marketo,marketing-crm,938,0.0143,1.0,43.18,69.55,42.61,187.8
+2027-01,rank_tier,top_1m,marketo,Marketo,marketing-crm,290,0.0335,2.34,43.18,69.55,42.61,187.8
+2027-01,rank_tier,top_100k,marketo,Marketo,marketing-crm,99,0.1092,7.61,43.18,69.55,42.61,187.8
+2027-01,rank_tier,top_10k,marketo,Marketo,marketing-crm,44,0.4934,34.4,43.18,69.55,42.61,187.8
+2027-01,rank_tier,top_1k,marketo,Marketo,marketing-crm,8,0.9379,65.39,43.18,69.55,42.61,187.8
+2027-01,rank_tier,all,omnisend,Omnisend,email-marketing,889,0.0136,1.0,19.03,28.27,28.04,280.1
+2027-01,rank_tier,top_1m,omnisend,Omnisend,email-marketing,67,0.0078,0.57,19.03,28.27,28.04,280.1
+2027-01,rank_tier,top_100k,omnisend,Omnisend,email-marketing,5,0.0055,0.41,19.03,28.27,28.04,280.1
+2027-01,rank_tier,all,drift,Drift,live-chat,506,0.0077,1.0,14.51,34.39,19.28,161.2
+2027-01,rank_tier,top_1m,drift,Drift,live-chat,35,0.004,0.52,14.51,34.39,19.28,161.2
+2027-01,rank_tier,top_100k,drift,Drift,live-chat,3,0.0033,0.43,14.51,34.39,19.28,161.2
+2027-01,rank_tier,top_10k,drift,Drift,live-chat,1,0.0112,1.45,14.51,34.39,19.28,161.2
+2027-01,country,AU,klaviyo,Klaviyo,email-marketing,3036,5.39,7.33,81.65,89.23,82.97,
+2027-01,country,AU,hubspot,HubSpot,marketing-crm,1769,3.1406,3.08,28.47,55.01,33.62,
+2027-01,country,AU,mailchimp,Mailchimp,email-marketing,1667,2.9595,2.84,27.83,44.63,24.48,
+2027-01,country,AU,shopify-chat,Shopify Chat,live-chat,792,1.4061,6.63,98.99,100.0,100.0,
+2027-01,country,AU,gorgias,Gorgias,support-chat,275,0.4882,8.44,95.27,99.27,98.55,
+2027-01,country,AU,activecampaign,ActiveCampaign,marketing-crm,266,0.4722,4.06,27.07,39.85,22.18,
+2027-01,country,AU,tawk-to,Tawk.to,live-chat,262,0.4651,1.97,27.1,40.84,24.81,
+2027-01,country,AU,zendesk,Zendesk,support-chat,205,0.3639,3.24,43.9,68.29,40.0,
+2027-01,country,AU,tidio,Tidio,live-chat,172,0.3054,4.01,40.7,54.65,38.95,
+2027-01,country,AU,salesforce,Salesforce,marketing-crm,158,0.2805,4.11,44.94,63.92,48.73,
+2027-01,country,AU,zoho-salesiq,Zoho SalesIQ,live-chat,133,0.2361,3.63,26.32,45.86,19.55,
+2027-01,country,AU,livechat,LiveChat,live-chat,127,0.2255,1.68,21.26,46.46,18.11,
+2027-01,country,AU,intercom,Intercom,support-chat,86,0.1527,1.89,32.94,69.41,25.88,
+2027-01,country,AU,brevo,Brevo,email-marketing,84,0.1491,0.82,20.24,34.52,19.05,
+2027-01,country,AU,help-scout,Help Scout,support-chat,36,0.0639,2.41,47.22,50.0,47.22,
+2027-01,country,AU,freshdesk,Freshdesk,support-chat,36,0.0639,1.97,38.89,63.89,36.11,
+2027-01,country,BR,hubspot,HubSpot,marketing-crm,849,0.9039,0.89,29.86,54.86,42.89,
+2027-01,country,BR,mailchimp,Mailchimp,email-marketing,439,0.4674,0.45,16.86,25.06,28.25,
+2027-01,country,BR,activecampaign,ActiveCampaign,marketing-crm,168,0.1789,1.54,20.83,30.95,30.95,
+2027-01,country,BR,jivochat,JivoChat,live-chat,149,0.1586,3.29,13.42,25.5,22.82,
+2027-01,country,BR,tawk-to,Tawk.to,live-chat,149,0.1586,0.67,14.77,31.54,18.79,
+2027-01,country,BR,zendesk,Zendesk,support-chat,134,0.1427,1.27,18.66,32.09,29.1,
+2027-01,country,BR,chatwoot,Chatwoot,live-chat,106,0.1129,3.86,19.81,36.79,25.47,
+2027-01,country,BR,brevo,Brevo,email-marketing,101,0.1075,0.59,9.9,16.83,37.62,
+2027-01,country,BR,klaviyo,Klaviyo,email-marketing,98,0.1043,0.14,91.84,92.86,93.88,
+2027-01,country,BR,intercom,Intercom,support-chat,49,0.0522,0.65,30.61,63.27,20.41,
+2027-01,country,BR,salesforce,Salesforce,marketing-crm,39,0.0415,0.61,30.77,41.03,84.62,
+2027-01,country,BR,zoho-salesiq,Zoho SalesIQ,live-chat,33,0.0351,0.54,21.21,39.39,36.36,
+2027-01,country,BR,shopify-chat,Shopify Chat,live-chat,32,0.0341,0.16,100.0,100.0,100.0,
+2027-01,country,CA,mailchimp,Mailchimp,email-marketing,2319,3.7214,3.57,19.5,38.01,18.51,
+2027-01,country,CA,hubspot,HubSpot,marketing-crm,1495,2.3991,2.36,26.02,56.47,34.47,
+2027-01,country,CA,klaviyo,Klaviyo,email-marketing,1384,2.221,3.02,80.71,89.16,82.51,
+2027-01,country,CA,shopify-chat,Shopify Chat,live-chat,669,1.0736,5.06,97.91,100.0,100.0,
+2027-01,country,CA,tawk-to,Tawk.to,live-chat,221,0.3546,1.5,21.27,38.46,19.91,
+2027-01,country,CA,tidio,Tidio,live-chat,158,0.2536,3.33,34.81,47.47,33.54,
+2027-01,country,CA,zendesk,Zendesk,support-chat,128,0.2054,1.83,37.5,57.03,36.72,
+2027-01,country,CA,activecampaign,ActiveCampaign,marketing-crm,124,0.199,1.71,22.58,37.9,23.39,
+2027-01,country,CA,zoho-salesiq,Zoho SalesIQ,live-chat,120,0.1926,2.96,28.33,44.17,24.17,
+2027-01,country,CA,salesforce,Salesforce,marketing-crm,113,0.1813,2.65,36.28,59.29,49.56,
+2027-01,country,CA,brevo,Brevo,email-marketing,107,0.1717,0.94,18.69,29.91,18.69,
+2027-01,country,CA,gorgias,Gorgias,support-chat,93,0.1492,2.58,89.25,95.7,93.55,
+2027-01,country,CA,livechat,LiveChat,live-chat,80,0.1284,0.96,31.25,53.75,27.5,
+2027-01,country,CA,intercom,Intercom,support-chat,72,0.1155,1.43,32.39,67.61,28.17,
+2027-01,country,CA,freshdesk,Freshdesk,support-chat,43,0.069,2.13,32.56,53.49,39.53,
+2027-01,country,CA,convertkit,ConvertKit,email-marketing,31,0.0497,2.1,19.35,41.94,32.26,
+2027-01,country,CH,mailchimp,Mailchimp,email-marketing,732,2.4138,2.32,20.77,46.31,13.93,
+2027-01,country,CH,hubspot,HubSpot,marketing-crm,296,0.9761,0.96,25.34,65.88,35.81,
+2027-01,country,CH,klaviyo,Klaviyo,email-marketing,218,0.7189,0.98,82.11,92.2,80.73,
+2027-01,country,CH,brevo,Brevo,email-marketing,154,0.5078,2.79,22.08,55.19,9.74,
+2027-01,country,CH,shopify-chat,Shopify Chat,live-chat,62,0.2044,0.96,98.39,100.0,100.0,
+2027-01,country,CH,tawk-to,Tawk.to,live-chat,53,0.1748,0.74,16.98,39.62,9.43,
+2027-01,country,CH,activecampaign,ActiveCampaign,marketing-crm,42,0.1385,1.19,16.67,40.48,16.67,
+2027-01,country,CH,salesforce,Salesforce,marketing-crm,30,0.0989,1.45,23.33,63.33,70.0,
+2027-01,country,CZ,mailchimp,Mailchimp,email-marketing,263,0.7477,0.72,17.11,31.56,21.67,
+2027-01,country,CZ,klaviyo,Klaviyo,email-marketing,101,0.2871,0.39,70.3,72.28,69.31,
+2027-01,country,CZ,tawk-to,Tawk.to,live-chat,72,0.2047,0.87,18.06,23.61,15.28,
+2027-01,country,CZ,hubspot,HubSpot,marketing-crm,61,0.1734,0.17,24.59,59.02,21.31,
+2027-01,country,CZ,shopify-chat,Shopify Chat,live-chat,31,0.0881,0.42,100.0,100.0,100.0,
+2027-01,country,DE,klaviyo,Klaviyo,email-marketing,1986,1.0903,1.48,87.81,92.3,86.76,
+2027-01,country,DE,hubspot,HubSpot,marketing-crm,1684,0.9245,0.91,31.11,65.97,39.32,
+2027-01,country,DE,mailchimp,Mailchimp,email-marketing,1261,0.6923,0.66,21.98,40.79,16.19,
+2027-01,country,DE,brevo,Brevo,email-marketing,1044,0.5732,3.15,20.59,37.26,12.93,
+2027-01,country,DE,shopify-chat,Shopify Chat,live-chat,529,0.2904,1.37,100.0,100.0,100.0,
+2027-01,country,DE,activecampaign,ActiveCampaign,marketing-crm,201,0.1104,0.95,20.4,41.29,16.92,
+2027-01,country,DE,tawk-to,Tawk.to,live-chat,177,0.0972,0.41,21.02,35.8,11.36,
+2027-01,country,DE,tidio,Tidio,live-chat,152,0.0834,1.1,32.24,47.37,25.0,
+2027-01,country,DE,zendesk,Zendesk,support-chat,141,0.0774,0.69,37.59,60.28,33.33,
+2027-01,country,DE,gorgias,Gorgias,support-chat,129,0.0708,1.22,95.35,99.22,99.22,
+2027-01,country,DE,salesforce,Salesforce,marketing-crm,124,0.0681,1.0,26.61,42.74,66.13,
+2027-01,country,DE,intercom,Intercom,support-chat,99,0.0544,0.67,29.59,61.22,24.49,
+2027-01,country,DE,chatwoot,Chatwoot,live-chat,63,0.0346,1.18,33.33,53.97,22.22,
+2027-01,country,DE,livechat,LiveChat,live-chat,52,0.0285,0.21,41.18,50.98,39.22,
+2027-01,country,DE,freshdesk,Freshdesk,support-chat,47,0.0258,0.8,36.17,53.19,25.53,
+2027-01,country,DE,zoho-salesiq,Zoho SalesIQ,live-chat,38,0.0209,0.32,31.58,55.26,21.05,
+2027-01,country,DE,omnisend,Omnisend,email-marketing,36,0.0198,1.45,38.89,50.0,22.22,
+2027-01,country,DE,jivochat,JivoChat,live-chat,31,0.017,0.35,16.13,35.48,6.45,
+2027-01,country,DE,help-scout,Help Scout,support-chat,30,0.0165,0.62,33.33,53.33,26.67,
+2027-01,country,ES,mailchimp,Mailchimp,email-marketing,1167,1.8515,1.78,12.44,23.24,13.12,
+2027-01,country,ES,hubspot,HubSpot,marketing-crm,757,1.201,1.18,24.14,47.88,27.32,
+2027-01,country,ES,klaviyo,Klaviyo,email-marketing,581,0.9218,1.25,74.01,79.69,75.04,
+2027-01,country,ES,brevo,Brevo,email-marketing,492,0.7806,4.28,14.23,28.66,14.84,
+2027-01,country,ES,activecampaign,ActiveCampaign,marketing-crm,178,0.2824,2.43,16.85,30.9,17.98,
+2027-01,country,ES,shopify-chat,Shopify Chat,live-chat,126,0.1999,0.94,99.21,100.0,100.0,
+2027-01,country,ES,tawk-to,Tawk.to,live-chat,107,0.1698,0.72,12.15,27.1,13.08,
+2027-01,country,ES,salesforce,Salesforce,marketing-crm,100,0.1587,2.32,29.0,48.0,68.0,
+2027-01,country,ES,zendesk,Zendesk,support-chat,87,0.138,1.23,31.03,45.98,29.89,
+2027-01,country,ES,tidio,Tidio,live-chat,76,0.1206,1.58,15.79,30.26,15.79,
+2027-01,country,ES,zoho-salesiq,Zoho SalesIQ,live-chat,58,0.092,1.42,18.97,27.59,12.07,
+2027-01,country,ES,gorgias,Gorgias,support-chat,30,0.0476,0.82,100.0,100.0,100.0,
+2027-01,country,FR,brevo,Brevo,email-marketing,2527,1.9737,10.83,19.23,34.15,16.15,
+2027-01,country,FR,hubspot,HubSpot,marketing-crm,1710,1.3356,1.31,30.04,61.36,34.84,
+2027-01,country,FR,klaviyo,Klaviyo,email-marketing,1506,1.1763,1.6,82.47,87.52,82.8,
+2027-01,country,FR,mailchimp,Mailchimp,email-marketing,1114,0.8701,0.84,17.32,33.66,16.7,
+2027-01,country,FR,shopify-chat,Shopify Chat,live-chat,440,0.3437,1.62,100.0,100.0,100.0,
+2027-01,country,FR,tawk-to,Tawk.to,live-chat,210,0.164,0.7,21.9,40.48,17.14,
+2027-01,country,FR,zendesk,Zendesk,support-chat,193,0.1507,1.34,29.17,47.92,29.69,
+2027-01,country,FR,tidio,Tidio,live-chat,160,0.125,1.64,28.13,46.88,27.5,
+2027-01,country,FR,activecampaign,ActiveCampaign,marketing-crm,139,0.1086,0.93,22.3,31.65,18.71,
+2027-01,country,FR,salesforce,Salesforce,marketing-crm,129,0.1008,1.48,31.78,47.29,65.89,
+2027-01,country,FR,gorgias,Gorgias,support-chat,118,0.0922,1.59,94.92,98.31,97.46,
+2027-01,country,FR,intercom,Intercom,support-chat,105,0.082,1.01,35.24,63.81,30.48,
+2027-01,country,FR,zoho-salesiq,Zoho SalesIQ,live-chat,79,0.0617,0.95,29.11,43.04,31.65,
+2027-01,country,FR,freshdesk,Freshdesk,support-chat,34,0.0266,0.82,23.53,41.18,14.71,
+2027-01,country,GB,mailchimp,Mailchimp,email-marketing,4784,3.3461,3.21,21.03,39.37,20.17,
+2027-01,country,GB,klaviyo,Klaviyo,email-marketing,4054,2.8355,3.86,81.11,89.27,81.6,
+2027-01,country,GB,hubspot,HubSpot,marketing-crm,3817,2.6697,2.62,31.56,62.38,40.27,
+2027-01,country,GB,shopify-chat,Shopify Chat,live-chat,1123,0.7855,3.7,99.29,100.0,100.0,
+2027-01,country,GB,tawk-to,Tawk.to,live-chat,732,0.512,2.17,23.09,38.93,23.77,
+2027-01,country,GB,brevo,Brevo,email-marketing,466,0.3259,1.79,20.86,35.27,20.43,
+2027-01,country,GB,zendesk,Zendesk,support-chat,385,0.2693,2.4,33.07,56.25,29.43,
+2027-01,country,GB,gorgias,Gorgias,support-chat,346,0.242,4.18,95.09,99.13,95.09,
+2027-01,country,GB,tidio,Tidio,live-chat,311,0.2175,2.86,36.98,51.13,35.69,
+2027-01,country,GB,activecampaign,ActiveCampaign,marketing-crm,263,0.1839,1.58,17.11,36.5,17.87,
+2027-01,country,GB,intercom,Intercom,support-chat,218,0.1525,1.89,33.8,65.74,29.17,
+2027-01,country,GB,salesforce,Salesforce,marketing-crm,214,0.1497,2.19,34.58,53.74,51.87,
+2027-01,country,GB,livechat,LiveChat,live-chat,210,0.1469,1.09,22.38,50.95,17.62,
+2027-01,country,GB,zoho-salesiq,Zoho SalesIQ,live-chat,196,0.1371,2.11,21.43,41.84,19.39,
+2027-01,country,GB,freshdesk,Freshdesk,support-chat,107,0.0748,2.31,30.84,48.6,31.78,
+2027-01,country,GB,help-scout,Help Scout,support-chat,82,0.0574,2.16,43.21,51.85,41.98,
+2027-01,country,GB,convertkit,ConvertKit,email-marketing,68,0.0476,2.01,23.53,51.47,19.12,
+2027-01,country,GB,omnisend,Omnisend,email-marketing,66,0.0462,3.4,30.3,36.36,19.7,
+2027-01,country,GB,chatwoot,Chatwoot,live-chat,46,0.0322,1.1,22.22,51.11,17.78,
+2027-01,country,GB,jivochat,JivoChat,live-chat,38,0.0266,0.55,10.53,31.58,15.79,
+2027-01,country,ID,livechat,LiveChat,live-chat,1809,2.3246,17.3,18.19,33.89,12.87,
+2027-01,country,ID,tawk-to,Tawk.to,live-chat,765,0.983,4.17,37.65,58.3,6.67,
+2027-01,country,ID,hubspot,HubSpot,marketing-crm,235,0.302,0.3,25.64,56.41,28.63,
+2027-01,country,ID,zendesk,Zendesk,support-chat,213,0.2737,2.44,10.85,25.47,17.45,
+2027-01,country,ID,mailchimp,Mailchimp,email-marketing,211,0.2711,0.26,11.43,24.76,18.1,
+2027-01,country,ID,klaviyo,Klaviyo,email-marketing,116,0.1491,0.2,29.31,44.83,35.34,
+2027-01,country,ID,chatwoot,Chatwoot,live-chat,73,0.0938,3.21,10.96,19.18,10.96,
+2027-01,country,ID,tidio,Tidio,live-chat,36,0.0463,0.61,13.89,36.11,13.89,
+2027-01,country,ID,shopify-chat,Shopify Chat,live-chat,32,0.0411,0.19,96.88,96.88,96.88,
+2027-01,country,IN,hubspot,HubSpot,marketing-crm,1834,1.5133,1.49,37.18,64.79,47.07,
+2027-01,country,IN,tawk-to,Tawk.to,live-chat,999,0.8243,3.5,15.22,21.22,27.83,
+2027-01,country,IN,mailchimp,Mailchimp,email-marketing,617,0.5091,0.49,18.96,33.87,29.82,
+2027-01,country,IN,zoho-salesiq,Zoho SalesIQ,live-chat,455,0.3754,5.78,25.27,40.88,34.07,
+2027-01,country,IN,shopify-chat,Shopify Chat,live-chat,295,0.2434,1.15,99.32,100.0,100.0,
+2027-01,country,IN,freshdesk,Freshdesk,support-chat,262,0.2162,6.67,4.2,8.4,5.73,
+2027-01,country,IN,klaviyo,Klaviyo,email-marketing,228,0.1881,0.26,79.74,85.46,83.7,
+2027-01,country,IN,tidio,Tidio,live-chat,168,0.1386,1.82,25.0,35.12,40.48,
+2027-01,country,IN,brevo,Brevo,email-marketing,150,0.1238,0.68,17.33,27.33,39.33,
+2027-01,country,IN,zendesk,Zendesk,support-chat,126,0.104,0.93,24.6,41.27,29.37,
+2027-01,country,IN,intercom,Intercom,support-chat,110,0.0908,1.12,33.94,64.22,32.11,
+2027-01,country,IN,salesforce,Salesforce,marketing-crm,78,0.0644,0.94,42.86,61.04,62.34,
+2027-01,country,IN,chatwoot,Chatwoot,live-chat,66,0.0545,1.86,24.62,41.54,27.69,
+2027-01,country,IN,activecampaign,ActiveCampaign,marketing-crm,58,0.0479,0.41,37.93,62.07,27.59,
+2027-01,country,IN,jivochat,JivoChat,live-chat,49,0.0404,0.84,20.41,28.57,28.57,
+2027-01,country,IN,livechat,LiveChat,live-chat,44,0.0363,0.27,23.26,44.19,25.58,
+2027-01,country,IT,mailchimp,Mailchimp,email-marketing,1016,1.62,1.56,13.48,26.08,14.76,
+2027-01,country,IT,brevo,Brevo,email-marketing,698,1.1129,6.11,12.03,24.93,13.04,
+2027-01,country,IT,hubspot,HubSpot,marketing-crm,621,0.9902,0.97,22.74,47.74,29.35,
+2027-01,country,IT,klaviyo,Klaviyo,email-marketing,593,0.9455,1.29,79.26,84.32,79.76,
+2027-01,country,IT,shopify-chat,Shopify Chat,live-chat,223,0.3556,1.68,100.0,100.0,100.0,
+2027-01,country,IT,activecampaign,ActiveCampaign,marketing-crm,152,0.2424,2.08,14.47,25.0,13.82,
+2027-01,country,IT,tawk-to,Tawk.to,live-chat,142,0.2264,0.96,14.79,30.28,9.15,
+2027-01,country,IT,zendesk,Zendesk,support-chat,114,0.1818,1.62,27.19,44.74,26.32,
+2027-01,country,IT,salesforce,Salesforce,marketing-crm,110,0.1754,2.57,27.27,35.45,70.91,
+2027-01,country,IT,tidio,Tidio,live-chat,79,0.126,1.66,18.99,35.44,20.25,
+2027-01,country,IT,zoho-salesiq,Zoho SalesIQ,live-chat,37,0.059,0.91,2.7,27.03,5.41,
+2027-01,country,IT,gorgias,Gorgias,support-chat,36,0.0574,0.99,94.44,97.22,97.22,
+2027-01,country,JP,hubspot,HubSpot,marketing-crm,1231,0.6903,0.68,13.85,36.67,29.58,
+2027-01,country,JP,salesforce,Salesforce,marketing-crm,441,0.2473,3.62,12.93,28.12,18.59,
+2027-01,country,JP,klaviyo,Klaviyo,email-marketing,276,0.1548,0.21,93.48,96.74,93.48,
+2027-01,country,JP,shopify-chat,Shopify Chat,live-chat,211,0.1183,0.56,100.0,100.0,100.0,
+2027-01,country,JP,mailchimp,Mailchimp,email-marketing,178,0.0998,0.1,17.51,30.51,17.51,
+2027-01,country,JP,zoho-salesiq,Zoho SalesIQ,live-chat,137,0.0768,1.18,11.68,16.79,5.84,
+2027-01,country,JP,zendesk,Zendesk,support-chat,67,0.0376,0.33,19.4,50.75,14.93,
+2027-01,country,JP,marketo,Marketo,marketing-crm,45,0.0252,1.76,11.11,35.56,8.89,
+2027-01,country,KR,hubspot,HubSpot,marketing-crm,53,0.2201,0.22,26.42,62.26,33.96,
+2027-01,country,NL,mailchimp,Mailchimp,email-marketing,1622,2.3772,2.28,21.39,43.46,14.43,
+2027-01,country,NL,klaviyo,Klaviyo,email-marketing,1011,1.4817,2.02,74.38,81.01,71.32,
+2027-01,country,NL,hubspot,HubSpot,marketing-crm,881,1.2912,1.27,33.03,64.93,41.77,
+2027-01,country,NL,activecampaign,ActiveCampaign,marketing-crm,537,0.787,6.76,22.53,39.11,12.66,
+2027-01,country,NL,brevo,Brevo,email-marketing,244,0.3576,1.96,19.67,34.02,12.7,
+2027-01,country,NL,tawk-to,Tawk.to,live-chat,239,0.3503,1.49,27.62,49.79,20.08,
+2027-01,country,NL,shopify-chat,Shopify Chat,live-chat,218,0.3195,1.51,100.0,100.0,100.0,
+2027-01,country,NL,zendesk,Zendesk,support-chat,123,0.1803,1.6,34.96,60.16,25.2,
+2027-01,country,NL,tidio,Tidio,live-chat,77,0.1129,1.48,33.77,49.35,20.78,
+2027-01,country,NL,salesforce,Salesforce,marketing-crm,54,0.0791,1.16,44.44,59.26,81.48,
+2027-01,country,NL,intercom,Intercom,support-chat,51,0.0747,0.92,43.14,62.75,33.33,
+2027-01,country,NL,gorgias,Gorgias,support-chat,45,0.066,1.14,91.11,95.56,95.56,
+2027-01,country,NL,livechat,LiveChat,live-chat,39,0.0572,0.43,30.77,56.41,28.21,
+2027-01,country,NL,zoho-salesiq,Zoho SalesIQ,live-chat,32,0.0469,0.72,37.5,53.13,25.0,
+2027-01,country,PL,hubspot,HubSpot,marketing-crm,252,0.5704,0.56,22.22,48.02,32.14,
+2027-01,country,PL,klaviyo,Klaviyo,email-marketing,212,0.4798,0.65,69.34,74.53,67.45,
+2027-01,country,PL,mailchimp,Mailchimp,email-marketing,154,0.3486,0.33,14.94,23.38,15.58,
+2027-01,country,PL,tawk-to,Tawk.to,live-chat,133,0.301,1.28,12.78,22.56,10.53,
+2027-01,country,PL,tidio,Tidio,live-chat,68,0.1539,2.02,11.76,26.47,13.24,
+2027-01,country,PL,brevo,Brevo,email-marketing,63,0.1426,0.78,19.05,33.33,7.94,
+2027-01,country,PL,shopify-chat,Shopify Chat,live-chat,51,0.1154,0.54,100.0,100.0,100.0,
+2027-01,country,PL,livechat,LiveChat,live-chat,47,0.1064,0.79,10.87,28.26,17.39,
+2027-01,country,PL,activecampaign,ActiveCampaign,marketing-crm,31,0.0702,0.6,12.9,12.9,6.45,
+2027-01,country,PL,intercom,Intercom,support-chat,30,0.0679,0.84,50.0,63.33,20.0,
+2027-01,country,RU,jivochat,JivoChat,live-chat,1128,1.5669,32.53,7.71,28.19,11.26,
+2027-01,country,RU,mailchimp,Mailchimp,email-marketing,119,0.1653,0.16,6.72,31.93,10.92,
+2027-01,country,RU,livechat,LiveChat,live-chat,83,0.1153,0.86,8.43,26.51,16.87,
+2027-01,country,RU,chatwoot,Chatwoot,live-chat,83,0.1153,3.94,21.95,34.15,19.51,
+2027-01,country,SE,mailchimp,Mailchimp,email-marketing,631,2.3828,2.29,12.06,26.98,15.56,
+2027-01,country,SE,klaviyo,Klaviyo,email-marketing,385,1.4539,1.98,73.51,82.08,71.95,
+2027-01,country,SE,hubspot,HubSpot,marketing-crm,368,1.3897,1.36,22.01,65.49,43.75,
+2027-01,country,SE,shopify-chat,Shopify Chat,live-chat,83,0.3134,1.48,100.0,100.0,100.0,
+2027-01,country,SE,tawk-to,Tawk.to,live-chat,79,0.2983,1.27,24.05,46.84,30.38,
+2027-01,country,SE,zendesk,Zendesk,support-chat,68,0.2568,2.29,41.18,55.88,36.76,
+2027-01,country,SE,brevo,Brevo,email-marketing,56,0.2115,1.16,12.5,23.21,14.29,
+2027-01,country,SE,tidio,Tidio,live-chat,53,0.2001,2.63,26.42,28.3,20.75,
+2027-01,country,SE,intercom,Intercom,support-chat,52,0.1964,2.43,21.15,51.92,23.08,
+2027-01,country,SE,salesforce,Salesforce,marketing-crm,35,0.1322,1.93,28.57,57.14,65.71,
+2027-01,country,SE,activecampaign,ActiveCampaign,marketing-crm,33,0.1246,1.07,6.06,15.15,9.09,
+2027-01,country,TR,tawk-to,Tawk.to,live-chat,121,0.4006,1.7,23.14,34.71,17.36,
+2027-01,country,TR,mailchimp,Mailchimp,email-marketing,92,0.3046,0.29,14.13,19.57,15.22,
+2027-01,country,TR,hubspot,HubSpot,marketing-crm,91,0.3012,0.3,30.0,60.0,41.11,
+2027-01,country,TR,jivochat,JivoChat,live-chat,71,0.235,4.88,18.31,30.99,30.99,
+2027-01,country,TR,klaviyo,Klaviyo,email-marketing,39,0.1291,0.18,87.18,94.87,87.18,
+2027-01,country,TR,shopify-chat,Shopify Chat,live-chat,35,0.1159,0.55,100.0,100.0,100.0,
+2027-01,country,US,klaviyo,Klaviyo,email-marketing,15699,4.5441,6.18,82.11,92.42,85.5,
+2027-01,country,US,hubspot,HubSpot,marketing-crm,10328,2.9894,2.94,29.3,64.83,43.95,
+2027-01,country,US,mailchimp,Mailchimp,email-marketing,7112,2.0586,1.98,23.81,47.71,25.06,
+2027-01,country,US,shopify-chat,Shopify Chat,live-chat,3419,0.9896,4.66,98.8,99.97,99.97,
+2027-01,country,US,gorgias,Gorgias,support-chat,1754,0.5077,8.77,89.85,99.03,95.44,
+2027-01,country,US,zendesk,Zendesk,support-chat,1107,0.3204,2.85,41.79,63.59,42.34,
+2027-01,country,US,salesforce,Salesforce,marketing-crm,786,0.2275,3.33,30.32,53.5,52.87,
+2027-01,country,US,activecampaign,ActiveCampaign,marketing-crm,678,0.1962,1.69,22.77,36.9,22.17,
+2027-01,country,US,tawk-to,Tawk.to,live-chat,641,0.1855,0.79,24.22,48.59,25.31,
+2027-01,country,US,tidio,Tidio,live-chat,594,0.1719,2.26,45.29,64.98,47.64,
+2027-01,country,US,intercom,Intercom,support-chat,528,0.1528,1.89,29.46,61.12,27.86,
+2027-01,country,US,brevo,Brevo,email-marketing,413,0.1195,0.66,21.84,34.95,26.94,
+2027-01,country,US,livechat,LiveChat,live-chat,377,0.1091,0.81,21.93,57.49,22.19,
+2027-01,country,US,zoho-salesiq,Zoho SalesIQ,live-chat,376,0.1088,1.68,30.32,52.93,31.12,
+2027-01,country,US,help-scout,Help Scout,support-chat,297,0.086,3.24,29.83,58.98,32.54,
+2027-01,country,US,convertkit,ConvertKit,email-marketing,261,0.0755,3.19,31.66,50.19,48.26,
+2027-01,country,US,freshdesk,Freshdesk,support-chat,207,0.0599,1.85,36.76,57.84,38.73,
+2027-01,country,US,marketo,Marketo,marketing-crm,152,0.044,3.07,47.06,76.47,50.98,
+2027-01,country,US,omnisend,Omnisend,email-marketing,133,0.0385,2.83,21.8,33.83,20.3,
+2027-01,country,US,chatwoot,Chatwoot,live-chat,110,0.0318,1.09,32.73,61.82,31.82,
+2027-01,country,US,jivochat,JivoChat,live-chat,57,0.0165,0.34,17.54,52.63,17.54,
+2027-01,country,US,drift,Drift,live-chat,39,0.0113,1.46,16.67,47.22,25.0,
