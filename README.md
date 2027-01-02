@@ -18,7 +18,7 @@ Open, reproducible Apache Parquet (ZSTD), CSV (UTF-8, CWE-1236 formula-safe), an
 duckdb -c "SELECT tld, ranked_domains, security_maturity_index, nextjs_pct, wordpress_pct FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet') WHERE tld IN ('sg','gov','ai','edu','io','dev','com','xyz') ORDER BY security_maturity_index DESC;"
 ```
 
-### State of the Live Web (`2027-01`) — 4-Pillar Empirical Showcase
+### State of the Live Web (`2027-01`) — 6-Chart Empirical Showcase (40 Datasets · 13 Notebooks)
 
 > Reproduced directly from our **40 CC BY 4.0 Parquet datasets** in Flagship Master Notebook 11 ([Kaggle Public](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) · [Open in Colab](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb)) · Full machine-readable manifest: [`2027-01/CATALOG.json`](2027-01/CATALOG.json) · [`2027-01/DATA_DICTIONARY.md`](2027-01/DATA_DICTIONARY.md).
 
@@ -30,6 +30,10 @@ duckdb -c "SELECT tld, ranked_domains, security_maturity_index, nextjs_pct, word
   <tr>
     <td><img alt="Pillar 3: 201-Country Internet Protocol Modernization (IPv6, HTTP/3, DNSSEC, DMARC)" src="charts/2027-01/03-global-protocol-modernization-201-countries.png" width="100%" /><br/><sub><b>Pillar 3 (`7M+` Protocols · 201 Countries):</b> Top-10 nations lead global baseline by <code>+29.9pp</code> DMARC &amp; <code>+28.3pp</code> DNSSEC (<code>NL 50.0</code>, <code>SG 42.3</code>, <code>DK 67.7%</code> DNSSEC).</sub></td>
     <td><img alt="Pillar 4: 4.37M+ AI Governance Cliff &amp; Training-vs-Search Crawler Blocking" src="charts/2027-01/04-ai-crawler-blocking-by-tier-and-industry.png" width="100%" /><br/><sub><b>Pillar 4 (`4.37M+` AI Economy · 102 Industries):</b> <code>3.0x</code> Top-1K GPTBot cliff (<code>30.8%</code> vs <code>10.2%</code>) &amp; Training-vs-Search split (<code>Gaming +18.5pp</code>, <code>Daily News +18.4pp</code>).</sub></td>
+  </tr>
+  <tr>
+    <td><img alt="Wave 13: CMS/Headless CrUX CWV &amp; Cloud IaaS IPv6 Readiness Across 9.0M+ Sites" src="charts/2027-01/05-cms-and-cloud-paas-9m.png" width="100%" /><br/><sub><b>Wave 13 (`9.0M+` CMS &amp; Cloud IaaS):</b> Real CrUX CWV (<code>Astro 80.4%</code> Desktop, <code>WordPress 57.3%</code> Mobile) &amp; Hyperscaler IPv6 Divide (<code>Cloudflare 81.0%</code> vs <code>AWS 9.1%</code>, <code>GCP 4.8%</code>).</sub></td>
+    <td><img alt="Wave 13: Email MX DMARC Enforcement (7.83M DNS) &amp; Schema.org Adoption (8.51M Sites)" src="charts/2027-01/06-email-mx-dmarc-and-schema-org-9m.png" width="100%" /><br/><sub><b>Wave 13 (`7.83M` Email MX &amp; `8.51M` Schema.org):</b> <code>M365 70.9%</code> vs <code>Google Workspace 56.1%</code> dual SPF+DMARC (<code>+14.8pp</code>) &amp; <code>30.16%</code> JSON-LD web coverage (<code>WebSite 82.3%</code>, <code>Organization 65.2%</code>).</sub></td>
   </tr>
 </table>
 
