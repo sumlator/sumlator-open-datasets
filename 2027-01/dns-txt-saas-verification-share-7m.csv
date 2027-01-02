@@ -1,0 +1,220 @@
+slug,name,count,share_pct,top10k_count,top100k_count,top1m_count,sample_domains
+google-search-console,Google Search Console,1747477,21.98,6625,59388,407645,google.com; facebook.com; youtube.com; apple.com; microsoft.com
+microsoft-365,Microsoft 365,1004393,12.63,3894,35415,217950,google.com; microsoft.com; instagram.com; googleapis.com; github.com
+google-workspace,Google Workspace,555316,6.99,2627,21386,135508,google.com; microsoft.com; x.com; tiktok.com; spotify.com
+brevo,Brevo,170246,2.14,394,3862,34874,amazon.com; harvard.edu; intuit.com; un.org; amplitude.com
+meta-business,Meta Business,170096,2.14,2072,15008,68193,google.com; facebook.com; youtube.com; apple.com; microsoft.com
+apple-business,Apple Business,158849,2,2072,14408,56648,google.com; apple.com; linkedin.com; github.com; amazon.com
+mailchimp,Mailchimp,127241,1.6,751,6786,38804,github.com; spotify.com; zoom.us; wordpress.com; netflix.com
+amazon-ses,Amazon SES,106715,1.34,1389,10268,45921,amazon.com; vimeo.com; zoom.us; wordpress.com; netflix.com
+anthropic,Anthropic,104685,1.32,1705,10907,40433,microsoft.com; github.com; pinterest.com; vimeo.com; spotify.com
+godaddy-email,GoDaddy Email,97637,1.23,52,442,10083,hugedomains.com; afternic.com; inner-active.mobi; matomo.org; secureserver.net
+sendgrid,SendGrid,96978,1.22,628,5622,30948,github.com; wordpress.com; shopify.com; tumblr.com; creativecommons.org
+globalsign,GlobalSign,89889,1.13,1482,9281,36948,vimeo.com; yahoo.com; adobe.com; europa.eu; shopify.com
+mailgun,Mailgun,86588,1.09,355,3605,26176,bit.ly; unsplash.com; imgur.com; amplitude.com; uber.com
+hubspot,HubSpot,83789,1.05,645,6984,34960,facebook.com; microsoft.com; tiktok.com; vimeo.com; spotify.com
+atlassian,Atlassian,79263,1,2315,13260,39003,google.com; apple.com; microsoft.com; linkedin.com; github.com
+cloudflare-email,Cloudflare Email,77530,0.98,82,1172,19388,chatgpt.com; unpkg.com; browserleaks.org; wpastra.com; loopme.me
+klaviyo,Klaviyo,63908,0.8,158,1800,24383,tiktok.com; netflix.com; shopify.com; nytimes.com; nature.com
+mandrill,Mandrill,57890,0.73,411,3821,20586,soundcloud.com; tinyurl.com; fontawesome.com; nature.com; issuu.com
+openai,OpenAI,52946,0.67,1218,6368,20587,microsoft.com; github.com; pinterest.com; vimeo.com; spotify.com
+mailjet,Mailjet,52765,0.66,154,1911,14164,harvard.edu; spartancomposites.com; berkeley.edu; huggingface.co; smartadserver.com
+mailchannels,MailChannels,52126,0.66,26,441,5809,kargo.com; faphouse.com; webs.com; wpenginepowered.com; homes.com
+zoho,Zoho,50188,0.63,177,1714,12724,vimeo.com; doi.org; sagepub.com; kaspersky.com; ieee.org
+salesforce,Salesforce,44961,0.57,990,6803,21295,github.com; amazon.com; x.com; pinterest.com; spotify.com
+mailerlite,MailerLite,43347,0.55,93,820,7430,umich.edu; yale.edu; fortune.com; judge.me; ucl.ac.uk
+zendesk,Zendesk,42305,0.53,877,5645,22770,github.com; tiktok.com; vimeo.com; wordpress.com; gravatar.com
+yandex-webmaster,Yandex Webmaster,35079,0.44,261,1957,11813,wikipedia.org; pinterest.com; bit.ly; dzen.ru; vk.com
+mimecast,Mimecast,28041,0.35,165,1934,9377,statista.com; techcrunch.com; surveymonkey.com; steamcommunity.com; spartancomposites.com
+adobe,Adobe,26859,0.34,1294,5877,14420,apple.com; instagram.com; github.com; x.com; whatsapp.com
+knowbe4,KnowBe4,25756,0.32,263,2157,8906,zoom.us; washingtonpost.com; weather.com; techcrunch.com; cambridge.org
+proofpoint,Proofpoint,25090,0.32,216,1550,7057,springer.com; nature.com; washingtonpost.com; scorecardresearch.com; npr.org
+zoom,Zoom,24804,0.31,729,4436,12591,facebook.com; microsoft.com; amazon.com; pinterest.com; office.com
+salesforce-pardot,Salesforce Pardot,24009,0.3,459,3258,10719,amazon.com; vimeo.com; zoom.us; paypal.com; theguardian.com
+docusign,DocuSign,23745,0.3,1116,5448,13413,google.com; microsoft.com; linkedin.com; github.com; pinterest.com
+pinterest,Pinterest,21873,0.28,127,1096,7354,tiktok.com; canva.com; sagepub.com; shop.app; alibaba.com
+stripe,Stripe,19686,0.25,594,2495,8175,github.com; amazon.com; x.com; vimeo.com; adobe.com
+ahrefs,Ahrefs,18644,0.23,181,1453,6356,intuit.com; canva.com; cbsnews.com; telegraph.co.uk; dailymail.co.uk
+cisco,Cisco,18079,0.23,593,3434,9846,google.com; apple.com; amazon.com; adobe.com; nih.gov
+rackspace-email,Rackspace Email,17345,0.22,24,300,2721,ip-api.com; cargocollective.com; gtranslate.net; olx.com.br; webs.com
+cisco-webex,Cisco Webex,17278,0.22,591,3279,9498,google.com; apple.com; amazon.com; adobe.com; nih.gov
+shopify,Shopify,16911,0.21,134,1131,7227,github.com; x.com; epicgames.com; springer.com; nature.com
+barracuda,Barracuda,15954,0.2,14,347,3322,louvre.fr; nv.gov; tvsquared.com; abercrombie.com; psychiatry.org
+dreamhost,DreamHost,15928,0.2,3,78,1579,dreamhost.com; marketwiselyllc.com; ashleydylanbooks.com; dream.io; learncbse.in
+zoho-campaigns,Zoho Campaigns,15350,0.19,28,389,3381,zoho.com; zohopublic.com; vnexpress.net; ilfattoquotidiano.it; okdiario.com
+proton-mail,Proton Mail,13779,0.17,71,461,2637,reddit.com; shopify.com; soundcloud.com; unesco.org; tripadvisor.com
+hornetsecurity,Hornetsecurity,12969,0.16,9,208,1930,anydesk.com; focus.de; heise.de; tagesspiegel.de; pandasecurity.com
+campaign-monitor,Campaign Monitor,12453,0.16,43,539,3580,euronews.com; intercom.io; coinmarketcap.com; adthrive.com; southwest.com
+miro,Miro,12391,0.16,745,3706,8013,apple.com; linkedin.com; github.com; pinterest.com; adobe.com
+have-i-been-pwned,Have I Been Pwned,12086,0.15,193,1368,4867,spotify.com; yandex.ru; openai.com; tinyurl.com; ebay.com
+1password,1Password,11906,0.15,267,1593,5225,microsoft.com; pinterest.com; netflix.com; nytimes.com; wikimedia.org
+slack,Slack,11764,0.15,398,2109,5988,instagram.com; x.com; whatsapp.com; zoom.us; bit.ly
+fastmail,Fastmail,10970,0.14,30,302,2080,plex.tv; videolan.org; urbandictionary.com; emojipedia.org; whatwg.org
+canva,Canva,10412,0.13,459,2004,5136,amazon.com; pinterest.com; vimeo.com; zoom.us; netflix.com
+zoho-mail,Zoho Mail,10258,0.13,33,412,3012,zoho.com; shorturl.at; fliphtml5.com; archiveofourown.org; datadome.co
+box,Box,10212,0.13,353,1717,4603,amazon.com; whatsapp.com; vimeo.com; mozilla.org; zoom.us
+titan-email,Titan Email,9850,0.12,11,59,1097,zebawy.com; telecombts.com; oneboxing.com.br; basolnakliye.com; endtimespest.com.sg
+constant-contact,Constant Contact,9778,0.12,19,305,2461,aboutads.info; clevelandclinic.org; constantcontact.com; hostgator.com; eia.gov
+yahoo,Yahoo,9005,0.11,341,1631,5139,apple.com; spotify.com; wordpress.com; reddit.com; shopify.com
+bluehost,Bluehost,8919,0.11,3,26,558,bluehost.com; blogs.com; hopeforusnow.com; radio.net; currentaffairs.org
+postmark,Postmark,8646,0.11,71,587,3105,addtoany.com; itch.io; adjust.com; coursera.org; judge.me
+smartsheet,Smartsheet,8391,0.11,405,1975,4726,vimeo.com; zoom.us; netflix.com; openai.com; f5.com
+zoho-zeptomail,Zoho ZeptoMail,8257,0.1,17,304,2380,shorturl.at; reverbnation.com; runsignup.com; zomato.com; triunfobet.com
+firebase,Firebase,8204,0.1,66,488,3245,ampproject.org; pewresearch.org; pixiv.net; lovable.dev; crazygames.com
+namecheap-private-email,Namecheap Private Email,8016,0.1,7,147,1747,ourworldindata.org; indoav.com; arionplay.com; widgetable.net; namecheaphosting.com
+sparkpost,SparkPost,7850,0.1,49,508,2792,azure.com; weebly.com; issuu.com; britannica.com; dropcatch.com
+autodesk,Autodesk,7720,0.1,224,1076,3308,amazon.com; zoom.us; shopify.com; openai.com; squarespace.com
+cursor,Cursor,7567,0.1,585,2282,4921,github.com; pinterest.com; spotify.com; reddit.com; dropbox.com
+jamf,Jamf,7440,0.09,797,2929,5338,github.com; vimeo.com; spotify.com; netflix.com; reddit.com
+twilio,Twilio,6841,0.09,210,1049,3235,pinterest.com; reddit.com; shopify.com; openai.com; squarespace.com
+sendpulse,SendPulse,6696,0.08,29,265,2412,adweek.com; haberler.com; sondakika.com; nzz.ch; nz.ua
+smtp2go,SMTP2GO,6542,0.08,9,150,1389,fox.com; aparat.com; q2.com; aia.com.au; icons8.com
+mailersend,MailerSend,6423,0.08,7,247,2279,chasekaizen.com; shplgallery.online; mailerlite.com; pw.live; cointelegraph.com
+smtp-com,SMTP.com,6303,0.08,22,226,1664,jamanetwork.com; globalsign.com; faphouse.com; haberler.com; imagefap.com
+tiktok,TikTok,6256,0.08,123,567,2703,pinterest.com; spotify.com; adobe.com; roblox.com; linktr.ee
+figma,Figma,6182,0.08,400,1900,4188,x.com; tumblr.com; openai.com; wikimedia.org; springer.com
+netease-mail,NetEase Mail,6134,0.08,9,184,1558,deepseek.com; youdao.com; lofter.com; people.cn; cri.cn
+notion,Notion,6001,0.08,284,1235,3251,x.com; vimeo.com; spotify.com; netflix.com; bit.ly
+apple-icloud,Apple iCloud,5564,0.07,4,44,588,jsfiddle.net; merchbylynh.com; theresanaiforthat.com; lmstudio.ai; placehold.co
+adobe-marketo,Adobe Marketo,5513,0.07,217,1458,3582,github.com; vimeo.com; dropbox.com; openai.com; f5.com
+onetrust,OneTrust,5091,0.06,547,2091,3723,google.com; spotify.com; reddit.com; openai.com; nytimes.com
+teamviewer,TeamViewer,5038,0.06,218,1215,2994,zoom.us; shopify.com; un.org; ui.com; statista.com
+cloudflare,Cloudflare,4800,0.06,208,1120,2836,spotify.com; sentry.io; harvard.edu; wix.com; weather.com
+logmein,LogMeIn,4613,0.06,121,755,2085,netflix.com; snapchat.com; indeed.com; tesla.com; paloaltonetworks.com
+dropbox,Dropbox,4602,0.06,221,937,2290,whatsapp.com; vimeo.com; zoom.us; netflix.com; tumblr.com
+airtable,Airtable,4380,0.06,315,1112,2415,microsoft.com; adobe.com; openai.com; mit.edu; roblox.com
+rippling,Rippling,4371,0.05,89,576,1930,bit.ly; fontawesome.com; issuu.com; branch.io; kickstarter.com
+improvmx,ImprovMX,4347,0.05,2,82,856,neocities.org; techlab-cdn.com; word.tips; jacobin.com; router-network.com
+turbosmtp,turboSMTP,4243,0.05,3,102,993,soto-media.com; nationaltrust.org.uk; bostonherald.com; sunat.gob.pe; my-personaltrainer.it
+keybase,Keybase,4226,0.05,27,141,651,opera.com; namecheap.com; binance.com; crunchbase.com; npmjs.org
+freshdesk,Freshdesk,4155,0.05,18,223,1515,timeanddate.com; namu.wiki; fanfiction.net; truecaller.com; meesho.com
+help-scout,Help Scout,4113,0.05,87,509,2114,wordpress.org; vimeo.com; fontawesome.com; iso.org; theverge.com
+postman,Postman,3956,0.05,234,952,2447,pinterest.com; adobe.com; reddit.com; openai.com; soundcloud.com
+atlassian-statuspage,Atlassian Statuspage,3498,0.04,299,1251,2553,spotify.com; zoom.us; f5.com; epicgames.com; fontawesome.com
+broadcom-symantec,Broadcom / Symantec,3352,0.04,19,223,1037,globenewswire.com; symantec.com; rakuten-sec.co.jp; southwest.com; fca.org.uk
+salesforce-marketing-cloud,Salesforce Marketing Cloud,3289,0.04,78,586,1797,trustpilot.com; pewresearch.org; freepik.com; outbrain.com; northwestern.edu
+workplace-by-meta,Workplace by Meta,3245,0.04,83,486,1395,microsoft.com; paypal.com; godaddy.com; booking.com; uber.com
+brave,Brave,3235,0.04,96,454,1413,vimeo.com; archive.org; theguardian.com; tinyurl.com; washingtonpost.com
+mongodb-atlas,MongoDB Atlas,3170,0.04,374,1349,2383,vimeo.com; adobe.com; zoom.us; shopify.com; nih.gov
+docker,Docker,3140,0.04,543,1659,2601,microsoft.com; amazon.com; pinterest.com; vimeo.com; spotify.com
+detectify,Detectify,3109,0.04,92,559,1732,canva.com; hubspot.com; ipify.org; grammarly.com; teamviewer.com
+uber,Uber,2794,0.04,102,421,1194,amazon.com; openai.com; linktr.ee; twitch.tv; zendesk.com
+oracle-netsuite,Oracle NetSuite,2623,0.03,38,296,1191,ui.com; mailchimp.com; roku.com; quora.com; qualtrics.com
+zapier,Zapier,2581,0.03,257,911,1865,spotify.com; adobe.com; netflix.com; shopify.com; dropbox.com
+wiz,Wiz,2289,0.03,225,890,1701,spotify.com; adobe.com; nytimes.com; epicgames.com; linktr.ee
+dynatrace,Dynatrace,2245,0.03,221,1035,1881,apple.com; f5.com; intuit.com; wix.com; booking.com
+jetbrains,JetBrains,2237,0.03,129,558,1313,vimeo.com; reddit.com; soundcloud.com; epicgames.com; ebay.com
+adobe-sign,Adobe Sign,1930,0.02,138,575,1180,x.com; adobe.com; nih.gov; wiley.com; tesla.com
+freshservice,Freshservice,1774,0.02,11,117,631,klaviyo.com; moengage.com; acast.com; reverb.com; fsc.org
+mixpanel,Mixpanel,1624,0.02,178,689,1325,microsoft.com; dropbox.com; twitch.tv; salesforce.com; issuu.com
+lovable,Lovable,1579,0.02,86,391,955,dropbox.com; springer.com; nature.com; uber.com; surveymonkey.com
+qualtrics,Qualtrics,1536,0.02,58,411,1009,arxiv.org; slack.com; mailchimp.com; berkeley.edu; bluehost.com
+forward-email,Forward Email,1475,0.02,5,51,297,jquery.com; ubuntu.com; soto-media.com; fwupd.org; pixeldrain.com
+hpe-greenlake,HPE GreenLake,1397,0.02,102,409,942,microsoft.com; intuit.com; booking.com; uber.com; ftc.gov
+fastly,Fastly,1382,0.02,215,640,1111,adobe.com; sentry.io; jquery.com; un.org; arxiv.org
+oracle-cloud,Oracle Cloud,1217,0.02,42,275,775,openai.com; theguardian.com; cnet.com; oraclecloud.com; wipo.int
+greenhouse,Greenhouse,1095,0.01,57,242,625,brave.com; vungle.com; klaviyo.com; branch.io; figma.com
+loader-io,Loader.io,1074,0.01,41,236,700,namecheap.com; wired.com; optimizely.com; name.com; kargo.com
+linear,Linear,1046,0.01,105,355,758,microsoft.com; shopify.com; openai.com; medium.com; sentry.io
+palo-alto-networks,Palo Alto Networks,1044,0.01,131,484,861,pinterest.com; zoom.us; anthropic.com; booking.com; uber.com
+pendo,Pendo,1042,0.01,156,569,914,amazon.com; vimeo.com; bit.ly; springer.com; statista.com
+ibm,IBM,1013,0.01,55,284,613,stackoverflow.com; trendmicro.com; ikea.com; amd.com; lowes.com
+hashicorp,HashiCorp,1008,0.01,111,386,726,microsoft.com; dropbox.com; roblox.com; salesforce.com; roku.com
+aweber,AWeber,970,0.01,3,36,247,index.hr; explodingtopics.com; ibtimes.co.uk; neurosciencenews.com; psypost.org
+dell-technologies,Dell Technologies,901,0.01,58,287,584,amazon.com; nytimes.com; npr.org; tesla.com; mcafee.com
+wp-engine,WP Engine,838,0.01,2,12,149,wpengine.com; 988lifeline.org; aiaa.org; pv-magazine.com; integralads.com
+cisco-intersight,Cisco Intersight,830,0.01,77,367,681,paypal.com; theguardian.com; booking.com; npr.org; columbia.edu
+twilio-segment,Twilio Segment,823,0.01,138,437,730,nytimes.com; epicgames.com; snapchat.com; zendesk.com; tripadvisor.com
+hackerone,HackerOne,815,0.01,209,541,742,zoom.us; netflix.com; openai.com; f5.com; linktr.ee
+netcore-cloud,Netcore Cloud,780,0.01,4,58,455,meesho.com; geeksforgeeks.org; pw.live; bigbasket.com; byjus.com
+resend,Resend,778,0.01,0,6,156,exa.ai; secureprivacy.ai; pii.ai; asminternational.org; chatcut.io
+zalo,Zalo,684,0.01,4,37,266,vivoglobal.com; vivo.com; 24h.com.vn; vietjack.com; chotot.com
+parallels,Parallels,624,0.01,86,248,453,vimeo.com; spotify.com; adobe.com; dropbox.com; nytimes.com
+flexera,Flexera,604,0.01,102,322,513,epicgames.com; springer.com; nvidia.com; meta.com; mcafee.com
+aws-cloudfront,AWS CloudFront,597,0.01,0,30,178,sportsplus.ph; dn.com; uol.com; wetv.vip; bpifrance-creation.fr
+elevenlabs,ElevenLabs,587,0.01,102,278,454,linkedin.com; vimeo.com; adobe.com; netflix.com; springer.com
+chargebee,Chargebee,497,0.01,5,76,300,beacons.ai; gameanalytics.com; sched.com; audioeye.com; exponea.com
+loom,Loom,485,0.01,69,213,382,github.com; pinterest.com; spotify.com; netflix.com; linktr.ee
+oracle-eloqua,Oracle Eloqua,474,0.01,13,79,262,buydomains.com; afternic.com; tableau.com; samsungknox.com; eloqua.com
+github-pages,GitHub Pages,433,0.01,0,2,25,liaoxuefeng.com; ibruce.info; haml.info; aurelia.io; hocgin.top
+vmware-cloudhealth,VMware CloudHealth,428,0.01,71,234,370,salesforce.com; vungle.com; economist.com; nike.com; sophos.com
+drift,Drift,350,0,87,255,328,adobe.com; shopify.com; canva.com; gitlab.com; grammarly.com
+trellix-fireeye,Trellix / FireEye,335,0,4,36,140,trellix.com; useinsider.com; understandingwar.org; mil.gov.ua; toss.im
+sentinelone,SentinelOne,327,0,4,55,168,gwu.edu; uniswap.org; pocketfm.com; keepersecurity.com; eventsair.com
+heroku,Heroku,306,0,16,44,114,harvard.edu; klaviyo.com; force.com; northwestern.edu; macys.com
+siteground,SiteGround,294,0,1,1,27,siteground.com; unitedthemes.com; siteground.es; apollobath.com; pharoscontrols.com
+intuit,Intuit,278,0,5,14,57,intuit.com; mailchimp.com; homestead.com; jdsupra.com; barchart.com
+wix,Wix,268,0,0,1,19,bleague.jp; montrosehealthgroup.com; enoughplays.com; vgu.edu.vn; dargenta.com
+elastic-email,Elastic Email,199,0,1,9,59,factcheck.org; ecowatch.com; teamsnap.com; wcrf.org; aes.org
+webflow,Webflow,195,0,0,0,22,indicolabs.io; stone-econ.org; bootcamp.com; swee.ai; privado.ai
+liveramp,LiveRamp,165,0,84,132,154,microsoft.com; linkedin.com; amazon.com; pinterest.com; spotify.com
+surveymonkey,SurveyMonkey,165,0,0,7,62,swin.edu.au; iracing.com; swinburne.edu.au; engineersaustralia.org.au; truckinginfo.com
+recurly,Recurly,155,0,9,42,103,latimes.com; livechatinc.com; jwplayer.com; alltrails.com; sucuri.net
+xero,Xero,154,0,1,3,20,xero.com; host-it.co.uk; ics-shipping.org; proxymity.io; savvy-cfo.cpa
+windsurf,Windsurf,125,0,25,66,100,spotify.com; deloitte.com; qualtrics.com; people.com; att.com
+railway,Railway,117,0,0,2,19,near.org; dlnews.com; therewardpass.com; flappybird.io; quantsignals.xyz
+bunny-cdn,Bunny CDN,115,0,0,2,40,videodropper.app; vafvafnotif.com; tvroom46.org; klmmnd.com; 98a1.com
+bugcrowd,Bugcrowd,108,0,48,82,103,twitch.tv; canva.com; tripadvisor.com; tesla.com; branch.io
+cisco-secure-email,Cisco Secure Email,104,0,1,7,34,nhs.uk; ucr.ac.cr; pnbank.com.au; originenergy.com.au; gmac.com
+vercel,Vercel,104,0,0,0,6,fungames.club; lewisisleader.ca; shanyue.tech; exhibits-app.co.uk; xingpingcn.top
+squarespace,Squarespace,94,0,1,1,3,squarespace.com; selfhelpgraphics.com; eaamo.org; sf.digital; wildlifesciencecenter.org
+netlify,Netlify,93,0,0,3,12,gooddata.ai; tennisfame.com; streamoptim.com; shodor.org; codemitra.org
+akamai,Akamai,87,0,1,22,55,mookie1.com; jp.sharp; hpytimes.info; cfx.re; hpyfeds.com
+azure-front-door,Azure Front Door,73,0,0,1,6,sbxh9.com; nordstromcard.com; coolspringsgalleria.com; hamiltonplace.com; clouddesktoponline.com
+socketlabs,SocketLabs,72,0,0,3,14,socketlabs.com; sitedudes.com; mifx.com; bradford-bigelow.com; sub2tech.com
+getresponse,GetResponse,71,0,2,3,22,beget.ru; beget.com; indigo-nails.com; danishcrown.com; comparic.pl
+intercom,Intercom,63,0,0,8,36,tribe.so; adblockultimate.net; pirateship.com; outgrow.co; causeiq.com
+paypal,PayPal,59,0,3,10,27,paypal.com; venmo.com; braintreepayments.com; xoom.com; paidy.com
+cloudflare-pages,Cloudflare Pages,54,0,0,1,30,234vip1.com; 7622a.com; suenalive.com; ffwin.com; oo1win.com
+hostgator,HostGator,53,0,1,2,9,hostgator.com; javlibrary.com; openintro.org; defesabrasil.com; elizadeuniversity.edu.ng
+yandex-mail,Yandex Mail,53,0,0,2,13,regruhosting.ru; incels.is; asiapoisk.com; gammafestival.ru; og1.ru
+ghost,Ghost,52,0,0,0,5,nodepression.org; 51st.news; wheelchairtravel.org; karlbode.com; thedissenter.org
+render,Render,52,0,0,1,4,passion-games.com; 1limx.com; getbarhops.com; origin.onrender.com; sobrief-staging.onrender.com
+azure,Azure,51,0,0,0,0,icecreamhistory.net; photographyhistoryfacts.com; bicyclehistory.net; historyofpencils.com; vegetablefacts.net
+omnisend,Omnisend,43,0,0,0,14,shopimpressions.com; mineshop.eu; kawaiistop.com; geetahair.com; yarn-store.com
+zuora,Zuora,43,0,2,13,32,monster.com; otter.ai; idxbroker.com; ncr.com; carfax.eu
+workos,WorkOS,42,0,2,7,20,axios.com; usertesting.com; userzoom.com; lumos.com; mobbin.com
+mailtrap,Mailtrap,31,0,0,0,9,segurospromo.com.br; hardassetsalliance.com; metacert.com; bindia.dk; livexperience.fr
+activecampaign,ActiveCampaign,30,0,1,1,7,activecampaign.com; foodmatters.com; brightcustomhomes.ca; messengerinternational.org; belametais.com.br
+digicert,DigiCert,23,0,2,12,19,mailchimp.com; studocu.com; fitchratings.com; mercury.com; stockland.com.au
+alibaba-cloud,Alibaba Cloud,18,0,0,3,10,lootbar.com; mumuglobal.com; stardesk.net; lootbar.gg; zhuishushenqi.com
+front,Front,18,0,0,0,7,podmatch.com; teaminternet.com; rosaholics.com; prestalo.com; euro-vignette.com
+mail-ru,Mail.ru,18,0,0,1,3,kapital-rus.ru; kampus.ai; diamarka.com; cbddmo.ru; abdi.kz
+naver,Naver,18,0,2,2,7,fujifilm.com; purestorage.com; debox.pro; naty.com; somoim.co.kr
+cvent,Cvent,17,0,1,4,9,passkey.com; mbusa.com; robocup.org; trugreen.com; transformation.capital
+customer-io,Customer.io,16,0,0,4,8,firebase.com; woopra.com; taplio.com; subeta.net; challengepost.com
+algolia,Algolia,13,0,1,2,8,gunbroker.com; paycom.com; badenova.de; antura.org; subquery.network
+feishu-lark,Feishu / Lark,12,0,0,0,2,belffin.com; x-or.cloud; imaginecare.co.ke; thinkingdata.io; hudoo-tech.com
+braze,Braze,11,0,0,1,10,afcurgentcare.com; fitradio.com; prephoops.com; prepdig.com; prepredzone.com
+fly-io,Fly.io,11,0,0,0,1,redwoodjs.com; davidsulc.com; pookidevs.com; dataengineer.io; janos.io
+gitlab,GitLab,11,0,0,0,1,petsc.org; linuxkamarada.com; screen-play.app; qfpl.io; timscanlin.net
+kinsta,Kinsta,11,0,0,0,0,chetaru.com; greensmehub.eu; townofmerrimac.com; cologne-insurance.de; c5mi.com
+bill-com,Bill.com,10,0,0,1,2,bill.com; goacta.org; makenacap.com; dfa.org; paramountrx.com
+bing-webmaster,Bing Webmaster,10,0,0,2,7,redmondmag.com; visualstudiomagazine.com; kaffek.cz; kaffek.gr; kaffek.ro
+coda,Coda,10,0,0,2,8,bioware.com; hapara.com; labstats.com; ithosglobal.com; aldrichsolutions.com
+okta,Okta,10,0,1,5,10,crateandbarrel.com; txdmv.gov; nysba.org; resistant.ai; okta-gov.com
+pandadoc,PandaDoc,9,0,0,0,4,cfma.org; mannixmarketing.com; vghfoundation.ca; missiontracker.io; apicenter.io
+dropbox-sign,Dropbox Sign,8,0,0,0,2,gotechark.com; flatfile.io; beyonddebt.com.au; tapcart.co; goodfynd.com
+drip,Drip,7,0,0,0,2,intertech.com; webprofits.com.au; globalbanks.com; thepuppinisisters.com; corporateclassinc.com
+kajabi,Kajabi,6,0,0,0,0,alessandrodeconcini.com; arpinstitute.com; theuap.com; specialyoga.co.uk; modernworklife.co
+auth0,Auth0,5,0,0,1,2,makerfaire.com; pora.ai; intelliagent.com; wequity.app; 1stle.com
+infobip,Infobip,5,0,1,1,2,infobip.com; tala.co; prajlandia.com; tizayuca.gob.mx; portalcessaodecreditos.com.br
+lever,Lever,5,0,1,2,3,lever.co; lifestance.com; machinalabs.ai; apexaba.com; nacsworld.com
+tencent-enterprise-mail,Tencent Enterprise Mail,5,0,0,0,1,cqlp.gov.cn; baiwumm.com; aiwinn.com; winchiphead.com; mulan.pro
+bamboohr,BambooHR,4,0,0,0,3,tribalscale.com; vivogaming.com; boundaryelectric.com; omitron.com
+workday,Workday,4,0,0,0,0,eocene.com; bhc.com; wrighttree.com; wrightservicecorp.com
+framer,Framer,3,0,0,0,0,independienterivadavia.com.ar; iken.co.uk; outreachgenius.ai
+iterable,Iterable,3,0,0,0,0,thetaskforceactionfund.org; blockchain-status.com; piaforcongress.com
+zscaler,Zscaler,3,0,0,1,1,mckesson.com; snowpeak.co.kr; shoppingjardimsul.com.br
+asana,Asana,2,0,0,1,2,modernize.com; openlms.net
+baidu,Baidu,2,0,0,0,0,clubmed.com.cn; sxjyzk.com
+bigcommerce,BigCommerce,2,0,0,0,1,shopkahrfirearmsgroup.com; breekarms.com
+eventbrite,Eventbrite,2,0,0,0,1,amec.org.au; theceruleangallery.com
+ashby,Ashby,1,0,0,0,1,equip.health
+azure-cdn,Azure CDN,1,0,0,0,0,filipiniana.net
+gumroad,Gumroad,1,0,0,0,0,deltacx.academy
+gusto,Gusto,1,0,1,1,1,gusto.com
+netskope,Netskope,1,0,0,0,1,dynonobel.com
+pantheon,Pantheon,1,0,0,0,0,treeflow.info
+semrush,Semrush,1,0,0,0,0,greatthingsoflife.nl
+shopline,SHOPLINE,1,0,0,0,1,meditherapy.tw

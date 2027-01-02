@@ -1,0 +1,8 @@
+a3c3a75c07282e3f62038d7bc736d4b4a2cb346005ab36d119f30f7327acf9b2  ai-economy-index-3m.csv
+504eb94429d6905c399ed891dafff46c94925306220615c332ac413dd238a770  ai-economy-index-3m.parquet
+ac3416dfa20193fca79b37cec113a9c0a488f0be01ee6b70260dba53cc564ac2  dns-infrastructure-tech-share-7m.csv
+53fff369fc5d205138f7b22db997e31eafb3248e197739e4d5160659b5efccea  dns-infrastructure-tech-share-7m.parquet
+9c1cd80e00afd95a36a5975e31ab55f7e4393de88fec2523144700a38b33dfdc  spf-email-senders-share-7m.csv
+58553db7c7ab76e78c91f5aaeaba6bb9949220509ac42b6fba62ce301c2c3ba5  spf-email-senders-share-7m.parquet
+3f7142766aa3df9b973834c0c9b87527b2b6c383e50728be60e157c832d9dd28  dns-txt-saas-verification-share-7m.csv
+23714b7d6db937be042b7af5266b1417099abafe86020b0e23e545aafa93cb98  dns-txt-saas-verification-share-7m.parquet

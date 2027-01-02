@@ -1,6 +1,6 @@
 # Sumlator Open Web Infrastructure Datasets (CC BY 4.0)
 
-[![Hugging Face 8/8](https://img.shields.io/badge/Hugging%20Face-8%20Repos%20%C2%B7%2020%20Datasets-18181b?style=flat-square)](https://huggingface.co/sumlator) [![Kaggle 8/8](https://img.shields.io/badge/Kaggle-8%20Repos%20%C2%B7%2020%20Datasets-18181b?style=flat-square)](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) [![npm sumlator-mcp](https://img.shields.io/badge/npm-sumlator--mcp%402.0.1-18181b?style=flat-square)](https://www.npmjs.com/package/sumlator-mcp) [![npm sumlator-cli](https://img.shields.io/badge/npm-sumlator--cli%402.0.1-18181b?style=flat-square)](https://www.npmjs.com/package/sumlator-cli) [![GitHub Action](https://img.shields.io/badge/GitHub%20Marketplace-sumlator--security--audit-18181b?style=flat-square)](https://github.com/sumlator/sumlator-security-audit) [![DuckDB Cookbook](https://img.shields.io/badge/DuckDB-SQL%20Cookbook-18181b?style=flat-square)](https://sumlator.github.io/sumlator-duckdb-cookbook/)
+[![Hugging Face 12/12](https://img.shields.io/badge/Hugging%20Face-12%20Repos%20%C2%B7%2024%20Datasets-18181b?style=flat-square)](https://huggingface.co/sumlator) [![Kaggle 12/12](https://img.shields.io/badge/Kaggle-12%20Repos%20%C2%B7%2024%20Datasets-18181b?style=flat-square)](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) [![npm sumlator-mcp](https://img.shields.io/badge/npm-sumlator--mcp%402.1.0-18181b?style=flat-square)](https://www.npmjs.com/package/sumlator-mcp) [![npm sumlator-cli](https://img.shields.io/badge/npm-sumlator--cli%402.1.0-18181b?style=flat-square)](https://www.npmjs.com/package/sumlator-cli) [![GitHub Action](https://img.shields.io/badge/GitHub%20Marketplace-sumlator--security--audit-18181b?style=flat-square)](https://github.com/sumlator/sumlator-security-audit) [![DuckDB Cookbook](https://img.shields.io/badge/DuckDB-SQL%20Cookbook-18181b?style=flat-square)](https://sumlator.github.io/sumlator-duckdb-cookbook/)
 
 Open, reproducible Apache Parquet (ZSTD), CSV (UTF-8, CWE-1236 safe), and gzipped CSV snapshots of global web infrastructure, multi-source domain rankings, technology stacks, aggregate web CVE exposure telemetry, DNS/email/TLS CA ecosystems, security headers, website categories, brand ownership signal clusters, and AI crawler policies — exported from [Sumlator](https://sumlator.com/datasets).
 
@@ -13,6 +13,31 @@ duckdb -c "SELECT tld, ranked_domains, security_maturity_index, nextjs_pct, word
 ```
 
 ![Web CVE OS-Backport Noise Across 6.6M Crawled Sites](charts/cve-backporting-noise-6m.svg)
+
+---
+
+## Latest Wave 9 Snapshot Additions (`2027-01` — 4 New Datasets · **24 Total CC BY 4.0 Datasets Across 12 HF + 12 Kaggle Repos**)
+
+| Dataset | Format | Rows | What's Inside & Mirrors |
+|---|---|---:|---|
+| `2027-01/ai-economy-index-3m` | `.parquet`, `.csv` | 68 | AI Web Economy Index (3.45M+ sites: /llms.txt & 7 AI crawler policies by rank tier, country, industry & infra) · [HF](https://huggingface.co/datasets/sumlator/ai-economy-index-3m) · [Kaggle](https://www.kaggle.com/datasets/sumlator/ai-economy-index-3m) · [Live API](https://sumlator.com/api/v1/datasets/ai-economy-index?format=csv) |
+| `2027-01/dns-infrastructure-tech-share-7m` | `.parquet`, `.csv` | 80 | 79 DNS-detected CDN, cloud & edge technologies across 7,711,805 ranked domains (Top 10K / 100K / 1M splits) · [HF](https://huggingface.co/datasets/sumlator/dns-infrastructure-tech-share-7m) · [Kaggle](https://www.kaggle.com/datasets/sumlator/dns-infrastructure-tech-share-7m) · [Live API](https://sumlator.com/api/v1/datasets/dns-tech-share?format=csv) |
+| `2027-01/spf-email-senders-share-7m` | `.parquet`, `.csv` | 67 | 67 SPF-authorized corporate & transactional email senders across 7,711,805 domains by rank tier · [HF](https://huggingface.co/datasets/sumlator/spf-email-senders-share-7m) · [Kaggle](https://www.kaggle.com/datasets/sumlator/spf-email-senders-share-7m) · [Live API](https://sumlator.com/api/v1/datasets/spf-senders-share?format=csv) |
+| `2027-01/dns-txt-saas-verification-share-7m` | `.parquet`, `.csv` | 219 | 218 DNS TXT-verified B2B SaaS, security & analytics tools across 7,711,805 ranked websites · [HF](https://huggingface.co/datasets/sumlator/dns-txt-saas-verification-share-7m) · [Kaggle](https://www.kaggle.com/datasets/sumlator/dns-txt-saas-verification-share-7m) · [Live API](https://sumlator.com/api/v1/datasets/txt-saas-share?format=csv) |
+
+**Instant DuckDB 1-Liners (Wave 9 Live `<1ms` APIs or GitHub/HF Parquet):**
+
+```bash
+# 218 B2B SaaS tools verified via DNS TXT across 7.71M domains
+duckdb -c "SELECT name, count, share_pct, top10k_count FROM read_csv_auto('https://sumlator.com/api/v1/datasets/txt-saas-share?format=csv') ORDER BY top10k_count DESC LIMIT 15;"
+
+# AI Economy Index (3.45M+ sites: /llms.txt & GPTBot/ClaudeBot disallow rates by industry)
+duckdb -c "SELECT segment_label, sample_size, llms_txt_pct, gptbot_disallow_pct, oai_search_disallow_pct FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ai-economy-index-3m.parquet') WHERE segment_type = 'industry' ORDER BY sample_size DESC LIMIT 12;"
+
+# Zero-install CLI (v2.1.0, 16 commands) & 3-Pillar MCP Server (v2.1.0, 28 tools + 7 Resources + 6 Prompts)
+npx -y sumlator-cli datasets --list
+claude mcp add --transport http sumlator https://sumlator.com/mcp
+```
 
 ---
 
@@ -142,7 +167,7 @@ Zero external fonts/CDNs — pure monochrome SVG data visualizations derived fro
 - **Raw Web Stack Search Engine:** https://sumlator.com/explorer
 - **Web CVE Exposure Telemetry:** https://sumlator.com/cve
 - **Ecosystem Market Share:** https://sumlator.com/email · https://sumlator.com/dns · https://sumlator.com/ca
-- **Official MCP Server (20 zero-auth read-only tools):** https://github.com/sumlator/sumlator-mcp (`https://sumlator.com/mcp`)
+- **Official MCP Server (28 zero-auth read-only tools + 7 Resources + 6 Prompts):** https://github.com/sumlator/sumlator-mcp (`https://sumlator.com/mcp`)
 - **CLI:** https://github.com/sumlator/sumlator-cli
 - **Benchmark DuckDB Recipes (Gists):**
   - [Web CVE Backporting Telemetry](https://gist.github.com/sumlator/67ce57329e8785bcfe1349ac07323a13)

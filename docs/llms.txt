@@ -1,4 +1,4 @@
-# Sumlator Open Web Intelligence Datasets (v2026.12 — 20 CC BY 4.0 Parquet Datasets)
+# Sumlator Open Web Intelligence Datasets (v2026.12 — 24 CC BY 4.0 Parquet Datasets)
 
 > 20 reproducible, SHA-256 verified CC BY 4.0 ZSTD Parquet & CSV datasets (205,567 rows, 461 typed columns, 16 XML-valid monochrome SVGs, 30 public DuckDB Gists) covering 19.39M+ domain rankings, 6.58M DNS/Email/CA & 4-layer SPOF concentration, 4.37M GDPR CMP/ad-tech compliance, AI crawlers, tech co-occurrence, and aggregate web CVE telemetry (zero domain target lists, zero PII).
 
@@ -15,7 +15,7 @@
 - MCP Server Card: https://sumlator.com/.well-known/mcp/server-card.json
 - Official MCP Registry (`v2.0.0` Triple Distribution): https://registry.modelcontextprotocol.io/v0.1/servers/io.github.tqpqpqp%2Fsumlator-mcp/versions/latest
 - Live Raw Web Search Explorer: https://sumlator.com/explorer
-- Open Datasets Portal (20 CC BY 4.0 Parquet Sets): https://sumlator.com/datasets
+- Open Datasets Portal (24 CC BY 4.0 Parquet Sets): https://sumlator.com/datasets
 - Hugging Face Hub (8 Public CC BY 4.0 Repos): https://huggingface.co/sumlator
 - Kaggle Mirror (8 Public CC BY 4.0 Repos): https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12
 
@@ -26,3 +26,9 @@
 - https://sumlator.github.io/sumlator-sheets/
 - https://sumlator.github.io/sumlator-duckdb-cookbook/
 - https://sumlator.github.io/sumlator-open-datasets/
+
+## Wave 9 Live Snapshot Datasets (2027-01)
+- ai-economy-index-3m: https://sumlator.com/api/v1/datasets/ai-economy-index?format=csv | https://huggingface.co/datasets/sumlator/ai-economy-index-3m | https://www.kaggle.com/datasets/sumlator/ai-economy-index-3m
+- dns-infrastructure-tech-share-7m: https://sumlator.com/api/v1/datasets/dns-tech-share?format=csv | https://huggingface.co/datasets/sumlator/dns-infrastructure-tech-share-7m | https://www.kaggle.com/datasets/sumlator/dns-infrastructure-tech-share-7m
+- spf-email-senders-share-7m: https://sumlator.com/api/v1/datasets/spf-senders-share?format=csv | https://huggingface.co/datasets/sumlator/spf-email-senders-share-7m | https://www.kaggle.com/datasets/sumlator/spf-email-senders-share-7m
+- dns-txt-saas-verification-share-7m: https://sumlator.com/api/v1/datasets/txt-saas-share?format=csv | https://huggingface.co/datasets/sumlator/dns-txt-saas-verification-share-7m | https://www.kaggle.com/datasets/sumlator/dns-txt-saas-verification-share-7m
