@@ -1,9 +1,9 @@
 {
-  "title": "Sumlator Open Web Intelligence Datasets (2027-01): 28 CC BY 4.0 Parquet & CSV Benchmarks",
+  "title": "Sumlator Open Web Intelligence Datasets (v2027.01.1 — 36 CC BY 4.0 Datasets & 11 Notebooks)",
   "upload_type": "dataset",
-  "version": "2027.01",
+  "version": "2027.01.1",
   "publication_date": "2027-01-02",
-  "license": "cc-by-4.0",
+  "license": "CC-BY-4.0",
   "access_right": "open",
   "language": "eng",
   "creators": [
@@ -12,7 +12,7 @@
       "affiliation": "Sumlator (https://sumlator.com)"
     }
   ],
-  "description": "<p><strong>Sumlator Open Web Intelligence Datasets (2027-01, CC BY 4.0)</strong> is an open, reproducible collection of <strong>28 ZSTD-compressed Apache Parquet, CWE-1236 formula-safe CSV, and JSON datasets</strong> (plus SHA-256 checksums, 16 monochrome SVG charts, and 6 pre-executed Google Colab &amp; Kaggle DuckDB notebooks) exported from <a href=\"https://sumlator.com/datasets\">Sumlator (sumlator.com)</a>.</p><p>Sumlator unites four open web intelligence pillars:</p><ol><li><strong>Multi-Source Website Rankings (19.5M+ domains / 9 independent sources / 238 countries):</strong> Chrome CrUX, Cloudflare Radar, Tranco, Majestic, Cisco Umbrella, Open PageRank, Common Crawl, Host.io, and BuiltWith.</li><li><strong>Raw Web Stack Search Engine (8.9M+ deep-crawled sites + 126.1M-domain / 1.53B-edge archive):</strong> full-corpus search across HTML, HTTP headers, response bodies, paths, tech signatures, and Schema.org types.</li><li><strong>Tech Stack &amp; Infrastructure Intelligence (9,200+ signatures):</strong> DNS, CDN, cloud, ASN concentration, B2B SaaS DNS TXT verifications, and longitudinal CMS/E-Commerce/CDN migrations.</li><li><strong>Security, OSINT &amp; AI-Readiness:</strong> HTTP security headers across 201 countries, Top-500 TLD security economies, aggregate passive web CVE exposure telemetry (strictly zero domain target lists), SPF/DMARC/TLS/DNSSEC/CAA, and AI crawler robots.txt blocking plus /llms.txt adoption across 102 industries — strictly aggregate, zero PII.</li></ol>",
+  "description": "Open CC BY 4.0 archive of 36 ZSTD-compressed Apache Parquet, CWE-1236 formula-safe CSV, and JSON datasets (209,481 rows across 705 typed Arrow columns, with machine-readable 2027-01/CATALOG.json, 2027-01/DATA_DICTIONARY.md, SHA-256 digests, 4 publication PNG charts, 16 standalone monochrome SVG charts, and 11 executable Google Colab & Kaggle DuckDB notebooks totaling 34 embedded charts) published by Sumlator (https://sumlator.com). Unites 4 core pillars: (1) Multi-Source Website Rankings across 19.5M+ domains, 9 independent sources (Chrome CrUX, Cloudflare Radar, Tranco, Majestic, Cisco Umbrella, Open PageRank, Common Crawl, Host.io, BuiltWith) and 238 countries; (2) Raw Web Stack Search across 8.9M+ deep-crawled sites and a 126.1M-domain / 1.53B-edge backlink archive; (3) Tech Stack & Infrastructure Intelligence covering 9,200+ signatures, CDNs, JS frameworks with real CrUX CWV, Fintech payment gateways, web analytics, DNS, email, SSL CAs, ASN concentration, and longitudinal migrations; and (4) Security, OSINT & AI-Readiness covering 201-country HTTP security headers and IPv6/HTTP3/DNSSEC protocol modernization, Top-500 TLD security economies, aggregate passive CVE exposure (strictly zero domain target lists), and AI crawler robots.txt blocking plus /llms.txt adoption across 102 industries with zero PII. Permanent Zenodo Concept/Version DOI: 10.5281/zenodo.25889302.",
   "keywords": [
     "website rankings",
     "multi-source domain rankings",
@@ -56,6 +56,21 @@
     {
       "identifier": "https://www.kaggle.com/datasets/sumlator",
       "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/CATALOG.json",
+      "relation": "isDocumentedBy",
       "scheme": "url"
     }
   ],

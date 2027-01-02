@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use Sumlator Open Web Intelligence Datasets, notebooks, charts, or DuckDB benchmarks in research, journalism, or engineering analysis, please cite them using the metadata below."
 type: dataset
-title: "Sumlator Open Web Intelligence Datasets (36 CC BY 4.0 Parquet & CSV Releases)"
-version: "2027.01"
+title: "Sumlator Open Web Intelligence Datasets (v2027.01.1 — 36 CC BY 4.0 Parquet & CSV Releases)"
+version: "2027.01.1"
 doi: 10.5281/zenodo.25889302
 date-released: "2027-01-02"
 license: CC-BY-4.0
@@ -13,21 +13,26 @@ authors:
     website: "https://sumlator.com"
 abstract: >-
   Open CC BY 4.0 archive of 36 ZSTD-compressed Apache Parquet, CWE-1236
-  formula-safe CSV, and JSON datasets (with machine-readable 2027-01/CATALOG.json & DATA_DICTIONARY.md, SHA-256 digests, 16 standalone
-  monochrome SVG charts, 11 executable Google Colab & Kaggle DuckDB
-  notebooks) published by Sumlator (sumlator.com) — an Open Web Intelligence
-  platform uniting 4 core pillars: (1) Multi-Source Website Rankings across
-  19.5M+ domains, 9 independent sources (Chrome CrUX, Cloudflare Radar, Tranco,
-  Majestic, Cisco Umbrella, Open PageRank, Common Crawl, Host.io, BuiltWith)
-  and 238 countries; (2) Raw Web Stack Search Engine across 8.9M+ deep-crawled
-  sites and a 126.1M-domain / 1.53B-edge backlink archive; (3) Tech Stack &
-  Infrastructure Intelligence covering 9,200+ signatures, DNS, CDN, email,
-  ASN concentration, and longitudinal CMS/e-commerce migrations; and
-  (4) Security, OSINT & AI-Readiness covering HTTP security headers across 201
-  countries, Top-500 TLD security economies, aggregate passive CVE exposure
-  (strictly zero domain target lists), SPF/DMARC/TLS/DNSSEC/CAA, and AI
-  crawler robots.txt blocking plus /llms.txt adoption across 102 industries
-  with zero PII.
+  formula-safe CSV, and JSON datasets (209,481 rows across 705 typed Arrow
+  columns, with machine-readable 2027-01/CATALOG.json and
+  2027-01/DATA_DICTIONARY.md, SHA-256 digests, 4 publication PNG charts,
+  16 standalone monochrome SVG charts, and 11 executable Google Colab &
+  Kaggle DuckDB notebooks totaling 34 embedded charts) published by Sumlator
+  (sumlator.com) — an Open Web Intelligence platform uniting 4 core pillars:
+  (1) Multi-Source Website Rankings across 19.5M+ domains, 9 independent
+  sources (Chrome CrUX, Cloudflare Radar, Tranco, Majestic, Cisco Umbrella,
+  Open PageRank, Common Crawl, Host.io, BuiltWith) and 238 countries;
+  (2) Raw Web Stack Search Engine across 8.9M+ deep-crawled sites and a
+  126.1M-domain / 1.53B-edge backlink archive; (3) Tech Stack &
+  Infrastructure Intelligence covering 9,200+ signatures, CDNs, JS frameworks
+  with real CrUX Core Web Vitals, Fintech payment gateways, web analytics,
+  DNS, email, SSL CAs, ASN concentration, and longitudinal CMS/e-commerce
+  migrations; and (4) Security, OSINT & AI-Readiness covering 201-country
+  HTTP security headers and IPv6/HTTP3/DNSSEC protocol modernization,
+  Top-500 TLD security economies, aggregate passive CVE exposure (strictly
+  zero domain target lists), SPF/DMARC/TLS/DNSSEC/CAA, and AI crawler
+  robots.txt blocking plus /llms.txt adoption across 102 industries with
+  zero PII.
 keywords:
   - website-rankings
   - multi-source-domain-rankings
@@ -39,10 +44,13 @@ keywords:
   - duckdb
   - cybersecurity
   - http-security-headers
+  - ipv6-http3-dnssec
   - dns
   - spf-dmarc
   - tls
   - asn-centralization
+  - payment-gateways
+  - js-frameworks-cwv
   - ai-crawlers
   - llms-txt
   - tld-analytics
