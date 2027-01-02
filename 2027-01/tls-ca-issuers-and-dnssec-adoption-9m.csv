@@ -1,0 +1,266 @@
+period,record_type,cohort_key,ca_issuer,ca_category,sites,share_pct,tier_vs_all_skew_x,dnssec_pct,caa_pct,dnssec_evaluated,ipv6_pct,http3_pct,hsts_pct,grade_a_or_aplus_pct
+2027-01,rank_tier,all,Let's Encrypt,free-acme,3671934,62.5399,1.0,15.04,17.35,3417,26.69,34.82,100.0,14.93
+2027-01,rank_tier,top_1m,Let's Encrypt,free-acme,257291,55.7707,0.89,15.04,17.35,3417,26.69,34.82,100.0,14.93
+2027-01,rank_tier,top_100k,Let's Encrypt,free-acme,3223,26.6166,0.43,15.04,17.35,3417,26.69,34.82,100.0,14.93
+2027-01,rank_tier,top_10k,Let's Encrypt,free-acme,1317,22.2466,0.36,15.04,17.35,3417,26.69,34.82,100.0,14.93
+2027-01,rank_tier,all,Google Trust Services,cloud-acme,1439279,24.5136,1.0,20.4,18.91,3152,74.45,79.9,100.0,16.95
+2027-01,rank_tier,top_1m,Google Trust Services,cloud-acme,126793,27.4838,1.12,20.4,18.91,3152,74.45,79.9,100.0,16.95
+2027-01,rank_tier,top_100k,Google Trust Services,cloud-acme,3148,25.9972,1.06,20.4,18.91,3152,74.45,79.9,100.0,16.95
+2027-01,rank_tier,top_10k,Google Trust Services,cloud-acme,1311,22.1453,0.9,20.4,18.91,3152,74.45,79.9,100.0,16.95
+2027-01,rank_tier,all,Sectigo,commercial-ca,169653,2.8895,1.0,14.02,19.83,706,42.76,3.98,100.0,13.06
+2027-01,rank_tier,top_1m,Sectigo,commercial-ca,12561,2.7227,0.94,14.02,19.83,706,42.76,3.98,100.0,13.06
+2027-01,rank_tier,top_100k,Sectigo,commercial-ca,676,5.5826,1.93,14.02,19.83,706,42.76,3.98,100.0,13.06
+2027-01,rank_tier,top_10k,Sectigo,commercial-ca,355,5.9966,2.08,14.02,19.83,706,42.76,3.98,100.0,13.06
+2027-01,rank_tier,all,Amazon,cloud-ca,126360,2.1521,1.0,8.07,17.16,1573,20.59,23.79,100.0,26.77
+2027-01,rank_tier,top_1m,Amazon,cloud-ca,19949,4.3242,2.01,8.07,17.16,1573,20.59,23.79,100.0,26.77
+2027-01,rank_tier,top_100k,Amazon,cloud-ca,1571,12.9738,6.03,8.07,17.16,1573,20.59,23.79,100.0,26.77
+2027-01,rank_tier,top_10k,Amazon,cloud-ca,974,16.4527,7.64,8.07,17.16,1573,20.59,23.79,100.0,26.77
+2027-01,rank_tier,all,DigiCert,enterprise-ca,123835,2.1091,1.0,17.0,21.57,1512,15.31,7.63,100.0,28.17
+2027-01,rank_tier,top_1m,DigiCert,enterprise-ca,16998,3.6845,1.75,17.0,21.57,1512,15.31,7.63,100.0,28.17
+2027-01,rank_tier,top_100k,DigiCert,enterprise-ca,1600,13.2133,6.26,17.0,21.57,1512,15.31,7.63,100.0,28.17
+2027-01,rank_tier,top_10k,DigiCert,enterprise-ca,945,15.9628,7.57,17.0,21.57,1512,15.31,7.63,100.0,28.17
+2027-01,rank_tier,all,GoDaddy,commercial-ca,99829,1.7003,1.0,9.84,13.47,193,1.44,11.5,100.0,5.77
+2027-01,rank_tier,top_1m,GoDaddy,commercial-ca,6443,1.3966,0.82,9.84,13.47,193,1.44,11.5,100.0,5.77
+2027-01,rank_tier,top_100k,GoDaddy,commercial-ca,194,1.6021,0.94,9.84,13.47,193,1.44,11.5,100.0,5.77
+2027-01,rank_tier,top_10k,GoDaddy,commercial-ca,87,1.4696,0.86,9.84,13.47,193,1.44,11.5,100.0,5.77
+2027-01,rank_tier,all,GlobalSign,enterprise-ca,50901,0.8669,1.0,7.51,15.82,706,8.78,3.49,100.0,18.73
+2027-01,rank_tier,top_1m,GlobalSign,enterprise-ca,6245,1.3537,1.56,7.51,15.82,706,8.78,3.49,100.0,18.73
+2027-01,rank_tier,top_100k,GlobalSign,enterprise-ca,729,6.0203,6.94,7.51,15.82,706,8.78,3.49,100.0,18.73
+2027-01,rank_tier,top_10k,GlobalSign,enterprise-ca,433,7.3142,8.44,7.51,15.82,706,8.78,3.49,100.0,18.73
+2027-01,rank_tier,all,ZeroSSL,free-acme,43378,0.7388,1.0,8.33,11.11,36,4.49,19.27,100.0,7.01
+2027-01,rank_tier,top_1m,ZeroSSL,free-acme,1495,0.3241,0.44,8.33,11.11,36,4.49,19.27,100.0,7.01
+2027-01,rank_tier,top_100k,ZeroSSL,free-acme,32,0.2643,0.36,8.33,11.11,36,4.49,19.27,100.0,7.01
+2027-01,rank_tier,top_10k,ZeroSSL,free-acme,18,0.3041,0.41,8.33,11.11,36,4.49,19.27,100.0,7.01
+2027-01,rank_tier,all,Starfield Technologies,commercial-ca,25663,0.4371,1.0,15.15,3.03,33,45.43,28.52,100.0,18.73
+2027-01,rank_tier,top_1m,Starfield Technologies,commercial-ca,2072,0.4491,1.03,15.15,3.03,33,45.43,28.52,100.0,18.73
+2027-01,rank_tier,top_100k,Starfield Technologies,commercial-ca,36,0.2973,0.68,15.15,3.03,33,45.43,28.52,100.0,18.73
+2027-01,rank_tier,top_10k,Starfield Technologies,commercial-ca,10,0.1689,0.39,15.15,3.03,33,45.43,28.52,100.0,18.73
+2027-01,rank_tier,all,SSL.com,commercial-ca,20576,0.3504,1.0,22.05,21.26,127,15.7,28.24,100.0,16.72
+2027-01,rank_tier,top_1m,SSL.com,commercial-ca,1699,0.3683,1.05,22.05,21.26,127,15.7,28.24,100.0,16.72
+2027-01,rank_tier,top_100k,SSL.com,commercial-ca,118,0.9745,2.78,22.05,21.26,127,15.7,28.24,100.0,16.72
+2027-01,rank_tier,top_10k,SSL.com,commercial-ca,77,1.3007,3.71,22.05,21.26,127,15.7,28.24,100.0,16.72
+2027-01,rank_tier,all,TrustAsia,regional-ca,19701,0.3355,1.0,8.7,4.35,23,5.46,22.11,100.0,5.12
+2027-01,rank_tier,top_1m,TrustAsia,regional-ca,483,0.1047,0.31,8.7,4.35,23,5.46,22.11,100.0,5.12
+2027-01,rank_tier,top_100k,TrustAsia,regional-ca,21,0.1734,0.52,8.7,4.35,23,5.46,22.11,100.0,5.12
+2027-01,rank_tier,top_10k,TrustAsia,regional-ca,7,0.1182,0.35,8.7,4.35,23,5.46,22.11,100.0,5.12
+2027-01,rank_tier,all,JPRS,regional-ca,11840,0.2017,1.0,16.67,0.0,6,2.5,0.53,100.0,3.71
+2027-01,rank_tier,top_1m,JPRS,regional-ca,856,0.1855,0.92,16.67,0.0,6,2.5,0.53,100.0,3.71
+2027-01,rank_tier,top_100k,JPRS,regional-ca,7,0.0578,0.29,16.67,0.0,6,2.5,0.53,100.0,3.71
+2027-01,rank_tier,top_10k,JPRS,regional-ca,3,0.0507,0.25,16.67,0.0,6,2.5,0.53,100.0,3.71
+2027-01,rank_tier,all,Certum (Asseco),regional-ca,8210,0.1398,1.0,17.72,17.72,79,4.82,13.76,100.0,13.67
+2027-01,rank_tier,top_1m,Certum (Asseco),regional-ca,632,0.137,0.98,17.72,17.72,79,4.82,13.76,100.0,13.67
+2027-01,rank_tier,top_100k,Certum (Asseco),regional-ca,78,0.6441,4.61,17.72,17.72,79,4.82,13.76,100.0,13.67
+2027-01,rank_tier,top_10k,Certum (Asseco),regional-ca,21,0.3547,2.54,17.72,17.72,79,4.82,13.76,100.0,13.67
+2027-01,rank_tier,all,HARICA,academic-ca,5501,0.0937,1.0,26.92,38.12,182,17.62,2.48,100.0,31.74
+2027-01,rank_tier,top_1m,HARICA,academic-ca,1158,0.251,2.68,26.92,38.12,182,17.62,2.48,100.0,31.74
+2027-01,rank_tier,top_100k,HARICA,academic-ca,189,1.5608,16.66,26.92,38.12,182,17.62,2.48,100.0,31.74
+2027-01,rank_tier,top_10k,HARICA,academic-ca,104,1.7568,18.75,26.92,38.12,182,17.62,2.48,100.0,31.74
+2027-01,rank_tier,all,Certainly,cloud-acme,5270,0.0898,1.0,13.64,19.4,66,18.65,11.36,100.0,48.04
+2027-01,rank_tier,top_1m,Certainly,cloud-acme,829,0.1797,2.0,13.64,19.4,66,18.65,11.36,100.0,48.04
+2027-01,rank_tier,top_100k,Certainly,cloud-acme,69,0.5698,6.35,13.64,19.4,66,18.65,11.36,100.0,48.04
+2027-01,rank_tier,top_10k,Certainly,cloud-acme,44,0.7432,8.28,13.64,19.4,66,18.65,11.36,100.0,48.04
+2027-01,rank_tier,all,Gandi,commercial-ca,4479,0.0763,1.0,11.54,26.92,26,28.4,1.93,100.0,19.14
+2027-01,rank_tier,top_1m,Gandi,commercial-ca,477,0.1034,1.36,11.54,26.92,26,28.4,1.93,100.0,19.14
+2027-01,rank_tier,top_100k,Gandi,commercial-ca,30,0.2477,3.25,11.54,26.92,26,28.4,1.93,100.0,19.14
+2027-01,rank_tier,top_10k,Gandi,commercial-ca,19,0.3209,4.21,11.54,26.92,26,28.4,1.93,100.0,19.14
+2027-01,rank_tier,all,GoGetSSL,commercial-ca,4328,0.0737,1.0,25.0,37.5,8,7.28,5.43,100.0,12.72
+2027-01,rank_tier,top_1m,GoGetSSL,commercial-ca,320,0.0694,0.94,25.0,37.5,8,7.28,5.43,100.0,12.72
+2027-01,rank_tier,top_100k,GoGetSSL,commercial-ca,7,0.0578,0.78,25.0,37.5,8,7.28,5.43,100.0,12.72
+2027-01,rank_tier,top_10k,GoGetSSL,commercial-ca,3,0.0507,0.69,25.0,37.5,8,7.28,5.43,100.0,12.72
+2027-01,rank_tier,all,Actalis,regional-ca,2206,0.0376,1.0,10.0,0.0,10,54.01,57.36,100.0,10.96
+2027-01,rank_tier,top_1m,Actalis,regional-ca,690,0.1496,3.98,10.0,0.0,10,54.01,57.36,100.0,10.96
+2027-01,rank_tier,top_100k,Actalis,regional-ca,12,0.0991,2.64,10.0,0.0,10,54.01,57.36,100.0,10.96
+2027-01,rank_tier,top_10k,Actalis,regional-ca,5,0.0845,2.25,10.0,0.0,10,54.01,57.36,100.0,10.96
+2027-01,country,AT,Let's Encrypt,free-acme,13401,75.0168,1.2,15.04,17.35,3417,26.69,11.22,43.44,25.14
+2027-01,country,AT,Google Trust Services,cloud-acme,1408,7.8818,0.32,20.4,18.91,3152,74.45,79.19,59.42,23.11
+2027-01,country,AT,DigiCert,enterprise-ca,1216,6.807,3.23,17.0,21.57,1512,15.31,2.63,36.06,25.58
+2027-01,country,AT,Sectigo,commercial-ca,656,3.6722,1.27,14.02,19.83,706,42.76,3.2,29.39,18.06
+2027-01,country,AT,Starfield Technologies,commercial-ca,311,1.7409,3.98,15.15,3.03,33,45.43,9.97,16.84,15.12
+2027-01,country,AT,Amazon,cloud-ca,299,1.6738,0.78,8.07,17.16,1573,20.59,39.46,40.87,51.19
+2027-01,country,AT,GlobalSign,enterprise-ca,100,0.5598,0.65,7.51,15.82,706,8.78,1.0,50.0,25.53
+2027-01,country,AU,Let's Encrypt,free-acme,33046,63.0805,1.01,15.04,17.35,3417,26.69,50.27,54.33,32.73
+2027-01,country,AU,Google Trust Services,cloud-acme,13734,26.2164,1.07,20.4,18.91,3152,74.45,77.6,53.08,30.17
+2027-01,country,AU,Amazon,cloud-ca,2188,4.1766,1.94,8.07,17.16,1573,20.59,16.86,53.02,36.21
+2027-01,country,AU,DigiCert,enterprise-ca,1344,2.5655,1.22,17.0,21.57,1512,15.31,13.69,55.04,34.52
+2027-01,country,AU,Sectigo,commercial-ca,809,1.5443,0.53,14.02,19.83,706,42.76,17.18,53.62,41.01
+2027-01,country,AU,GoDaddy,commercial-ca,340,0.649,0.38,9.84,13.47,193,1.44,22.06,48.08,21.15
+2027-01,country,AU,GlobalSign,enterprise-ca,272,0.5192,0.6,7.51,15.82,706,8.78,3.31,62.89,31.96
+2027-01,country,AU,Starfield Technologies,commercial-ca,205,0.3913,0.9,15.15,3.03,33,45.43,83.41,35.98,40.24
+2027-01,country,AU,SSL.com,commercial-ca,176,0.336,0.96,22.05,21.26,127,15.7,26.7,47.18,32.39
+2027-01,country,BE,Let's Encrypt,free-acme,11894,75.0315,1.2,15.04,17.35,3417,26.69,16.39,39.74,21.43
+2027-01,country,BE,Google Trust Services,cloud-acme,2274,14.3452,0.59,20.4,18.91,3152,74.45,77.57,61.06,30.26
+2027-01,country,BE,Sectigo,commercial-ca,532,3.356,1.16,14.02,19.83,706,42.76,1.5,39.79,26.04
+2027-01,country,BE,DigiCert,enterprise-ca,292,1.842,0.87,17.0,21.57,1512,15.31,5.48,65.74,37.85
+2027-01,country,BE,Amazon,cloud-ca,280,1.7663,0.82,8.07,17.16,1573,20.59,29.64,45.58,34.96
+2027-01,country,BE,GlobalSign,enterprise-ca,168,1.0598,1.22,7.51,15.82,706,8.78,4.17,62.31,34.62
+2027-01,country,BR,Let's Encrypt,free-acme,31056,49.1595,0.79,15.04,17.35,3417,26.69,38.55,31.08,17.36
+2027-01,country,BR,Google Trust Services,cloud-acme,24820,39.2883,1.6,20.4,18.91,3152,74.45,83.27,31.92,13.04
+2027-01,country,BR,Amazon,cloud-ca,3309,5.2379,2.43,8.07,17.16,1573,20.59,40.98,37.44,25.56
+2027-01,country,BR,DigiCert,enterprise-ca,1140,1.8045,0.86,17.0,21.57,1512,15.31,12.54,46.04,26.67
+2027-01,country,BR,GlobalSign,enterprise-ca,1011,1.6003,1.85,7.51,15.82,706,8.78,1.78,22.4,13.94
+2027-01,country,BR,Sectigo,commercial-ca,572,0.9054,0.31,14.02,19.83,706,42.76,7.34,41.67,26.71
+2027-01,country,BR,GoDaddy,commercial-ca,457,0.7234,0.43,9.84,13.47,193,1.44,9.85,31.47,19.54
+2027-01,country,BR,SSL.com,commercial-ca,270,0.4274,1.22,22.05,21.26,127,15.7,46.3,39.38,27.46
+2027-01,country,BR,ZeroSSL,free-acme,191,0.3023,0.41,8.33,11.11,36,4.49,30.89,48.35,6.04
+2027-01,country,CA,Let's Encrypt,free-acme,35506,61.135,0.98,15.04,17.35,3417,26.69,38.55,47.93,24.25
+2027-01,country,CA,Google Trust Services,cloud-acme,15564,26.7984,1.09,20.4,18.91,3152,74.45,77.46,47.25,22.83
+2027-01,country,CA,DigiCert,enterprise-ca,1671,2.8772,1.36,17.0,21.57,1512,15.31,8.38,60.05,37.69
+2027-01,country,CA,Amazon,cloud-ca,1537,2.6464,1.23,8.07,17.16,1573,20.59,18.87,47.26,28.87
+2027-01,country,CA,GoDaddy,commercial-ca,1143,1.968,1.16,9.84,13.47,193,1.44,28.52,32.84,14.9
+2027-01,country,CA,Sectigo,commercial-ca,984,1.6943,0.59,14.02,19.83,706,42.76,8.03,36.13,21.63
+2027-01,country,CA,SSL.com,commercial-ca,450,0.7748,2.21,22.05,21.26,127,15.7,31.33,34.89,27.52
+2027-01,country,CA,GlobalSign,enterprise-ca,410,0.7059,0.81,7.51,15.82,706,8.78,8.05,44.57,19.57
+2027-01,country,CA,Starfield Technologies,commercial-ca,387,0.6663,1.52,15.15,3.03,33,45.43,86.56,30.54,37.92
+2027-01,country,CA,ZeroSSL,free-acme,109,0.1877,0.25,8.33,11.11,36,4.49,41.28,31.73,20.19
+2027-01,country,CH,Let's Encrypt,free-acme,23876,82.0481,1.31,15.04,17.35,3417,26.69,22.6,51.93,23.07
+2027-01,country,CH,Google Trust Services,cloud-acme,3102,10.6598,0.43,20.4,18.91,3152,74.45,77.95,69.5,26.12
+2027-01,country,CH,DigiCert,enterprise-ca,645,2.2165,1.05,17.0,21.57,1512,15.31,4.96,56.56,36.52
+2027-01,country,CH,Sectigo,commercial-ca,601,2.0653,0.71,14.02,19.83,706,42.76,6.82,54.08,24.86
+2027-01,country,CH,Amazon,cloud-ca,350,1.2027,0.56,8.07,17.16,1573,20.59,21.14,65.89,56.86
+2027-01,country,CZ,Let's Encrypt,free-acme,24188,79.889,1.28,15.04,17.35,3417,26.69,32.94,26.99,18.19
+2027-01,country,CZ,Google Trust Services,cloud-acme,2716,8.9705,0.37,20.4,18.91,3152,74.45,82.55,50.47,26.47
+2027-01,country,CZ,ZeroSSL,free-acme,1263,4.1715,5.65,8.33,11.11,36,4.49,85.27,8.53,1.3
+2027-01,country,CZ,DigiCert,enterprise-ca,982,3.2434,1.54,17.0,21.57,1512,15.31,4.79,39.33,21.8
+2027-01,country,CZ,Sectigo,commercial-ca,306,1.0107,0.35,14.02,19.83,706,42.76,15.03,39.18,23.51
+2027-01,country,CZ,Amazon,cloud-ca,248,0.8191,0.38,8.07,17.16,1573,20.59,22.98,43.58,29.82
+2027-01,country,DE,Let's Encrypt,free-acme,99515,63.0265,1.01,15.04,17.35,3417,26.69,15.62,45.09,25.93
+2027-01,country,DE,Sectigo,commercial-ca,21644,13.7079,4.74,14.02,19.83,706,42.76,0.67,17.84,10.2
+2027-01,country,DE,Google Trust Services,cloud-acme,15055,9.5349,0.39,20.4,18.91,3152,74.45,78.15,59.95,26.88
+2027-01,country,DE,DigiCert,enterprise-ca,9658,6.1168,2.9,17.0,21.57,1512,15.31,1.81,38.5,28.16
+2027-01,country,DE,Starfield Technologies,commercial-ca,6483,4.1059,9.39,15.15,3.03,33,45.43,2.7,17.78,13.92
+2027-01,country,DE,Amazon,cloud-ca,2163,1.3699,0.64,8.07,17.16,1573,20.59,27.42,51.69,33.8
+2027-01,country,DE,GlobalSign,enterprise-ca,730,0.4623,0.53,7.51,15.82,706,8.78,2.74,60.19,45.88
+2027-01,country,DE,ZeroSSL,free-acme,643,0.4072,0.55,8.33,11.11,36,4.49,39.19,57.88,41.63
+2027-01,country,DE,SSL.com,commercial-ca,287,0.1818,0.52,22.05,21.26,127,15.7,39.02,37.25,32.16
+2027-01,country,DE,GoDaddy,commercial-ca,193,0.1222,0.07,9.84,13.47,193,1.44,6.22,49.43,20.69
+2027-01,country,DK,Let's Encrypt,free-acme,10738,71.9223,1.15,15.04,17.35,3417,26.69,31.67,37.38,21.11
+2027-01,country,DK,Google Trust Services,cloud-acme,2440,16.3429,0.67,20.4,18.91,3152,74.45,77.7,48.06,24.69
+2027-01,country,DK,DigiCert,enterprise-ca,628,4.2063,1.99,17.0,21.57,1512,15.31,3.98,52.69,23.46
+2027-01,country,DK,Sectigo,commercial-ca,504,3.3758,1.17,14.02,19.83,706,42.76,15.87,55.91,49.03
+2027-01,country,DK,Amazon,cloud-ca,227,1.5204,0.71,8.07,17.16,1573,20.59,31.28,37.5,28.65
+2027-01,country,DK,GlobalSign,enterprise-ca,191,1.2793,1.48,7.51,15.82,706,8.78,3.66,58.43,33.73
+2027-01,country,ES,Let's Encrypt,free-acme,36784,68.1324,1.09,15.04,17.35,3417,26.69,22.99,28.65,15.54
+2027-01,country,ES,Google Trust Services,cloud-acme,7592,14.0621,0.57,20.4,18.91,3152,74.45,74.12,41.85,22.7
+2027-01,country,ES,Sectigo,commercial-ca,4451,8.2443,2.85,14.02,19.83,706,42.76,2.76,22.2,13.83
+2027-01,country,ES,Amazon,cloud-ca,1253,2.3208,1.08,8.07,17.16,1573,20.59,20.67,54.47,37.96
+2027-01,country,ES,DigiCert,enterprise-ca,1236,2.2894,1.09,17.0,21.57,1512,15.31,7.12,57.45,34.27
+2027-01,country,ES,GlobalSign,enterprise-ca,740,1.3706,1.58,7.51,15.82,706,8.78,3.38,33.06,19.57
+2027-01,country,ES,GoDaddy,commercial-ca,232,0.4297,0.25,9.84,13.47,193,1.44,9.91,27.49,13.74
+2027-01,country,ES,SSL.com,commercial-ca,159,0.2945,0.84,22.05,21.26,127,15.7,27.04,34.53,18.71
+2027-01,country,ES,ZeroSSL,free-acme,139,0.2575,0.35,8.33,11.11,36,4.49,17.99,29.37,14.29
+2027-01,country,FR,Let's Encrypt,free-acme,79377,73.7074,1.18,15.04,17.35,3417,26.69,17.55,39.32,23.09
+2027-01,country,FR,Google Trust Services,cloud-acme,16146,14.9928,0.61,20.4,18.91,3152,74.45,82.17,56.56,28.24
+2027-01,country,FR,Sectigo,commercial-ca,4637,4.3058,1.49,14.02,19.83,706,42.76,1.32,29.09,16.8
+2027-01,country,FR,Amazon,cloud-ca,1741,1.6166,0.75,8.07,17.16,1573,20.59,20.62,51.31,38.24
+2027-01,country,FR,DigiCert,enterprise-ca,1534,1.4244,0.68,17.0,21.57,1512,15.31,6.06,65.08,45.42
+2027-01,country,FR,GlobalSign,enterprise-ca,651,0.6045,0.7,7.51,15.82,706,8.78,3.23,58.17,35.05
+2027-01,country,FR,ZeroSSL,free-acme,620,0.5757,0.78,8.33,11.11,36,4.49,6.61,15.28,5.32
+2027-01,country,FR,SSL.com,commercial-ca,206,0.1913,0.55,22.05,21.26,127,15.7,49.03,58.02,42.75
+2027-01,country,FR,GoDaddy,commercial-ca,148,0.1374,0.08,9.84,13.47,193,1.44,14.19,43.8,27.74
+2027-01,country,GB,Let's Encrypt,free-acme,71555,58.9124,0.94,15.04,17.35,3417,26.69,38.06,51.1,28.78
+2027-01,country,GB,Google Trust Services,cloud-acme,34458,28.3698,1.16,20.4,18.91,3152,74.45,77.73,49.19,27.09
+2027-01,country,GB,Sectigo,commercial-ca,4397,3.6201,1.25,14.02,19.83,706,42.76,4.94,33.24,17.68
+2027-01,country,GB,Amazon,cloud-ca,3992,3.2867,1.53,8.07,17.16,1573,20.59,25.38,56.21,41.71
+2027-01,country,GB,DigiCert,enterprise-ca,3096,2.549,1.21,17.0,21.57,1512,15.31,7.17,61.01,40.27
+2027-01,country,GB,GoDaddy,commercial-ca,1066,0.8777,0.52,9.84,13.47,193,1.44,18.2,40.21,19.49
+2027-01,country,GB,Starfield Technologies,commercial-ca,739,0.6084,1.39,15.15,3.03,33,45.43,53.86,35.56,35.23
+2027-01,country,GB,GlobalSign,enterprise-ca,681,0.5607,0.65,7.51,15.82,706,8.78,9.54,61.51,36.82
+2027-01,country,GB,SSL.com,commercial-ca,518,0.4265,1.22,22.05,21.26,127,15.7,36.29,43.1,31.48
+2027-01,country,GB,ZeroSSL,free-acme,263,0.2165,0.29,8.33,11.11,36,4.49,31.18,50.45,9.82
+2027-01,country,ID,Let's Encrypt,free-acme,28722,55.9839,0.9,15.04,17.35,3417,26.69,67.9,29.41,9.61
+2027-01,country,ID,Google Trust Services,cloud-acme,19139,37.3051,1.52,20.4,18.91,3152,74.45,81.44,30.19,12.51
+2027-01,country,ID,Sectigo,commercial-ca,984,1.918,0.66,14.02,19.83,706,42.76,14.84,28.17,16.61
+2027-01,country,ID,Amazon,cloud-ca,644,1.2553,0.58,8.07,17.16,1573,20.59,21.89,32.77,23.6
+2027-01,country,ID,DigiCert,enterprise-ca,566,1.1032,0.52,17.0,21.57,1512,15.31,9.89,45.28,27.68
+2027-01,country,ID,SSL.com,commercial-ca,495,0.9648,2.75,22.05,21.26,127,15.7,17.78,8.62,5.83
+2027-01,country,ID,GoDaddy,commercial-ca,221,0.4308,0.25,9.84,13.47,193,1.44,14.48,11.71,6.83
+2027-01,country,ID,GlobalSign,enterprise-ca,167,0.3255,0.38,7.51,15.82,706,8.78,11.98,46.48,31.69
+2027-01,country,ID,ZeroSSL,free-acme,132,0.2573,0.35,8.33,11.11,36,4.49,37.12,35.66,5.43
+2027-01,country,IN,Let's Encrypt,free-acme,45408,57.2127,0.91,15.04,17.35,3417,26.69,47.66,33.24,20.82
+2027-01,country,IN,Google Trust Services,cloud-acme,22180,27.9461,1.14,20.4,18.91,3152,74.45,83.74,37.92,23.35
+2027-01,country,IN,Amazon,cloud-ca,3862,4.866,2.26,8.07,17.16,1573,20.59,31.05,29.65,24.14
+2027-01,country,IN,GoDaddy,commercial-ca,2070,2.6081,1.53,9.84,13.47,193,1.44,16.86,27.07,20.45
+2027-01,country,IN,DigiCert,enterprise-ca,1949,2.4557,1.16,17.0,21.57,1512,15.31,7.08,46.1,33.14
+2027-01,country,IN,Sectigo,commercial-ca,1881,2.37,0.82,14.02,19.83,706,42.76,6.01,36.06,25.7
+2027-01,country,IN,GlobalSign,enterprise-ca,634,0.7988,0.92,7.51,15.82,706,8.78,6.15,53.01,39.64
+2027-01,country,IN,SSL.com,commercial-ca,437,0.5506,1.57,22.05,21.26,127,15.7,16.7,30.32,27.38
+2027-01,country,IN,ZeroSSL,free-acme,275,0.3465,0.47,8.33,11.11,36,4.49,35.27,38.91,18.29
+2027-01,country,IN,Starfield Technologies,commercial-ca,238,0.2999,0.69,15.15,3.03,33,45.43,55.04,42.27,40.72
+2027-01,country,IT,Let's Encrypt,free-acme,38351,70.6267,1.13,15.04,17.35,3417,26.69,25.33,28.06,15.32
+2027-01,country,IT,Google Trust Services,cloud-acme,8592,15.8229,0.65,20.4,18.91,3152,74.45,80.04,39.34,19.51
+2027-01,country,IT,Sectigo,commercial-ca,1732,3.1896,1.1,14.02,19.83,706,42.76,5.48,35.1,18.84
+2027-01,country,IT,DigiCert,enterprise-ca,1729,3.1841,1.51,17.0,21.57,1512,15.31,5.67,42.11,19.74
+2027-01,country,IT,Amazon,cloud-ca,1199,2.2081,1.03,8.07,17.16,1573,20.59,26.69,50.56,40.0
+2027-01,country,IT,GlobalSign,enterprise-ca,370,0.6814,0.79,7.51,15.82,706,8.78,4.86,59.8,24.66
+2027-01,country,IT,GoDaddy,commercial-ca,255,0.4696,0.28,9.84,13.47,193,1.44,10.59,31.93,15.55
+2027-01,country,IT,SSL.com,commercial-ca,243,0.4475,1.28,22.05,21.26,127,15.7,20.99,34.1,24.42
+2027-01,country,IT,Starfield Technologies,commercial-ca,190,0.3499,0.8,15.15,3.03,33,45.43,85.79,27.48,30.53
+2027-01,country,IT,ZeroSSL,free-acme,142,0.2615,0.35,8.33,11.11,36,4.49,10.56,33.33,15.56
+2027-01,country,JP,Let's Encrypt,free-acme,87819,62.1296,0.99,15.04,17.35,3417,26.69,8.8,15.93,7.58
+2027-01,country,JP,GlobalSign,enterprise-ca,11227,7.9428,9.16,7.51,15.82,706,8.78,0.77,29.23,17.55
+2027-01,country,JP,Amazon,cloud-ca,10644,7.5304,3.5,8.07,17.16,1573,20.59,10.18,31.15,20.62
+2027-01,country,JP,Google Trust Services,cloud-acme,9871,6.9835,0.28,20.4,18.91,3152,74.45,84.57,38.46,16.25
+2027-01,country,JP,DigiCert,enterprise-ca,6456,4.5675,2.17,17.0,21.57,1512,15.31,1.77,19.6,7.28
+2027-01,country,JP,Sectigo,commercial-ca,1196,0.8461,0.29,14.02,19.83,706,42.76,5.94,29.86,18.37
+2027-01,country,JP,ZeroSSL,free-acme,270,0.191,0.26,8.33,11.11,36,4.49,7.78,70.66,11.97
+2027-01,country,JP,GoDaddy,commercial-ca,120,0.0849,0.05,9.84,13.47,193,1.44,10.83,30.91,20.0
+2027-01,country,KR,Let's Encrypt,free-acme,6399,38.4301,0.61,15.04,17.35,3417,26.69,17.21,40.02,25.5
+2027-01,country,KR,Sectigo,commercial-ca,3678,22.0888,7.64,14.02,19.83,706,42.76,0.33,13.54,6.61
+2027-01,country,KR,Google Trust Services,cloud-acme,1841,11.0564,0.45,20.4,18.91,3152,74.45,78.98,41.93,22.11
+2027-01,country,KR,Amazon,cloud-ca,1567,9.4108,4.37,8.07,17.16,1573,20.59,13.91,24.18,14.02
+2027-01,country,KR,GlobalSign,enterprise-ca,1228,7.3749,8.51,7.51,15.82,706,8.78,0.41,21.77,11.33
+2027-01,country,KR,DigiCert,enterprise-ca,1120,6.7263,3.19,17.0,21.57,1512,15.31,1.25,27.76,13.68
+2027-01,country,NL,Let's Encrypt,free-acme,44748,71.2934,1.14,15.04,17.35,3417,26.69,28.01,44.82,26.92
+2027-01,country,NL,Google Trust Services,cloud-acme,10229,16.297,0.66,20.4,18.91,3152,74.45,81.79,61.2,30.79
+2027-01,country,NL,Sectigo,commercial-ca,3851,6.1355,2.12,14.02,19.83,706,42.76,6.08,43.86,27.3
+2027-01,country,NL,DigiCert,enterprise-ca,1480,2.358,1.12,17.0,21.57,1512,15.31,16.96,84.01,59.22
+2027-01,country,NL,Amazon,cloud-ca,901,1.4355,0.67,8.07,17.16,1573,20.59,34.96,54.08,44.71
+2027-01,country,NL,ZeroSSL,free-acme,162,0.2581,0.35,8.33,11.11,36,4.49,21.6,53.69,31.54
+2027-01,country,NL,GlobalSign,enterprise-ca,137,0.2183,0.25,7.51,15.82,706,8.78,2.92,76.25,53.75
+2027-01,country,NL,SSL.com,commercial-ca,115,0.1832,0.52,22.05,21.26,127,15.7,49.57,49.43,33.33
+2027-01,country,PL,Let's Encrypt,free-acme,20050,57.4153,0.92,15.04,17.35,3417,26.69,38.26,24.44,15.15
+2027-01,country,PL,Google Trust Services,cloud-acme,6840,19.5871,0.8,20.4,18.91,3152,74.45,83.19,33.98,19.63
+2027-01,country,PL,DigiCert,enterprise-ca,941,2.6947,1.28,17.0,21.57,1512,15.31,7.76,47.87,23.34
+2027-01,country,PL,Sectigo,commercial-ca,836,2.394,0.83,14.02,19.83,706,42.76,26.2,27.59,17.65
+2027-01,country,PL,Amazon,cloud-ca,309,0.8849,0.41,8.07,17.16,1573,20.59,26.21,44.64,32.14
+2027-01,country,PL,ZeroSSL,free-acme,186,0.5326,0.72,8.33,11.11,36,4.49,22.04,17.26,7.74
+2027-01,country,PL,SSL.com,commercial-ca,103,0.295,0.84,22.05,21.26,127,15.7,17.48,47.83,30.43
+2027-01,country,RU,Let's Encrypt,free-acme,46962,83.2025,1.33,15.04,17.35,3417,26.69,6.0,26.84,9.95
+2027-01,country,RU,GlobalSign,enterprise-ca,6861,12.1556,14.02,7.51,15.82,706,8.78,1.73,30.64,10.76
+2027-01,country,RU,Google Trust Services,cloud-acme,1954,3.4619,0.14,20.4,18.91,3152,74.45,73.23,36.93,17.54
+2027-01,country,RU,Sectigo,commercial-ca,139,0.2463,0.09,14.02,19.83,706,42.76,5.76,30.53,12.98
+2027-01,country,SE,Let's Encrypt,free-acme,17156,74.9072,1.2,15.04,17.35,3417,26.69,34.55,32.08,17.77
+2027-01,country,SE,Google Trust Services,cloud-acme,3785,16.5262,0.67,20.4,18.91,3152,74.45,73.13,55.83,23.51
+2027-01,country,SE,DigiCert,enterprise-ca,770,3.362,1.59,17.0,21.57,1512,15.31,3.64,56.79,34.9
+2027-01,country,SE,Amazon,cloud-ca,360,1.5718,0.73,8.07,17.16,1573,20.59,33.33,42.53,33.12
+2027-01,country,SE,Sectigo,commercial-ca,349,1.5238,0.53,14.02,19.83,706,42.76,6.02,41.72,32.17
+2027-01,country,SE,GlobalSign,enterprise-ca,150,0.6549,0.76,7.51,15.82,706,8.78,4.0,65.38,31.54
+2027-01,country,TR,Let's Encrypt,free-acme,12136,53.8492,0.86,15.04,17.35,3417,26.69,52.58,29.21,19.9
+2027-01,country,TR,Google Trust Services,cloud-acme,7560,33.5448,1.37,20.4,18.91,3152,74.45,86.51,37.37,26.27
+2027-01,country,TR,Sectigo,commercial-ca,1116,4.9519,1.71,14.02,19.83,706,42.76,39.16,26.15,18.17
+2027-01,country,TR,DigiCert,enterprise-ca,715,3.1726,1.5,17.0,21.57,1512,15.31,7.27,54.52,41.65
+2027-01,country,TR,GlobalSign,enterprise-ca,276,1.2247,1.41,7.51,15.82,706,8.78,10.14,62.04,37.55
+2027-01,country,TR,Amazon,cloud-ca,217,0.9629,0.45,8.07,17.16,1573,20.59,27.19,45.99,33.69
+2027-01,country,TR,GoDaddy,commercial-ca,186,0.8253,0.49,9.84,13.47,193,1.44,9.14,33.54,26.83
+2027-01,country,UA,Let's Encrypt,free-acme,9692,64.9728,1.04,15.04,17.35,3417,26.69,19.69,33.4,11.46
+2027-01,country,UA,Google Trust Services,cloud-acme,4115,27.586,1.13,20.4,18.91,3152,74.45,84.37,37.7,16.44
+2027-01,country,UA,Sectigo,commercial-ca,429,2.8759,1.0,14.02,19.83,706,42.76,14.92,28.68,12.37
+2027-01,country,UA,ZeroSSL,free-acme,301,2.0178,2.73,8.33,11.11,36,4.49,2.33,22.86,8.57
+2027-01,country,UA,DigiCert,enterprise-ca,109,0.7307,0.35,17.0,21.57,1512,15.31,5.5,44.94,21.35
+2027-01,country,US,Let's Encrypt,free-acme,126046,55.8581,0.89,15.04,17.35,3417,26.69,42.49,60.15,37.78
+2027-01,country,US,Google Trust Services,cloud-acme,68661,30.4276,1.24,20.4,18.91,3152,74.45,71.35,48.94,26.61
+2027-01,country,US,Amazon,cloud-ca,9515,4.2166,1.96,8.07,17.16,1573,20.59,13.95,46.35,30.87
+2027-01,country,US,DigiCert,enterprise-ca,6233,2.7622,1.31,17.0,21.57,1512,15.31,10.75,57.42,26.47
+2027-01,country,US,GoDaddy,commercial-ca,5017,2.2233,1.31,9.84,13.47,193,1.44,30.44,29.45,16.85
+2027-01,country,US,Sectigo,commercial-ca,3656,1.6202,0.56,14.02,19.83,706,42.76,5.74,41.51,23.35
+2027-01,country,US,Starfield Technologies,commercial-ca,1573,0.6971,1.59,15.15,3.03,33,45.43,76.54,36.01,39.83
+2027-01,country,US,GlobalSign,enterprise-ca,1269,0.5624,0.65,7.51,15.82,706,8.78,3.94,57.61,21.49
+2027-01,country,US,SSL.com,commercial-ca,1011,0.448,1.28,22.05,21.26,127,15.7,30.76,37.74,23.3
+2027-01,country,US,ZeroSSL,free-acme,394,0.1746,0.24,8.33,11.11,36,4.49,29.95,46.28,15.7
+2027-01,country,VN,Let's Encrypt,free-acme,9630,59.6802,0.95,15.04,17.35,3417,26.69,44.42,31.83,12.83
+2027-01,country,VN,Google Trust Services,cloud-acme,3860,23.9217,0.98,20.4,18.91,3152,74.45,76.99,36.9,19.01
+2027-01,country,VN,Sectigo,commercial-ca,791,4.9021,1.7,14.02,19.83,706,42.76,20.1,25.38,12.62
+2027-01,country,VN,Amazon,cloud-ca,617,3.8237,1.78,8.07,17.16,1573,20.59,17.02,14.34,6.02
+2027-01,country,VN,GlobalSign,enterprise-ca,426,2.6401,3.05,7.51,15.82,706,8.78,10.33,42.86,22.96
+2027-01,country,VN,DigiCert,enterprise-ca,357,2.2124,1.05,17.0,21.57,1512,15.31,17.65,35.47,18.65
+2027-01,country,VN,ZeroSSL,free-acme,170,1.0535,1.43,8.33,11.11,36,4.49,24.71,27.44,9.76

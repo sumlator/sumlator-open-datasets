@@ -1,16 +1,16 @@
-# Sumlator Open Web Intelligence Datasets (CC BY 4.0 — 44 Datasets)
+# Sumlator Open Web Intelligence Datasets (CC BY 4.0 — 48 Datasets)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25889301.svg)](https://doi.org/10.5281/zenodo.25889301) [![Hugging Face 24/24](https://img.shields.io/badge/Hugging%20Face-32%20Repos%20%C2%B7%2044%20Datasets-18181b?style=flat-square)](https://huggingface.co/sumlator) [![Kaggle 24/24](https://img.shields.io/badge/Kaggle-32%20Datasets%20%C2%B7%2015%20Public%20Notebooks-18181b?style=flat-square)](https://www.kaggle.com/datasets/sumlator) [![PyPI sumlator](https://img.shields.io/badge/PyPI-pip%20install%20sumlator-18181b?style=flat-square)](https://pypi.org/project/sumlator/) [![npm sumlator-mcp](https://img.shields.io/badge/npm-sumlator--mcp%402.1.0-18181b?style=flat-square)](https://www.npmjs.com/package/sumlator-mcp) [![DuckDB Cookbook](https://img.shields.io/badge/DuckDB-SQL%20Cookbook-18181b?style=flat-square)](https://sumlator.github.io/sumlator-duckdb-cookbook/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25889301.svg)](https://doi.org/10.5281/zenodo.25889301) [![Hugging Face 24/24](https://img.shields.io/badge/Hugging%20Face-36%20Repos%20%C2%B7%2048%20Datasets-18181b?style=flat-square)](https://huggingface.co/sumlator) [![Kaggle 24/24](https://img.shields.io/badge/Kaggle-36%20Datasets%20%C2%B7%2017%20Public%20Notebooks-18181b?style=flat-square)](https://www.kaggle.com/datasets/sumlator) [![PyPI sumlator](https://img.shields.io/badge/PyPI-pip%20install%20sumlator-18181b?style=flat-square)](https://pypi.org/project/sumlator/) [![npm sumlator-mcp](https://img.shields.io/badge/npm-sumlator--mcp%402.1.0-18181b?style=flat-square)](https://www.npmjs.com/package/sumlator-mcp) [![DuckDB Cookbook](https://img.shields.io/badge/DuckDB-SQL%20Cookbook-18181b?style=flat-square)](https://sumlator.github.io/sumlator-duckdb-cookbook/)
 
 Open, reproducible Apache Parquet (ZSTD), CSV (UTF-8, CWE-1236 formula-safe), and JSON benchmarks exported from **[Sumlator (sumlator.com)](https://sumlator.com)** — an Open Web Intelligence platform uniting 4 core pillars:
 1. **Multi-Source Website Rankings (`19.5M+` domains · `9` independent sources · `238` countries):** Chrome CrUX, Cloudflare Radar, Tranco, Majestic, Cisco Umbrella, Open PageRank, Common Crawl, Host.io & BuiltWith ([sumlator.com/top](https://sumlator.com/top)).
 2. **Raw Web Stack Search Engine (`9.0M+` deep-crawled sites + `126.1M` archive & backlinks):** query `html:`, `header:`, `body:`, `path:`, `tech:`, and `schema:` ([sumlator.com/explorer](https://sumlator.com/explorer)).
 3. **Tech Stack & Infrastructure Intelligence (`50,000+` signatures):** DNS, CDN, cloud, email, SSL CAs, ASN concentration, B2B SaaS DNS TXT verifications & longitudinal migrations.
-4. **Security, OSINT & AI-Readiness (`SSL/Headers/SPF/DMARC/CVE/llms.txt`):** zero-auth REST API, MCP Server (`28` tools), PyPI `pip install sumlator`, npm `sumlator-sdk` / `n8n-nodes-sumlator` / `sumlator-cli`, Go `sumlator-go`, Packagist `sumlator/sumlator`, and `44` CC BY 4.0 datasets ([sumlator.com/datasets](https://sumlator.com/datasets)).
+4. **Security, OSINT & AI-Readiness (`SSL/Headers/SPF/DMARC/CVE/llms.txt`):** zero-auth REST API, MCP Server (`28` tools), PyPI `pip install sumlator`, npm `sumlator-sdk` / `n8n-nodes-sumlator` / `sumlator-cli`, Go `sumlator-go`, Packagist `sumlator/sumlator`, and `48` CC BY 4.0 datasets ([sumlator.com/datasets](https://sumlator.com/datasets)).
 
 **Permanent CERN Zenodo DOI:** [`10.5281/zenodo.25889301`](https://doi.org/10.5281/zenodo.25889301) · **License:** **[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)** (strictly aggregate telemetry — zero PII, zero domain target lists).
 
-**Machine-Readable Manifest & Schemas (All 36 Datasets):** [`2027-01/CATALOG.json`](2027-01/CATALOG.json) (`44` datasets, `211,110` rows, `827` typed columns, SHA-256 digests, direct HF/Kaggle URLs & `44/44` DuckDB 1-liners) · [`2027-01/DATA_DICTIONARY.md`](2027-01/DATA_DICTIONARY.md)
+**Machine-Readable Manifest & Schemas (All 48 Datasets):** [`2027-01/CATALOG.json`](2027-01/CATALOG.json) (`48` datasets, `211,941` rows, `899` typed columns, SHA-256 digests, direct HF/Kaggle URLs & `48/48` DuckDB 1-liners) · [`2027-01/DATA_DICTIONARY.md`](2027-01/DATA_DICTIONARY.md)
 
 ### Try in 5 Seconds (Zero Download, Zero API Key — Live HTTPS DuckDB)
 
@@ -18,9 +18,9 @@ Open, reproducible Apache Parquet (ZSTD), CSV (UTF-8, CWE-1236 formula-safe), an
 duckdb -c "SELECT tld, ranked_domains, security_maturity_index, nextjs_pct, wordpress_pct FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet') WHERE tld IN ('sg','gov','ai','edu','io','dev','com','xyz') ORDER BY security_maturity_index DESC;"
 ```
 
-### State of the Live Web (`2027-01`) — 8-Chart Empirical Showcase (44 Datasets · 15 Notebooks)
+### State of the Live Web (`2027-01`) — 8-Chart Empirical Showcase (48 Datasets · 17 Notebooks)
 
-> Reproduced directly from our **44 CC BY 4.0 Parquet datasets** in Flagship Master Notebook 11 ([Kaggle Public](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) · [Open in Colab](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb)) · Full machine-readable manifest: [`2027-01/CATALOG.json`](2027-01/CATALOG.json) · [`2027-01/DATA_DICTIONARY.md`](2027-01/DATA_DICTIONARY.md).
+> Reproduced directly from our **48 CC BY 4.0 Parquet datasets** in Flagship Master Notebook 11 ([Kaggle Public](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) · [Open in Colab](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb)) · Full machine-readable manifest: [`2027-01/CATALOG.json`](2027-01/CATALOG.json) · [`2027-01/DATA_DICTIONARY.md`](2027-01/DATA_DICTIONARY.md).
 
 <table>
   <tr>
@@ -43,10 +43,14 @@ duckdb -c "SELECT tld, ranked_domains, security_maturity_index, nextjs_pct, word
 
 ---
 
-## Latest Wave 9–14 Additions (`2027-01` — 24 New Datasets · **44 Total CC BY 4.0 Datasets Across 32 HF + 32 Kaggle Repos**)
+## Latest Wave 9–15 Additions (`2027-01` — 28 New Datasets · **48 Total CC BY 4.0 Datasets Across 36 HF + 36 Kaggle Repos**)
 
 | Dataset | Format | Rows | What's Inside & Mirrors |
 |---|---|---:|---|
+| `2027-01/analytics-and-tag-managers-9m` | `.parquet`, `.csv`, `.json` | 77 | **Wave 15:** 18 Web Analytics & Tag Managers (`GTM 1.82M / 43.3% CWV`, `GA 1.49M / 54.0%`, `Cloudflare Analytics 880K / 54.6%`, `Matomo 61.4%`, `Adobe 28.7%`) × 5 tiers + real CrUX LCP/INP/CLS · [HF](https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-9m) · [Kaggle](https://www.kaggle.com/datasets/sumlator/analytics-and-tag-managers-9m) |
+| `2027-01/cookie-consent-cmp-and-privacy-compliance-9m` | `.parquet`, `.csv`, `.json` | 261 | **Wave 15:** 17 Cookie Consent CMPs (`CookieYes 87K`, `Complianz 69K`, `Cookiebot 54K / 54.7% CWV`, `OneTrust 35K / 30.6% CWV & 0.050 CLS`, `Iubenda`, `Usercentrics`, `Didomi`) × 5 tiers & 25 countries (`IT 30.3%`, `ES 20.0%`, `DE 16.9%`) · [HF](https://huggingface.co/datasets/sumlator/cookie-consent-cmp-and-privacy-compliance-9m) · [Kaggle](https://www.kaggle.com/datasets/sumlator/cookie-consent-cmp-and-privacy-compliance-9m) |
+| `2027-01/tls-ca-issuers-and-dnssec-adoption-9m` | `.parquet`, `.csv`, `.json` | 265 | **Wave 15:** 18 normalized TLS CAs across `5.87M` certs (`Let's Encrypt 62.5% -> 22.2% Top-10K`, `GTS 24.5% / 79.9% HTTP/3`, `Amazon 7.6x`, `DigiCert 7.6x`, `GlobalSign 8.4x`, `HARICA 26.9% DNSSEC / 38.1% CAA`) × 4 tiers & 25 countries · [HF](https://huggingface.co/datasets/sumlator/tls-ca-issuers-and-dnssec-adoption-9m) · [Kaggle](https://www.kaggle.com/datasets/sumlator/tls-ca-issuers-and-dnssec-adoption-9m) |
+| `2027-01/ecommerce-platforms-and-cwv-security-9m` | `.parquet`, `.csv`, `.json` | 228 | **Wave 15:** 16 E-Commerce platforms (`WooCommerce 250K / 40.4% CWV`, `Shopify 128K / 89.4% A/A+ / 24.8% CWV`, `Squarespace 121K`, `Wix 91K / 93.7% HTTP/3`, `Magento`, `PrestaShop`, `Shopware 97.4% A/A+`, `SFCC`) × 5 tiers & 20 countries · [HF](https://huggingface.co/datasets/sumlator/ecommerce-platforms-and-cwv-security-9m) · [Kaggle](https://www.kaggle.com/datasets/sumlator/ecommerce-platforms-and-cwv-security-9m) |
 | `2027-01/marketing-crm-and-live-chat-stack-9m` | `.parquet`, `.csv`, `.json` | 321 | **Wave 14:** 23 Marketing CRM, Email Automation & Live Chat tools (`Mailchimp 68K`, `HubSpot 67K`, `Klaviyo 48K / 77.7% A/A+`, `Tawk.to`, `Zendesk`, `Intercom`, `Crisp`, `Gorgias`, `Salesforce`) × 5 rank tiers & Top 20 countries · [HF](https://huggingface.co/datasets/sumlator/marketing-crm-and-live-chat-stack-9m) · [Kaggle](https://www.kaggle.com/datasets/sumlator/marketing-crm-and-live-chat-stack-9m) |
 | `2027-01/advertising-and-monetization-networks-9m` | `.parquet`, `.csv`, `.json` | 290 | **Wave 14:** 26 AdTech, Programmatic SSP & Publisher networks (`Meta Pixel 303K`, `AdSense 171K`, `GAM 73K`, `Magnite`, `PubMatic`, `Xandr`, `OpenX`, `Criteo`, `Amazon TAM`, `Taboola`, `Outbrain`, `Mediavine`, `Raptive`, `Ezoic`, `Prebid.js`) × 5 tiers & 15 categories · [HF](https://huggingface.co/datasets/sumlator/advertising-and-monetization-networks-9m) · [Kaggle](https://www.kaggle.com/datasets/sumlator/advertising-and-monetization-networks-9m) |
 | `2027-01/web-fonts-css-frameworks-and-ui-libs-9m` | `.parquet`, `.csv`, `.json` | 115 | **Wave 14:** 25 Web Fonts, CSS Frameworks & UI libs (`jQuery 2.43M / 50.9% CWV`, `Google Fonts 1.88M`, `Font Awesome 1.04M`, `Bootstrap 669K`, `Tailwind 35.8%`, `GSAP 35.3%`, `Lottie 33.3%`, `MUI 13.6%`) × 5 tiers + real CrUX LCP/CLS · [HF](https://huggingface.co/datasets/sumlator/web-fonts-css-frameworks-and-ui-libs-9m) · [Kaggle](https://www.kaggle.com/datasets/sumlator/web-fonts-css-frameworks-and-ui-libs-9m) |
@@ -88,9 +92,9 @@ claude mcp add --transport http sumlator https://sumlator.com/mcp
 
 ---
 
-## Interactive Python + DuckDB Notebooks (`notebooks/` — 15 Live Public Kaggle & Google Colab Mirrors)
+## Interactive Python + DuckDB Notebooks (`notebooks/` — 17 Live Public Kaggle & Google Colab Mirrors)
 
-Every notebook below is pre-executed against live Hugging Face ZSTD Parquet files via DuckDB `httpfs` (`0` errors, `0` stderr, `46` embedded matplotlib charts & reproducible SQL tables; Notebooks `07`–`15` also demonstrate `pip install sumlator`) and published live on **both Kaggle Notebooks and Google Colab**:
+Every notebook below is pre-executed against live Hugging Face ZSTD Parquet files via DuckDB `httpfs` (`0` errors, `0` stderr, `52` embedded matplotlib charts & reproducible SQL tables; Notebooks `07`–`17` also demonstrate `pip install sumlator`) and published live on **both Kaggle Notebooks and Google Colab**:
 
 | Notebook | Datasets Analyzed | Launch & Live Mirrors |
 |---|---|---|
@@ -109,6 +113,8 @@ Every notebook below is pre-executed against live Hugging Face ZSTD Parquet file
 | [`13_email_mx_dmarc_enforcement_and_schema_org_9m.ipynb`](notebooks/13_email_mx_dmarc_enforcement_and_schema_org_9m.ipynb) | `email-providers-mx-and-dmarc-enforcement-8m` (25 MX/SEG providers: M365 vs Google Workspace +14.8pp dual SPF+DMARC, BIMI) + `schema-org-and-structured-data-adoption-9m` (50 JSON-LD `@type`s) + `pip install sumlator` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/13_email_mx_dmarc_enforcement_and_schema_org_9m.ipynb) [![Kaggle Notebook](https://img.shields.io/badge/Kaggle-Notebook-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/sumlator/email-mx-dmarc-enforcement-and-schema-org-9m) |
 | [`14_marketing_crm_chat_and_adtech_monetization_9m.ipynb`](notebooks/14_marketing_crm_chat_and_adtech_monetization_9m.ipynb) | `marketing-crm-and-live-chat-stack-9m` (23 CRM/Chat tools × 20 countries) + `advertising-and-monetization-networks-9m` (26 AdTech/SSP networks × 15 categories) + `pip install sumlator` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/14_marketing_crm_chat_and_adtech_monetization_9m.ipynb) [![Kaggle Notebook](https://img.shields.io/badge/Kaggle-Notebook-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/sumlator/marketing-crm-chat-and-adtech-monetization-9m) |
 | [`15_web_fonts_css_ui_libs_and_video_cwv_impact_9m.ipynb`](notebooks/15_web_fonts_css_ui_libs_and_video_cwv_impact_9m.ipynb) | `web-fonts-css-frameworks-and-ui-libs-9m` (25 CSS/Fonts/UI libs real CrUX LCP/CLS: `Alpine 55.4%` vs `MUI 13.6%`) + `video-embeds-and-media-streaming-tech-9m` (13 video platforms) + `pip install sumlator` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/15_web_fonts_css_ui_libs_and_video_cwv_impact_9m.ipynb) [![Kaggle Notebook](https://img.shields.io/badge/Kaggle-Notebook-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/sumlator/web-fonts-css-ui-libs-and-video-cwv-impact-9m) |
+| [`16_analytics_tag_managers_and_cmp_privacy_cwv_9m.ipynb`](notebooks/16_analytics_tag_managers_and_cmp_privacy_cwv_9m.ipynb) | `analytics-and-tag-managers-9m` (18 analytics/GTM real CrUX: `Matomo 61.4%` vs `GTM 43.3%` vs `Adobe 28.7%`) + `cookie-consent-cmp-and-privacy-compliance-9m` (GDPR 25 countries + `Cookiebot 54.7%` vs `OneTrust 30.6%`) + `pip install sumlator` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/16_analytics_tag_managers_and_cmp_privacy_cwv_9m.ipynb) [![Kaggle Notebook](https://img.shields.io/badge/Kaggle-Notebook-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/sumlator/analytics-tag-managers-and-cmp-privacy-cwv-9m) |
+| [`17_tls_ca_dnssec_and_ecommerce_cwv_security_9m.ipynb`](notebooks/17_tls_ca_dnssec_and_ecommerce_cwv_security_9m.ipynb) | `tls-ca-issuers-and-dnssec-adoption-9m` (`5.87M` TLS CAs Free-ACME vs Top-10K PKI + DNSSEC/CAA/HTTP3) + `ecommerce-platforms-and-cwv-security-9m` (16 platforms: `Shopify 89.4% A/A+` vs `WooCommerce 40.4% CWV`) + `pip install sumlator` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/17_tls_ca_dnssec_and_ecommerce_cwv_security_9m.ipynb) [![Kaggle Notebook](https://img.shields.io/badge/Kaggle-Notebook-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/sumlator/tls-ca-dnssec-and-ecommerce-cwv-security-9m) |
 
 ---
 
@@ -278,7 +284,7 @@ Permanent CERN Zenodo DOI: **[`10.5281/zenodo.25889301`](https://doi.org/10.5281
 
 ```bibtex
 @dataset{sumlator_open_datasets_2027,
-  title     = {Sumlator Open Web Intelligence Datasets (44 CC BY 4.0 Parquet & CSV Releases)},
+  title     = {Sumlator Open Web Intelligence Datasets (48 CC BY 4.0 Parquet & CSV Releases)},
   author    = {Sumlator},
   year      = {2027},
   publisher = {Zenodo},

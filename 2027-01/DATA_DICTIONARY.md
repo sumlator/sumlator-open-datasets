@@ -1,63 +1,67 @@
-# Sumlator Open Web Intelligence — Master Data Dictionary (44 CC BY 4.0 Datasets)
+# Sumlator Open Web Intelligence — Master Data Dictionary (48 CC BY 4.0 Datasets)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25889301.svg)](https://doi.org/10.5281/zenodo.25889301) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-18181b?style=flat-square)](https://creativecommons.org/licenses/by/4.0/) [![Datasets: 44](https://img.shields.io/badge/Datasets-44%20Parquet%20%2B%20CSV-18181b?style=flat-square)](https://sumlator.com/datasets) [![Notebooks: 15 Public](https://img.shields.io/badge/Kaggle%20%26%20Colab-15%20Public%20Notebooks%20%C2%B7%2046%20Charts-20BEFF?style=flat-square)](https://www.kaggle.com/datasets/sumlator)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25889301.svg)](https://doi.org/10.5281/zenodo.25889301) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-18181b?style=flat-square)](https://creativecommons.org/licenses/by/4.0/) [![Datasets: 48](https://img.shields.io/badge/Datasets-48%20Parquet%20%2B%20CSV-18181b?style=flat-square)](https://sumlator.com/datasets) [![Notebooks: 17 Public](https://img.shields.io/badge/Kaggle%20%26%20Colab-17%20Public%20Notebooks%20%C2%B7%2052%20Charts-20BEFF?style=flat-square)](https://www.kaggle.com/datasets/sumlator)
 
-**Global Website Rankings & Live Web Stack Search.** Complete column-by-column schema reference, SHA-256 verification digests, direct Hugging Face / Kaggle / GitHub mirrors, companion interactive notebooks, and live-tested DuckDB `httpfs` 1-liners for all **44 CC BY 4.0 aggregate web intelligence datasets** published by **[Sumlator (sumlator.com)](https://sumlator.com)**.
+**Global Website Rankings & Live Web Stack Search.** Complete column-by-column schema reference, SHA-256 verification digests, direct Hugging Face / Kaggle / GitHub mirrors, companion interactive notebooks, and live-tested DuckDB `httpfs` 1-liners for all **48 CC BY 4.0 aggregate web intelligence datasets** published by **[Sumlator (sumlator.com)](https://sumlator.com)**.
 
 - **Machine-Readable Catalog (JSON):** [`2027-01/CATALOG.json`](./CATALOG.json) (`https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/CATALOG.json`)
-- **Evergreen CERN Zenodo Concept DOI:** [`10.5281/zenodo.25889301`](https://doi.org/10.5281/zenodo.25889301) (`v2027.01.2`: `10.5281/zenodo.25892607`)
-- **Totals:** **`44` datasets** · **`211,110` rows** · **`827` typed columns** · **`32` Hugging Face repos** · **`32` Kaggle datasets** · **`15` Live Public Kaggle & Google Colab Notebooks (`46` charts)**
+- **Evergreen CERN Zenodo Concept DOI:** [`10.5281/zenodo.25889301`](https://doi.org/10.5281/zenodo.25889301) (`v2027.01.3`: `10.5281/zenodo.25893663`)
+- **Totals:** **`48` datasets** · **`211,941` rows** · **`899` typed columns** · **`36` Hugging Face repos** · **`36` Kaggle datasets** · **`17` Live Public Kaggle & Google Colab Notebooks (`52` charts)**
 
-## Master Index — All 44 CC BY 4.0 Datasets
+## Master Index — All 48 CC BY 4.0 Datasets
 
 | # | Release / Wave | Dataset ID | Pillar | Rows | Cols | Parquet SHA-256 (12c) | Mirrors & Interactive Notebooks |
 |---:|---|---|---|---:|---:|---|---|
-| 1 | `2027-01` (Wave 14) | [`marketing-crm-and-live-chat-stack-9m`](#1-marketing-crm-and-live-chat-stack-9m) | `web-stack-and-commerce` | 321 | 13 | `c7dff7194999` | [HF Parquet](https://huggingface.co/datasets/sumlator/marketing-crm-and-live-chat-stack-9m/resolve/main/data/marketing-crm-and-live-chat-stack-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/marketing-crm-and-live-chat-stack-9m) · [NB 14](https://www.kaggle.com/code/sumlator/marketing-crm-chat-and-adtech-monetization-9m) |
-| 2 | `2027-01` (Wave 14) | [`advertising-and-monetization-networks-9m`](#2-advertising-and-monetization-networks-9m) | `web-stack-and-commerce` | 290 | 14 | `d83188fe362e` | [HF Parquet](https://huggingface.co/datasets/sumlator/advertising-and-monetization-networks-9m/resolve/main/data/advertising-and-monetization-networks-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/advertising-and-monetization-networks-9m) · [NB 14](https://www.kaggle.com/code/sumlator/marketing-crm-chat-and-adtech-monetization-9m) |
-| 3 | `2027-01` (Wave 14) | [`web-fonts-css-frameworks-and-ui-libs-9m`](#3-web-fonts-css-frameworks-and-ui-libs-9m) | `web-stack-and-commerce` | 115 | 19 | `609086714e56` | [HF Parquet](https://huggingface.co/datasets/sumlator/web-fonts-css-frameworks-and-ui-libs-9m/resolve/main/data/web-fonts-css-frameworks-and-ui-libs-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/web-fonts-css-frameworks-and-ui-libs-9m) · [NB 15](https://www.kaggle.com/code/sumlator/web-fonts-css-ui-libs-and-video-cwv-impact-9m) |
-| 4 | `2027-01` (Wave 14) | [`video-embeds-and-media-streaming-tech-9m`](#4-video-embeds-and-media-streaming-tech-9m) | `web-stack-and-commerce` | 54 | 19 | `3ab56befb591` | [HF Parquet](https://huggingface.co/datasets/sumlator/video-embeds-and-media-streaming-tech-9m/resolve/main/data/video-embeds-and-media-streaming-tech-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/video-embeds-and-media-streaming-tech-9m) · [NB 15](https://www.kaggle.com/code/sumlator/web-fonts-css-ui-libs-and-video-cwv-impact-9m) |
-| 5 | `2027-01` (Wave 13) | [`cms-and-headless-platforms-9m`](#5-cms-and-headless-platforms-9m) | `web-stack-and-commerce` | 111 | 19 | `0b14e33e085c` | [HF Parquet](https://huggingface.co/datasets/sumlator/cms-and-headless-platforms-9m/resolve/main/data/cms-and-headless-platforms-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/cms-and-headless-platforms-9m) · [NB 12](https://www.kaggle.com/code/sumlator/cms-headless-and-cloud-paas-share-9m) |
-| 6 | `2027-01` (Wave 13) | [`cloud-hosting-and-paas-share-9m`](#6-cloud-hosting-and-paas-share-9m) | `infra-and-security` | 235 | 13 | `08919f927f5b` | [HF Parquet](https://huggingface.co/datasets/sumlator/cloud-hosting-and-paas-share-9m/resolve/main/data/cloud-hosting-and-paas-share-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/cloud-hosting-and-paas-share-9m) · [NB 12](https://www.kaggle.com/code/sumlator/cms-headless-and-cloud-paas-share-9m) |
-| 7 | `2027-01` (Wave 13) | [`email-providers-mx-and-dmarc-enforcement-8m`](#7-email-providers-mx-and-dmarc-enforcement-8m) | `infra-and-security` | 277 | 14 | `e5e46d4c560b` | [HF Parquet](https://huggingface.co/datasets/sumlator/email-providers-mx-and-dmarc-enforcement-8m/resolve/main/data/email-providers-mx-and-dmarc-enforcement-8m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/email-providers-mx-and-dmarc-enforcement-8m) · [NB 13](https://www.kaggle.com/code/sumlator/email-mx-dmarc-enforcement-and-schema-org-9m) |
-| 8 | `2027-01` (Wave 13) | [`schema-org-and-structured-data-adoption-9m`](#8-schema-org-and-structured-data-adoption-9m) | `web-stack-and-commerce` | 226 | 11 | `3ced9a266ca1` | [HF Parquet](https://huggingface.co/datasets/sumlator/schema-org-and-structured-data-adoption-9m/resolve/main/data/schema-org-and-structured-data-adoption-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/schema-org-and-structured-data-adoption-9m) · [NB 13](https://www.kaggle.com/code/sumlator/email-mx-dmarc-enforcement-and-schema-org-9m) |
-| 9 | `2027-01` (Wave 12) | [`analytics-and-tag-managers-7m`](#9-analytics-and-tag-managers-7m) | `web-stack-and-commerce` | 496 | 11 | `d3bd89d4b6bb` | [HF Parquet](https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-7m/resolve/main/data/analytics-and-tag-managers-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/analytics-and-tag-managers-7m) · [NB 10](https://www.kaggle.com/code/sumlator/web-analytics-and-payment-gateways-global) |
-| 10 | `2027-01` (Wave 12) | [`ipv6-http3-and-dnssec-global-adoption-19m`](#10-ipv6-http3-and-dnssec-global-adoption-19m) | `infra-and-security` | 206 | 17 | `f2c1f4053654` | [HF Parquet](https://huggingface.co/datasets/sumlator/ipv6-http3-and-dnssec-global-adoption-19m/resolve/main/data/ipv6-http3-and-dnssec-global-adoption-19m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/ipv6-http3-and-dnssec-global-adoption-19m) · [NB 09](https://www.kaggle.com/code/sumlator/web-servers-and-protocol-modernization) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
-| 11 | `2027-01` (Wave 12) | [`payment-gateways-and-checkout-tech-7m`](#11-payment-gateways-and-checkout-tech-7m) | `web-stack-and-commerce` | 353 | 13 | `b822f6684bc0` | [HF Parquet](https://huggingface.co/datasets/sumlator/payment-gateways-and-checkout-tech-7m/resolve/main/data/payment-gateways-and-checkout-tech-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/payment-gateways-and-checkout-tech-7m) · [NB 10](https://www.kaggle.com/code/sumlator/web-analytics-and-payment-gateways-global) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
-| 12 | `2027-01` (Wave 12) | [`web-servers-and-reverse-proxies-7m`](#12-web-servers-and-reverse-proxies-7m) | `infra-and-security` | 63 | 15 | `e42892dd5f07` | [HF Parquet](https://huggingface.co/datasets/sumlator/web-servers-and-reverse-proxies-7m/resolve/main/data/web-servers-and-reverse-proxies-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/web-servers-and-reverse-proxies-7m) · [NB 09](https://www.kaggle.com/code/sumlator/web-servers-and-protocol-modernization) |
-| 13 | `2027-01` (Wave 11) | [`cdn-and-edge-network-market-share-19m`](#13-cdn-and-edge-network-market-share-19m) | `infra-and-security` | 50 | 13 | `f319df3bdf46` | [HF Parquet](https://huggingface.co/datasets/sumlator/cdn-and-edge-network-market-share-19m/resolve/main/data/cdn-and-edge-network-market-share-19m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/cdn-and-edge-network-market-share-19m) · [NB 07](https://www.kaggle.com/code/sumlator/cdn-edge-and-ssl-ca-centralization) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
-| 14 | `2027-01` (Wave 11) | [`global-ecommerce-platform-stack-7m`](#14-global-ecommerce-platform-stack-7m) | `web-stack-and-commerce` | 450 | 14 | `9c48e8da9c2a` | [HF Parquet](https://huggingface.co/datasets/sumlator/global-ecommerce-platform-stack-7m/resolve/main/data/global-ecommerce-platform-stack-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/global-ecommerce-platform-stack-7m) · [NB 08](https://www.kaggle.com/code/sumlator/js-frameworks-cwv-and-ecommerce-stack) |
-| 15 | `2027-01` (Wave 11) | [`js-frameworks-and-metaframeworks-7m`](#15-js-frameworks-and-metaframeworks-7m) | `web-stack-and-commerce` | 83 | 19 | `d08bfff0ced3` | [HF Parquet](https://huggingface.co/datasets/sumlator/js-frameworks-and-metaframeworks-7m/resolve/main/data/js-frameworks-and-metaframeworks-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/js-frameworks-and-metaframeworks-7m) · [NB 08](https://www.kaggle.com/code/sumlator/js-frameworks-cwv-and-ecommerce-stack) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
-| 16 | `2027-01` (Wave 11) | [`ssl-certificate-authorities-and-tls-7m`](#16-ssl-certificate-authorities-and-tls-7m) | `infra-and-security` | 131 | 14 | `ea09c42f6003` | [HF Parquet](https://huggingface.co/datasets/sumlator/ssl-certificate-authorities-and-tls-7m/resolve/main/data/ssl-certificate-authorities-and-tls-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/ssl-certificate-authorities-and-tls-7m) · [NB 07](https://www.kaggle.com/code/sumlator/cdn-edge-and-ssl-ca-centralization) |
-| 17 | `2027-01` (Wave 10) | [`ai-crawler-blocking-by-category-7m`](#17-ai-crawler-blocking-by-category-7m) | `ai-readiness-and-governance` | 102 | 19 | `b48a03b9d513` | [HF Parquet](https://huggingface.co/datasets/sumlator/ai-crawler-blocking-by-category-7m/resolve/main/data/ai-crawler-blocking-by-category-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/ai-crawler-blocking-by-category-7m) · [NB 06](https://www.kaggle.com/code/sumlator/tld-economy-ai-blocking-by-category) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
-| 18 | `2027-01` (Wave 10) | [`http-security-headers-by-country-7m`](#18-http-security-headers-by-country-7m) | `infra-and-security` | 201 | 25 | `0a022f1ff3c4` | [HF Parquet](https://huggingface.co/datasets/sumlator/http-security-headers-by-country-7m/resolve/main/data/http-security-headers-by-country-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/http-security-headers-by-country-7m) · [NB 05](https://www.kaggle.com/code/sumlator/global-country-web-security-index) |
-| 19 | `2027-01` (Wave 10) | [`tld-security-and-tech-economy-19m`](#19-tld-security-and-tech-economy-19m) | `multi-source-rankings` | 500 | 28 | `ed7cd5c160b9` | [HF Parquet](https://huggingface.co/datasets/sumlator/tld-security-and-tech-economy-19m/resolve/main/data/tld-security-and-tech-economy-19m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/tld-security-and-tech-economy-19m) · [NB 06](https://www.kaggle.com/code/sumlator/tld-economy-ai-blocking-by-category) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
-| 20 | `2027-01` (Wave 10) | [`web-cms-ecommerce-migrations-6m`](#20-web-cms-ecommerce-migrations-6m) | `web-stack-and-commerce` | 845 | 19 | `485a6e01f148` | [HF Parquet](https://huggingface.co/datasets/sumlator/web-cms-ecommerce-migrations-6m/resolve/main/data/web-cms-ecommerce-migrations-6m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/web-cms-ecommerce-migrations-6m) · [NB 05](https://www.kaggle.com/code/sumlator/global-country-web-security-index) |
-| 21 | `2027-01` (Wave 9) | [`ai-economy-index-3m`](#21-ai-economy-index-3m) | `ai-readiness-and-governance` | 68 | 12 | `504eb94429d6` | [HF Parquet](https://huggingface.co/datasets/sumlator/ai-economy-index-3m/resolve/main/data/ai-economy-index.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/ai-economy-index-3m) · [NB 01](https://www.kaggle.com/code/sumlator/ai-economy-llms-txt-adoption-3m) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
-| 22 | `2027-01` (Wave 9) | [`dns-infrastructure-tech-share-7m`](#22-dns-infrastructure-tech-share-7m) | `infra-and-security` | 80 | 9 | `53fff369fc5d` | [HF Parquet](https://huggingface.co/datasets/sumlator/dns-infrastructure-tech-share-7m/resolve/main/data/dns-tech-share.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/dns-infrastructure-tech-share-7m) · [NB 02](https://www.kaggle.com/code/sumlator/email-dns-infrastructure-centralization-7m) |
-| 23 | `2027-01` (Wave 9) | [`dns-txt-saas-verification-share-7m`](#23-dns-txt-saas-verification-share-7m) | `web-stack-and-commerce` | 219 | 8 | `23714b7d6db9` | [HF Parquet](https://huggingface.co/datasets/sumlator/dns-txt-saas-verification-share-7m/resolve/main/data/txt-saas-share.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/dns-txt-saas-verification-share-7m) · [NB 04](https://www.kaggle.com/code/sumlator/b2b-saas-dns-txt-verification-share-7m) |
-| 24 | `2027-01` (Wave 9) | [`spf-email-senders-share-7m`](#24-spf-email-senders-share-7m) | `infra-and-security` | 67 | 8 | `58553db7c7ab` | [HF Parquet](https://huggingface.co/datasets/sumlator/spf-email-senders-share-7m/resolve/main/data/spf-senders-share.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/spf-email-senders-share-7m) · [NB 02](https://www.kaggle.com/code/sumlator/email-dns-infrastructure-centralization-7m) · [NB 04](https://www.kaggle.com/code/sumlator/b2b-saas-dns-txt-verification-share-7m) |
-| 25 | `2026-12` (Snapshot 2026-12) | [`ai-bot-blocking-and-llms-txt`](#25-ai-bot-blocking-and-llms-txt) | `ai-readiness-and-governance` | 28 | 13 | `5f2db13a6bf6` | [HF Parquet](https://huggingface.co/datasets/sumlator/ai-crawler-robots-llms-txt-7m/resolve/main/data/ai-bot-blocking-and-llms-txt.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/ai-crawler-robots-llms-txt-7m) · [NB 01](https://www.kaggle.com/code/sumlator/ai-economy-llms-txt-adoption-3m) |
-| 26 | `2026-12` (Snapshot 2026-12) | [`ai-crawlers-and-llms-txt-6m-2026-12`](#26-ai-crawlers-and-llms-txt-6m-2026-12) | `ai-readiness-and-governance` | 300 | 17 | `83c4e2669477` | [HF Parquet](https://huggingface.co/datasets/sumlator/ai-crawler-robots-llms-txt-7m/resolve/main/data/ai-crawlers-and-llms-txt-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/ai-crawler-robots-llms-txt-7m) · [NB 01](https://www.kaggle.com/code/sumlator/ai-economy-llms-txt-adoption-3m) |
-| 27 | `2026-12` (Snapshot 2026-12) | [`category-and-ownership-clusters-summary-2026-12`](#27-category-and-ownership-clusters-summary-2026-12) | `multi-source-rankings` | 119 | 25 | `600a24376f01` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/category-and-ownership-clusters-summary-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · — |
-| 28 | `2026-12` (Snapshot 2026-12) | [`country-web-security-and-stack-index-2026-12`](#28-country-web-security-and-stack-index-2026-12) | `infra-and-security` | 64 | 25 | `0e131a017f41` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/country-web-security-and-stack-index-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 05](https://www.kaggle.com/code/sumlator/global-country-web-security-index) |
-| 29 | `2026-12` (Snapshot 2026-12) | [`dns-email-ca-ecosystems-6m-2026-12`](#29-dns-email-ca-ecosystems-6m-2026-12) | `infra-and-security` | 691 | 19 | `03623dd70608` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/dns-email-ca-ecosystems-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 02](https://www.kaggle.com/code/sumlator/email-dns-infrastructure-centralization-7m) |
-| 30 | `2026-12` (Snapshot 2026-12) | [`ecommerce-cms-and-migrations-6m-2026-12`](#30-ecommerce-cms-and-migrations-6m-2026-12) | `web-stack-and-commerce` | 228 | 26 | `59d7d7a3c399` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/ecommerce-cms-and-migrations-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 05](https://www.kaggle.com/code/sumlator/global-country-web-security-index) |
-| 31 | `2026-12` (Snapshot 2026-12) | [`gdpr-cmp-analytics-adtech-density-4m-2026-12`](#31-gdpr-cmp-analytics-adtech-density-4m-2026-12) | `web-stack-and-commerce` | 90 | 25 | `cb3ad85d2fe8` | [HF Parquet](https://huggingface.co/datasets/sumlator/gdpr-cmp-analytics-adtech-density-4m/resolve/main/data/gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/gdpr-cmp-analytics-adtech-density-4m) · [NB 10](https://www.kaggle.com/code/sumlator/web-analytics-and-payment-gateways-global) |
-| 32 | `2026-12` (Snapshot 2026-12) | [`hosting-asn-security-posture-6m-2026-12`](#32-hosting-asn-security-posture-6m-2026-12) | `infra-and-security` | 500 | 23 | `4d74b0e63804` | [HF Parquet](https://huggingface.co/datasets/sumlator/hosting-asn-security-posture-6m/resolve/main/data/hosting-asn-security-posture-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/hosting-asn-security-posture-6m) · [NB 03](https://www.kaggle.com/code/sumlator/web-cve-hosting-asn-security-posture) |
-| 33 | `2026-12` (Snapshot 2026-12) | [`infra-spof-concentration-6m-2026-12`](#33-infra-spof-concentration-6m-2026-12) | `infra-and-security` | 85 | 39 | `3bbd8c8762a9` | [HF Parquet](https://huggingface.co/datasets/sumlator/web-infra-spof-concentration-6m/resolve/main/data/infra-spof-concentration-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/web-infra-spof-concentration-6m) · [NB 07](https://www.kaggle.com/code/sumlator/cdn-edge-and-ssl-ca-centralization) |
-| 34 | `2026-12` (Snapshot 2026-12) | [`modern-web-protocols-and-frameworks-6m-2026-12`](#34-modern-web-protocols-and-frameworks-6m-2026-12) | `web-stack-and-commerce` | 150 | 13 | `c5d3a064522d` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/modern-web-protocols-and-frameworks-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 08](https://www.kaggle.com/code/sumlator/js-frameworks-cwv-and-ecommerce-stack) |
-| 35 | `2026-12` (Snapshot 2026-12) | [`multisource-web-ranking-divergence-19m-2026-12`](#35-multisource-web-ranking-divergence-19m-2026-12) | `multi-source-rankings` | 220 | 37 | `705df57b5262` | [HF Parquet](https://huggingface.co/datasets/sumlator/multisource-web-ranking-divergence-19m/resolve/main/data/multisource-web-ranking-divergence-19m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/multisource-web-ranking-divergence-19m) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
-| 36 | `2026-12` (Snapshot 2026-12) | [`payments-analytics-cmp-and-b2b-6m-2026-12`](#36-payments-analytics-cmp-and-b2b-6m-2026-12) | `web-stack-and-commerce` | 250 | 15 | `682091573339` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/payments-analytics-cmp-and-b2b-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 10](https://www.kaggle.com/code/sumlator/web-analytics-and-payment-gateways-global) |
-| 37 | `2026-12` (Snapshot 2026-12) | [`security-headers-and-email-auth`](#37-security-headers-and-email-auth) | `infra-and-security` | 68 | 8 | `a4f7c8e60e5b` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/security-headers-and-email-auth.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 09](https://www.kaggle.com/code/sumlator/web-servers-and-protocol-modernization) |
-| 38 | `2026-12` (Snapshot 2026-12) | [`tld-economy-and-security-19m-2026-12`](#38-tld-economy-and-security-19m-2026-12) | `multi-source-rankings` | 80 | 29 | `7fc2b58e2e45` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/tld-economy-and-security-19m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 06](https://www.kaggle.com/code/sumlator/tld-economy-ai-blocking-by-category) |
-| 39 | `2026-12` (Snapshot 2026-12) | [`top-100k-rankings`](#39-top-100k-rankings) | `multi-source-rankings` | 100,000 | 19 | `8c4ffea543e2` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/top-100k-rankings.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · — |
-| 40 | `2026-12` (Snapshot 2026-12) | [`top-100k-tech-stack`](#40-top-100k-tech-stack) | `web-stack-and-commerce` | 100,000 | 26 | `423f746acad7` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/top-100k-tech-stack.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · — |
-| 41 | `2026-12` (Snapshot 2026-12) | [`web-centralization-cloud-asn-6m-2026-12`](#41-web-centralization-cloud-asn-6m-2026-12) | `infra-and-security` | 345 | 23 | `836487aa1ed8` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/web-centralization-cloud-asn-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 03](https://www.kaggle.com/code/sumlator/web-cve-hosting-asn-security-posture) |
-| 42 | `2026-12` (Snapshot 2026-12) | [`web-cve-exposure-aggregate-2026-12`](#42-web-cve-exposure-aggregate-2026-12) | `infra-and-security` | 1,491 | 23 | `fbe00781a104` | [HF Parquet](https://huggingface.co/datasets/sumlator/web-cve-exposure-telemetry/resolve/main/data/web-cve-exposure-aggregate-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/web-cve-exposure-telemetry) · [NB 03](https://www.kaggle.com/code/sumlator/web-cve-hosting-asn-security-posture) |
-| 43 | `2026-12` (Snapshot 2026-12) | [`web-tech-cooccurrence-gravity-4m-2026-12`](#43-web-tech-cooccurrence-gravity-4m-2026-12) | `web-stack-and-commerce` | 500 | 29 | `5fa23dcde9a9` | [HF Parquet](https://huggingface.co/datasets/sumlator/web-tech-stack-cooccurrence-4m/resolve/main/data/web-tech-cooccurrence-gravity-4m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/web-tech-stack-cooccurrence-4m) · — |
-| 44 | `2026-12` (Snapshot 2026-12) | [`web-tech-stack-and-security-posture-6m-2026-12`](#44-web-tech-stack-and-security-posture-6m-2026-12) | `infra-and-security` | 358 | 27 | `03b8db690437` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/web-tech-stack-and-security-posture-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · — |
+| 1 | `2027-01` (Wave 15) | [`analytics-and-tag-managers-9m`](#1-analytics-and-tag-managers-9m) | `web-stack-and-commerce` | 77 | 18 | `4c792fad3ac8` | [HF Parquet](https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-9m/resolve/main/data/analytics-and-tag-managers-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/analytics-and-tag-managers-9m) · [NB 16](https://www.kaggle.com/code/sumlator/analytics-tag-managers-and-cmp-privacy-cwv-9m) |
+| 2 | `2027-01` (Wave 15) | [`cookie-consent-cmp-and-privacy-compliance-9m`](#2-cookie-consent-cmp-and-privacy-compliance-9m) | `security-and-ai-economy` | 261 | 19 | `3c8a01ae7ed2` | [HF Parquet](https://huggingface.co/datasets/sumlator/cookie-consent-cmp-and-privacy-compliance-9m/resolve/main/data/cookie-consent-cmp-and-privacy-compliance-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/cookie-consent-cmp-and-privacy-compliance-9m) · [NB 16](https://www.kaggle.com/code/sumlator/analytics-tag-managers-and-cmp-privacy-cwv-9m) |
+| 3 | `2027-01` (Wave 15) | [`tls-ca-issuers-and-dnssec-adoption-9m`](#3-tls-ca-issuers-and-dnssec-adoption-9m) | `dns-and-infrastructure` | 265 | 15 | `cb3a83a81b79` | [HF Parquet](https://huggingface.co/datasets/sumlator/tls-ca-issuers-and-dnssec-adoption-9m/resolve/main/data/tls-ca-issuers-and-dnssec-adoption-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/tls-ca-issuers-and-dnssec-adoption-9m) · [NB 17](https://www.kaggle.com/code/sumlator/tls-ca-dnssec-and-ecommerce-cwv-security-9m) |
+| 4 | `2027-01` (Wave 15) | [`ecommerce-platforms-and-cwv-security-9m`](#4-ecommerce-platforms-and-cwv-security-9m) | `web-stack-and-commerce` | 228 | 20 | `e7a2336f4fe9` | [HF Parquet](https://huggingface.co/datasets/sumlator/ecommerce-platforms-and-cwv-security-9m/resolve/main/data/ecommerce-platforms-and-cwv-security-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/ecommerce-platforms-and-cwv-security-9m) · [NB 17](https://www.kaggle.com/code/sumlator/tls-ca-dnssec-and-ecommerce-cwv-security-9m) |
+| 5 | `2027-01` (Wave 14) | [`marketing-crm-and-live-chat-stack-9m`](#5-marketing-crm-and-live-chat-stack-9m) | `web-stack-and-commerce` | 321 | 13 | `c7dff7194999` | [HF Parquet](https://huggingface.co/datasets/sumlator/marketing-crm-and-live-chat-stack-9m/resolve/main/data/marketing-crm-and-live-chat-stack-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/marketing-crm-and-live-chat-stack-9m) · [NB 14](https://www.kaggle.com/code/sumlator/marketing-crm-chat-and-adtech-monetization-9m) |
+| 6 | `2027-01` (Wave 14) | [`advertising-and-monetization-networks-9m`](#6-advertising-and-monetization-networks-9m) | `web-stack-and-commerce` | 290 | 14 | `d83188fe362e` | [HF Parquet](https://huggingface.co/datasets/sumlator/advertising-and-monetization-networks-9m/resolve/main/data/advertising-and-monetization-networks-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/advertising-and-monetization-networks-9m) · [NB 14](https://www.kaggle.com/code/sumlator/marketing-crm-chat-and-adtech-monetization-9m) |
+| 7 | `2027-01` (Wave 14) | [`web-fonts-css-frameworks-and-ui-libs-9m`](#7-web-fonts-css-frameworks-and-ui-libs-9m) | `web-stack-and-commerce` | 115 | 19 | `609086714e56` | [HF Parquet](https://huggingface.co/datasets/sumlator/web-fonts-css-frameworks-and-ui-libs-9m/resolve/main/data/web-fonts-css-frameworks-and-ui-libs-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/web-fonts-css-frameworks-and-ui-libs-9m) · [NB 15](https://www.kaggle.com/code/sumlator/web-fonts-css-ui-libs-and-video-cwv-impact-9m) |
+| 8 | `2027-01` (Wave 14) | [`video-embeds-and-media-streaming-tech-9m`](#8-video-embeds-and-media-streaming-tech-9m) | `web-stack-and-commerce` | 54 | 19 | `3ab56befb591` | [HF Parquet](https://huggingface.co/datasets/sumlator/video-embeds-and-media-streaming-tech-9m/resolve/main/data/video-embeds-and-media-streaming-tech-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/video-embeds-and-media-streaming-tech-9m) · [NB 15](https://www.kaggle.com/code/sumlator/web-fonts-css-ui-libs-and-video-cwv-impact-9m) |
+| 9 | `2027-01` (Wave 13) | [`cms-and-headless-platforms-9m`](#9-cms-and-headless-platforms-9m) | `web-stack-and-commerce` | 111 | 19 | `0b14e33e085c` | [HF Parquet](https://huggingface.co/datasets/sumlator/cms-and-headless-platforms-9m/resolve/main/data/cms-and-headless-platforms-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/cms-and-headless-platforms-9m) · [NB 12](https://www.kaggle.com/code/sumlator/cms-headless-and-cloud-paas-share-9m) |
+| 10 | `2027-01` (Wave 13) | [`cloud-hosting-and-paas-share-9m`](#10-cloud-hosting-and-paas-share-9m) | `infra-and-security` | 235 | 13 | `08919f927f5b` | [HF Parquet](https://huggingface.co/datasets/sumlator/cloud-hosting-and-paas-share-9m/resolve/main/data/cloud-hosting-and-paas-share-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/cloud-hosting-and-paas-share-9m) · [NB 12](https://www.kaggle.com/code/sumlator/cms-headless-and-cloud-paas-share-9m) |
+| 11 | `2027-01` (Wave 13) | [`email-providers-mx-and-dmarc-enforcement-8m`](#11-email-providers-mx-and-dmarc-enforcement-8m) | `infra-and-security` | 277 | 14 | `e5e46d4c560b` | [HF Parquet](https://huggingface.co/datasets/sumlator/email-providers-mx-and-dmarc-enforcement-8m/resolve/main/data/email-providers-mx-and-dmarc-enforcement-8m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/email-providers-mx-and-dmarc-enforcement-8m) · [NB 13](https://www.kaggle.com/code/sumlator/email-mx-dmarc-enforcement-and-schema-org-9m) |
+| 12 | `2027-01` (Wave 13) | [`schema-org-and-structured-data-adoption-9m`](#12-schema-org-and-structured-data-adoption-9m) | `web-stack-and-commerce` | 226 | 11 | `3ced9a266ca1` | [HF Parquet](https://huggingface.co/datasets/sumlator/schema-org-and-structured-data-adoption-9m/resolve/main/data/schema-org-and-structured-data-adoption-9m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/schema-org-and-structured-data-adoption-9m) · [NB 13](https://www.kaggle.com/code/sumlator/email-mx-dmarc-enforcement-and-schema-org-9m) |
+| 13 | `2027-01` (Wave 12) | [`analytics-and-tag-managers-7m`](#13-analytics-and-tag-managers-7m) | `web-stack-and-commerce` | 496 | 11 | `d3bd89d4b6bb` | [HF Parquet](https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-7m/resolve/main/data/analytics-and-tag-managers-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/analytics-and-tag-managers-7m) · [NB 10](https://www.kaggle.com/code/sumlator/web-analytics-and-payment-gateways-global) |
+| 14 | `2027-01` (Wave 12) | [`ipv6-http3-and-dnssec-global-adoption-19m`](#14-ipv6-http3-and-dnssec-global-adoption-19m) | `infra-and-security` | 206 | 17 | `f2c1f4053654` | [HF Parquet](https://huggingface.co/datasets/sumlator/ipv6-http3-and-dnssec-global-adoption-19m/resolve/main/data/ipv6-http3-and-dnssec-global-adoption-19m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/ipv6-http3-and-dnssec-global-adoption-19m) · [NB 09](https://www.kaggle.com/code/sumlator/web-servers-and-protocol-modernization) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
+| 15 | `2027-01` (Wave 12) | [`payment-gateways-and-checkout-tech-7m`](#15-payment-gateways-and-checkout-tech-7m) | `web-stack-and-commerce` | 353 | 13 | `b822f6684bc0` | [HF Parquet](https://huggingface.co/datasets/sumlator/payment-gateways-and-checkout-tech-7m/resolve/main/data/payment-gateways-and-checkout-tech-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/payment-gateways-and-checkout-tech-7m) · [NB 10](https://www.kaggle.com/code/sumlator/web-analytics-and-payment-gateways-global) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
+| 16 | `2027-01` (Wave 12) | [`web-servers-and-reverse-proxies-7m`](#16-web-servers-and-reverse-proxies-7m) | `infra-and-security` | 63 | 15 | `e42892dd5f07` | [HF Parquet](https://huggingface.co/datasets/sumlator/web-servers-and-reverse-proxies-7m/resolve/main/data/web-servers-and-reverse-proxies-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/web-servers-and-reverse-proxies-7m) · [NB 09](https://www.kaggle.com/code/sumlator/web-servers-and-protocol-modernization) |
+| 17 | `2027-01` (Wave 11) | [`cdn-and-edge-network-market-share-19m`](#17-cdn-and-edge-network-market-share-19m) | `infra-and-security` | 50 | 13 | `f319df3bdf46` | [HF Parquet](https://huggingface.co/datasets/sumlator/cdn-and-edge-network-market-share-19m/resolve/main/data/cdn-and-edge-network-market-share-19m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/cdn-and-edge-network-market-share-19m) · [NB 07](https://www.kaggle.com/code/sumlator/cdn-edge-and-ssl-ca-centralization) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
+| 18 | `2027-01` (Wave 11) | [`global-ecommerce-platform-stack-7m`](#18-global-ecommerce-platform-stack-7m) | `web-stack-and-commerce` | 450 | 14 | `9c48e8da9c2a` | [HF Parquet](https://huggingface.co/datasets/sumlator/global-ecommerce-platform-stack-7m/resolve/main/data/global-ecommerce-platform-stack-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/global-ecommerce-platform-stack-7m) · [NB 08](https://www.kaggle.com/code/sumlator/js-frameworks-cwv-and-ecommerce-stack) |
+| 19 | `2027-01` (Wave 11) | [`js-frameworks-and-metaframeworks-7m`](#19-js-frameworks-and-metaframeworks-7m) | `web-stack-and-commerce` | 83 | 19 | `d08bfff0ced3` | [HF Parquet](https://huggingface.co/datasets/sumlator/js-frameworks-and-metaframeworks-7m/resolve/main/data/js-frameworks-and-metaframeworks-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/js-frameworks-and-metaframeworks-7m) · [NB 08](https://www.kaggle.com/code/sumlator/js-frameworks-cwv-and-ecommerce-stack) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
+| 20 | `2027-01` (Wave 11) | [`ssl-certificate-authorities-and-tls-7m`](#20-ssl-certificate-authorities-and-tls-7m) | `infra-and-security` | 131 | 14 | `ea09c42f6003` | [HF Parquet](https://huggingface.co/datasets/sumlator/ssl-certificate-authorities-and-tls-7m/resolve/main/data/ssl-certificate-authorities-and-tls-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/ssl-certificate-authorities-and-tls-7m) · [NB 07](https://www.kaggle.com/code/sumlator/cdn-edge-and-ssl-ca-centralization) |
+| 21 | `2027-01` (Wave 10) | [`ai-crawler-blocking-by-category-7m`](#21-ai-crawler-blocking-by-category-7m) | `ai-readiness-and-governance` | 102 | 19 | `b48a03b9d513` | [HF Parquet](https://huggingface.co/datasets/sumlator/ai-crawler-blocking-by-category-7m/resolve/main/data/ai-crawler-blocking-by-category-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/ai-crawler-blocking-by-category-7m) · [NB 06](https://www.kaggle.com/code/sumlator/tld-economy-ai-blocking-by-category) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
+| 22 | `2027-01` (Wave 10) | [`http-security-headers-by-country-7m`](#22-http-security-headers-by-country-7m) | `infra-and-security` | 201 | 25 | `0a022f1ff3c4` | [HF Parquet](https://huggingface.co/datasets/sumlator/http-security-headers-by-country-7m/resolve/main/data/http-security-headers-by-country-7m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/http-security-headers-by-country-7m) · [NB 05](https://www.kaggle.com/code/sumlator/global-country-web-security-index) |
+| 23 | `2027-01` (Wave 10) | [`tld-security-and-tech-economy-19m`](#23-tld-security-and-tech-economy-19m) | `multi-source-rankings` | 500 | 28 | `ed7cd5c160b9` | [HF Parquet](https://huggingface.co/datasets/sumlator/tld-security-and-tech-economy-19m/resolve/main/data/tld-security-and-tech-economy-19m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/tld-security-and-tech-economy-19m) · [NB 06](https://www.kaggle.com/code/sumlator/tld-economy-ai-blocking-by-category) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
+| 24 | `2027-01` (Wave 10) | [`web-cms-ecommerce-migrations-6m`](#24-web-cms-ecommerce-migrations-6m) | `web-stack-and-commerce` | 845 | 19 | `485a6e01f148` | [HF Parquet](https://huggingface.co/datasets/sumlator/web-cms-ecommerce-migrations-6m/resolve/main/data/web-cms-ecommerce-migrations-6m.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/web-cms-ecommerce-migrations-6m) · [NB 05](https://www.kaggle.com/code/sumlator/global-country-web-security-index) |
+| 25 | `2027-01` (Wave 9) | [`ai-economy-index-3m`](#25-ai-economy-index-3m) | `ai-readiness-and-governance` | 68 | 12 | `504eb94429d6` | [HF Parquet](https://huggingface.co/datasets/sumlator/ai-economy-index-3m/resolve/main/data/ai-economy-index.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/ai-economy-index-3m) · [NB 01](https://www.kaggle.com/code/sumlator/ai-economy-llms-txt-adoption-3m) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
+| 26 | `2027-01` (Wave 9) | [`dns-infrastructure-tech-share-7m`](#26-dns-infrastructure-tech-share-7m) | `infra-and-security` | 80 | 9 | `53fff369fc5d` | [HF Parquet](https://huggingface.co/datasets/sumlator/dns-infrastructure-tech-share-7m/resolve/main/data/dns-tech-share.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/dns-infrastructure-tech-share-7m) · [NB 02](https://www.kaggle.com/code/sumlator/email-dns-infrastructure-centralization-7m) |
+| 27 | `2027-01` (Wave 9) | [`dns-txt-saas-verification-share-7m`](#27-dns-txt-saas-verification-share-7m) | `web-stack-and-commerce` | 219 | 8 | `23714b7d6db9` | [HF Parquet](https://huggingface.co/datasets/sumlator/dns-txt-saas-verification-share-7m/resolve/main/data/txt-saas-share.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/dns-txt-saas-verification-share-7m) · [NB 04](https://www.kaggle.com/code/sumlator/b2b-saas-dns-txt-verification-share-7m) |
+| 28 | `2027-01` (Wave 9) | [`spf-email-senders-share-7m`](#28-spf-email-senders-share-7m) | `infra-and-security` | 67 | 8 | `58553db7c7ab` | [HF Parquet](https://huggingface.co/datasets/sumlator/spf-email-senders-share-7m/resolve/main/data/spf-senders-share.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/spf-email-senders-share-7m) · [NB 02](https://www.kaggle.com/code/sumlator/email-dns-infrastructure-centralization-7m) · [NB 04](https://www.kaggle.com/code/sumlator/b2b-saas-dns-txt-verification-share-7m) |
+| 29 | `2026-12` (Snapshot 2026-12) | [`ai-bot-blocking-and-llms-txt`](#29-ai-bot-blocking-and-llms-txt) | `ai-readiness-and-governance` | 28 | 13 | `5f2db13a6bf6` | [HF Parquet](https://huggingface.co/datasets/sumlator/ai-crawler-robots-llms-txt-7m/resolve/main/data/ai-bot-blocking-and-llms-txt.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/ai-crawler-robots-llms-txt-7m) · [NB 01](https://www.kaggle.com/code/sumlator/ai-economy-llms-txt-adoption-3m) |
+| 30 | `2026-12` (Snapshot 2026-12) | [`ai-crawlers-and-llms-txt-6m-2026-12`](#30-ai-crawlers-and-llms-txt-6m-2026-12) | `ai-readiness-and-governance` | 300 | 17 | `83c4e2669477` | [HF Parquet](https://huggingface.co/datasets/sumlator/ai-crawler-robots-llms-txt-7m/resolve/main/data/ai-crawlers-and-llms-txt-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/ai-crawler-robots-llms-txt-7m) · [NB 01](https://www.kaggle.com/code/sumlator/ai-economy-llms-txt-adoption-3m) |
+| 31 | `2026-12` (Snapshot 2026-12) | [`category-and-ownership-clusters-summary-2026-12`](#31-category-and-ownership-clusters-summary-2026-12) | `multi-source-rankings` | 119 | 25 | `600a24376f01` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/category-and-ownership-clusters-summary-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · — |
+| 32 | `2026-12` (Snapshot 2026-12) | [`country-web-security-and-stack-index-2026-12`](#32-country-web-security-and-stack-index-2026-12) | `infra-and-security` | 64 | 25 | `0e131a017f41` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/country-web-security-and-stack-index-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 05](https://www.kaggle.com/code/sumlator/global-country-web-security-index) |
+| 33 | `2026-12` (Snapshot 2026-12) | [`dns-email-ca-ecosystems-6m-2026-12`](#33-dns-email-ca-ecosystems-6m-2026-12) | `infra-and-security` | 691 | 19 | `03623dd70608` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/dns-email-ca-ecosystems-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 02](https://www.kaggle.com/code/sumlator/email-dns-infrastructure-centralization-7m) |
+| 34 | `2026-12` (Snapshot 2026-12) | [`ecommerce-cms-and-migrations-6m-2026-12`](#34-ecommerce-cms-and-migrations-6m-2026-12) | `web-stack-and-commerce` | 228 | 26 | `59d7d7a3c399` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/ecommerce-cms-and-migrations-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 05](https://www.kaggle.com/code/sumlator/global-country-web-security-index) |
+| 35 | `2026-12` (Snapshot 2026-12) | [`gdpr-cmp-analytics-adtech-density-4m-2026-12`](#35-gdpr-cmp-analytics-adtech-density-4m-2026-12) | `web-stack-and-commerce` | 90 | 25 | `cb3ad85d2fe8` | [HF Parquet](https://huggingface.co/datasets/sumlator/gdpr-cmp-analytics-adtech-density-4m/resolve/main/data/gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/gdpr-cmp-analytics-adtech-density-4m) · [NB 10](https://www.kaggle.com/code/sumlator/web-analytics-and-payment-gateways-global) |
+| 36 | `2026-12` (Snapshot 2026-12) | [`hosting-asn-security-posture-6m-2026-12`](#36-hosting-asn-security-posture-6m-2026-12) | `infra-and-security` | 500 | 23 | `4d74b0e63804` | [HF Parquet](https://huggingface.co/datasets/sumlator/hosting-asn-security-posture-6m/resolve/main/data/hosting-asn-security-posture-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/hosting-asn-security-posture-6m) · [NB 03](https://www.kaggle.com/code/sumlator/web-cve-hosting-asn-security-posture) |
+| 37 | `2026-12` (Snapshot 2026-12) | [`infra-spof-concentration-6m-2026-12`](#37-infra-spof-concentration-6m-2026-12) | `infra-and-security` | 85 | 39 | `3bbd8c8762a9` | [HF Parquet](https://huggingface.co/datasets/sumlator/web-infra-spof-concentration-6m/resolve/main/data/infra-spof-concentration-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/web-infra-spof-concentration-6m) · [NB 07](https://www.kaggle.com/code/sumlator/cdn-edge-and-ssl-ca-centralization) |
+| 38 | `2026-12` (Snapshot 2026-12) | [`modern-web-protocols-and-frameworks-6m-2026-12`](#38-modern-web-protocols-and-frameworks-6m-2026-12) | `web-stack-and-commerce` | 150 | 13 | `c5d3a064522d` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/modern-web-protocols-and-frameworks-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 08](https://www.kaggle.com/code/sumlator/js-frameworks-cwv-and-ecommerce-stack) |
+| 39 | `2026-12` (Snapshot 2026-12) | [`multisource-web-ranking-divergence-19m-2026-12`](#39-multisource-web-ranking-divergence-19m-2026-12) | `multi-source-rankings` | 220 | 37 | `705df57b5262` | [HF Parquet](https://huggingface.co/datasets/sumlator/multisource-web-ranking-divergence-19m/resolve/main/data/multisource-web-ranking-divergence-19m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/multisource-web-ranking-divergence-19m) · [NB 11](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) |
+| 40 | `2026-12` (Snapshot 2026-12) | [`payments-analytics-cmp-and-b2b-6m-2026-12`](#40-payments-analytics-cmp-and-b2b-6m-2026-12) | `web-stack-and-commerce` | 250 | 15 | `682091573339` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/payments-analytics-cmp-and-b2b-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 10](https://www.kaggle.com/code/sumlator/web-analytics-and-payment-gateways-global) |
+| 41 | `2026-12` (Snapshot 2026-12) | [`security-headers-and-email-auth`](#41-security-headers-and-email-auth) | `infra-and-security` | 68 | 8 | `a4f7c8e60e5b` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/security-headers-and-email-auth.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 09](https://www.kaggle.com/code/sumlator/web-servers-and-protocol-modernization) |
+| 42 | `2026-12` (Snapshot 2026-12) | [`tld-economy-and-security-19m-2026-12`](#42-tld-economy-and-security-19m-2026-12) | `multi-source-rankings` | 80 | 29 | `7fc2b58e2e45` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/tld-economy-and-security-19m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 06](https://www.kaggle.com/code/sumlator/tld-economy-ai-blocking-by-category) |
+| 43 | `2026-12` (Snapshot 2026-12) | [`top-100k-rankings`](#43-top-100k-rankings) | `multi-source-rankings` | 100,000 | 19 | `8c4ffea543e2` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/top-100k-rankings.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · — |
+| 44 | `2026-12` (Snapshot 2026-12) | [`top-100k-tech-stack`](#44-top-100k-tech-stack) | `web-stack-and-commerce` | 100,000 | 26 | `423f746acad7` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/top-100k-tech-stack.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · — |
+| 45 | `2026-12` (Snapshot 2026-12) | [`web-centralization-cloud-asn-6m-2026-12`](#45-web-centralization-cloud-asn-6m-2026-12) | `infra-and-security` | 345 | 23 | `836487aa1ed8` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/web-centralization-cloud-asn-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · [NB 03](https://www.kaggle.com/code/sumlator/web-cve-hosting-asn-security-posture) |
+| 46 | `2026-12` (Snapshot 2026-12) | [`web-cve-exposure-aggregate-2026-12`](#46-web-cve-exposure-aggregate-2026-12) | `infra-and-security` | 1,491 | 23 | `fbe00781a104` | [HF Parquet](https://huggingface.co/datasets/sumlator/web-cve-exposure-telemetry/resolve/main/data/web-cve-exposure-aggregate-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/web-cve-exposure-telemetry) · [NB 03](https://www.kaggle.com/code/sumlator/web-cve-hosting-asn-security-posture) |
+| 47 | `2026-12` (Snapshot 2026-12) | [`web-tech-cooccurrence-gravity-4m-2026-12`](#47-web-tech-cooccurrence-gravity-4m-2026-12) | `web-stack-and-commerce` | 500 | 29 | `5fa23dcde9a9` | [HF Parquet](https://huggingface.co/datasets/sumlator/web-tech-stack-cooccurrence-4m/resolve/main/data/web-tech-cooccurrence-gravity-4m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/web-tech-stack-cooccurrence-4m) · — |
+| 48 | `2026-12` (Snapshot 2026-12) | [`web-tech-stack-and-security-posture-6m-2026-12`](#48-web-tech-stack-and-security-posture-6m-2026-12) | `infra-and-security` | 358 | 27 | `03b8db690437` | [HF Parquet](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/web-tech-stack-and-security-posture-6m-2026-12.parquet) · [Kaggle](https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12) · — |
 
-## Live Public Kaggle & Google Colab Notebooks (`15/15` — `46` Charts)
+## Live Public Kaggle & Google Colab Notebooks (`17/17` — `52` Charts)
 
 | ID | Notebook Title | Charts | Kaggle Public | Google Colab |
 |---|---|---:|---|---|
@@ -76,12 +80,178 @@
 | `13` | Email MX Providers, SPF/DMARC/BIMI & Schema.org Structured Data (9.0M+ Sites) | 3 | [Kaggle](https://www.kaggle.com/code/sumlator/email-mx-dmarc-enforcement-and-schema-org-9m) | [Open in Colab](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/13_email_mx_dmarc_enforcement_and_schema_org_9m.ipynb) |
 | `14` | Marketing CRM, Live Chat & Programmatic AdTech Monetization (9.0M+ Sites) | 3 | [Kaggle](https://www.kaggle.com/code/sumlator/marketing-crm-chat-and-adtech-monetization-9m) | [Open in Colab](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/14_marketing_crm_chat_and_adtech_monetization_9m.ipynb) |
 | `15` | Web Fonts, CSS Frameworks, UI Libraries & Video Embeds CrUX Impact (9.0M+ Sites) | 3 | [Kaggle](https://www.kaggle.com/code/sumlator/web-fonts-css-ui-libs-and-video-cwv-impact-9m) | [Open in Colab](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/15_web_fonts_css_ui_libs_and_video_cwv_impact_9m.ipynb) |
+| `16` | Analytics, Tag Managers & Cookie Consent CMP Privacy CWV Impact (9.0M+ Sites) | 3 | [Kaggle](https://www.kaggle.com/code/sumlator/analytics-tag-managers-and-cmp-privacy-cwv-9m) | [Open in Colab](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/16_analytics_tag_managers_and_cmp_privacy_cwv_9m.ipynb) |
+| `17` | TLS Certificate Authorities, DNSSEC/CAA & E-Commerce CWV Security (9.0M+ Sites) | 3 | [Kaggle](https://www.kaggle.com/code/sumlator/tls-ca-dnssec-and-ecommerce-cwv-security-9m) | [Open in Colab](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/17_tls_ca_dnssec_and_ecommerce_cwv_security_9m.ipynb) |
 
 ---
 
 ## Per-Dataset Schemas, SHA-256 Checksums & Live DuckDB 1-Liners
 
-### 1. `marketing-crm-and-live-chat-stack-9m`
+### 1. `analytics-and-tag-managers-9m`
+
+**Web Analytics & Tag Managers CrUX Performance Benchmark (9.0M+ Sites)**  
+18 Web Analytics, Privacy Analytics, Session Replay & Tag Manager platforms (Google Tag Manager, Google Analytics, Cloudflare Web Analytics, Matomo, Microsoft Clarity, Yandex Metrica, Baidu Tongji, Umami, Hotjar, Adobe Analytics, Plausible, PostHog) across 5 rank tiers paired with real Google CrUX Mobile/Desktop CWV (pass%, LCP, INP, CLS).
+
+- **Release:** `2027-01` (Wave 15) · **Pillar:** `web-stack-and-commerce` · **Shape:** `77` rows × `18` columns · **Size:** `14,258` bytes
+- **Parquet SHA-256:** `4c792fad3ac8ca5477e57dcf8b48c247395b438cbd9cd4ce074344376969975d`
+- **Direct Mirrors:** [Hugging Face Parquet](https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-9m/resolve/main/data/analytics-and-tag-managers-9m.parquet) · [Hugging Face Repo](https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-9m) · [Kaggle Dataset](https://www.kaggle.com/datasets/sumlator/analytics-and-tag-managers-9m) · [GitHub Parquet](https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/analytics-and-tag-managers-9m.parquet) · [HF CSV](https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-9m/resolve/main/data/analytics-and-tag-managers-9m.csv)
+- **Interactive Notebooks:** [Kaggle NB 16](https://www.kaggle.com/code/sumlator/analytics-tag-managers-and-cmp-privacy-cwv-9m) / [Colab NB 16](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/16_analytics_tag_managers_and_cmp_privacy_cwv_9m.ipynb)
+- **Concept DOI:** [`10.5281/zenodo.25889301`](https://doi.org/10.5281/zenodo.25889301) · **License:** CC BY 4.0
+
+```bash
+duckdb -c "SELECT tool_name, tool_category, sites, share_pct, cwv_phone_pass_pct, cwv_phone_lcp_ms, cwv_phone_inp_ms FROM read_parquet('https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-9m/resolve/main/data/analytics-and-tag-managers-9m.parquet') WHERE rank_tier='all' ORDER BY sites DESC LIMIT 15;"
+```
+
+<details>
+<summary>Schema (18 columns)</summary>
+
+| Column | Arrow Type |
+|---|---|
+| `period` | `large_string` |
+| `rank_tier` | `large_string` |
+| `tool_slug` | `large_string` |
+| `tool_name` | `large_string` |
+| `tool_category` | `large_string` |
+| `sites` | `int64` |
+| `share_pct` | `double` |
+| `tier_vs_all_skew_x` | `double` |
+| `grade_a_or_aplus_pct` | `double` |
+| `hsts_pct` | `double` |
+| `csp_pct` | `double` |
+| `avg_page_kb` | `double` |
+| `cwv_phone_evaluated` | `int64` |
+| `cwv_phone_pass_pct` | `double` |
+| `cwv_phone_lcp_ms` | `double` |
+| `cwv_phone_inp_ms` | `double` |
+| `cwv_phone_cls` | `double` |
+| `cwv_desktop_pass_pct` | `double` |
+
+</details>
+
+### 2. `cookie-consent-cmp-and-privacy-compliance-9m`
+
+**Cookie Consent CMP & Privacy Compliance CrUX Benchmark (9.0M+ Sites)**  
+17 Cookie Consent Management Platforms (CookieYes, Complianz, Cookiebot, OneTrust, Iubenda, Usercentrics, Osano, Borlabs Cookie, Google Funding Choices, Didomi) across 5 rank tiers & Top 25 countries (EU-EEA-UK vs US vs Rest-of-World) paired with real Google CrUX CLS/LCP impact.
+
+- **Release:** `2027-01` (Wave 15) · **Pillar:** `security-and-ai-economy` · **Shape:** `261` rows × `19` columns · **Size:** `17,273` bytes
+- **Parquet SHA-256:** `3c8a01ae7ed224de82f7d72a2bfc5bdfe19501e94c7b30e164727f679c8bdc23`
+- **Direct Mirrors:** [Hugging Face Parquet](https://huggingface.co/datasets/sumlator/cookie-consent-cmp-and-privacy-compliance-9m/resolve/main/data/cookie-consent-cmp-and-privacy-compliance-9m.parquet) · [Hugging Face Repo](https://huggingface.co/datasets/sumlator/cookie-consent-cmp-and-privacy-compliance-9m) · [Kaggle Dataset](https://www.kaggle.com/datasets/sumlator/cookie-consent-cmp-and-privacy-compliance-9m) · [GitHub Parquet](https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/cookie-consent-cmp-and-privacy-compliance-9m.parquet) · [HF CSV](https://huggingface.co/datasets/sumlator/cookie-consent-cmp-and-privacy-compliance-9m/resolve/main/data/cookie-consent-cmp-and-privacy-compliance-9m.csv)
+- **Interactive Notebooks:** [Kaggle NB 16](https://www.kaggle.com/code/sumlator/analytics-tag-managers-and-cmp-privacy-cwv-9m) / [Colab NB 16](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/16_analytics_tag_managers_and_cmp_privacy_cwv_9m.ipynb)
+- **Concept DOI:** [`10.5281/zenodo.25889301`](https://doi.org/10.5281/zenodo.25889301) · **License:** CC BY 4.0
+
+```bash
+duckdb -c "SELECT cmp_name, cmp_segment, sites, share_pct, cwv_phone_pass_pct, cwv_phone_lcp_ms, cwv_phone_cls FROM read_parquet('https://huggingface.co/datasets/sumlator/cookie-consent-cmp-and-privacy-compliance-9m/resolve/main/data/cookie-consent-cmp-and-privacy-compliance-9m.parquet') WHERE record_type='rank_tier' AND cohort_key='all' ORDER BY sites DESC LIMIT 12;"
+```
+
+<details>
+<summary>Schema (19 columns)</summary>
+
+| Column | Arrow Type |
+|---|---|
+| `period` | `large_string` |
+| `record_type` | `large_string` |
+| `cohort_key` | `large_string` |
+| `region_group` | `large_string` |
+| `cmp_slug` | `large_string` |
+| `cmp_name` | `large_string` |
+| `cmp_segment` | `large_string` |
+| `sites` | `int64` |
+| `share_pct` | `double` |
+| `tier_vs_all_skew_x` | `double` |
+| `grade_a_or_aplus_pct` | `double` |
+| `hsts_pct` | `double` |
+| `avg_page_kb` | `double` |
+| `cwv_phone_evaluated` | `int64` |
+| `cwv_phone_pass_pct` | `double` |
+| `cwv_phone_lcp_ms` | `double` |
+| `cwv_phone_inp_ms` | `double` |
+| `cwv_phone_cls` | `double` |
+| `cwv_desktop_pass_pct` | `double` |
+
+</details>
+
+### 3. `tls-ca-issuers-and-dnssec-adoption-9m`
+
+**TLS Certificate Authorities, DNSSEC & CAA Adoption Benchmark (5.87M+ Sites)**  
+18 normalized TLS Certificate Authorities across 5,871,343 TLS-inspected websites (Let's Encrypt, Google Trust Services, Sectigo, Amazon, DigiCert, GoDaddy, GlobalSign, ZeroSSL, SSL.com, HARICA) spanning 4 rank tiers (All..Top 10K) & Top 25 countries with DNSSEC, CAA, HTTP/3, HSTS & Grade A/A+ rates.
+
+- **Release:** `2027-01` (Wave 15) · **Pillar:** `dns-and-infrastructure` · **Shape:** `265` rows × `15` columns · **Size:** `17,857` bytes
+- **Parquet SHA-256:** `cb3a83a81b7969f7c869e86b43d0e62111c64b7b588dd9ab5cd8d3b5c98b1a58`
+- **Direct Mirrors:** [Hugging Face Parquet](https://huggingface.co/datasets/sumlator/tls-ca-issuers-and-dnssec-adoption-9m/resolve/main/data/tls-ca-issuers-and-dnssec-adoption-9m.parquet) · [Hugging Face Repo](https://huggingface.co/datasets/sumlator/tls-ca-issuers-and-dnssec-adoption-9m) · [Kaggle Dataset](https://www.kaggle.com/datasets/sumlator/tls-ca-issuers-and-dnssec-adoption-9m) · [GitHub Parquet](https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/tls-ca-issuers-and-dnssec-adoption-9m.parquet) · [HF CSV](https://huggingface.co/datasets/sumlator/tls-ca-issuers-and-dnssec-adoption-9m/resolve/main/data/tls-ca-issuers-and-dnssec-adoption-9m.csv)
+- **Interactive Notebooks:** [Kaggle NB 17](https://www.kaggle.com/code/sumlator/tls-ca-dnssec-and-ecommerce-cwv-security-9m) / [Colab NB 17](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/17_tls_ca_dnssec_and_ecommerce_cwv_security_9m.ipynb)
+- **Concept DOI:** [`10.5281/zenodo.25889301`](https://doi.org/10.5281/zenodo.25889301) · **License:** CC BY 4.0
+
+```bash
+duckdb -c "SELECT ca_issuer, ca_category, sites, share_pct, tier_vs_all_skew_x, dnssec_pct, caa_pct, http3_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/tls-ca-issuers-and-dnssec-adoption-9m/resolve/main/data/tls-ca-issuers-and-dnssec-adoption-9m.parquet') WHERE record_type='rank_tier' AND cohort_key='top_10k' ORDER BY sites DESC LIMIT 10;"
+```
+
+<details>
+<summary>Schema (15 columns)</summary>
+
+| Column | Arrow Type |
+|---|---|
+| `period` | `large_string` |
+| `record_type` | `large_string` |
+| `cohort_key` | `large_string` |
+| `ca_issuer` | `large_string` |
+| `ca_category` | `large_string` |
+| `sites` | `int64` |
+| `share_pct` | `double` |
+| `tier_vs_all_skew_x` | `double` |
+| `dnssec_pct` | `double` |
+| `caa_pct` | `double` |
+| `dnssec_evaluated` | `int64` |
+| `ipv6_pct` | `double` |
+| `http3_pct` | `double` |
+| `hsts_pct` | `double` |
+| `grade_a_or_aplus_pct` | `double` |
+
+</details>
+
+### 4. `ecommerce-platforms-and-cwv-security-9m`
+
+**E-Commerce Platforms, Core Web Vitals & Security Posture (9.0M+ Sites)**  
+16 global E-Commerce platforms (WooCommerce, Shopify, Squarespace, Wix, Magento, PrestaShop, OpenCart, BigCommerce, Shopware, Shoptet, Tiendanube, Salesforce Commerce Cloud, VTEX, SAP Commerce Cloud) across 5 rank tiers & Top 20 countries paired with real CrUX CWV, Grade A/A+ security, and HTTP/3 adoption.
+
+- **Release:** `2027-01` (Wave 15) · **Pillar:** `web-stack-and-commerce` · **Shape:** `228` rows × `20` columns · **Size:** `19,020` bytes
+- **Parquet SHA-256:** `e7a2336f4fe9a37e96d2b5bc46bc3b8dca513ae2143487108f93a3d6edab954a`
+- **Direct Mirrors:** [Hugging Face Parquet](https://huggingface.co/datasets/sumlator/ecommerce-platforms-and-cwv-security-9m/resolve/main/data/ecommerce-platforms-and-cwv-security-9m.parquet) · [Hugging Face Repo](https://huggingface.co/datasets/sumlator/ecommerce-platforms-and-cwv-security-9m) · [Kaggle Dataset](https://www.kaggle.com/datasets/sumlator/ecommerce-platforms-and-cwv-security-9m) · [GitHub Parquet](https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ecommerce-platforms-and-cwv-security-9m.parquet) · [HF CSV](https://huggingface.co/datasets/sumlator/ecommerce-platforms-and-cwv-security-9m/resolve/main/data/ecommerce-platforms-and-cwv-security-9m.csv)
+- **Interactive Notebooks:** [Kaggle NB 17](https://www.kaggle.com/code/sumlator/tls-ca-dnssec-and-ecommerce-cwv-security-9m) / [Colab NB 17](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/17_tls_ca_dnssec_and_ecommerce_cwv_security_9m.ipynb)
+- **Concept DOI:** [`10.5281/zenodo.25889301`](https://doi.org/10.5281/zenodo.25889301) · **License:** CC BY 4.0
+
+```bash
+duckdb -c "SELECT platform_name, business_model, sites, share_pct, grade_a_or_aplus_pct, http3_pct, cwv_phone_pass_pct, cwv_phone_lcp_ms FROM read_parquet('https://huggingface.co/datasets/sumlator/ecommerce-platforms-and-cwv-security-9m/resolve/main/data/ecommerce-platforms-and-cwv-security-9m.parquet') WHERE record_type='rank_tier' AND cohort_key='all' ORDER BY sites DESC LIMIT 12;"
+```
+
+<details>
+<summary>Schema (20 columns)</summary>
+
+| Column | Arrow Type |
+|---|---|
+| `period` | `large_string` |
+| `record_type` | `large_string` |
+| `cohort_key` | `large_string` |
+| `platform_slug` | `large_string` |
+| `platform_name` | `large_string` |
+| `business_model` | `large_string` |
+| `sites` | `int64` |
+| `share_pct` | `double` |
+| `tier_vs_all_skew_x` | `double` |
+| `grade_a_or_aplus_pct` | `double` |
+| `hsts_pct` | `double` |
+| `csp_pct` | `double` |
+| `http3_pct` | `double` |
+| `avg_page_kb` | `double` |
+| `cwv_phone_evaluated` | `int64` |
+| `cwv_phone_pass_pct` | `double` |
+| `cwv_phone_lcp_ms` | `double` |
+| `cwv_phone_inp_ms` | `double` |
+| `cwv_phone_cls` | `double` |
+| `cwv_desktop_pass_pct` | `double` |
+
+</details>
+
+### 5. `marketing-crm-and-live-chat-stack-9m`
 
 **Marketing CRM, Email Automation & Live Chat Stack (9.0M+ Sites)**  
 23 Marketing CRM, Email Automation & Live Chat platforms (Mailchimp, HubSpot, Klaviyo, Tawk.to, Shopify Chat, Brevo, LiveChat, Zendesk, Intercom, Crisp, Gorgias, Salesforce, Marketo) across 5 rank tiers & Top 20 countries with HTTP security posture.
@@ -117,7 +287,7 @@ duckdb -c "SELECT tool_name, tool_category, sites, share_pct, tier_vs_all_skew_x
 
 </details>
 
-### 2. `advertising-and-monetization-networks-9m`
+### 6. `advertising-and-monetization-networks-9m`
 
 **Advertising, Programmatic SSP & Publisher Monetization Networks (9.0M+ Sites)**  
 26 AdTech, Programmatic SSP, Header Bidding, Retargeting & Managed Publisher networks (Meta Pixel, Google AdSense, GAM, Magnite, PubMatic, Xandr, OpenX, Index Exchange, Criteo, Amazon TAM, Taboola, Outbrain, Mediavine, Raptive, Ezoic, Prebid.js) across 5 rank tiers & 15 website categories.
@@ -154,7 +324,7 @@ duckdb -c "SELECT network_name, network_type, sites, share_pct, tier_vs_all_skew
 
 </details>
 
-### 3. `web-fonts-css-frameworks-and-ui-libs-9m`
+### 7. `web-fonts-css-frameworks-and-ui-libs-9m`
 
 **Web Fonts, CSS Frameworks & Frontend UI Libraries CrUX Benchmark (9.0M+ Sites)**  
 25 Web Fonts, CSS Frameworks, Animation & UI Libraries (jQuery, Google Fonts, Font Awesome, Bootstrap, Swiper, Slick, Adobe Fonts, AOS, Tailwind CSS, GSAP, Alpine.js, Lottie, Material UI, Three.js, HTMX) across 5 rank tiers paired with real Google CrUX Mobile/Desktop CWV (pass%, LCP, TTFB, INP, CLS).
@@ -196,7 +366,7 @@ duckdb -c "SELECT tech_name, tech_category, sites, share_pct, cwv_phone_pass_pct
 
 </details>
 
-### 4. `video-embeds-and-media-streaming-tech-9m`
+### 8. `video-embeds-and-media-streaming-tech-9m`
 
 **Video Embeds, HTML5 Players & Media Streaming CrUX Impact (9.0M+ Sites)**  
 13 Video Embeds, HTML5 Players & Streaming platforms (YouTube Embed, Vimeo, Video.js, Wistia, HLS.js, JW Player, Plyr, Mux, Cloudflare Stream, Brightcove, Loom) across 5 rank tiers paired with HTML page weight & real CrUX Mobile CWV LCP/CLS.
@@ -238,7 +408,7 @@ duckdb -c "SELECT media_name, media_category, sites, share_pct, cwv_phone_pass_p
 
 </details>
 
-### 5. `cms-and-headless-platforms-9m`
+### 9. `cms-and-headless-platforms-9m`
 
 **CMS & Headless Platforms Benchmark, CrUX CWV & Security (9.0M+ Sites)**  
 26 CMS, Headless CMS, Enterprise DXP & Static Site Generators (WordPress, Shopify, Squarespace, Wix, Drupal, Astro, Webflow, TYPO3, Joomla, AEM, Hugo, Sanity, Contentful, Payload CMS, Storyblok, Ghost) across 5 rank tiers with HTTP security grades & real Google CrUX CWV.
@@ -280,7 +450,7 @@ duckdb -c "SELECT platform_name, architecture, sites, share_pct, grade_a_or_aplu
 
 </details>
 
-### 6. `cloud-hosting-and-paas-share-9m`
+### 10. `cloud-hosting-and-paas-share-9m`
 
 **Cloud Hosting IaaS & Modern Developer PaaS Market Share (9.0M+ Sites)**  
 22 Cloud IaaS providers across 6.40M DNS-resolved domains (5 rank tiers & Top 25 countries) paired with 16 Modern Developer PaaS & Managed Hosting platforms (Vercel, Netlify, GitHub Pages, Railway, Render, Fly.io, WP Engine, Kinsta).
@@ -316,7 +486,7 @@ duckdb -c "SELECT provider_layer, provider_name, sites, share_pct, ipv6_pct, gra
 
 </details>
 
-### 7. `email-providers-mx-and-dmarc-enforcement-8m`
+### 11. `email-providers-mx-and-dmarc-enforcement-8m`
 
 **Email MX Providers & SPF/DMARC/BIMI Enforcement (7.83M Probed Domains)**  
 25 major Email MX & Secure Email Gateway (SEG) providers (Google Workspace, Microsoft 365, Cloudflare Email, Proofpoint, Mimecast, Barracuda, Zoho, Proton, Fastmail) across 5 rank tiers & Top 20 countries with SPF, DMARC, Dual SPF+DMARC, and BIMI adoption.
@@ -353,7 +523,7 @@ duckdb -c "SELECT email_provider, provider_category, domains, share_pct, spf_pct
 
 </details>
 
-### 8. `schema-org-and-structured-data-adoption-9m`
+### 12. `schema-org-and-structured-data-adoption-9m`
 
 **Schema.org & JSON-LD Structured Data Adoption (8.51M Crawled Sites)**  
 Top 50 JSON-LD / Schema.org @type structured data types across 8,515,413 deep-crawled websites (2,568,218 JSON-LD sites = 30.16%) and 5 rank tiers with Top-10K enterprise skew and security hardening.
@@ -387,7 +557,7 @@ duckdb -c "SELECT schema_type, sites, share_of_crawled_pct, share_of_jsonld_site
 
 </details>
 
-### 9. `analytics-and-tag-managers-7m`
+### 13. `analytics-and-tag-managers-7m`
 
 **Global Web Analytics, Privacy Telemetry & Tag Managers (7M+ Sites)**  
 17 analytics, tag managers, session replay & privacy-first telemetry tools (GTM, GA4, Cloudflare Web Analytics, Clarity, Matomo, Plausible, Umami, PostHog, Mixpanel) across 5 rank tiers and Top 30 countries.
@@ -421,7 +591,7 @@ duckdb -c "SELECT tool_name, sites, share_pct, tier_vs_all_skew_x FROM read_parq
 
 </details>
 
-### 10. `ipv6-http3-and-dnssec-global-adoption-19m`
+### 14. `ipv6-http3-and-dnssec-global-adoption-19m`
 
 **Global IPv6, HTTP/3, DNSSEC, CAA & Security Protocol Modernization Index (19.5M+ Domains)**  
 Composite Internet Protocol Modernization Index across 201 countries and 5 rank tiers covering IPv6, HTTP/3, valid TLS, DNSSEC, CAA, HSTS, CSP, SPF, and DMARC.
@@ -461,7 +631,7 @@ duckdb -c "SELECT cohort_key AS country, graded_sites, protocol_modernization_in
 
 </details>
 
-### 11. `payment-gateways-and-checkout-tech-7m`
+### 15. `payment-gateways-and-checkout-tech-7m`
 
 **Global Payment Gateways, Digital Wallets & Checkout Tech (7M+ Sites)**  
 16 Fintech payment gateways, wallets & BNPL rails (Apple Pay, Shop Pay, Stripe, PayPal, Klarna, Adyen, Razorpay, Square) across 5 rank tiers and Top 30 countries with HSTS/CSP & Grade A/A+ security posture.
@@ -497,7 +667,7 @@ duckdb -c "SELECT gateway_name, gateway_type, sites, cohort_share_pct, hsts_pct 
 
 </details>
 
-### 12. `web-servers-and-reverse-proxies-7m`
+### 16. `web-servers-and-reverse-proxies-7m`
 
 **Web Servers & Reverse Proxies Market Share, HTTP/3 & CrUX TTFB (7M+ Sites)**  
 14 major web servers & reverse proxies (Cloudflare, Nginx, Apache, LiteSpeed, OpenResty, Envoy, Caddy, IIS) across 5 multi-source rank tiers with HTTP/3 adoption, CrUX mobile TTFB/CWV pass rate, and HTTP security grades.
@@ -535,7 +705,7 @@ duckdb -c "SELECT server_name, sites, share_pct, http3_pct, cwv_phone_ttfb_ms FR
 
 </details>
 
-### 13. `cdn-and-edge-network-market-share-19m`
+### 17. `cdn-and-edge-network-market-share-19m`
 
 **Global CDN & Edge Network Market Share & Security Posture (19.5M+ Domains)**  
 Top 35 CDN & Edge providers across 5 multi-source rank tiers with enterprise skew, HTTP/3, Grade A/A+, HSTS, CSP, TLS validity, and average HTML payload size.
@@ -571,7 +741,7 @@ duckdb -c "SELECT cdn_provider, sites, share_pct, http3_pct, hsts_pct FROM read_
 
 </details>
 
-### 14. `global-ecommerce-platform-stack-7m`
+### 18. `global-ecommerce-platform-stack-7m`
 
 **Global E-Commerce Platform Market Share, CrUX CWV & Country Mix (7M+ Sites)**  
 Open CC BY 4.0 e-commerce platform benchmark covering 16 platforms (Shopify, WooCommerce, Wix, Magento, PrestaShop, Shopware, Webflow) across 5 rank tiers and Top 35 countries.
@@ -608,7 +778,7 @@ duckdb -c "SELECT platform_name, sites, cohort_share_pct, grade_a_or_aplus_pct, 
 
 </details>
 
-### 15. `js-frameworks-and-metaframeworks-7m`
+### 19. `js-frameworks-and-metaframeworks-7m`
 
 **JavaScript Frameworks, Metaframeworks & Real CrUX Core Web Vitals (7M+ Sites)**  
 18 JS frameworks & metaframeworks (React, Next.js, Vue, Nuxt, Astro, Svelte, Angular, Gatsby, Remix) across 5 rank tiers paired with real Google CrUX mobile/desktop CWV (LCP, TTFB, INP, CLS, pass%).
@@ -650,7 +820,7 @@ duckdb -c "SELECT tech_name, sites, share_pct, cwv_phone_pass_pct, cwv_phone_lcp
 
 </details>
 
-### 16. `ssl-certificate-authorities-and-tls-7m`
+### 20. `ssl-certificate-authorities-and-tls-7m`
 
 **Global SSL/TLS Certificate Authorities Market Share & Hardening (5.8M+ HTTPS Sites)**  
 Top 40 SSL/TLS Certificate Authorities (Let's Encrypt, Google Trust Services, Sectigo, DigiCert, Amazon) across 5 rank tiers with TLS validity, HSTS, CSP, HTTP/3, CAA, and DNSSEC adoption.
@@ -687,7 +857,7 @@ duckdb -c "SELECT ca_issuer, sites, share_pct, hsts_pct, dnssec_pct FROM read_pa
 
 </details>
 
-### 17. `ai-crawler-blocking-by-category-7m`
+### 21. `ai-crawler-blocking-by-category-7m`
 
 **AI Crawler robots.txt Blocking & /llms.txt Adoption Across 102 Industries**  
 Granular robots.txt disallow rates for 7 AI crawlers (GPTBot, ClaudeBot, CCBot, Google-Extended, Applebot-Extended, PerplexityBot, OAI-SearchBot), Training-vs-Search divergence gap, and /llms.txt across 102 industries.
@@ -729,7 +899,7 @@ duckdb -c "SELECT category_name, bots_checked_sites, gptbot_disallow_pct, oai_se
 
 </details>
 
-### 18. `http-security-headers-by-country-7m`
+### 22. `http-security-headers-by-country-7m`
 
 **Global HTTP Security Headers & Email Authentication by Country (201 Countries)**  
 Per-country adoption of HSTS, CSP, X-Frame-Options, XCTO, Referrer-Policy, Permissions-Policy, Security Grades A+/A/F, TLS, HTTP/3, DNSSEC, CAA, IPv6, SPF, DMARC, and /llms.txt across 201 countries.
@@ -777,7 +947,7 @@ duckdb -c "SELECT country_code, graded_sites, security_maturity_index, hsts_pct,
 
 </details>
 
-### 19. `tld-security-and-tech-economy-19m`
+### 23. `tld-security-and-tech-economy-19m`
 
 **Top-500 Global TLD Security, Elite Density & Tech Stack Economy (19.5M+ Domains)**  
 Top 500 IANA root TLDs across 19.5M+ multi-source ranked domains: Top-100K elite density, PageRank, Grade A/A+, HSTS, CSP, HTTP/3, IPv6, SPF/DMARC, /llms.txt, Cloudflare, WordPress, Shopify, and Next.js.
@@ -828,7 +998,7 @@ duckdb -c "SELECT tld, tld_class, ranked_domains, elite_density_top100k_pct, sec
 
 </details>
 
-### 20. `web-cms-ecommerce-migrations-6m`
+### 24. `web-cms-ecommerce-migrations-6m`
 
 **Longitudinal Web Tech, CMS, CDN & E-Commerce Migrations (6M+ Sites)**  
 1-year and 90-day net gains, retention rates, and pairwise switch corridors across 9 technology layers (CMS, E-Commerce, CDN, Hosting, JS Frameworks, Web Servers, Analytics, Payments, Frameworks).
@@ -870,7 +1040,7 @@ duckdb -c "SELECT tech_group, tech_name, net_change, retention_pct FROM read_par
 
 </details>
 
-### 21. `ai-economy-index-3m`
+### 25. `ai-economy-index-3m`
 
 **AI Web Economy Index: /llms.txt & AI Bot Policies (3.45M+ Sites)**  
 AI governance across rank tiers, top countries, 24 industries, and hosting/CDN infrastructure measuring /llms.txt adoption and GPTBot, ClaudeBot, OAI-SearchBot, and PerplexityBot blocking.
@@ -905,7 +1075,7 @@ duckdb -c "SELECT segment_label, sample_size, llms_txt_pct, gptbot_disallow_pct,
 
 </details>
 
-### 22. `dns-infrastructure-tech-share-7m`
+### 26. `dns-infrastructure-tech-share-7m`
 
 **DNS-Detected Infrastructure, CDN & Cloud Tech Share (7.71M Domains)**  
 79 DNS-detected CDN, cloud, authoritative DNS, and edge technologies across 7.71M ranked domains with All-Web, Top 1M, Top 100K, and Top 10K splits.
@@ -937,7 +1107,7 @@ duckdb -c "SELECT name, count, share_pct, top10k_count FROM read_parquet('https:
 
 </details>
 
-### 23. `dns-txt-saas-verification-share-7m`
+### 27. `dns-txt-saas-verification-share-7m`
 
 **B2B SaaS Adoption via DNS TXT Domain Verification Records (7.71M Domains)**  
 218 B2B SaaS, security, cloud, developer & analytics vendors verified via public DNS TXT domain-ownership proofs across 7.71M ranked domains.
@@ -968,7 +1138,7 @@ duckdb -c "SELECT name, count, share_pct, top10k_count FROM read_parquet('https:
 
 </details>
 
-### 24. `spf-email-senders-share-7m`
+### 28. `spf-email-senders-share-7m`
 
 **SPF-Authorized Corporate & Transactional Email Senders (7.71M Domains)**  
 67 SPF-authorized corporate, marketing, and transactional email senders across 7.71M ranked domains with Top 10K / 100K / 1M enterprise skew.
@@ -999,7 +1169,7 @@ duckdb -c "SELECT name, count, share_pct, top10k_count FROM read_parquet('https:
 
 </details>
 
-### 25. `ai-bot-blocking-and-llms-txt`
+### 29. `ai-bot-blocking-and-llms-txt`
 
 **AI Bot Blocking & /llms.txt Compact Segment Summary (2026-12)**  
 Compact summary table of robots.txt disallow rates for 7 AI crawlers and /llms.txt adoption across global rank segments.
@@ -1035,7 +1205,7 @@ duckdb -c "SELECT segment, bot, total_checked, disallow_pct, llms_txt_pct FROM r
 
 </details>
 
-### 26. `ai-crawlers-and-llms-txt-6m-2026-12`
+### 30. `ai-crawlers-and-llms-txt-6m-2026-12`
 
 **AI Crawler robots.txt Blocking & /llms.txt Policy (2026-12 Baseline, 2.31M Sites)**  
 2026-12 longitudinal baseline of robots.txt allow/disallow rates for 7 AI crawlers and /llms.txt adoption across 5 rank tiers and 25 industry categories.
@@ -1075,7 +1245,7 @@ duckdb -c "SELECT segment_name, bot_or_metric, bots_checked, disallow_pct FROM r
 
 </details>
 
-### 27. `category-and-ownership-clusters-summary-2026-12`
+### 31. `category-and-ownership-clusters-summary-2026-12`
 
 **Website Industry Categories (1.09M) & Brand Ownership Clusters (4.67M Signals)**  
 Aggregate stats across 107 website industry categories and 4.67M brand ownership signal clusters measuring domain counts, share, security grades, and top market country.
@@ -1122,7 +1292,7 @@ duckdb -c "SELECT name, distinct_domains, share_pct, sec_grade_a_pct, top_market
 
 </details>
 
-### 28. `country-web-security-and-stack-index-2026-12`
+### 32. `country-web-security-and-stack-index-2026-12`
 
 **Global 64-Country Web Security & Stack Index (2026-12 Baseline)**  
 2026-12 baseline web security maturity index, tech stack mix (Cloudflare, WordPress, Shopify, Next.js), and AI-crawler blocking across 64 countries.
@@ -1170,7 +1340,7 @@ duckdb -c "SELECT country_code, country_name, security_maturity_index, dmarc_pct
 
 </details>
 
-### 29. `dns-email-ca-ecosystems-6m-2026-12`
+### 33. `dns-email-ca-ecosystems-6m-2026-12`
 
 **DNS, Email, TLS CA, CDN & Hosting Provider Ecosystems (6.01M Domains)**  
 Provider market share and enterprise skew (Top 10K vs All) across DNS, Email, TLS Certificate Authorities, CDN, Hosting, SPF Senders, and TXT SaaS verifications.
@@ -1212,7 +1382,7 @@ duckdb -c "SELECT ecosystem, name, all_count, all_pct, top_10k_pct, top_10k_vs_a
 
 </details>
 
-### 30. `ecommerce-cms-and-migrations-6m-2026-12`
+### 34. `ecommerce-cms-and-migrations-6m-2026-12`
 
 **E-Commerce, CMS Rank Tiers & 1-Year Tech Migrations (2026-12 Baseline)**  
 16 major CMS & E-Commerce platforms across 5 rank tiers plus 1-year longitudinal migration/retention flows.
@@ -1261,7 +1431,7 @@ duckdb -c "SELECT name, mig_before_sites, mig_after_sites, mig_net_change, mig_r
 
 </details>
 
-### 31. `gdpr-cmp-analytics-adtech-density-4m-2026-12`
+### 35. `gdpr-cmp-analytics-adtech-density-4m-2026-12`
 
 **Global GDPR Cookie CMP, Privacy-First Analytics & Ad-Tech Density (4.37M Sites)**  
 Cookie Consent CMP adoption, privacy-first analytics (Matomo/Plausible/Fathom), and programmatic ad-tech SSP density across EU, UK, US, and APAC jurisdictions and website categories.
@@ -1309,7 +1479,7 @@ duckdb -c "SELECT cohort_key, jurisdiction_group, any_cmp_pct, top_cmp_vendor, p
 
 </details>
 
-### 32. `hosting-asn-security-posture-6m-2026-12`
+### 36. `hosting-asn-security-posture-6m-2026-12`
 
 **Top 500 Global Hosting Providers & ASN Security Posture (3.43M Sites)**  
 Top 500 ASNs across CDN-Edge, Hyperscaler, Managed-Platform, Dedicated-VPS, Shared-Hosting & Telco-ISP tiers scored on HSTS, CSP, HTTP/3, TLS, IPv6, SPF, DMARC, Grade A/A+, and GPTBot blocking.
@@ -1355,7 +1525,7 @@ duckdb -c "SELECT asn, asn_name, provider_group, domains_crawled, security_index
 
 </details>
 
-### 33. `infra-spof-concentration-6m-2026-12`
+### 37. `infra-spof-concentration-6m-2026-12`
 
 **Global 4-Layer Web Infrastructure SPOF & Vendor Concentration Index (6.58M Domains)**  
 4-layer infrastructure concentration (DNS, Hosting, Email, TLS CA) measuring HHI, US Big-4 dependency, Cloudflare DNS+Host dual-layer SPOF, and DORA Zero-Big-4 sovereignty by country and industry.
@@ -1417,7 +1587,7 @@ duckdb -c "SELECT cohort_key, total_dns_domains, mean_4layer_hhi, cf_dns_and_hos
 
 </details>
 
-### 34. `modern-web-protocols-and-frameworks-6m-2026-12`
+### 38. `modern-web-protocols-and-frameworks-6m-2026-12`
 
 **Modern Web Protocols & Frontend/Backend Frameworks by Rank Tier (2026-12)**  
 Adoption of HTTP/3, IPv6, HSTS, CSP, DNSSEC, CAA, and 19 major frameworks/CMS across 5 rank tiers (All to Top 1K).
@@ -1453,7 +1623,7 @@ duckdb -c "SELECT name, rank_tier, adoption_pct, top_1k_vs_all_ratio FROM read_p
 
 </details>
 
-### 35. `multisource-web-ranking-divergence-19m-2026-12`
+### 39. `multisource-web-ranking-divergence-19m-2026-12`
 
 **Multi-Source Web Ranking Divergence Across 9 Global Lists (19.39M Apex Domains)**  
 Pairwise Jaccard similarity, Overlap Coefficient, Spearman rank correlation, exclusive blind spots, and consensus tiers across 9 public web ranking sources (19.39M apex domains).
@@ -1513,7 +1683,7 @@ duckdb -c "SELECT source_a, source_b, intersection_count, jaccard_pct, spearman_
 
 </details>
 
-### 36. `payments-analytics-cmp-and-b2b-6m-2026-12`
+### 40. `payments-analytics-cmp-and-b2b-6m-2026-12`
 
 **Payments, Analytics, Cookie CMP & B2B Commercial Signals (3.78M Sites)**  
 Adoption across 3.78M reachable sites for 11 payment rails, 13 analytics/replay platforms, 11 Cookie Consent CMPs, 8 B2B site paths, and 7 Schema.org types across 5 rank tiers.
@@ -1551,7 +1721,7 @@ duckdb -c "SELECT category, name, adoption_pct, top_10k_vs_all_ratio FROM read_p
 
 </details>
 
-### 37. `security-headers-and-email-auth`
+### 41. `security-headers-and-email-auth`
 
 **Security Headers & Email Authentication Distribution Summary (2026-12)**  
 Compact breakdown of SPF, DMARC, DNSSEC, IPv6, CAA, HSTS, CSP, and Security Grades (A+..F) across global rank tiers.
@@ -1582,7 +1752,7 @@ duckdb -c "SELECT segment, signal, present_pct FROM read_parquet('https://huggin
 
 </details>
 
-### 38. `tld-economy-and-security-19m-2026-12`
+### 42. `tld-economy-and-security-19m-2026-12`
 
 **Global 80-TLD Economy & Web Security Index (2026-12 Baseline, 18.52M Domains)**  
 2026-12 longitudinal baseline across 80 IANA root TLDs covering elite Top-100K density, security maturity index, IPv6, HTTP/3, Cloudflare, WordPress, Shopify, Next.js, and AI-bot blocking.
@@ -1634,7 +1804,7 @@ duckdb -c "SELECT tld, tld_class, ranked_domains, elite_density_top_100k_pct, se
 
 </details>
 
-### 39. `top-100k-rankings`
+### 43. `top-100k-rankings`
 
 **Top 100,000 Global Websites Multi-Source Consensus Rankings**  
 Top 100,000 websites ranked via 9-source Reciprocal Rank Fusion consensus (CrUX across 238 countries, Cloudflare Radar, Tranco, Majestic, Cisco Umbrella, Open PageRank, Common Crawl, Host.io, BuiltWith).
@@ -1675,7 +1845,7 @@ duckdb -c "SELECT global_rank, domain, primary_country, crux_rank, tranco_rank, 
 
 </details>
 
-### 40. `top-100k-tech-stack`
+### 44. `top-100k-tech-stack`
 
 **Top 100,000 Global Websites Tech Stack, CDN & TLS Snapshot**  
 Detected technology stacks, CDN/hosting/CMS providers, HTTP protocol, IPv6, DMARC, and TLS issuers across Top 100,000 ranked domains.
@@ -1723,7 +1893,7 @@ duckdb -c "SELECT cdn_provider, COUNT(*) AS sites FROM read_parquet('https://hug
 
 </details>
 
-### 41. `web-centralization-cloud-asn-6m-2026-12`
+### 45. `web-centralization-cloud-asn-6m-2026-12`
 
 **Web Centralization, Cloud/ASN Concentration & Hosting Sovereignty (3.78M Sites)**  
 Top 30 hosting/cloud/CDN providers & Top 30 ASNs across 5 rank tiers, CR1..CR25 & HHI concentration ratios, and cross-border hosting sovereignty across 30 countries.
@@ -1769,7 +1939,7 @@ duckdb -c "SELECT rank_tier, total_sites, cr1_pct, cr3_pct, hhi_index FROM read_
 
 </details>
 
-### 42. `web-cve-exposure-aggregate-2026-12`
+### 46. `web-cve-exposure-aggregate-2026-12`
 
 **Aggregate Passive Web CVE Exposure & OS-Backport Noise Telemetry (6.61M Sites)**  
 1,491 aggregate web CVE exposure rows separating High-Confidence app/CMS/JS CVEs from OS-backport Advisories with CISA KEV, CVSS, and EPSS (strictly aggregate — zero domain target lists).
@@ -1815,7 +1985,7 @@ duckdb -c "SELECT cve_id, tech_slug, confidence_tier, affected_sites, is_kev, ep
 
 </details>
 
-### 43. `web-tech-cooccurrence-gravity-4m-2026-12`
+### 47. `web-tech-cooccurrence-gravity-4m-2026-12`
 
 **Web Tech Stack Co-Occurrence Gravity Matrix (Top 500 Pairs, 4.26M Sites)**  
 Top 500 cross-layer technology co-occurrence pairs across 117 technologies & 10 layers with conditional probabilities, Lift, PMI (bits), gravity asymmetry, and security defaults.
@@ -1866,7 +2036,7 @@ duckdb -c "SELECT tech_a_name, tech_b_name, cooccurrence_sites, lift, hsts_pct F
 
 </details>
 
-### 44. `web-tech-stack-and-security-posture-6m-2026-12`
+### 48. `web-tech-stack-and-security-posture-6m-2026-12`
 
 **Web Tech Stack Market Share & HTTP Security Posture (6.62M Sites)**  
 HTTP security header posture (Grades A+..F, HSTS, CSP, TLS validity) across 57 major CMS/frameworks/CDNs plus Top 300 technology market share.
@@ -1921,12 +2091,12 @@ duckdb -c "SELECT tech_name, category, graded_sites, grade_a_or_aplus_pct, hsts_
 
 ```bibtex
 @dataset{sumlator_open_datasets_2027,
-  title     = {Sumlator Open Web Intelligence Datasets (44 CC BY 4.0 Parquet & CSV Releases)},
+  title     = {Sumlator Open Web Intelligence Datasets (48 CC BY 4.0 Parquet & CSV Releases)},
   author    = {Sumlator},
   year      = {2027},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25889301},
   url       = {https://doi.org/10.5281/zenodo.25889301},
-  note      = {CC BY 4.0 — https://sumlator.com/datasets (v2027.01.2: 10.5281/zenodo.25892607)}
+  note      = {CC BY 4.0 — https://sumlator.com/datasets (v2027.01.3: 10.5281/zenodo.25893663)}
 }
 ```

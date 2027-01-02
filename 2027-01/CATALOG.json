@@ -40,13 +40,13 @@
     }
   ],
   "totals": {
-    "datasets": 44,
-    "rows_total": 211110,
-    "columns_total": 827,
-    "hf_dataset_repos": 32,
-    "kaggle_datasets": 32,
-    "public_notebooks": 15,
-    "embedded_charts": 46
+    "datasets": 48,
+    "rows_total": 211941,
+    "columns_total": 899,
+    "hf_dataset_repos": 36,
+    "kaggle_datasets": 36,
+    "public_notebooks": 17,
+    "embedded_charts": 52
   },
   "notebooks": [
     {
@@ -260,11 +260,469 @@
         "web-fonts-css-frameworks-and-ui-libs-9m",
         "video-embeds-and-media-streaming-tech-9m"
       ]
+    },
+    {
+      "id": "16",
+      "filename": "16_analytics_tag_managers_and_cmp_privacy_cwv_9m.ipynb",
+      "title": "Analytics, Tag Managers & Cookie Consent CMP Privacy CWV Impact (9.0M+ Sites)",
+      "kaggle_slug": "analytics-tag-managers-and-cmp-privacy-cwv-9m",
+      "kaggle_url": "https://www.kaggle.com/code/sumlator/analytics-tag-managers-and-cmp-privacy-cwv-9m",
+      "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/16_analytics_tag_managers_and_cmp_privacy_cwv_9m.ipynb",
+      "charts": 3,
+      "datasets": [
+        "analytics-and-tag-managers-9m",
+        "cookie-consent-cmp-and-privacy-compliance-9m"
+      ]
+    },
+    {
+      "id": "17",
+      "filename": "17_tls_ca_dnssec_and_ecommerce_cwv_security_9m.ipynb",
+      "title": "TLS Certificate Authorities, DNSSEC/CAA & E-Commerce CWV Security (9.0M+ Sites)",
+      "kaggle_slug": "tls-ca-dnssec-and-ecommerce-cwv-security-9m",
+      "kaggle_url": "https://www.kaggle.com/code/sumlator/tls-ca-dnssec-and-ecommerce-cwv-security-9m",
+      "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/17_tls_ca_dnssec_and_ecommerce_cwv_security_9m.ipynb",
+      "charts": 3,
+      "datasets": [
+        "tls-ca-issuers-and-dnssec-adoption-9m",
+        "ecommerce-platforms-and-cwv-security-9m"
+      ]
     }
   ],
   "datasets": [
     {
       "index": 1,
+      "id": "analytics-and-tag-managers-9m",
+      "release": "2027-01",
+      "wave": "Wave 15",
+      "pillar": "web-stack-and-commerce",
+      "title": "Web Analytics & Tag Managers CrUX Performance Benchmark (9.0M+ Sites)",
+      "description": "18 Web Analytics, Privacy Analytics, Session Replay & Tag Manager platforms (Google Tag Manager, Google Analytics, Cloudflare Web Analytics, Matomo, Microsoft Clarity, Yandex Metrica, Baidu Tongji, Umami, Hotjar, Adobe Analytics, Plausible, PostHog) across 5 rank tiers paired with real Google CrUX Mobile/Desktop CWV (pass%, LCP, INP, CLS).",
+      "rows": 77,
+      "columns_count": 18,
+      "parquet_bytes": 14258,
+      "parquet_sha256": "4c792fad3ac8ca5477e57dcf8b48c247395b438cbd9cd4ce074344376969975d",
+      "csv_sha256": "93201cb196a4549492c4c0e8d621061d75471a3d1d53ee5a12d35c75c128fbac",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889301",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/analytics-and-tag-managers-9m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/analytics-and-tag-managers-9m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/analytics-and-tag-managers-9m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-9m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-9m/resolve/main/data/analytics-and-tag-managers-9m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-9m/resolve/main/data/analytics-and-tag-managers-9m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/analytics-and-tag-managers-9m"
+      },
+      "notebooks": [
+        {
+          "id": "16",
+          "title": "Analytics, Tag Managers & Cookie Consent CMP Privacy CWV Impact (9.0M+ Sites)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/analytics-tag-managers-and-cmp-privacy-cwv-9m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/16_analytics_tag_managers_and_cmp_privacy_cwv_9m.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT tool_name, tool_category, sites, share_pct, cwv_phone_pass_pct, cwv_phone_lcp_ms, cwv_phone_inp_ms FROM read_parquet('https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-9m/resolve/main/data/analytics-and-tag-managers-9m.parquet') WHERE rank_tier='all' ORDER BY sites DESC LIMIT 15;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "rank_tier",
+          "type": "large_string"
+        },
+        {
+          "name": "tool_slug",
+          "type": "large_string"
+        },
+        {
+          "name": "tool_name",
+          "type": "large_string"
+        },
+        {
+          "name": "tool_category",
+          "type": "large_string"
+        },
+        {
+          "name": "sites",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "tier_vs_all_skew_x",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "avg_page_kb",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_evaluated",
+          "type": "int64"
+        },
+        {
+          "name": "cwv_phone_pass_pct",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_lcp_ms",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_inp_ms",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_cls",
+          "type": "double"
+        },
+        {
+          "name": "cwv_desktop_pass_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "cookie-consent-cmp-and-privacy-compliance-9m",
+      "release": "2027-01",
+      "wave": "Wave 15",
+      "pillar": "security-and-ai-economy",
+      "title": "Cookie Consent CMP & Privacy Compliance CrUX Benchmark (9.0M+ Sites)",
+      "description": "17 Cookie Consent Management Platforms (CookieYes, Complianz, Cookiebot, OneTrust, Iubenda, Usercentrics, Osano, Borlabs Cookie, Google Funding Choices, Didomi) across 5 rank tiers & Top 25 countries (EU-EEA-UK vs US vs Rest-of-World) paired with real Google CrUX CLS/LCP impact.",
+      "rows": 261,
+      "columns_count": 19,
+      "parquet_bytes": 17273,
+      "parquet_sha256": "3c8a01ae7ed224de82f7d72a2bfc5bdfe19501e94c7b30e164727f679c8bdc23",
+      "csv_sha256": "6c81fb499dfd18f89cc08dbfbe3affe4c3e9f789817d52ac2df62f946a2f789f",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889301",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/cookie-consent-cmp-and-privacy-compliance-9m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/cookie-consent-cmp-and-privacy-compliance-9m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/cookie-consent-cmp-and-privacy-compliance-9m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/cookie-consent-cmp-and-privacy-compliance-9m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/cookie-consent-cmp-and-privacy-compliance-9m/resolve/main/data/cookie-consent-cmp-and-privacy-compliance-9m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/cookie-consent-cmp-and-privacy-compliance-9m/resolve/main/data/cookie-consent-cmp-and-privacy-compliance-9m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/cookie-consent-cmp-and-privacy-compliance-9m"
+      },
+      "notebooks": [
+        {
+          "id": "16",
+          "title": "Analytics, Tag Managers & Cookie Consent CMP Privacy CWV Impact (9.0M+ Sites)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/analytics-tag-managers-and-cmp-privacy-cwv-9m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/16_analytics_tag_managers_and_cmp_privacy_cwv_9m.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT cmp_name, cmp_segment, sites, share_pct, cwv_phone_pass_pct, cwv_phone_lcp_ms, cwv_phone_cls FROM read_parquet('https://huggingface.co/datasets/sumlator/cookie-consent-cmp-and-privacy-compliance-9m/resolve/main/data/cookie-consent-cmp-and-privacy-compliance-9m.parquet') WHERE record_type='rank_tier' AND cohort_key='all' ORDER BY sites DESC LIMIT 12;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "record_type",
+          "type": "large_string"
+        },
+        {
+          "name": "cohort_key",
+          "type": "large_string"
+        },
+        {
+          "name": "region_group",
+          "type": "large_string"
+        },
+        {
+          "name": "cmp_slug",
+          "type": "large_string"
+        },
+        {
+          "name": "cmp_name",
+          "type": "large_string"
+        },
+        {
+          "name": "cmp_segment",
+          "type": "large_string"
+        },
+        {
+          "name": "sites",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "tier_vs_all_skew_x",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "avg_page_kb",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_evaluated",
+          "type": "int64"
+        },
+        {
+          "name": "cwv_phone_pass_pct",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_lcp_ms",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_inp_ms",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_cls",
+          "type": "double"
+        },
+        {
+          "name": "cwv_desktop_pass_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "tls-ca-issuers-and-dnssec-adoption-9m",
+      "release": "2027-01",
+      "wave": "Wave 15",
+      "pillar": "dns-and-infrastructure",
+      "title": "TLS Certificate Authorities, DNSSEC & CAA Adoption Benchmark (5.87M+ Sites)",
+      "description": "18 normalized TLS Certificate Authorities across 5,871,343 TLS-inspected websites (Let's Encrypt, Google Trust Services, Sectigo, Amazon, DigiCert, GoDaddy, GlobalSign, ZeroSSL, SSL.com, HARICA) spanning 4 rank tiers (All..Top 10K) & Top 25 countries with DNSSEC, CAA, HTTP/3, HSTS & Grade A/A+ rates.",
+      "rows": 265,
+      "columns_count": 15,
+      "parquet_bytes": 17857,
+      "parquet_sha256": "cb3a83a81b7969f7c869e86b43d0e62111c64b7b588dd9ab5cd8d3b5c98b1a58",
+      "csv_sha256": "20be829fd32617c8ce7750a1f78e79430b9afe2ab27c13e944cc385f99508491",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889301",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/tls-ca-issuers-and-dnssec-adoption-9m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/tls-ca-issuers-and-dnssec-adoption-9m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/tls-ca-issuers-and-dnssec-adoption-9m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/tls-ca-issuers-and-dnssec-adoption-9m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/tls-ca-issuers-and-dnssec-adoption-9m/resolve/main/data/tls-ca-issuers-and-dnssec-adoption-9m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/tls-ca-issuers-and-dnssec-adoption-9m/resolve/main/data/tls-ca-issuers-and-dnssec-adoption-9m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/tls-ca-issuers-and-dnssec-adoption-9m"
+      },
+      "notebooks": [
+        {
+          "id": "17",
+          "title": "TLS Certificate Authorities, DNSSEC/CAA & E-Commerce CWV Security (9.0M+ Sites)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/tls-ca-dnssec-and-ecommerce-cwv-security-9m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/17_tls_ca_dnssec_and_ecommerce_cwv_security_9m.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT ca_issuer, ca_category, sites, share_pct, tier_vs_all_skew_x, dnssec_pct, caa_pct, http3_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/tls-ca-issuers-and-dnssec-adoption-9m/resolve/main/data/tls-ca-issuers-and-dnssec-adoption-9m.parquet') WHERE record_type='rank_tier' AND cohort_key='top_10k' ORDER BY sites DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "record_type",
+          "type": "large_string"
+        },
+        {
+          "name": "cohort_key",
+          "type": "large_string"
+        },
+        {
+          "name": "ca_issuer",
+          "type": "large_string"
+        },
+        {
+          "name": "ca_category",
+          "type": "large_string"
+        },
+        {
+          "name": "sites",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "tier_vs_all_skew_x",
+          "type": "double"
+        },
+        {
+          "name": "dnssec_pct",
+          "type": "double"
+        },
+        {
+          "name": "caa_pct",
+          "type": "double"
+        },
+        {
+          "name": "dnssec_evaluated",
+          "type": "int64"
+        },
+        {
+          "name": "ipv6_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "ecommerce-platforms-and-cwv-security-9m",
+      "release": "2027-01",
+      "wave": "Wave 15",
+      "pillar": "web-stack-and-commerce",
+      "title": "E-Commerce Platforms, Core Web Vitals & Security Posture (9.0M+ Sites)",
+      "description": "16 global E-Commerce platforms (WooCommerce, Shopify, Squarespace, Wix, Magento, PrestaShop, OpenCart, BigCommerce, Shopware, Shoptet, Tiendanube, Salesforce Commerce Cloud, VTEX, SAP Commerce Cloud) across 5 rank tiers & Top 20 countries paired with real CrUX CWV, Grade A/A+ security, and HTTP/3 adoption.",
+      "rows": 228,
+      "columns_count": 20,
+      "parquet_bytes": 19020,
+      "parquet_sha256": "e7a2336f4fe9a37e96d2b5bc46bc3b8dca513ae2143487108f93a3d6edab954a",
+      "csv_sha256": "58cc3996a2d0497d4fabc94910c6c38a73ffa116a2e0ecd21877d1f5c3ea6f0f",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889301",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ecommerce-platforms-and-cwv-security-9m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ecommerce-platforms-and-cwv-security-9m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ecommerce-platforms-and-cwv-security-9m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/ecommerce-platforms-and-cwv-security-9m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/ecommerce-platforms-and-cwv-security-9m/resolve/main/data/ecommerce-platforms-and-cwv-security-9m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/ecommerce-platforms-and-cwv-security-9m/resolve/main/data/ecommerce-platforms-and-cwv-security-9m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/ecommerce-platforms-and-cwv-security-9m"
+      },
+      "notebooks": [
+        {
+          "id": "17",
+          "title": "TLS Certificate Authorities, DNSSEC/CAA & E-Commerce CWV Security (9.0M+ Sites)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/tls-ca-dnssec-and-ecommerce-cwv-security-9m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/17_tls_ca_dnssec_and_ecommerce_cwv_security_9m.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT platform_name, business_model, sites, share_pct, grade_a_or_aplus_pct, http3_pct, cwv_phone_pass_pct, cwv_phone_lcp_ms FROM read_parquet('https://huggingface.co/datasets/sumlator/ecommerce-platforms-and-cwv-security-9m/resolve/main/data/ecommerce-platforms-and-cwv-security-9m.parquet') WHERE record_type='rank_tier' AND cohort_key='all' ORDER BY sites DESC LIMIT 12;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "record_type",
+          "type": "large_string"
+        },
+        {
+          "name": "cohort_key",
+          "type": "large_string"
+        },
+        {
+          "name": "platform_slug",
+          "type": "large_string"
+        },
+        {
+          "name": "platform_name",
+          "type": "large_string"
+        },
+        {
+          "name": "business_model",
+          "type": "large_string"
+        },
+        {
+          "name": "sites",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "tier_vs_all_skew_x",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "avg_page_kb",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_evaluated",
+          "type": "int64"
+        },
+        {
+          "name": "cwv_phone_pass_pct",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_lcp_ms",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_inp_ms",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_cls",
+          "type": "double"
+        },
+        {
+          "name": "cwv_desktop_pass_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 5,
       "id": "marketing-crm-and-live-chat-stack-9m",
       "release": "2027-01",
       "wave": "Wave 14",
@@ -352,7 +810,7 @@
       ]
     },
     {
-      "index": 2,
+      "index": 6,
       "id": "advertising-and-monetization-networks-9m",
       "release": "2027-01",
       "wave": "Wave 14",
@@ -444,7 +902,7 @@
       ]
     },
     {
-      "index": 3,
+      "index": 7,
       "id": "web-fonts-css-frameworks-and-ui-libs-9m",
       "release": "2027-01",
       "wave": "Wave 14",
@@ -556,7 +1014,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 8,
       "id": "video-embeds-and-media-streaming-tech-9m",
       "release": "2027-01",
       "wave": "Wave 14",
@@ -668,7 +1126,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 9,
       "id": "cms-and-headless-platforms-9m",
       "release": "2027-01",
       "wave": "Wave 13",
@@ -780,7 +1238,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 10,
       "id": "cloud-hosting-and-paas-share-9m",
       "release": "2027-01",
       "wave": "Wave 13",
@@ -868,7 +1326,7 @@
       ]
     },
     {
-      "index": 7,
+      "index": 11,
       "id": "email-providers-mx-and-dmarc-enforcement-8m",
       "release": "2027-01",
       "wave": "Wave 13",
@@ -960,7 +1418,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 12,
       "id": "schema-org-and-structured-data-adoption-9m",
       "release": "2027-01",
       "wave": "Wave 13",
@@ -1040,7 +1498,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 13,
       "id": "analytics-and-tag-managers-7m",
       "release": "2027-01",
       "wave": "Wave 12",
@@ -1120,7 +1578,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 14,
       "id": "ipv6-http3-and-dnssec-global-adoption-19m",
       "release": "2027-01",
       "wave": "Wave 12",
@@ -1230,7 +1688,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 15,
       "id": "payment-gateways-and-checkout-tech-7m",
       "release": "2027-01",
       "wave": "Wave 12",
@@ -1324,7 +1782,7 @@
       ]
     },
     {
-      "index": 12,
+      "index": 16,
       "id": "web-servers-and-reverse-proxies-7m",
       "release": "2027-01",
       "wave": "Wave 12",
@@ -1420,7 +1878,7 @@
       ]
     },
     {
-      "index": 13,
+      "index": 17,
       "id": "cdn-and-edge-network-market-share-19m",
       "release": "2027-01",
       "wave": "Wave 11",
@@ -1514,7 +1972,7 @@
       ]
     },
     {
-      "index": 14,
+      "index": 18,
       "id": "global-ecommerce-platform-stack-7m",
       "release": "2027-01",
       "wave": "Wave 11",
@@ -1606,7 +2064,7 @@
       ]
     },
     {
-      "index": 15,
+      "index": 19,
       "id": "js-frameworks-and-metaframeworks-7m",
       "release": "2027-01",
       "wave": "Wave 11",
@@ -1724,7 +2182,7 @@
       ]
     },
     {
-      "index": 16,
+      "index": 20,
       "id": "ssl-certificate-authorities-and-tls-7m",
       "release": "2027-01",
       "wave": "Wave 11",
@@ -1816,7 +2274,7 @@
       ]
     },
     {
-      "index": 17,
+      "index": 21,
       "id": "ai-crawler-blocking-by-category-7m",
       "release": "2027-01",
       "wave": "Wave 10",
@@ -1934,7 +2392,7 @@
       ]
     },
     {
-      "index": 18,
+      "index": 22,
       "id": "http-security-headers-by-country-7m",
       "release": "2027-01",
       "wave": "Wave 10",
@@ -2070,7 +2528,7 @@
       ]
     },
     {
-      "index": 19,
+      "index": 23,
       "id": "tld-security-and-tech-economy-19m",
       "release": "2027-01",
       "wave": "Wave 10",
@@ -2224,7 +2682,7 @@
       ]
     },
     {
-      "index": 20,
+      "index": 24,
       "id": "web-cms-ecommerce-migrations-6m",
       "release": "2027-01",
       "wave": "Wave 10",
@@ -2336,7 +2794,7 @@
       ]
     },
     {
-      "index": 21,
+      "index": 25,
       "id": "ai-economy-index-3m",
       "release": "2027-01",
       "wave": "Wave 9",
@@ -2426,7 +2884,7 @@
       ]
     },
     {
-      "index": 22,
+      "index": 26,
       "id": "dns-infrastructure-tech-share-7m",
       "release": "2027-01",
       "wave": "Wave 9",
@@ -2498,7 +2956,7 @@
       ]
     },
     {
-      "index": 23,
+      "index": 27,
       "id": "dns-txt-saas-verification-share-7m",
       "release": "2027-01",
       "wave": "Wave 9",
@@ -2566,7 +3024,7 @@
       ]
     },
     {
-      "index": 24,
+      "index": 28,
       "id": "spf-email-senders-share-7m",
       "release": "2027-01",
       "wave": "Wave 9",
@@ -2640,7 +3098,7 @@
       ]
     },
     {
-      "index": 25,
+      "index": 29,
       "id": "ai-bot-blocking-and-llms-txt",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -2728,7 +3186,7 @@
       ]
     },
     {
-      "index": 26,
+      "index": 30,
       "id": "ai-crawlers-and-llms-txt-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -2832,7 +3290,7 @@
       ]
     },
     {
-      "index": 27,
+      "index": 31,
       "id": "category-and-ownership-clusters-summary-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -2961,7 +3419,7 @@
       ]
     },
     {
-      "index": 28,
+      "index": 32,
       "id": "country-web-security-and-stack-index-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -3097,7 +3555,7 @@
       ]
     },
     {
-      "index": 29,
+      "index": 33,
       "id": "dns-email-ca-ecosystems-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -3209,7 +3667,7 @@
       ]
     },
     {
-      "index": 30,
+      "index": 34,
       "id": "ecommerce-cms-and-migrations-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -3349,7 +3807,7 @@
       ]
     },
     {
-      "index": 31,
+      "index": 35,
       "id": "gdpr-cmp-analytics-adtech-density-4m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -3485,7 +3943,7 @@
       ]
     },
     {
-      "index": 32,
+      "index": 36,
       "id": "hosting-asn-security-posture-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -3613,7 +4071,7 @@
       ]
     },
     {
-      "index": 33,
+      "index": 37,
       "id": "infra-spof-concentration-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -3805,7 +4263,7 @@
       ]
     },
     {
-      "index": 34,
+      "index": 38,
       "id": "modern-web-protocols-and-frameworks-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -3893,7 +4351,7 @@
       ]
     },
     {
-      "index": 35,
+      "index": 39,
       "id": "multisource-web-ranking-divergence-19m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -4077,7 +4535,7 @@
       ]
     },
     {
-      "index": 36,
+      "index": 40,
       "id": "payments-analytics-cmp-and-b2b-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -4173,7 +4631,7 @@
       ]
     },
     {
-      "index": 37,
+      "index": 41,
       "id": "security-headers-and-email-auth",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -4241,7 +4699,7 @@
       ]
     },
     {
-      "index": 38,
+      "index": 42,
       "id": "tld-economy-and-security-19m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -4393,7 +4851,7 @@
       ]
     },
     {
-      "index": 39,
+      "index": 43,
       "id": "top-100k-rankings",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -4498,7 +4956,7 @@
       ]
     },
     {
-      "index": 40,
+      "index": 44,
       "id": "top-100k-tech-stack",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -4631,7 +5089,7 @@
       ]
     },
     {
-      "index": 41,
+      "index": 45,
       "id": "web-centralization-cloud-asn-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -4759,7 +5217,7 @@
       ]
     },
     {
-      "index": 42,
+      "index": 46,
       "id": "web-cve-exposure-aggregate-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -4887,7 +5345,7 @@
       ]
     },
     {
-      "index": 43,
+      "index": 47,
       "id": "web-tech-cooccurrence-gravity-4m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -5032,7 +5490,7 @@
       ]
     },
     {
-      "index": 44,
+      "index": 48,
       "id": "web-tech-stack-and-security-posture-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -5169,6 +5627,6 @@
       ]
     }
   ],
-  "version_doi": "10.5281/zenodo.25892607",
+  "version_doi": "10.5281/zenodo.25893663",
   "hero_anchor": "Global Website Rankings & Live Web Stack Search."
 }

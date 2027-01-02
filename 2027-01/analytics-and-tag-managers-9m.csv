@@ -1,0 +1,78 @@
+period,rank_tier,tool_slug,tool_name,tool_category,sites,share_pct,tier_vs_all_skew_x,grade_a_or_aplus_pct,hsts_pct,csp_pct,avg_page_kb,cwv_phone_evaluated,cwv_phone_pass_pct,cwv_phone_lcp_ms,cwv_phone_inp_ms,cwv_phone_cls,cwv_desktop_pass_pct
+2027-01,all,google-tag-manager,Google Tag Manager,tag-manager,1818742,27.811,1.0,19.57,37.56,20.39,164.6,3308,43.3,1789.0,185.0,0.02,63.5
+2027-01,top_1m,google-tag-manager,Google Tag Manager,tag-manager,296608,34.3126,1.23,19.57,37.56,20.39,164.6,3308,43.3,1789.0,185.0,0.02,63.5
+2027-01,top_100k,google-tag-manager,Google Tag Manager,tag-manager,34852,38.4463,1.38,19.57,37.56,20.39,164.6,3308,43.3,1789.0,185.0,0.02,63.5
+2027-01,top_10k,google-tag-manager,Google Tag Manager,tag-manager,2823,31.6551,1.14,19.57,37.56,20.39,164.6,3308,43.3,1789.0,185.0,0.02,63.5
+2027-01,top_1k,google-tag-manager,Google Tag Manager,tag-manager,278,32.5909,1.17,19.57,37.56,20.39,164.6,3308,43.3,1789.0,185.0,0.02,63.5
+2027-01,all,google-analytics,Google Analytics,web-analytics,1492773,22.8265,1.0,15.91,33.24,17.48,155.7,2209,54.0,1628.0,157.0,0.01,67.6
+2027-01,top_1m,google-analytics,Google Analytics,web-analytics,203068,23.4915,1.03,15.91,33.24,17.48,155.7,2209,54.0,1628.0,157.0,0.01,67.6
+2027-01,top_100k,google-analytics,Google Analytics,web-analytics,17838,19.6777,0.86,15.91,33.24,17.48,155.7,2209,54.0,1628.0,157.0,0.01,67.6
+2027-01,top_10k,google-analytics,Google Analytics,web-analytics,1243,13.9381,0.61,15.91,33.24,17.48,155.7,2209,54.0,1628.0,157.0,0.01,67.6
+2027-01,top_1k,google-analytics,Google Analytics,web-analytics,146,17.1161,0.75,15.91,33.24,17.48,155.7,2209,54.0,1628.0,157.0,0.01,67.6
+2027-01,all,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-analytics,879976,13.456,1.0,11.21,23.26,10.64,106.7,1021,54.6,1523.0,157.0,0.01,68.3
+2027-01,top_1m,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-analytics,85765,9.9216,0.74,11.21,23.26,10.64,106.7,1021,54.6,1523.0,157.0,0.01,68.3
+2027-01,top_100k,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-analytics,4193,4.6254,0.34,11.21,23.26,10.64,106.7,1021,54.6,1523.0,157.0,0.01,68.3
+2027-01,top_10k,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-analytics,384,4.3059,0.32,11.21,23.26,10.64,106.7,1021,54.6,1523.0,157.0,0.01,68.3
+2027-01,top_1k,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-analytics,25,2.9308,0.22,11.21,23.26,10.64,106.7,1021,54.6,1523.0,157.0,0.01,68.3
+2027-01,all,matomo,Matomo,privacy-analytics,98421,1.505,1.0,24.1,39.91,16.95,126.8,88,61.4,1639.0,146.0,0.01,73.8
+2027-01,top_1m,matomo,Matomo,privacy-analytics,12726,1.4722,0.98,24.1,39.91,16.95,126.8,88,61.4,1639.0,146.0,0.01,73.8
+2027-01,top_100k,matomo,Matomo,privacy-analytics,2002,2.2085,1.47,24.1,39.91,16.95,126.8,88,61.4,1639.0,146.0,0.01,73.8
+2027-01,top_10k,matomo,Matomo,privacy-analytics,135,1.5138,1.01,24.1,39.91,16.95,126.8,88,61.4,1639.0,146.0,0.01,73.8
+2027-01,top_1k,matomo,Matomo,privacy-analytics,1,0.1172,0.08,24.1,39.91,16.95,126.8,88,61.4,1639.0,146.0,0.01,73.8
+2027-01,all,microsoft-clarity,Microsoft Clarity,session-replay,89813,1.3734,1.0,38.32,53.78,39.11,231.3,189,43.4,1830.0,185.0,0.02,63.2
+2027-01,top_1m,microsoft-clarity,Microsoft Clarity,session-replay,15694,1.8155,1.32,38.32,53.78,39.11,231.3,189,43.4,1830.0,185.0,0.02,63.2
+2027-01,top_100k,microsoft-clarity,Microsoft Clarity,session-replay,1721,1.8985,1.38,38.32,53.78,39.11,231.3,189,43.4,1830.0,185.0,0.02,63.2
+2027-01,top_10k,microsoft-clarity,Microsoft Clarity,session-replay,144,1.6147,1.18,38.32,53.78,39.11,231.3,189,43.4,1830.0,185.0,0.02,63.2
+2027-01,top_1k,microsoft-clarity,Microsoft Clarity,session-replay,11,1.2896,0.94,38.32,53.78,39.11,231.3,189,43.4,1830.0,185.0,0.02,63.2
+2027-01,all,yandex-metrica,Yandex Metrica,regional-analytics,81157,1.241,1.0,8.66,25.66,12.0,143.5,169,59.2,1592.0,138.0,0.01,69.6
+2027-01,top_1m,yandex-metrica,Yandex Metrica,regional-analytics,8530,0.9868,0.8,8.66,25.66,12.0,143.5,169,59.2,1592.0,138.0,0.01,69.6
+2027-01,top_100k,yandex-metrica,Yandex Metrica,regional-analytics,826,0.9112,0.73,8.66,25.66,12.0,143.5,169,59.2,1592.0,138.0,0.01,69.6
+2027-01,top_10k,yandex-metrica,Yandex Metrica,regional-analytics,63,0.7064,0.57,8.66,25.66,12.0,143.5,169,59.2,1592.0,138.0,0.01,69.6
+2027-01,all,baidu-tongji,Baidu Tongji,regional-analytics,48799,0.7462,1.0,5.02,44.46,4.46,59.2,,,,,,
+2027-01,top_1m,baidu-tongji,Baidu Tongji,regional-analytics,2412,0.279,0.37,5.02,44.46,4.46,59.2,,,,,,
+2027-01,top_100k,baidu-tongji,Baidu Tongji,regional-analytics,289,0.3188,0.43,5.02,44.46,4.46,59.2,,,,,,
+2027-01,top_10k,baidu-tongji,Baidu Tongji,regional-analytics,11,0.1233,0.17,5.02,44.46,4.46,59.2,,,,,,
+2027-01,all,umami,Umami,privacy-analytics,40412,0.618,1.0,14.34,49.51,11.67,122.0,,,,,,
+2027-01,top_1m,umami,Umami,privacy-analytics,4604,0.5326,0.86,14.34,49.51,11.67,122.0,,,,,,
+2027-01,top_100k,umami,Umami,privacy-analytics,217,0.2394,0.39,14.34,49.51,11.67,122.0,,,,,,
+2027-01,top_10k,umami,Umami,privacy-analytics,15,0.1682,0.27,14.34,49.51,11.67,122.0,,,,,,
+2027-01,all,hotjar,Hotjar,session-replay,29086,0.4448,1.0,28.06,47.77,28.0,211.3,66,40.9,2034.0,197.0,0.03,47.5
+2027-01,top_1m,hotjar,Hotjar,session-replay,3148,0.3642,0.82,28.06,47.77,28.0,211.3,66,40.9,2034.0,197.0,0.03,47.5
+2027-01,top_100k,hotjar,Hotjar,session-replay,679,0.749,1.68,28.06,47.77,28.0,211.3,66,40.9,2034.0,197.0,0.03,47.5
+2027-01,top_10k,hotjar,Hotjar,session-replay,85,0.9531,2.14,28.06,47.77,28.0,211.3,66,40.9,2034.0,197.0,0.03,47.5
+2027-01,top_1k,hotjar,Hotjar,session-replay,8,0.9379,2.11,28.06,47.77,28.0,211.3,66,40.9,2034.0,197.0,0.03,47.5
+2027-01,all,adobe-analytics,Adobe Analytics,enterprise-analytics,19599,0.2997,1.0,28.56,56.45,31.27,256.9,216,28.7,2171.0,196.0,0.06,43.8
+2027-01,top_1m,adobe-analytics,Adobe Analytics,enterprise-analytics,6593,0.7627,2.54,28.56,56.45,31.27,256.9,216,28.7,2171.0,196.0,0.06,43.8
+2027-01,top_100k,adobe-analytics,Adobe Analytics,enterprise-analytics,1893,2.0882,6.97,28.56,56.45,31.27,256.9,216,28.7,2171.0,196.0,0.06,43.8
+2027-01,top_10k,adobe-analytics,Adobe Analytics,enterprise-analytics,263,2.9491,9.84,28.56,56.45,31.27,256.9,216,28.7,2171.0,196.0,0.06,43.8
+2027-01,top_1k,adobe-analytics,Adobe Analytics,enterprise-analytics,19,2.2274,7.43,28.56,56.45,31.27,256.9,216,28.7,2171.0,196.0,0.06,43.8
+2027-01,all,plausible,Plausible,privacy-analytics,15294,0.2339,1.0,24.8,49.76,25.97,123.9,,,,,,
+2027-01,top_1m,plausible,Plausible,privacy-analytics,3102,0.3588,1.53,24.8,49.76,25.97,123.9,,,,,,
+2027-01,top_100k,plausible,Plausible,privacy-analytics,447,0.4931,2.11,24.8,49.76,25.97,123.9,,,,,,
+2027-01,top_10k,plausible,Plausible,privacy-analytics,25,0.2803,1.2,24.8,49.76,25.97,123.9,,,,,,
+2027-01,all,posthog,PostHog,product-analytics,8118,0.1241,1.0,35.75,61.59,27.56,198.0,,,,,,
+2027-01,top_1m,posthog,PostHog,product-analytics,1292,0.1495,1.2,35.75,61.59,27.56,198.0,,,,,,
+2027-01,top_100k,posthog,PostHog,product-analytics,437,0.4821,3.88,35.75,61.59,27.56,198.0,,,,,,
+2027-01,top_10k,posthog,PostHog,product-analytics,39,0.4373,3.52,35.75,61.59,27.56,198.0,,,,,,
+2027-01,top_1k,posthog,PostHog,product-analytics,4,0.4689,3.78,35.75,61.59,27.56,198.0,,,,,,
+2027-01,all,fathom-analytics,Fathom Analytics,privacy-analytics,6804,0.104,1.0,25.02,44.53,19.35,125.1,,,,,,
+2027-01,top_1m,fathom-analytics,Fathom Analytics,privacy-analytics,1312,0.1518,1.46,25.02,44.53,19.35,125.1,,,,,,
+2027-01,top_100k,fathom-analytics,Fathom Analytics,privacy-analytics,149,0.1644,1.58,25.02,44.53,19.35,125.1,,,,,,
+2027-01,top_10k,fathom-analytics,Fathom Analytics,privacy-analytics,3,0.0336,0.32,25.02,44.53,19.35,125.1,,,,,,
+2027-01,all,simple-analytics,Simple Analytics,privacy-analytics,2382,0.0364,1.0,20.46,41.81,14.58,158.4,,,,,,
+2027-01,top_1m,simple-analytics,Simple Analytics,privacy-analytics,650,0.0752,2.06,20.46,41.81,14.58,158.4,,,,,,
+2027-01,top_100k,simple-analytics,Simple Analytics,privacy-analytics,307,0.3387,9.3,20.46,41.81,14.58,158.4,,,,,,
+2027-01,top_10k,simple-analytics,Simple Analytics,privacy-analytics,1,0.0112,0.31,20.46,41.81,14.58,158.4,,,,,,
+2027-01,all,mixpanel,Mixpanel,product-analytics,1412,0.0216,1.0,51.5,67.62,49.0,167.2,,,,,,
+2027-01,top_1m,mixpanel,Mixpanel,product-analytics,168,0.0194,0.9,51.5,67.62,49.0,167.2,,,,,,
+2027-01,top_100k,mixpanel,Mixpanel,product-analytics,38,0.0419,1.94,51.5,67.62,49.0,167.2,,,,,,
+2027-01,top_10k,mixpanel,Mixpanel,product-analytics,10,0.1121,5.19,51.5,67.62,49.0,167.2,,,,,,
+2027-01,all,segment,Segment,cdp-product,1131,0.0173,1.0,35.01,61.14,29.06,168.2,,,,,,
+2027-01,top_1m,segment,Segment,cdp-product,127,0.0147,0.85,35.01,61.14,29.06,168.2,,,,,,
+2027-01,top_100k,segment,Segment,cdp-product,46,0.0507,2.93,35.01,61.14,29.06,168.2,,,,,,
+2027-01,top_10k,segment,Segment,cdp-product,27,0.3028,17.51,35.01,61.14,29.06,168.2,,,,,,
+2027-01,top_1k,segment,Segment,cdp-product,4,0.4689,27.11,35.01,61.14,29.06,168.2,,,,,,
+2027-01,all,amplitude,Amplitude,product-analytics,548,0.0084,1.0,24.72,66.97,48.34,258.8,,,,,,
+2027-01,top_1m,amplitude,Amplitude,product-analytics,123,0.0142,1.7,24.72,66.97,48.34,258.8,,,,,,
+2027-01,top_100k,amplitude,Amplitude,product-analytics,24,0.0265,3.16,24.72,66.97,48.34,258.8,,,,,,
+2027-01,top_10k,amplitude,Amplitude,product-analytics,3,0.0336,4.01,24.72,66.97,48.34,258.8,,,,,,
