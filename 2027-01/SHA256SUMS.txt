@@ -78,3 +78,4 @@ c40d0f01e994ee04958510aa7b6aa2d0c0c206c2c3cc40788fb0d30ba68934be  tls-ca-issuers
 e7a2336f4fe9a37e96d2b5bc46bc3b8dca513ae2143487108f93a3d6edab954a  ecommerce-platforms-and-cwv-security-9m.parquet
 58cc3996a2d0497d4fabc94910c6c38a73ffa116a2e0ecd21877d1f5c3ea6f0f  ecommerce-platforms-and-cwv-security-9m.csv
 2eb3f3f41d0af81df29afca4ea65c7c25dd90f79ee16a5e1567768f94bb38b56  ecommerce-platforms-and-cwv-security-9m.json
+9e3af8d5d88683a30a5a62fdcdb27bd4d6dbbc8dc0bc56c1cd043e7cb81723f7  ../papers/2027-01/sumlator-state-of-the-live-web-2027-data-descriptor.pdf

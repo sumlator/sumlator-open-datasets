@@ -19,7 +19,9 @@ Open, reproducible Apache Parquet (ZSTD), CSV (UTF-8, CWE-1236 formula-safe), an
 duckdb -c "SELECT tld, ranked_domains, security_maturity_index, nextjs_pct, wordpress_pct FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet') WHERE tld IN ('sg','gov','ai','edu','io','dev','com','xyz') ORDER BY security_maturity_index DESC;"
 ```
 
-### State of the Live Web (`2027-01`) — 8-Chart Empirical Showcase (48 Datasets · 17 Notebooks)
+> **Technical Data Descriptor Paper (PDF, 13 Pages · CC BY 4.0):** [`papers/2027-01/sumlator-state-of-the-live-web-2027-data-descriptor.pdf`](papers/2027-01/sumlator-state-of-the-live-web-2027-data-descriptor.pdf) (`SHA-256: 9e3af8d5d886`, 10 empirical tables + 10 figures + full 48-dataset cryptographic registry · [HF Direct PDF](https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/papers/2027-01/sumlator-state-of-the-live-web-2027-data-descriptor.pdf) · [CERN Zenodo Concept DOI `10.5281/zenodo.25889301`](https://doi.org/10.5281/zenodo.25889301))
+
+### State of the Live Web (`2027-01`) — 10-Chart Empirical Showcase (5×2 · 48 Datasets · 17 Notebooks)
 
 > Reproduced directly from our **48 CC BY 4.0 Parquet datasets** in Flagship Master Notebook 11 ([Kaggle Public](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) · [Open in Colab](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb)) · Full machine-readable manifest: [`2027-01/CATALOG.json`](2027-01/CATALOG.json) · [`2027-01/DATA_DICTIONARY.md`](2027-01/DATA_DICTIONARY.md).
 
@@ -39,6 +41,10 @@ duckdb -c "SELECT tld, ranked_domains, security_maturity_index, nextjs_pct, word
   <tr>
     <td><img alt="Wave 14: Marketing CRM/Live Chat &amp; Programmatic AdTech Across 9.0M+ Sites" src="charts/2027-01/07-crm-chat-and-adtech-9m.png" width="100%" /><br/><sub><b>Wave 14 (`9.0M+` CRM/Chat &amp; AdTech):</b> <code>Mailchimp 68K</code>, <code>HubSpot 67K</code>, <code>Klaviyo 48K</code> (<code>Marketo 34.4x</code> Top-10K) &amp; <code>Meta Pixel 303K</code>, <code>AdSense 171K</code>, <code>GAM 73K</code> (<code>Prebid.js 60.3x</code> Top-10K).</sub></td>
     <td><img alt="Wave 14: Frontend Fonts/CSS/UI Real CrUX CWV &amp; Video Embeds Impact" src="charts/2027-01/08-web-fonts-css-ui-and-video-cwv-9m.png" width="100%" /><br/><sub><b>Wave 14 (`9.0M+` Frontend &amp; Video CWV):</b> Real CrUX Mobile CWV (<code>Alpine 55.4% / 1,569ms</code>, <code>jQuery 50.9%</code>, <code>Tailwind 35.8%</code>, <code>MUI 13.6% / 2,390ms</code>) &amp; Video LCP (<code>Video.js 1,546ms</code> vs <code>YouTube 1,900ms</code> vs <code>Vimeo 2,232ms</code>).</sub></td>
+  </tr>
+  <tr>
+    <td><img alt="Wave 15: Analytics/GTM CrUX Tax &amp; GDPR Cookie Consent CMP Wall Across 9.0M+ Sites" src="charts/2027-01/09-analytics-and-gdpr-cmp-cwv-9m.png" width="100%" /><br/><sub><b>Wave 15 (`9.0M+` Analytics &amp; GDPR CMPs):</b> <code>GTM 43.3% CWV</code> (<code>-10.7pp</code> vs direct <code>GA 54.0%</code>, <code>Matomo 61.4%</code>, <code>Adobe 28.7%</code>) &amp; GDPR Wall (<code>IT 30.3%</code> vs <code>US 7.3%</code>; <code>Cookiebot 54.7% / 0.010 CLS</code> vs <code>OneTrust 30.6% / 0.050 CLS</code>).</sub></td>
+    <td><img alt="Wave 15: TLS Certificate Authorities (5.87M) &amp; E-Commerce Security vs CWV" src="charts/2027-01/10-tls-ca-pki-and-ecommerce-cwv-9m.png" width="100%" /><br/><sub><b>Wave 15 (`5.87M` TLS CAs &amp; E-Commerce):</b> Free-ACME vs Top-10K PKI Cliff (<code>Let's Encrypt 62.5% → 22.2%</code>, <code>Amazon 7.6x</code>, <code>DigiCert 7.6x</code>, <code>GlobalSign 8.4x</code>, <code>HARICA 18.8x / 26.9% DNSSEC / 38.1% CAA</code>) &amp; <code>Shopify 89.4% A/A+ / 24.8% CWV</code> vs <code>WooCommerce 11.4% A/A+ / 40.4% CWV</code>.</sub></td>
   </tr>
 </table>
 
