@@ -1,575 +1,471 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sumlator Open Web Infrastructure Datasets (CC BY 4.0) — Parquet &amp; CSV</title>
-  <meta name="description" content="20 CC BY 4.0 Parquet and CSV web infrastructure datasets from Sumlator: Top 100K rankings, tech stacks, aggregate web CVE telemetry, 6M DNS/CA, AI crawlers &amp; protocols.">
-  <link rel="canonical" href="https://sumlator.github.io/sumlator-open-datasets/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Sumlator Open Web Infrastructure Datasets (CC BY 4.0)">
-  <meta property="og:description" content="20 SHA-256 verified Parquet &amp; CSV datasets + 16 standalone monochrome SVG charts derived from 19.39M ranked domains and 6.6M+ crawled websites.">
-  <meta property="og:url" content="https://sumlator.github.io/sumlator-open-datasets/">
-  <meta name="twitter:card" content="summary">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DataCatalog", "name": "Sumlator Open Web Infrastructure Datasets", "description": "20 CC BY 4.0 Parquet and CSV datasets covering global domain rankings, tech stacks, aggregate web CVE telemetry, DNS/email/TLS CA ecosystems, AI crawler policies, and modern web protocols.", "url": "https://sumlator.github.io/sumlator-open-datasets/", "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@type": "Organization", "name": "Sumlator", "url": "https://sumlator.com"}, "dataset": [{"@type": "Dataset", "name": "Top 100K Global Rankings (8-Source RRF)", "description": "Top 100,000 ranked domains from Sumlator's 8-source consensus index (CrUX, Cloudflare Radar, Tranco, Majestic, Cisco Umbrella, Open PageRank, Host.io, Common Crawl Host Graph) with TLD, country, PageRank, and rank deltas.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-top-100k-rankings", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-rankings.parquet"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-rankings.csv.gz"}]}, {"@type": "Dataset", "name": "Top 100K Web Tech Stack & Infrastructure", "description": "Observed HTTP protocol, CDN, hosting, DNS, email provider, ASN, security grade, email/DNS auth flags, latency, page weight, tech stack, and ad networks for enriched Top 100,000 domains.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-top-100k-tech-stack", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-tech-stack.parquet"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-tech-stack.csv.gz"}]}, {"@type": "Dataset", "name": "AI Bot Blocking & /llms.txt Distribution", "description": "Allow, disallow, and unspecified robots.txt policy counts and shares for 7 major AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot, OAI-SearchBot, Applebot-Extended) plus /llms.txt adoption across rank tiers.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-ai-bot-blocking-and-llms-txt", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-bot-blocking-and-llms-txt.parquet"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-bot-blocking-and-llms-txt.csv.gz"}]}, {"@type": "Dataset", "name": "Security Headers & Email Authentication Distribution", "description": "Aggregate adoption rates for HTTP security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy), DNS/email auth (SPF, DMARC, DNSSEC, IPv6, CAA), and security grades (A+ to F) across rank tiers.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-security-headers-and-email-auth", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/security-headers-and-email-auth.parquet"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/security-headers-and-email-auth.csv.gz"}]}, {"@type": "Dataset", "name": "Web CVE Passive Exposure Aggregate Telemetry (Dec 2026)", "description": "Aggregate passive web CVE exposure counts per (cve_id, tech_slug) across 6,616,755 crawled domains (1,967,991 with explicit version signals). Separates High-Confidence app/CMS/JS exposure from OS-backport Advisory server banners. Strict anti-weaponization policy: ZERO domain names or target lists.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-web-cve-exposure-aggregate-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "DNS, Email Auth, TLS CA & Edge Infrastructure Ecosystems (6.01M Domains, Dec 2026)", "description": "Aggregate adoption of SPF, DMARC, BIMI, and IPv6 across 6,015,537 probed domains (3,961,776 resolved dns_status=ok), plus provider market share across DNS, Email, TLS Certificate Authorities, CDN/Edge, Hosting, SPF Senders, and TXT SaaS verifications segmented by All vs Top 1M vs Top 100K vs Top 10K.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-dns-email-ca-ecosystems-6m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "Website Industry Categories (1.09M) & Brand Ownership Signal Clusters (4.67M) Summary", "description": "Aggregate summary of 1,087,580 website category classifications across 685,348 distinct domains (107 categories) and 4,668,431 multi-domain ownership signals across 1,510,370 sites (299,045 linked in cross-domain clusters). Strictly aggregate; ZERO PII or raw identifiers.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-category-and-ownership-clusters-summary-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "Web Tech Stack Market Share & Security Posture Across 6.6M Sites (Dec 2026)", "description": "Aggregate security header posture (Grades A+ to F, HSTS, CSP, TLS validity, median page weight) for 57 major CMS, frameworks, ecommerce platforms, web servers, and CDNs across 6,627,803 crawled domains (3,743,527 graded), plus Top 300 web technology market share (n=3,741,978). Zero PII and zero individual domain names.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-web-tech-stack-and-security-posture-6m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "AI Crawler robots.txt Blocking & /llms.txt Policy Benchmark (2.31M Sites, Dec 2026)", "description": "Aggregate robots.txt allow/disallow/unspecified rates for 7 major AI crawlers (GPTBot, ClaudeBot, CCBot, Google-Extended, Applebot-Extended, PerplexityBot, OAI-SearchBot), selective training-vs-search blocking policies, and /llms.txt responses across 2,309,562 checked domains (3,170,331 enriched) segmented by 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K) and 25 industry categories. Zero PII and zero individual domain names.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-ai-crawlers-and-llms-txt-6m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "Modern Web Protocols (HTTP/3, IPv6, HSTS, CSP, DNSSEC) & Framework Adoption by Rank Tier (Dec 2026)", "description": "Aggregate adoption of modern web transport/security protocols (HTTP/3, IPv6, HSTS, CSP, Valid TLS, Security Grade A/A+, DNSSEC, CAA) and 19 major web frameworks/CMS (Next.js, React, Vue.js, Astro, Nuxt, Svelte, Angular, Tailwind CSS, Laravel, Django, Rails, WordPress, Shopify, Webflow, jQuery, Bootstrap) across 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K). Denominators: 3,772,348 reachable HTTP sites, 3,995,219 resolved DNS domains, 9,600 DNSSEC/CAA checks. Zero PII / zero domains.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-modern-web-protocols-and-frameworks-6m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "Payments, Analytics, Cookie Consent CMP & B2B Commercial Signals Across 3.77M Sites (Dec 2026)", "description": "Aggregate adoption across 3,784,388 reachable HTTP 2xx/3xx domains (7,485 Top 10K, 731 Top 1K) for 11 payment providers, 13 analytics/session-replay platforms, 11 cookie consent CMPs (including raw initial-HTML co-occurrence with Google Analytics/GTM), 8 B2B commercial site paths, and 7 Schema.org JSON-LD entity types. Zero PII and zero individual domain names.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-payments-analytics-cmp-and-b2b-6m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "Global Country Web Security, Email Auth & Tech Stack Index (64 Countries, Dec 2026)", "description": "Per-country web security maturity, protocol adoption (Grade A/A+, HSTS, CSP, SPF, DMARC, IPv6, HTTP/3), tech stack mix (Cloudflare, WordPress, Shopify, Next.js), and AI-crawler blocking across 64 countries with >= 2,000 reachable crawled sites (1,564,092 sites total). Grouped strictly by primary_country (CrUX main audience country). Zero PII / zero domains.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-country-web-security-and-stack-index-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/country-web-security-and-stack-index-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/country-web-security-and-stack-index-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/country-web-security-and-stack-index-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "E-Commerce, CMS Rank Tiers, Stack Complexity & Longitudinal Tech Migrations (Dec 2026)", "description": "Aggregate benchmark of 16 major CMS & E-Commerce platforms across 3,801,297 reachable HTTP 2xx/3xx domains (5 rank tiers: All, Top 1M, Top 100K, Top 10K, Top 1K) measuring share, security posture (Grade A/A+, HSTS, CSP), HTTP/3, and stack complexity (avg detected technologies per site), PLUS 1-year longitudinal migration/retention telemetry (2025-12-04 to 2026-12-31, n=38,395 matched sites, 1,945 switches) and 4,495 live 5-day changelog signal counts. Zero PII / zero domains.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-ecommerce-cms-and-migrations-6m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ecommerce-cms-and-migrations-6m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ecommerce-cms-and-migrations-6m-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ecommerce-cms-and-migrations-6m-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "Web Centralization, Cloud/ASN Concentration (CR/HHI) & Cross-Border Hosting Sovereignty (Dec 2026)", "description": "Empirical measurement of live web infrastructure centralization across 3,781,637 resolved domains (21,176 distinct ASNs): Top 30 ASNs and Top 30 Hosting/Cloud providers segmented across 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K), Top-1/3/5/10/25 concentration ratios + HHI index, and Cross-Border Hosting Sovereignty across 35 countries (both raw IP geolocation and ex-Cloudflare AS13335 domestic vs US hosting shares). Zero PII / zero domains.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-web-centralization-cloud-asn-6m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-centralization-cloud-asn-6m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-centralization-cloud-asn-6m-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-centralization-cloud-asn-6m-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "Global TLD Economy, Elite Density & Web Security Index Across 19.39M Ranked Domains (Dec 2026)", "description": "Global TLD economy, Elite Density (Top 100K/10K share), web security maturity (Grade A/A+, HSTS, CSP, SPF, DMARC), IPv6, HTTP/3, Cloudflare, Next.js, WordPress, Shopify, and AI-bot blocking across 80 IANA root TLDs covering 18,524,061 ranked domains (95.54% of Sumlator's 19.39M catalog) and 3,621,443 reachable crawled sites. Zero PII and zero individual domain names.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-tld-economy-and-security-19m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "Global Hosting Provider & ASN Security Posture Benchmark (Top 500 ASNs, 3.43M Sites, Dec 2026)", "description": "Aggregate web security posture (HSTS, CSP, HTTP/3, TLS, IPv6, SPF, DMARC, Grade A/A+, GPTBot blocking, security_index_score) across the Top 500 global hosting providers and ASNs covering 3,434,267 reachable sites and 5,537 Top 10K domains. Zero PII and zero individual domain names.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-hosting-asn-security-posture-6m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.csv"}, {"@type": "DataDownload", "encodingFormat": "application/gzip", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.csv.gz"}]}, {"@type": "Dataset", "name": "Web Tech Stack Co-Occurrence, Infrastructure Gravity & Security Defaults Matrix (Top 500 Pairs, 4.26M Sites, Dec 2026)", "description": "Aggregate cross-layer technology co-occurrence, Lift, PMI, gravity asymmetry, Top-10K elite density, and HTTP security defaults (HSTS, CSP, Grade A/A+, HTTP/3) for the Top 500 cross-layer pairs across 4,262,976 reachable sites. Zero PII and zero domain lists.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-web-tech-cooccurrence-gravity-4m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-cooccurrence-gravity-4m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-cooccurrence-gravity-4m-2026-12.csv"}]}, {"@type": "Dataset", "name": "Multi-Source Web Authority & Ranking Divergence Benchmark (9 Sources, 19.39M Apex Domains, Dec 2026)", "description": "Empirical divergence across all 9 independent global web ranking sources (CrUX, Cloudflare Radar, Tranco, Cisco Umbrella, Majestic, Open PageRank, Common Crawl HC, Host.io, BuiltWith) over 19,389,409 apex domains (431,637 Top-100K union; only 1,183 in all 9): pairwise Jaccard, Overlap Coeff, Spearman rho, rank gaps & TLD/industry/tech bias ratios. Zero PII and zero domain lists.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-multisource-web-ranking-divergence-19m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/multisource-web-ranking-divergence-19m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/multisource-web-ranking-divergence-19m-2026-12.csv"}]}, {"@type": "Dataset", "name": "Global 4-Layer Web Infrastructure Single-Point-of-Failure (SPOF) & Vendor Concentration Index (6.58M Domains, Dec 2026)", "description": "Herfindahl-Hirschman Index (HHI), dual-layer Cloudflare/AWS SPOF rates, enterprise email duopoly splits (Microsoft 365 vs Google Workspace), and US Big-4 dependency across 4 independent infrastructure layers (DNS, Hosting, Email, TLS CA) over 6,575,053 DNS-probed domains (517,720 domains with all 4 layers classified). Provides 85 rows × 39 typed columns across 4 tidy record_type views: country_spof (40), industry_spof (30), layer_correlation (10), and rank_tier_spof (5). Strictly aggregate; zero PII and zero domain lists.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-infra-spof-concentration-6m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/infra-spof-concentration-6m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/infra-spof-concentration-6m-2026-12.csv"}]}, {"@type": "Dataset", "name": "Global Analytics, Ad-Tech & Cookie Consent CMP Privacy-Compliance Benchmark (4.37M Reachable Sites, Dec 2026)", "description": "Empirical privacy-compliance and tracker-density benchmark across 4,370,250 live reachable websites (HTTP 200-399) spanning 6 regulatory jurisdictions (EU/EEA GDPR, UK GDPR, US, APAC, LATAM, RoW), 40 non-Anycast countries, 30 industries, 5 rank tiers, and 9 CMP vendors. Measures the 11.4x EU-vs-APAC CMP divide, 67.0% EU pre-consent static GA/GTM presence (with Consent Mode v2 runtime caveat), DACH/France privacy-first analytics surge (Matomo/Plausible/Umami/Fathom/PostHog), OneTrust Top-10K dominance, and 58x programmatic SSP gap between news and government. Provides 90 rows × 25 typed columns. Strictly aggregate; zero PII and zero domain lists.", "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://sumlator.github.io/sumlator-open-datasets/#ds-gdpr-cmp-analytics-adtech-density-4m-2026-12", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.apache.parquet", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.csv"}]}]}</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sumlator Open Web Datasets — 36 CC BY 4.0 Parquet Datasets, 11 Public Notebooks &amp; Zenodo DOI</title>
+  <meta name="description" content="36 open CC BY 4.0 Parquet &amp; CSV datasets (209,481 rows, 705 columns) + 11 public Kaggle &amp; Google Colab notebooks covering 19.5M+ multi-source website rankings (9 sources, 238 countries), 8.9M+ web stacks, global security/TLS/IPv6/HTTP3, and 4.37M+ AI crawler telemetry. CERN Zenodo DOI 10.5281/zenodo.25889302." />
+  <link rel="canonical" href="https://sumlator.github.io/sumlator-open-datasets/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sumlator Open Web Datasets — 36 CC BY 4.0 Datasets &amp; 11 Notebooks" />
+  <meta property="og:description" content="Query 36 CC BY 4.0 Parquet/CSV web intelligence datasets directly in DuckDB over HTTPS. Zero auth. CERN Zenodo DOI 10.5281/zenodo.25889302." />
+  <meta property="og:url" content="https://sumlator.github.io/sumlator-open-datasets/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DataCatalog","name":"Sumlator Open Web Intelligence Datasets","url":"https://sumlator.github.io/sumlator-open-datasets/","description":"36 CC BY 4.0 Parquet & CSV datasets (209,481 rows, 705 typed columns) and 11 public Kaggle/Colab notebooks covering 19.5M+ multi-source website rankings (9 sources, 238 countries), 8.9M+ web stacks, global protocol modernization, and 4.37M+ AI crawler governance.","license":"https://creativecommons.org/licenses/by/4.0/","identifier":"https://doi.org/10.5281/zenodo.25889302","sameAs":["https://huggingface.co/sumlator","https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12","https://doi.org/10.5281/zenodo.25889302","https://github.com/sumlator/sumlator-open-datasets"],"publisher":{"@type":"Organization","name":"Sumlator","url":"https://sumlator.com","sameAs":["https://github.com/sumlator","https://pypi.org/project/sumlator/","https://huggingface.co/sumlator","https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12"]}}]}</script>
   <style>
     :root {
       --bg: #09090b;
-      --panel: #111114;
+      --surface: #111114;
+      --surface-alt: #18181b;
       --border: #27272a;
       --border-strong: #3f3f46;
       --fg: #fafafa;
       --muted: #a1a1aa;
-      --accent: #ffffff;
-      --code-bg: #18181b;
+      --ok-bg: rgba(16, 185, 129, 0.14);
+      --ok-fg: #34d399;
+      --radius: 9px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
-    @media (prefers-color-scheme: light) {
-      :root {
-        --bg: #ffffff;
-        --panel: #fafafa;
-        --border: #e4e4e7;
-        --border-strong: #d4d4d8;
-        --fg: #09090b;
-        --muted: #52525b;
-        --accent: #09090b;
-        --code-bg: #f4f4f5;
-      }
+    html[data-theme="light"] {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --surface-alt: #f4f4f5;
+      --border: #e4e4e7;
+      --border-strong: #d4d4d8;
+      --fg: #09090b;
+      --muted: #52525b;
+      --ok-bg: rgba(5, 150, 105, 0.12);
+      --ok-fg: #047857;
     }
     * { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.5; -webkit-font-smoothing: antialiased; }
-    a { color: var(--fg); text-decoration: underline; text-decoration-color: var(--border-strong); text-underline-offset: 3px; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 14px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: underline; text-decoration-color: var(--border-strong); text-underline-offset: 3px; }
     a:hover { text-decoration-color: var(--fg); }
-    code, pre, .num { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
-    .wrap { max-width: 1240px; margin: 0 auto; padding: 28px 20px 64px; }
-    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
-    .brand { font-weight: 600; font-size: 15px; letter-spacing: -0.01em; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
-    .badge { font-size: 11px; padding: 2px 7px; border: 1px solid var(--border-strong); border-radius: 4px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
-    nav { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; }
+    code, pre { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+    .wrap { max-width: 1220px; margin: 0 auto; padding: 20px 18px 56px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 650; font-size: 15.5px; text-decoration: none; }
+    .brand-mark { width: 30px; height: 30px; border-radius: 7px; background: var(--fg); color: var(--bg); font-family: var(--mono); font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }
+    nav { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 12.5px; }
     nav a { text-decoration: none; color: var(--muted); }
     nav a:hover { color: var(--fg); }
-    .hero { padding: 30px 0 22px; border-bottom: 1px solid var(--border); }
-    h1 { font-size: clamp(24px, 3vw, 34px); font-weight: 600; letter-spacing: -0.025em; margin: 0 0 10px; line-height: 1.15; }
-    .lead { margin: 0 0 18px; max-width: 820px; color: var(--muted); font-size: 15px; }
-    .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px; margin-top: 18px; }
-    .metric { background: var(--panel); border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; }
-    .metric strong { display: block; font-size: 20px; font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
-    .metric span { font-size: 12px; color: var(--muted); }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-    .btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 5px; font-size: 13px; font-weight: 500; text-decoration: none; border: 1px solid var(--border-strong); background: var(--panel); color: var(--fg); cursor: pointer; }
+    .icon-btn { background: var(--surface); color: var(--fg); border: 1px solid var(--border-strong); border-radius: 6px; padding: 4px 10px; font-size: 12px; cursor: pointer; }
+    .hero { padding: 26px 0 22px; border-bottom: 1px solid var(--border); }
+    h1 { margin: 0 0 10px; font-size: clamp(23px, 3vw, 33px); font-weight: 650; letter-spacing: -0.025em; line-height: 1.16; }
+    .lead { margin: 0 0 16px; max-width: 900px; color: var(--muted); font-size: 14.5px; }
+    .badges-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .pill { display: inline-flex; align-items: center; gap: 5px; font-family: var(--mono); font-size: 11.5px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--border-strong); background: var(--surface); color: var(--muted); text-decoration: none; }
+    a.pill:hover { color: var(--fg); border-color: var(--fg); }
+    .pill.ok { background: var(--ok-bg); color: var(--ok-fg); border-color: transparent; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 6px; font-size: 12.5px; font-weight: 600; text-decoration: none; border: 1px solid var(--border-strong); background: var(--surface); color: var(--fg); cursor: pointer; }
     .btn-primary { background: var(--fg); color: var(--bg); border-color: var(--fg); }
     .btn:hover { opacity: 0.88; }
-    section { padding: 28px 0; border-bottom: 1px solid var(--border); }
-    h2 { font-size: 18px; font-weight: 600; letter-spacing: -0.015em; margin: 0 0 14px; }
-    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 6px; }
-    table { width: 100%; border-collapse: collapse; font-size: 13px; }
-    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
-    th { background: var(--panel); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 600; }
-    tr:last-child td { border-bottom: 0; }
-    .ds-title { font-weight: 600; margin-bottom: 2px; }
-    .ds-slug { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
-    .ds-desc { margin: 0; color: var(--muted); font-size: 12.5px; max-width: 560px; }
-    .num { white-space: nowrap; text-align: right; font-weight: 500; }
-    .dl-wrap { display: flex; flex-wrap: wrap; gap: 6px; min-width: 170px; }
-    .pill { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; padding: 3px 8px; border: 1px solid var(--border-strong); border-radius: 4px; text-decoration: none; background: var(--panel); white-space: nowrap; }
-    .pill span { color: var(--muted); font-size: 11px; }
-    .copy-btn { font-size: 12px; padding: 5px 9px; border-radius: 4px; border: 1px solid var(--border-strong); background: var(--code-bg); color: var(--fg); cursor: pointer; white-space: nowrap; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+    .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; }
+    .kpi strong { display: block; font-family: var(--mono); font-size: 20px; font-weight: 700; }
+    .kpi span { font-size: 12px; color: var(--muted); }
+    section { padding: 26px 0; border-bottom: 1px solid var(--border); }
+    .sec-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+    h2 { margin: 0; font-size: 18px; font-weight: 650; letter-spacing: -0.015em; }
+    .sec-sub { font-size: 12.5px; color: var(--muted); }
+    .charts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .chart-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
+    .chart-card img { width: 100%; height: auto; display: block; background: #0f172a; }
+    .chart-cap { padding: 10px 12px; font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--border); }
+    .chart-cap strong { display: block; color: var(--fg); margin-bottom: 2px; font-size: 13px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    .search-input, .select-input { background: var(--surface); color: var(--fg); border: 1px solid var(--border-strong); border-radius: 7px; padding: 8px 11px; font-size: 13px; }
+    .search-input { flex: 1; min-width: 240px; max-width: 420px; font-family: var(--mono); }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+    .chip { background: var(--surface); color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12px; font-weight: 600; cursor: pointer; }
+    .chip:hover { color: var(--fg); border-color: var(--muted); }
+    .chip.active { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+    .catalog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 12px; }
+    .ds-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; display: flex; flex-direction: column; gap: 9px; }
+    .ds-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+    .ds-title { font-weight: 650; font-size: 13.5px; line-height: 1.3; }
+    .ds-desc { font-size: 12.5px; color: var(--muted); }
+    .ds-meta { display: flex; flex-wrap: wrap; gap: 6px; font-family: var(--mono); font-size: 11px; color: var(--muted); }
+    .ds-links { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; margin-top: auto; padding-top: 6px; border-top: 1px solid var(--border); font-size: 12px; }
+    .copy-btn { background: var(--surface-alt); color: var(--fg); border: 1px solid var(--border-strong); border-radius: 5px; padding: 3px 9px; font-size: 11.5px; font-family: var(--mono); cursor: pointer; }
     .copy-btn:hover { border-color: var(--fg); }
-    .code-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; }
-    .code-box { background: var(--panel); border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; }
-    .code-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 12px; color: var(--muted); font-weight: 600; }
-    pre { margin: 0; padding: 10px 12px; background: var(--code-bg); border-radius: 4px; overflow-x: auto; font-size: 12px; line-height: 1.45; }
-    .charts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 14px; }
-    .chart-card { margin: 0; background: var(--panel); border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
-    .chart-card img { display: block; width: 100%; height: auto; background: #09090b; border-bottom: 1px solid var(--border); }
-    .chart-card figcaption { padding: 12px 14px; font-size: 12.5px; }
-    .chart-card figcaption strong { display: block; margin-bottom: 4px; font-size: 13px; }
-    .chart-card figcaption span { color: var(--muted); }
-    .links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; font-size: 13px; }
-    .links-grid ul { margin: 6px 0 0; padding-left: 18px; }
-    .links-grid li { margin-bottom: 5px; color: var(--muted); }
+    .nb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; }
+    .nb-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; }
+    .nb-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-weight: 650; font-size: 13px; }
+    .nb-links { display: flex; gap: 10px; font-family: var(--mono); font-size: 12px; }
+    .quick-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+    .code-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    .code-head { display: flex; justify-content: space-between; align-items: center; padding: 8px 11px; background: var(--surface-alt); border-bottom: 1px solid var(--border); font-size: 12px; font-weight: 600; }
+    pre { margin: 0; padding: 11px; overflow-x: auto; font-size: 11.5px; line-height: 1.45; }
+    .status-msg { font-size: 13px; color: var(--muted); padding: 12px 0; }
     footer { padding-top: 20px; font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 12px; }
+    @media (max-width: 820px) {
+      .charts-grid { grid-template-columns: 1fr; }
+      .catalog-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
-      <a class="brand" href="https://sumlator.com">Sumlator Open Datasets <span class="badge">CC BY 4.0 · 2026-12</span></a>
-      <nav aria-label="Primary links">
-        <a href="https://sumlator.com/datasets">sumlator.com/datasets</a>
-        <a href="https://sumlator.com/explorer">Raw Search</a>
-        <a href="https://sumlator.com/reports">SHA-256 Reports</a>
-        <a href="https://sumlator.com/cve">Web CVEs</a>
-        <a href="https://sumlator.com/developers">API &amp; MCP</a>
+      <a class="brand" href="https://sumlator.com">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>Sumlator Open Web Datasets</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="https://sumlator.com/top">19.5M+ Rankings</a>
+        <a href="https://huggingface.co/spaces/sumlator/website-rankings-explorer">Rankings Space</a>
+        <a href="https://huggingface.co/spaces/sumlator/web-stack-analyzer">Stack Space</a>
+        <a href="https://sumlator.github.io/sumlator-mcp/">MCP (28 Tools)</a>
         <a href="https://github.com/sumlator/sumlator-open-datasets">GitHub Repo</a>
+        <button id="theme-toggle" class="icon-btn" type="button">Light</button>
       </nav>
     </header>
 
     <div class="hero">
-      <h1>Open Web Infrastructure Datasets (Parquet &amp; CSV)</h1>
-      <p class="lead">Reproducible, SHA-256-verified snapshots of global domain rankings, web tech stacks, aggregate passive CVE exposure (zero target domain lists), DNS/email/TLS CA ecosystems, website categories, brand ownership signal clusters, AI crawler policies, and modern web protocols — exported from <a href="https://sumlator.com">Sumlator</a> under CC BY 4.0.</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://github.com/sumlator/sumlator-open-datasets/releases/tag/v2026.12">Release v2026.12 (20 Datasets)</a>
-        <a class="btn" href="https://huggingface.co/sumlator" target="_blank" rel="noopener">Hugging Face (8/8 Repos)</a>
-        <a class="btn" href="https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12" target="_blank" rel="noopener">Kaggle (8/8 Datasets)</a>
-        <a class="btn" href="https://www.npmjs.com/package/sumlator-mcp" target="_blank" rel="noopener">npm: sumlator-mcp@1.7.2</a>
-        <a class="btn" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/index.json">index.json</a>
-        <a class="btn" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/SHA256SUMS.txt">SHA256SUMS.txt</a>
-        <a class="btn" href="https://github.com/sumlator/sumlator-open-datasets/blob/main/queries/README.md">10-Query DuckDB Cookbook</a>
-        <a class="btn" href="https://github.com/sumlator/sumlator-open-datasets/blob/main/SCHEMA.md">Schema Dictionary (461 Cols)</a>
-        <a class="btn" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/CITATION.cff">Cite (CITATION.cff)</a>
-        <a class="btn" href="https://sumlator.com/explorer">Open Live Search Engine</a>
-        <button type="button" class="btn copy-btn" data-copy="claude mcp add --transport http sumlator https://sumlator.com/mcp">Copy MCP Install</button>
+      <h1>36 Open CC BY 4.0 Web Intelligence Datasets &amp; 11 Public Notebooks</h1>
+      <p class="lead">Machine-readable ZSTD Parquet, CWE-1236-safe CSV, and JSON datasets powering all 4 pillars of <a href="https://sumlator.com">Sumlator</a>: <strong>Multi-Source Website Rankings (19.5M+ domains · 9 independent sources · 238 countries)</strong>, <strong>Raw Web Stack Search (8.9M+ deep-crawled sites · 126.1M backlinks)</strong>, <strong>Global Infrastructure &amp; Security Posture (7.7M+ DNS / 201 countries)</strong>, and <strong>AI Economy &amp; <code>/llms.txt</code> Governance (4.37M+ sites)</strong>. Query directly in DuckDB over HTTPS — zero auth, zero downloads.</p>
+
+      <div class="badges-row">
+        <a class="pill ok" href="https://doi.org/10.5281/zenodo.25889302" target="_blank" rel="noopener">CERN Zenodo DOI: 10.5281/zenodo.25889302</a>
+        <a class="pill" href="https://huggingface.co/sumlator" target="_blank" rel="noopener">Hugging Face: 24 Repos / 36 Datasets</a>
+        <a class="pill" href="https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12" target="_blank" rel="noopener">Kaggle: 24 Datasets + 11 Public Notebooks</a>
+        <a class="pill" href="https://pypi.org/project/sumlator/" target="_blank" rel="noopener">PyPI: pip install sumlator</a>
+        <a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/CATALOG.json" target="_blank" rel="noopener">Live CATALOG.json</a>
+        <a class="pill" href="https://github.com/sumlator/sumlator-open-datasets/blob/main/2027-01/DATA_DICTIONARY.md" target="_blank" rel="noopener">DATA_DICTIONARY.md</a>
       </div>
-      <div class="metrics">
-        <div class="metric"><strong>20 Datasets</strong><span>Parquet (ZSTD) + CSV.gz · CC BY 4.0</span></div>
-        <div class="metric"><strong>19.39M+</strong><span>Multi-source ranked global domains</span></div>
-        <div class="metric"><strong>6.62M+</strong><span>Passively crawled sites · 9,200+ techs</span></div>
-        <div class="metric"><strong>126.1M / 1.53B</strong><span>Common Crawl backlink graph CSR</span></div>
-        <div class="metric"><strong>6,824 CVEs</strong><span>Aggregate telemetry · Zero target lists</span></div>
-        <div class="metric"><strong>0 Auth</strong><span>Free downloads, API &amp; 20-tool MCP</span></div>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report" target="_blank" rel="noopener">Open Master Report Notebook 11 (Kaggle) ↗</a>
+        <a class="btn" href="https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb" target="_blank" rel="noopener">Run in Google Colab ↗</a>
+        <a class="btn" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/CATALOG.json" target="_blank" rel="noopener">Fetch CATALOG.json ↗</a>
+        <button type="button" class="btn copy-static" data-copy="pip install sumlator">Copy: pip install sumlator</button>
+      </div>
+
+      <div id="kpi-strip" class="kpi-grid">
+        <div class="kpi"><strong id="kpi-datasets">36</strong><span>CC BY 4.0 Parquet + CSV Datasets</span></div>
+        <div class="kpi"><strong id="kpi-rows">209,481</strong><span>Typed Aggregate Rows · 0 PII</span></div>
+        <div class="kpi"><strong id="kpi-cols">705</strong><span>Documented Schema Columns</span></div>
+        <div class="kpi"><strong id="kpi-notebooks">11</strong><span>Public Kaggle &amp; Colab Notebooks (34 Charts)</span></div>
+        <div class="kpi"><strong>19.5M+</strong><span>9-Source Ranked Domains · 238 Countries</span></div>
+        <div class="kpi"><strong>CC BY 4.0</strong><span>SHA-256 Verified · CERN Zenodo DOI</span></div>
       </div>
     </div>
 
-    <section id="catalog">
-      <h2>Snapshot <code>2026-12</code> Dataset Catalog (20 Verified Datasets)</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Dataset &amp; Scope</th>
-              <th style="text-align:right">Rows</th>
-              <th>Direct Downloads</th>
-              <th>DuckDB</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr id="ds-top-100k-rankings">
-  <td>
-    <div class="ds-title">Top 100K Global Rankings (8-Source RRF)</div>
-    <div class="ds-slug"><code>top-100k-rankings</code></div>
-    <p class="ds-desc">Top 100,000 ranked domains from Sumlator&#x27;s 8-source consensus index (CrUX, Cloudflare Radar, Tranco, Majestic, Cisco Umbrella, Open PageRank, Host.io, Common Crawl Host Graph) with TLD, country, PageRank, and rank deltas.</p>
-  </td>
-  <td class="num">100,000</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-rankings.parquet">Parquet <span>3.88 MB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-rankings.csv.gz">CSV.gz <span>4.14 MB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-rankings.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-top-100k-tech-stack">
-  <td>
-    <div class="ds-title">Top 100K Web Tech Stack &amp; Infrastructure</div>
-    <div class="ds-slug"><code>top-100k-tech-stack</code></div>
-    <p class="ds-desc">Observed HTTP protocol, CDN, hosting, DNS, email provider, ASN, security grade, email/DNS auth flags, latency, page weight, tech stack, and ad networks for enriched Top 100,000 domains.</p>
-  </td>
-  <td class="num">100,000</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-tech-stack.parquet">Parquet <span>1.38 MB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-tech-stack.csv.gz">CSV.gz <span>1.50 MB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-tech-stack.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-ai-bot-blocking-and-llms-txt">
-  <td>
-    <div class="ds-title">AI Bot Blocking &amp; /llms.txt Distribution</div>
-    <div class="ds-slug"><code>ai-bot-blocking-and-llms-txt</code></div>
-    <p class="ds-desc">Allow, disallow, and unspecified robots.txt policy counts and shares for 7 major AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot, OAI-SearchBot, Applebot-Extended) plus /llms.txt adoption across rank tiers.</p>
-  </td>
-  <td class="num">28</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-bot-blocking-and-llms-txt.parquet">Parquet <span>3.4 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-bot-blocking-and-llms-txt.csv.gz">CSV.gz <span>866 B</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-bot-blocking-and-llms-txt.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-security-headers-and-email-auth">
-  <td>
-    <div class="ds-title">Security Headers &amp; Email Authentication Distribution</div>
-    <div class="ds-slug"><code>security-headers-and-email-auth</code></div>
-    <p class="ds-desc">Aggregate adoption rates for HTTP security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy), DNS/email auth (SPF, DMARC, DNSSEC, IPv6, CAA), and security grades (A+ to F) across rank tiers.</p>
-  </td>
-  <td class="num">68</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/security-headers-and-email-auth.parquet">Parquet <span>2.7 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/security-headers-and-email-auth.csv.gz">CSV.gz <span>1.2 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/security-headers-and-email-auth.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-web-cve-exposure-aggregate-2026-12">
-  <td>
-    <div class="ds-title">Web CVE Passive Exposure Aggregate Telemetry (Dec 2026)</div>
-    <div class="ds-slug"><code>web-cve-exposure-aggregate-2026-12</code></div>
-    <p class="ds-desc">Aggregate passive web CVE exposure counts per (cve_id, tech_slug) across 6,616,755 crawled domains (1,967,991 with explicit version signals). Separates High-Confidence app/CMS/JS exposure from OS-backport Advisory server banners. Strict anti-weaponization policy: ZERO domain names or target lists.</p>
-  </td>
-  <td class="num">1,491</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.parquet">Parquet <span>129.7 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.csv.gz">CSV.gz <span>132.6 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.csv">CSV <span>767.7 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-dns-email-ca-ecosystems-6m-2026-12">
-  <td>
-    <div class="ds-title">DNS, Email Auth, TLS CA &amp; Edge Infrastructure Ecosystems (6.01M Domains, Dec 2026)</div>
-    <div class="ds-slug"><code>dns-email-ca-ecosystems-6m-2026-12</code></div>
-    <p class="ds-desc">Aggregate adoption of SPF, DMARC, BIMI, and IPv6 across 6,015,537 probed domains (3,961,776 resolved dns_status=ok), plus provider market share across DNS, Email, TLS Certificate Authorities, CDN/Edge, Hosting, SPF Senders, and TXT SaaS verifications segmented by All vs Top 1M vs Top 100K vs Top 10K.</p>
-  </td>
-  <td class="num">691</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.parquet">Parquet <span>29.0 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.csv.gz">CSV.gz <span>22.4 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.csv">CSV <span>109.6 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-category-and-ownership-clusters-summary-2026-12">
-  <td>
-    <div class="ds-title">Website Industry Categories (1.09M) &amp; Brand Ownership Signal Clusters (4.67M) Summary</div>
-    <div class="ds-slug"><code>category-and-ownership-clusters-summary-2026-12</code></div>
-    <p class="ds-desc">Aggregate summary of 1,087,580 website category classifications across 685,348 distinct domains (107 categories) and 4,668,431 multi-domain ownership signals across 1,510,370 sites (299,045 linked in cross-domain clusters). Strictly aggregate; ZERO PII or raw identifiers.</p>
-  </td>
-  <td class="num">119</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.parquet">Parquet <span>15.3 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.csv.gz">CSV.gz <span>9.2 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.csv">CSV <span>29.1 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-web-tech-stack-and-security-posture-6m-2026-12">
-  <td>
-    <div class="ds-title">Web Tech Stack Market Share &amp; Security Posture Across 6.6M Sites (Dec 2026)</div>
-    <div class="ds-slug"><code>web-tech-stack-and-security-posture-6m-2026-12</code></div>
-    <p class="ds-desc">Aggregate security header posture (Grades A+ to F, HSTS, CSP, TLS validity, median page weight) for 57 major CMS, frameworks, ecommerce platforms, web servers, and CDNs across 6,627,803 crawled domains (3,743,527 graded), plus Top 300 web technology market share (n=3,741,978). Zero PII and zero individual domain names.</p>
-  </td>
-  <td class="num">358</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.parquet">Parquet <span>23.3 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.csv.gz">CSV.gz <span>13.6 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.csv">CSV <span>51.5 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-ai-crawlers-and-llms-txt-6m-2026-12">
-  <td>
-    <div class="ds-title">AI Crawler robots.txt Blocking &amp; /llms.txt Policy Benchmark (2.31M Sites, Dec 2026)</div>
-    <div class="ds-slug"><code>ai-crawlers-and-llms-txt-6m-2026-12</code></div>
-    <p class="ds-desc">Aggregate robots.txt allow/disallow/unspecified rates for 7 major AI crawlers (GPTBot, ClaudeBot, CCBot, Google-Extended, Applebot-Extended, PerplexityBot, OAI-SearchBot), selective training-vs-search blocking policies, and /llms.txt responses across 2,309,562 checked domains (3,170,331 enriched) segmented by 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K) and 25 industry categories. Zero PII and zero individual domain names.</p>
-  </td>
-  <td class="num">300</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.parquet">Parquet <span>10.5 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.csv.gz">CSV.gz <span>7.5 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.csv">CSV <span>45.4 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-modern-web-protocols-and-frameworks-6m-2026-12">
-  <td>
-    <div class="ds-title">Modern Web Protocols (HTTP/3, IPv6, HSTS, CSP, DNSSEC) &amp; Framework Adoption by Rank Tier (Dec 2026)</div>
-    <div class="ds-slug"><code>modern-web-protocols-and-frameworks-6m-2026-12</code></div>
-    <p class="ds-desc">Aggregate adoption of modern web transport/security protocols (HTTP/3, IPv6, HSTS, CSP, Valid TLS, Security Grade A/A+, DNSSEC, CAA) and 19 major web frameworks/CMS (Next.js, React, Vue.js, Astro, Nuxt, Svelte, Angular, Tailwind CSS, Laravel, Django, Rails, WordPress, Shopify, Webflow, jQuery, Bootstrap) across 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K). Denominators: 3,772,348 reachable HTTP sites, 3,995,219 resolved DNS domains, 9,600 DNSSEC/CAA checks. Zero PII / zero domains.</p>
-  </td>
-  <td class="num">150</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.parquet">Parquet <span>6.2 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.csv.gz">CSV.gz <span>2.6 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.csv">CSV <span>23.4 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-payments-analytics-cmp-and-b2b-6m-2026-12">
-  <td>
-    <div class="ds-title">Payments, Analytics, Cookie Consent CMP &amp; B2B Commercial Signals Across 3.77M Sites (Dec 2026)</div>
-    <div class="ds-slug"><code>payments-analytics-cmp-and-b2b-6m-2026-12</code></div>
-    <p class="ds-desc">Aggregate adoption across 3,784,388 reachable HTTP 2xx/3xx domains (7,485 Top 10K, 731 Top 1K) for 11 payment providers, 13 analytics/session-replay platforms, 11 cookie consent CMPs (including raw initial-HTML co-occurrence with Google Analytics/GTM), 8 B2B commercial site paths, and 7 Schema.org JSON-LD entity types. Zero PII and zero individual domain names.</p>
-  </td>
-  <td class="num">250</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.parquet">Parquet <span>7.8 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.csv.gz">CSV.gz <span>3.8 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.csv">CSV <span>38.6 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-country-web-security-and-stack-index-2026-12">
-  <td>
-    <div class="ds-title">Global Country Web Security, Email Auth &amp; Tech Stack Index (64 Countries, Dec 2026)</div>
-    <div class="ds-slug"><code>country-web-security-and-stack-index-2026-12</code></div>
-    <p class="ds-desc">Per-country web security maturity, protocol adoption (Grade A/A+, HSTS, CSP, SPF, DMARC, IPv6, HTTP/3), tech stack mix (Cloudflare, WordPress, Shopify, Next.js), and AI-crawler blocking across 64 countries with &gt;= 2,000 reachable crawled sites (1,564,092 sites total). Grouped strictly by primary_country (CrUX main audience country). Zero PII / zero domains.</p>
-  </td>
-  <td class="num">64</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/country-web-security-and-stack-index-2026-12.parquet">Parquet <span>10.6 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/country-web-security-and-stack-index-2026-12.csv.gz">CSV.gz <span>4.6 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/country-web-security-and-stack-index-2026-12.csv">CSV <span>10.5 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/country-web-security-and-stack-index-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-ecommerce-cms-and-migrations-6m-2026-12">
-  <td>
-    <div class="ds-title">E-Commerce, CMS Rank Tiers, Stack Complexity &amp; Longitudinal Tech Migrations (Dec 2026)</div>
-    <div class="ds-slug"><code>ecommerce-cms-and-migrations-6m-2026-12</code></div>
-    <p class="ds-desc">Aggregate benchmark of 16 major CMS &amp; E-Commerce platforms across 3,801,297 reachable HTTP 2xx/3xx domains (5 rank tiers: All, Top 1M, Top 100K, Top 10K, Top 1K) measuring share, security posture (Grade A/A+, HSTS, CSP), HTTP/3, and stack complexity (avg detected technologies per site), PLUS 1-year longitudinal migration/retention telemetry (2025-12-04 to 2026-12-31, n=38,395 matched sites, 1,945 switches) and 4,495 live 5-day changelog signal counts. Zero PII / zero domains.</p>
-  </td>
-  <td class="num">228</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ecommerce-cms-and-migrations-6m-2026-12.parquet">Parquet <span>13.0 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ecommerce-cms-and-migrations-6m-2026-12.csv.gz">CSV.gz <span>6.4 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ecommerce-cms-and-migrations-6m-2026-12.csv">CSV <span>31.2 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ecommerce-cms-and-migrations-6m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-web-centralization-cloud-asn-6m-2026-12">
-  <td>
-    <div class="ds-title">Web Centralization, Cloud/ASN Concentration (CR/HHI) &amp; Cross-Border Hosting Sovereignty (Dec 2026)</div>
-    <div class="ds-slug"><code>web-centralization-cloud-asn-6m-2026-12</code></div>
-    <p class="ds-desc">Empirical measurement of live web infrastructure centralization across 3,781,637 resolved domains (21,176 distinct ASNs): Top 30 ASNs and Top 30 Hosting/Cloud providers segmented across 5 rank tiers (All, Top 1M, Top 100K, Top 10K, Top 1K), Top-1/3/5/10/25 concentration ratios + HHI index, and Cross-Border Hosting Sovereignty across 35 countries (both raw IP geolocation and ex-Cloudflare AS13335 domestic vs US hosting shares). Zero PII / zero domains.</p>
-  </td>
-  <td class="num">345</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-centralization-cloud-asn-6m-2026-12.parquet">Parquet <span>12.9 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-centralization-cloud-asn-6m-2026-12.csv.gz">CSV.gz <span>6.7 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-centralization-cloud-asn-6m-2026-12.csv">CSV <span>42.7 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-centralization-cloud-asn-6m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-tld-economy-and-security-19m-2026-12">
-  <td>
-    <div class="ds-title">Global TLD Economy, Elite Density &amp; Web Security Index Across 19.39M Ranked Domains (Dec 2026)</div>
-    <div class="ds-slug"><code>tld-economy-and-security-19m-2026-12</code></div>
-    <p class="ds-desc">Global TLD economy, Elite Density (Top 100K/10K share), web security maturity (Grade A/A+, HSTS, CSP, SPF, DMARC), IPv6, HTTP/3, Cloudflare, Next.js, WordPress, Shopify, and AI-bot blocking across 80 IANA root TLDs covering 18,524,061 ranked domains (95.54% of Sumlator&#x27;s 19.39M catalog) and 3,621,443 reachable crawled sites. Zero PII and zero individual domain names.</p>
-  </td>
-  <td class="num">80</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet">Parquet <span>13.3 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.csv.gz">CSV.gz <span>6.0 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.csv">CSV <span>14.5 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-hosting-asn-security-posture-6m-2026-12">
-  <td>
-    <div class="ds-title">Global Hosting Provider &amp; ASN Security Posture Benchmark (Top 500 ASNs, 3.43M Sites, Dec 2026)</div>
-    <div class="ds-slug"><code>hosting-asn-security-posture-6m-2026-12</code></div>
-    <p class="ds-desc">Aggregate web security posture (HSTS, CSP, HTTP/3, TLS, IPv6, SPF, DMARC, Grade A/A+, GPTBot blocking, and composite security_index_score) across the Top 500 global hosting providers &amp; ASNs (&gt;= 200 reachable sites each), covering 3,434,267 reachable sites (91.49% coverage), 5,537 Top 10K, and 54,866 Top 100K domains across 6 provider groups. Zero PII and zero domain lists.</p>
-  </td>
-  <td class="num">500</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.parquet">Parquet <span>37.2 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.csv.gz">CSV.gz <span>31.6 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.csv">CSV <span>81.4 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-web-tech-cooccurrence-gravity-4m-2026-12">
-  <td>
-    <div class="ds-title">Web Tech Stack Co-Occurrence, Infrastructure Gravity &amp; Security Defaults Matrix (Top 500 Pairs, 4.26M Sites, Dec 2026)</div>
-    <div class="ds-slug"><code>web-tech-cooccurrence-gravity-4m-2026-12</code></div>
-    <p class="ds-desc">Cross-layer technology co-occurrence, conditional probability P(B|A)/P(A|B), Lift, PMI (bits), gravity asymmetry, Top-10K elite density, and HTTP security defaults (HSTS, CSP, Grade A/A+, HTTP/3) across the Top 500 pairs (&gt;= 9,872 sites each) from 117 canonical technologies in 10 layers (4,262,976 reachable sites), with explicit signal_class hygiene labels. Zero PII and zero domain lists.</p>
-  </td>
-  <td class="num">500</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-cooccurrence-gravity-4m-2026-12.parquet">Parquet <span>42.7 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-cooccurrence-gravity-4m-2026-12.csv">CSV <span>124.3 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-cooccurrence-gravity-4m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-multisource-web-ranking-divergence-19m-2026-12">
-  <td>
-    <div class="ds-title">Multi-Source Web Authority &amp; Ranking Divergence Benchmark (9 Sources, 19.39M Domains, Dec 2026)</div>
-    <div class="ds-slug"><code>multisource-web-ranking-divergence-19m-2026-12</code></div>
-    <p class="ds-desc">Empirical divergence across all 9 global ranking sources (CrUX, Cloudflare Radar, Tranco, Cisco Umbrella, Majestic, Open PageRank, Common Crawl HC, Host.io, BuiltWith) over 19,389,409 apex domains (431,637 Top-100K union; 65.48% single-source only, 0.27% in all 9): pairwise Jaccard, Overlap Coeff, Spearman rho, rank gaps, and TLD/industry/tech-stack blind spots across 6 tidy record_type views. Zero PII and zero domain lists.</p>
-  </td>
-  <td class="num">220</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/multisource-web-ranking-divergence-19m-2026-12.parquet">Parquet <span>21.4 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/multisource-web-ranking-divergence-19m-2026-12.csv">CSV <span>45.9 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/multisource-web-ranking-divergence-19m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-infra-spof-concentration-6m-2026-12">
-  <td>
-    <div class="ds-title">Global 4-Layer Web Infrastructure SPOF &amp; Vendor Concentration Index (6.58M Domains, Dec 2026)</div>
-    <div class="ds-slug"><code>infra-spof-concentration-6m-2026-12</code></div>
-    <p class="ds-desc">HHI concentration, dual-layer Cloudflare/AWS SPOF rates (44.4% / 1.08M domains on Cloudflare DNS+Hosting), enterprise email duopoly splits (M365 vs Google Workspace), and 94.2%-97.5% US Big-4 dependency across DNS, Hosting, Email &amp; TLS CA over 6,575,053 domains (4 tidy record_type views). Zero PII and zero domain lists.</p>
-  </td>
-  <td class="num">85</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/infra-spof-concentration-6m-2026-12.parquet">Parquet <span>17.8 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/infra-spof-concentration-6m-2026-12.csv">CSV <span>21.9 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/infra-spof-concentration-6m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr><tr id="ds-gdpr-cmp-analytics-adtech-density-4m-2026-12">
-  <td>
-    <div class="ds-title">Global Analytics, Ad-Tech &amp; Cookie Consent CMP Privacy-Compliance Benchmark (4.37M Sites, Dec 2026)</div>
-    <div class="ds-slug"><code>gdpr-cmp-analytics-adtech-density-4m-2026-12</code></div>
-    <p class="ds-desc">Empirical privacy-compliance &amp; tracker-density benchmark across 4,370,250 live sites spanning 6 jurisdictions, 40 non-Anycast countries, 30 industries, 5 rank tiers &amp; 9 CMP vendors: 11.4x EU-vs-APAC CMP divide, 67.0% EU static GA/GTM presence (Consent Mode v2 caveat), DACH/FR privacy-first analytics surge (AT 15.64%), OneTrust Top-10K lead, and 58x news-vs-gov SSP gap. Zero PII and zero domain lists.</p>
-  </td>
-  <td class="num">90</td>
-  <td><div class="dl-wrap"><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet">Parquet <span>12.0 KB</span></a><a class="pill" href="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.csv">CSV <span>15.3 KB</span></a></div></td>
-  <td><button type="button" class="copy-btn" data-copy="SELECT * FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet&#x27;) LIMIT 20;">Copy DuckDB SQL</button></td>
-</tr>
-          </tbody>
-        </table><figure class="chart-card">
-  <a href="./charts/web-tech-cooccurrence-gravity-4m.svg" target="_blank" rel="noopener">
-    <img src="./charts/web-tech-cooccurrence-gravity-4m.svg" alt="Web Tech Stack Co-Occurrence, Infrastructure Gravity &amp; Security Defaults (4.26M Sites)" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>Web Tech Stack Co-Occurrence, Infrastructure Gravity &amp; Security Defaults (4.26M Sites)</strong>
-    <span>95-pt security cliff (Shopify+Apple Pay 97.2% Grade A/A+ vs Wix/Squarespace 0.3%/0.05% HSTS-without-CSP vs Hostinger CSP-without-HSTS); AWS CloudFront+Next.js leads Top-10K density (1.33%, 3.7x Vercel).</span>
-  </figcaption>
-</figure><figure class="chart-card">
-  <a href="./charts/multisource-web-ranking-divergence-19m.svg" target="_blank" rel="noopener">
-    <img src="./charts/multisource-web-ranking-divergence-19m.svg" alt="Multi-Source Web Ranking Divergence Across 9 Global Lists (19.39M Apex Domains)" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>Multi-Source Web Ranking Divergence Across 9 Global Lists (19.39M Domains)</strong>
-    <span>9x9 Jaccard heatmap &amp; bias breakdown: 65.48% of Top-100K union domains appear in only 1 of 9 lists and only 0.27% (1,183) in all 9; CrUX barely overlaps DNS/Backlinks (7-9% Top-10K Jaccard) while Tranco bridges all three tribes.</span>
-  </figcaption>
-</figure><figure class="chart-card">
-  <a href="./charts/infra-spof-concentration-6m.svg" target="_blank" rel="noopener">
-    <img src="./charts/infra-spof-concentration-6m.svg" alt="Global 4-Layer Web Infrastructure SPOF and US Big-4 Concentration (6.58M Domains)" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>Global 4-Layer Web Infrastructure SPOF &amp; US Big-4 Concentration (6.58M Domains)</strong>
-    <span>94.2%-97.5% US Big-4 dependency across DNS, Hosting, Email &amp; TLS CA; 44.4% (1.08M domains) run dual-layer Cloudflare DNS+Hosting SPOF; M365 leads regulated sectors while Google Workspace dominates SaaS/AI/DevTools.</span>
-  </figcaption>
-</figure><figure class="chart-card">
-  <a href="./charts/gdpr-cmp-analytics-adtech-density-4m.svg" target="_blank" rel="noopener">
-    <img src="./charts/gdpr-cmp-analytics-adtech-density-4m.svg" alt="Global GDPR Cookie CMP, Privacy-First Analytics and Ad-Tech SSP Density (4.37M Sites)" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>Global GDPR Cookie CMP, Privacy-First Analytics &amp; Ad-Tech SSP Density (4.37M Sites)</strong>
-    <span>11.4x EU-vs-APAC CMP divide (IT 32.08% vs KR 0.49%), DACH/FR privacy-first analytics surge (AT 15.64% vs JP 0.45%), OneTrust Top-10K enterprise lead, and 58x programmatic SSP gap between news and government.</span>
-  </figcaption>
-</figure>
-      </div>
-    </section>
-
-    <section id="quickstart">
-      <h2>Zero-Download Quick Start (DuckDB, SHA-256 &amp; MCP)</h2>
-      <div class="code-grid">
-        <div class="code-box">
-          <div class="code-head"><span>Query Parquet Directly in DuckDB</span><button type="button" class="copy-btn" data-copy="SELECT confidence_tier, COUNT(DISTINCT cve_id) AS cves, SUM(affected_sites) AS matches
-FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.parquet&#x27;)
-GROUP BY confidence_tier ORDER BY matches DESC;">Copy</button></div>
-          <pre><code>SELECT confidence_tier, COUNT(DISTINCT cve_id) AS cves, SUM(affected_sites) AS matches
-FROM read_parquet(&#x27;https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.parquet&#x27;)
-GROUP BY confidence_tier ORDER BY matches DESC;</code></pre>
-        </div>
-        <div class="code-box">
-          <div class="code-head"><span>Connect 20-Tool Zero-Auth MCP Server</span><button type="button" class="copy-btn" data-copy="claude mcp add --transport http sumlator https://sumlator.com/mcp">Copy</button></div>
-          <pre><code>claude mcp add --transport http sumlator https://sumlator.com/mcp</code></pre>
-        </div>
-        <div class="code-box">
-          <div class="code-head"><span>Inspect SHA-256 Checksums</span><button type="button" class="copy-btn" data-copy="curl -sL https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/SHA256SUMS.txt | head -n 30">Copy</button></div>
-          <pre><code>curl -sL https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/SHA256SUMS.txt | head -n 30</code></pre>
-        </div>
-      </div>
-    </section>
-
+    <!-- 4 Publication PNG Charts -->
     <section id="charts">
-      <h2>Standalone Monochrome Empirical Charts (16 SVGs, CC BY 4.0)</h2>
+      <div class="sec-head">
+        <h2>4-Pillar Empirical Charts (State of the Live Web 2027 Master Report)</h2>
+        <span class="sec-sub">Generated directly from live CC BY 4.0 Parquet datasets in <a href="https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report" target="_blank" rel="noopener">Master Notebook 11</a></span>
+      </div>
       <div class="charts-grid">
-        <figure class="chart-card">
-  <a href="./charts/ai-crawler-blocking-6m.svg" target="_blank" rel="noopener">
-    <img src="./charts/ai-crawler-blocking-6m.svg" alt="AI Crawler robots.txt Blocking &amp; Training-vs-Search Split (2.31M Sites)" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>AI Crawler robots.txt Blocking &amp; Training-vs-Search Split (2.31M Sites)</strong>
-    <span>27.45% of Top 1K sites block &gt;=1 AI crawler; 3.50x selective split between GPTBot training and OAI-SearchBot.</span>
-  </figcaption>
-</figure><figure class="chart-card">
-  <a href="./charts/backlinks-126m-csr-benchmarks.svg" target="_blank" rel="noopener">
-    <img src="./charts/backlinks-126m-csr-benchmarks.svg" alt="126.1M-Domain / 1.53B-Edge Common Crawl Backlinks CSR Benchmarks" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>126.1M-Domain / 1.53B-Edge Common Crawl Backlinks CSR Benchmarks</strong>
-    <span>Read-only 18.4 GB binary CSR layout delivering sub-3ms inbound/outbound web graph lookups on a single workstation.</span>
-  </figcaption>
-</figure><figure class="chart-card">
-  <a href="./charts/country-web-security-index-2026.svg" target="_blank" rel="noopener">
-    <img src="./charts/country-web-security-index-2026.svg" alt="Global Country Web Security &amp; Stack Index (64 Countries, 1.56M Sites)" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>Global Country Web Security &amp; Stack Index (64 Countries, 1.56M Sites)</strong>
-    <span>Per-country Grade A/A+, HSTS, CSP, SPF, DMARC, IPv6, HTTP/3, and Next.js adoption grouped by CrUX primary_country.</span>
-  </figcaption>
-</figure><figure class="chart-card">
-  <a href="./charts/cve-backporting-noise-6m.svg" target="_blank" rel="noopener">
-    <img src="./charts/cve-backporting-noise-6m.svg" alt="Web CVE OS-Backport Noise vs High-Confidence Exposure (6.61M Sites)" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>Web CVE OS-Backport Noise vs High-Confidence Exposure (6.61M Sites)</strong>
-    <span>73.59% of passive web CVE matches are Linux distro backport advisories vs 26.41% high-confidence app/CMS/JS exposure.</span>
-  </figcaption>
-</figure><figure class="chart-card">
-  <a href="./charts/dns-email-ca-enterprise-skew-6m.svg" target="_blank" rel="noopener">
-    <img src="./charts/dns-email-ca-enterprise-skew-6m.svg" alt="DNS, Email Auth &amp; TLS CA Enterprise Skew (6.01M Probed Domains)" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>DNS, Email Auth &amp; TLS CA Enterprise Skew (6.01M Probed Domains)</strong>
-    <span>Top 10K vs overall web provider market share and SPF/DMARC/BIMI/IPv6 adoption under dual denominators.</span>
-  </figcaption>
-</figure><figure class="chart-card">
-  <a href="./charts/ecommerce-cms-tiers-6m.svg" target="_blank" rel="noopener">
-    <img src="./charts/ecommerce-cms-tiers-6m.svg" alt="E-Commerce, CMS Rank Tiers &amp; 1-Year Tech Stack Migrations (3.80M Sites)" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>E-Commerce, CMS Rank Tiers &amp; 1-Year Tech Stack Migrations (3.80M Sites)</strong>
-    <span>16 CMS/E-Commerce platforms across 5 rank tiers + 1-year longitudinal migration flows (Astro +80, Cloudflare +228, Apache -232).</span>
-  </figcaption>
-</figure><figure class="chart-card">
-  <a href="./charts/hosting-asn-security-posture-6m.svg" target="_blank" rel="noopener">
-    <img src="./charts/hosting-asn-security-posture-6m.svg" alt="Global Hosting &amp; ASN Security Posture Across Top 500 ASNs (3.43M Reachable Sites)" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>Global Hosting &amp; ASN Security Posture Across Top 500 ASNs (3.43M Sites)</strong>
-    <span>Akamai (58.55), Infomaniak (56.08), Sucuri (55.92) &amp; Hostinger (50.97) lead &gt;=5K-site ASNs; +22.30-pt Cloudflare Enterprise vs Standard split; CDN-Edge 85.7% HTTP/3 vs Hyperscaler 14.3%.</span>
-  </figcaption>
-</figure><figure class="chart-card">
-  <a href="./charts/modern-web-protocols-frameworks-6m.svg" target="_blank" rel="noopener">
-    <img src="./charts/modern-web-protocols-frameworks-6m.svg" alt="Modern Web Protocols &amp; Framework Adoption by Rank Tier (3.77M HTTP Sites)" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>Modern Web Protocols &amp; Framework Adoption by Rank Tier (3.77M HTTP Sites)</strong>
-    <span>Next.js overtakes WordPress in Top 10K (11.65% vs 11.44%) and Top 1K (13.95% vs 9.85%); CSP climbs 2.76x in Top 1K.</span>
-  </figcaption>
-</figure><figure class="chart-card">
-  <a href="./charts/ownership-signal-precision-4m.svg" target="_blank" rel="noopener">
-    <img src="./charts/ownership-signal-precision-4m.svg" alt="Brand Ownership Signal Precision vs Mega-Hub Leakage (4.67M Signals)" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>Brand Ownership Signal Precision vs Mega-Hub Leakage (4.67M Signals)</strong>
-    <span>Cluster-size distribution exposing ads.txt/favicon false-positive mega-hubs vs high-precision Meta Pixel &amp; owner_domain signals.</span>
-  </figcaption>
-</figure><figure class="chart-card">
-  <a href="./charts/payments-analytics-cmp-6m.svg" target="_blank" rel="noopener">
-    <img src="./charts/payments-analytics-cmp-6m.svg" alt="Payments, Analytics, Cookie Consent CMP &amp; B2B Signals (6.6M Sites)" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>Payments, Analytics, Cookie Consent CMP &amp; B2B Signals (6.6M Sites)</strong>
-    <span>Empirical adoption of payment rails, analytics/replay, consent platforms, and commercial site paths across rank tiers.</span>
-  </figcaption>
-</figure><figure class="chart-card">
-  <a href="./charts/tld-economy-19m-2026.svg" target="_blank" rel="noopener">
-    <img src="./charts/tld-economy-19m-2026.svg" alt="Global TLD Economy &amp; Web Security Index (80 TLDs, 18.52M Ranked Domains)" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>Global TLD Economy &amp; Web Security Index (80 TLDs, 18.52M Ranked Domains)</strong>
-    <span>.ai (52.8) matches .gov (53.2) on Security Maturity (4.1x .xyz), leads HSTS (62.6%) &amp; Next.js (32.0%); Elite Density .edu 16.7% vs .com 0.58%.</span>
-  </figcaption>
-</figure><figure class="chart-card">
-  <a href="./charts/web-centralization-cloud-asn-6m.svg" target="_blank" rel="noopener">
-    <img src="./charts/web-centralization-cloud-asn-6m.svg" alt="Web Centralization, Cloud/ASN Concentration &amp; Hosting Sovereignty (3.78M Sites)" loading="lazy" width="1200" height="675">
-  </a>
-  <figcaption>
-    <strong>Web Centralization, Cloud/ASN Concentration &amp; Hosting Sovereignty (3.78M Sites)</strong>
-    <span>ASN CR10 climbs 49.2% -&gt; 68.6% in Top 1K; AWS (24.6%) overtakes Cloudflare (17.3%) in Top 1K; Ex-Cloudflare domestic sovereignty across 30 countries.</span>
-  </figcaption>
-</figure>
+        <figure class="chart-card" style="margin:0;">
+          <img src="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/charts/2027-01/01-multisource-rankings-divergence.png" alt="Multi-Source Website Rankings Divergence across 9 Public Sources and TLD Security Maturity" loading="lazy" />
+          <figcaption class="chart-cap">
+            <strong>1. Multi-Source Website Rankings Divergence (19.5M+ · 9 Sources)</strong>
+            Jaccard overlap across 9 independent ranking sources &amp; TLD elite density vs security maturity (.ai, .gov, .sg, .edu).
+          </figcaption>
+        </figure>
+        <figure class="chart-card" style="margin:0;">
+          <img src="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/charts/2027-01/02-js-frameworks-cwv-and-payments.png" alt="JavaScript Frameworks CrUX Core Web Vitals Pass Rates and Payment Gateways Share" loading="lazy" />
+          <figcaption class="chart-cap">
+            <strong>2. JS Frameworks CrUX Speed &amp; Payment Rails (8.9M+ Sites)</strong>
+            Real Chrome mobile CWV pass rates across 18 JS frameworks + Top-1K checkout share (Stripe 66.67%, Apple Pay 40.14%, Shop Pay 33.88%).
+          </figcaption>
+        </figure>
+        <figure class="chart-card" style="margin:0;">
+          <img src="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/charts/2027-01/03-global-protocol-modernization-201-countries.png" alt="Global IPv6, HTTP/3, DNSSEC, SPF, DMARC Modernization across 201 Countries" loading="lazy" />
+          <figcaption class="chart-cap">
+            <strong>3. Global Protocol Modernization Across 201 Countries (7M+ Sites)</strong>
+            8-protocol adoption baseline vs top nations (NL 50.0 index / 63.8% DNSSEC / 79.9% DMARC, SG 42.3, NO 42.0, DK 41.9).
+          </figcaption>
+        </figure>
+        <figure class="chart-card" style="margin:0;">
+          <img src="https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/charts/2027-01/04-ai-crawler-blocking-by-tier-and-industry.png" alt="AI Crawler Blocking Rates by Rank Tier and Training vs Search Split across 102 Industries" loading="lazy" />
+          <figcaption class="chart-cap">
+            <strong>4. AI Economy, Bot Blocking &amp; /llms.txt (4.37M+ Sites · 102 Industries)</strong>
+            Rank-tier AI cliff (GPTBot 30.8% blocked in Top-1K vs 10.2% all-web) &amp; Training-vs-Search bot divergence.
+          </figcaption>
+        </figure>
       </div>
     </section>
 
-    <section id="ecosystem">
-      <h2>Open-Source Ecosystem &amp; Benchmark Recipes</h2>
-      <div class="links-grid">
-        <div>
-          <strong>Public Sumlator Repositories</strong>
-          <ul>
-            <li><a href="https://sumlator.github.io/sumlator-mcp/">MCP Server Docs</a> (<a href="https://github.com/sumlator/sumlator-mcp">GitHub</a>) — Official MCP Registry <code>v1.7.2</code> (Remote + <code>npx -y sumlator-mcp</code> + GHCR OCI, MIT)</li>
-            <li><a href="https://sumlator.github.io/sumlator-cli/">CLI Reference</a> (<a href="https://github.com/sumlator/sumlator-cli">GitHub</a>) — Zero-dependency Node 18+ CLI (<code>npx -y sumlator-cli</code>, MIT)</li>
-            <li><a href="https://github.com/sumlator/sumlator-open-datasets">sumlator/sumlator-open-datasets</a> — Monthly CC BY 4.0 snapshots</li>
-            <li><a href="https://sumlator.github.io/sumlator-security-audit/">GitHub Action Docs</a> (<a href="https://github.com/sumlator/sumlator-security-audit">GitHub</a>) — GitHub Marketplace-ready CI/CD security header &amp; DMARC Action (<code>@v1</code>, MIT)</li>
-            <li><a href="https://sumlator.github.io/sumlator-sheets/">Google Sheets Formulas</a> (<a href="https://github.com/sumlator/sumlator-sheets">GitHub</a>) — Free Google Sheets domain enrichment formulas (MIT)</li>
-            <li><a href="https://sumlator.github.io/sumlator-duckdb-cookbook/">DuckDB SQL Cookbook</a> (<a href="https://github.com/sumlator/sumlator-duckdb-cookbook">GitHub</a>) — Copy-paste remote HTTPS DuckDB queries across all 20 datasets (CC BY 4.0)</li>
-            <li><a href="https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets" target="_blank" rel="noopener">Hugging Face Hub Mirror (8/8 Repos)</a> (<a href="https://huggingface.co/sumlator" target="_blank" rel="noopener">Org</a>) — 20-config Parquet Dataset Viewer &amp; <code>hf://</code> mirror (CC BY 4.0)</li>
-            <li><a href="https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12" target="_blank" rel="noopener">Kaggle Open Datasets Mirror (8/8 Repos)</a> (<a href="https://www.kaggle.com/sumlator" target="_blank" rel="noopener">Profile</a>) — 20 CC BY 4.0 Parquet &amp; CSV snapshots</li>
-            <li><a href="https://www.npmjs.com/package/sumlator-mcp" target="_blank" rel="noopener">npm <code>sumlator-mcp@1.7.2</code></a> &amp; <a href="https://www.npmjs.com/package/sumlator-cli" target="_blank" rel="noopener"><code>sumlator-cli@1.2.2</code></a> — <code>npx -y sumlator-mcp</code> / <code>npx -y sumlator-cli</code> (MIT)</li>
-          </ul>
+    <!-- Live CATALOG.json 36-Dataset Explorer -->
+    <section id="catalog">
+      <div class="sec-head">
+        <h2>Interactive 36-Dataset Explorer (Live from <code>2027-01/CATALOG.json</code>)</h2>
+        <span id="catalog-count" class="sec-sub">Loading CATALOG.json...</span>
+      </div>
+      <div class="controls">
+        <input id="catalog-search" class="search-input" type="search" placeholder="Search 36 datasets (e.g. rankings, payment, ipv6, cve, llm, cloudflare)..." aria-label="Search open datasets" />
+        <select id="release-filter" class="select-input" aria-label="Filter by release">
+          <option value="">All Releases (2026-12 &amp; 2027-01)</option>
+          <option value="2027-01">2027-01 (Waves 9–12)</option>
+          <option value="2026-12">2026-12 (Core Archive)</option>
+        </select>
+      </div>
+      <div id="pillar-chips" class="chips" role="group" aria-label="Filter by pillar">
+        <button class="chip active" type="button" data-pillar="">All 36 Datasets</button>
+        <button class="chip" type="button" data-pillar="multi-source-rankings">Multi-Source Rankings</button>
+        <button class="chip" type="button" data-pillar="web-stack-and-commerce">Web Stack &amp; Commerce</button>
+        <button class="chip" type="button" data-pillar="infra-and-security">Infra &amp; Security</button>
+        <button class="chip" type="button" data-pillar="ai-readiness-and-governance">AI-Readiness &amp; Governance</button>
+      </div>
+      <p id="catalog-status" class="status-msg" role="status" aria-live="polite"></p>
+      <div id="catalog-grid" class="catalog-grid"></div>
+    </section>
+
+    <!-- 11 Public Kaggle & Colab Notebooks -->
+    <section id="notebooks">
+      <div class="sec-head">
+        <h2>11 Live Public Kaggle &amp; Google Colab Notebooks (34 Charts)</h2>
+        <span class="sec-sub">Reproducible analyses running live against CC BY 4.0 datasets &amp; PyPI <code>sumlator==1.0.0</code></span>
+      </div>
+      <div id="notebooks-grid" class="nb-grid"></div>
+    </section>
+
+    <!-- 1-Click Quickstarts & Citation -->
+    <section id="quickstart">
+      <div class="sec-head">
+        <h2>Zero-Auth Quickstarts &amp; Academic Citation</h2>
+        <span class="sec-sub">CC BY 4.0 · CERN Zenodo DOI <a href="https://doi.org/10.5281/zenodo.25889302" target="_blank" rel="noopener">10.5281/zenodo.25889302</a></span>
+      </div>
+      <div class="quick-grid">
+        <div class="code-card">
+          <div class="code-head">
+            <span>DuckDB httpfs SQL (Zero Download)</span>
+            <button class="copy-btn copy-static" type="button" data-copy="duckdb -c &quot;SELECT country, protocol_modernization_index, dnssec_pct, dmarc_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/ipv6-http3-and-dnssec-global-adoption-19m/resolve/main/data/ipv6-http3-and-dnssec-global-adoption-19m.parquet') ORDER BY protocol_modernization_index DESC LIMIT 10;&quot;">Copy</button>
+          </div>
+          <pre><code>duckdb -c "SELECT country, protocol_modernization_index, dnssec_pct, dmarc_pct
+FROM read_parquet('https://huggingface.co/datasets/sumlator/ipv6-http3-and-dnssec-global-adoption-19m/resolve/main/data/ipv6-http3-and-dnssec-global-adoption-19m.parquet')
+ORDER BY protocol_modernization_index DESC LIMIT 10;"</code></pre>
         </div>
-        <div>
-          <strong>Live Web Tools &amp; Studies</strong>
-          <ul>
-            <li><a href="https://sumlator.com/explorer">Raw HTML/Header/Script Search Engine</a></li>
-            <li><a href="https://sumlator.com/reports">SHA-256 Verified Empirical Studies</a></li>
-            <li><a href="https://sumlator.com/cve">Aggregate Web CVE Exposure Telemetry</a></li>
-            <li><a href="https://sumlator.com/tech">Web Technology Market Share &amp; Migrations</a></li>
-            <li><a href="https://sumlator.com/badge">Embeddable Dark/Light README Profile Cards</a></li>
-          </ul>
+        <div class="code-card">
+          <div class="code-head">
+            <span>Python SDK (PyPI) + Live CATALOG.json</span>
+            <button class="copy-btn copy-static" type="button" data-copy="pip install sumlator&#10;python -c &quot;from sumlator import SumlatorClient; print(SumlatorClient().domain('cloudflare.com')['global_rank'])&quot;">Copy</button>
+          </div>
+          <pre><code>pip install sumlator
+python -c "from sumlator import SumlatorClient; print(SumlatorClient().domain('cloudflare.com')['global_rank'])"</code></pre>
         </div>
-        <div>
-          <strong>Public DuckDB Benchmark Gists</strong>
-          <ul>
-            <li><a href="https://gist.github.com/sumlator/67ce57329e8785bcfe1349ac07323a13" target="_blank" rel="noopener">Web CVE Backporting Telemetry (6.61M Sites)</a></li>
-<li><a href="https://gist.github.com/sumlator/f4d511d714a1584e3ec7512926c1ea74" target="_blank" rel="noopener">6.01M DNS / Email Auth / 4.06M TLS CA Benchmark</a></li>
-<li><a href="https://gist.github.com/sumlator/417197a30acb94bd4cf20ebb632a0c92" target="_blank" rel="noopener">126.1M Backlinks CSR + Categories &amp; Ownership Clusters</a></li>
-<li><a href="https://gist.github.com/sumlator/5e6ac5387baf800dc44669706a6a17d3" target="_blank" rel="noopener">AI Crawler Blocking &amp; Training-vs-Search Split (2.31M Sites)</a></li>
-<li><a href="https://gist.github.com/sumlator/3276e13a80e3c0b6bdbf46339609dea7" target="_blank" rel="noopener">Modern Web Protocols &amp; Framework Adoption (Next.js vs WordPress)</a></li>
-<li><a href="https://gist.github.com/sumlator/71fe4fe8c91da157e5f6d7e3536e0e3e" target="_blank" rel="noopener">Payments, Analytics, Cookie Consent CMP &amp; B2B Signals (3.78M Sites)</a></li>
-<li><a href="https://gist.github.com/sumlator/d6c49b2436c63e366db6636a40711693" target="_blank" rel="noopener">Global &amp; Vietnam Country Web Security Index (64 Countries)</a></li>
-<li><a href="https://gist.github.com/sumlator/87cc917f6397df8261d5f1c9e405d1fc" target="_blank" rel="noopener">E-Commerce, CMS &amp; 1-Year Tech Stack Migrations (3.80M Sites)</a></li>
-<li><a href="https://gist.github.com/sumlator/dfad145de82fe467bcfdc3d6444a5ab3" target="_blank" rel="noopener">Web Centralization, Cloud/ASN Concentration &amp; Hosting Sovereignty (3.78M Sites)</a></li>
-<li><a href="https://gist.github.com/sumlator/08dfe7ea4a3898856562c2077d346d38" target="_blank" rel="noopener">Global TLD Economy &amp; Security Index (80 TLDs, 18.52M Domains)</a></li>
-<li><a href="https://gist.github.com/sumlator/c1a661e0c4f3076045db431861a4eed2" target="_blank" rel="noopener">Zero-Auth Developer Cheat Sheet (MCP, CLI, DuckDB, Action &amp; Sheets)</a></li>
-<li><a href="https://gist.github.com/sumlator/f5241b53f3b5dd2ab982f49d535ff075" target="_blank" rel="noopener">10-Query Live-Tested DuckDB SQL Cookbook (Standalone Script)</a></li>
-<li><a href="https://gist.github.com/sumlator/ab1d77e9648879ea14509882391c2450" target="_blank" rel="noopener">1-Page Media, Newsletter &amp; Researcher Fact Sheet (2026-12)</a></li>
-<li><a href="https://gist.github.com/sumlator/4b8884ecb35ace6c0479d9505ac42635" target="_blank" rel="noopener">6-Client Zero-Auth MCP Setup Pack (Claude, Cursor, Windsurf, VS Code, Gemini CLI)</a></li>
-<li><a href="https://gist.github.com/sumlator/8af59469c34669f4106436ecf1843aca" target="_blank" rel="noopener">Global 80-TLD Security &amp; Tech Stack Benchmark (19.39M Domains)</a></li>
-<li><a href="https://gist.github.com/sumlator/3be946eb302d33c08f6309d09b5b8a41" target="_blank" rel="noopener">6M DNS, SPF/DMARC &amp; TLS CA Duopoly Cheat Sheet</a></li>
-<li><a href="https://gist.github.com/sumlator/1cf13ace84fb0e2beda9d7b229655d0e" target="_blank" rel="noopener">1-Year Tech Migrations &amp; E-Commerce Security Benchmark (3.80M Sites)</a></li>
-<li><a href="https://gist.github.com/sumlator/d486dda9c6cb98f407d66db579320565" target="_blank" rel="noopener">Zero-Auth API, MCP &amp; DuckDB Quickstart Recipes (curl, Python, Node.js)</a></li>
-<li><a href="https://gist.github.com/sumlator/dd26ac568c91f6cd9a0959ddc6b8af7c" target="_blank" rel="noopener">Live SVG Badges, Cards &amp; Public RSS 2.0 Embed Pack</a></li>
-<li><a href="https://gist.github.com/sumlator/1b63998405be11406ac002b2c7c39a60" target="_blank" rel="noopener">1-Click Importable OPML 2.0 Bundle (5 Live Public RSS Feeds)</a></li>
-<li><a href="https://gist.github.com/sumlator/2a4f8645de59cc6dbff21825db0d2d6d" target="_blank" rel="noopener">Vietnamese Developer, SEO &amp; DevOps Web-Intel Cheat Sheet (14.659 VN Sites, VI)</a></li>
-<li><a href="https://gist.github.com/sumlator/16caebe0c90a852b4bfc8c56bfc91a78" target="_blank" rel="noopener">5 Zero-Login Web Intelligence Workflows (Competitor, B2B, AppSec, Recon, MCP)</a></li>
-<li><a href="https://gist.github.com/sumlator/32587ff51da0748f4ae6fc363d26bde0" target="_blank" rel="noopener">15-Dataset Column-by-Column DuckDB Schema Dictionary (204,172 Rows, 308 Cols)</a></li>
-<li><a href="https://gist.github.com/sumlator/520983b0560096d41b0745a5e1583471" target="_blank" rel="noopener">Hugging Face Hub &amp; Kaggle Dataset Distribution Card (15 Parquet Configs)</a></li>
-<li><a href="https://gist.github.com/sumlator/cc92dbabafe3460d5fce5a8ed4d8b78a" target="_blank" rel="noopener">Master Open Web Intelligence Permalink Index (85 Live Links, 25 Gists)</a></li>
-<li><a href="https://gist.github.com/sumlator/5a9307bed0df9393e8fa88879927ba68" target="_blank" rel="noopener">500-ASN Global Hosting &amp; Cloud Security Posture Benchmark (3.43M Sites)</a></li>
-<li><a href="https://gist.github.com/sumlator/4758bdc1784d26db1b8a22f2d77538b5" target="_blank" rel="noopener">Web Tech Stack Co-Occurrence, Gravity &amp; Security Defaults (4.26M Sites, Top 500 Pairs)</a></li>
-<li><a href="https://gist.github.com/sumlator/b2859a47434fe9091ec80e2706f23c90" target="_blank" rel="noopener">Multi-Source Web Ranking Divergence Across 9 Global Lists (19.39M Domains)</a></li>
-<li><a href="https://gist.github.com/sumlator/cd2d03ad6f4eca27968608072b796a11" target="_blank" rel="noopener">Global 4-Layer Web Infrastructure SPOF &amp; Vendor Concentration (6.58M Domains)</a></li>
-<li><a href="https://gist.github.com/sumlator/a01f8ab37070a40c95dcff550e7b3bed" target="_blank" rel="noopener">Global GDPR Cookie CMP, Privacy-First Analytics &amp; Ad-Tech Density (4.37M Sites)</a></li>
-          </ul>
+        <div class="code-card">
+          <div class="code-head">
+            <span>BibTeX Citation (CERN Zenodo DOI)</span>
+            <button class="copy-btn copy-static" type="button" data-copy="@dataset{sumlator_open_web_2027,&#10;  author = {Sumlator},&#10;  title = {Sumlator Open Web Intelligence Datasets (36 CC BY 4.0 Datasets &amp; 11 Notebooks)},&#10;  year = {2027},&#10;  publisher = {Zenodo},&#10;  doi = {10.5281/zenodo.25889302},&#10;  url = {https://doi.org/10.5281/zenodo.25889302}&#10;}">Copy</button>
+          </div>
+          <pre><code>@dataset{sumlator_open_web_2027,
+  author = {Sumlator},
+  title = {Sumlator Open Web Intelligence Datasets (36 CC BY 4.0 Datasets &amp; 11 Notebooks)},
+  year = {2027},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.25889302},
+  url = {https://doi.org/10.5281/zenodo.25889302}
+}</code></pre>
         </div>
       </div>
     </section>
 
     <footer>
-      <span>Data licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Strict anti-weaponization &amp; zero-PII policy (no per-CVE target lists, no personal emails).</span>
-      <span>Published by <a href="https://sumlator.com">Sumlator</a> · <a href="https://github.com/sumlator">github.com/sumlator</a></span>
+      <span>CC BY 4.0 Open Data · CERN Zenodo DOI <a href="https://doi.org/10.5281/zenodo.25889302" target="_blank" rel="noopener">10.5281/zenodo.25889302</a> · Published by <a href="https://sumlator.com" target="_blank" rel="noopener">Sumlator</a></span>
+      <span class="footer-links">
+        <a href="https://sumlator.com/datasets" target="_blank" rel="noopener">sumlator.com/datasets</a>
+        <a href="https://huggingface.co/sumlator" target="_blank" rel="noopener">Hugging Face</a>
+        <a href="https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12" target="_blank" rel="noopener">Kaggle</a>
+        <a href="https://chromewebstore.google.com/detail/sumlator-%E2%80%94-web-stack-seo/ebmliplkmomomfbgbibhpoockalhnknl" target="_blank" rel="noopener">Chrome Extension</a>
+        <a href="https://microsoftedge.microsoft.com/addons/detail/sumlator-%E2%80%94-web-stack-seo/pccalmcbdefodgbcmngbmkabijlokago" target="_blank" rel="noopener">Edge Extension</a>
+        <a href="./llms.txt">llms.txt</a>
+      </span>
     </footer>
   </div>
+
   <script>
-    document.querySelectorAll('.copy-btn').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var val = btn.getAttribute('data-copy') || '';
-        if (!val) return;
+    (function () {
+      "use strict";
+
+      var CATALOG_URLS = [
+        "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/CATALOG.json",
+        "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/CATALOG.json"
+      ];
+
+      var state = { datasets: [], notebooks: [], pillar: "", release: "", q: "" };
+
+      function el(id) { return document.getElementById(id); }
+      function clearNode(n) { while (n.firstChild) n.removeChild(n.firstChild); }
+      function makeEl(tag, cls, text) {
+        var n = document.createElement(tag);
+        if (cls) n.className = cls;
+        if (text !== undefined && text !== null) n.textContent = String(text);
+        return n;
+      }
+      function fmtBytes(b) {
+        if (!b || isNaN(Number(b))) return "—";
+        var n = Number(b);
+        return n >= 1048576 ? (n / 1048576).toFixed(2) + " MB" : (n / 1024).toFixed(1) + " KB";
+      }
+      function copyText(text, btn) {
         var orig = btn.textContent;
         if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(val).then(function () {
-            btn.textContent = 'Copied!';
+          navigator.clipboard.writeText(text).then(function () {
+            btn.textContent = "Copied!";
             setTimeout(function () { btn.textContent = orig; }, 1400);
           });
         }
+      }
+
+      function renderDatasets() {
+        var grid = el("catalog-grid");
+        clearNode(grid);
+        var q = state.q.trim().toLowerCase();
+        var filtered = state.datasets.filter(function (ds) {
+          if (state.pillar && ds.pillar !== state.pillar) return false;
+          if (state.release && ds.release !== state.release) return false;
+          if (q) {
+            var hay = [ds.id, ds.title, ds.description, ds.pillar, ds.wave, ds.release].join(" ").toLowerCase();
+            if (hay.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+
+        el("catalog-count").textContent = "Showing " + filtered.length + " of " + state.datasets.length + " datasets";
+        el("catalog-status").textContent = filtered.length ? "" : "No datasets match your current filter.";
+
+        filtered.forEach(function (ds) {
+          var card = makeEl("article", "ds-card");
+
+          var top = makeEl("div", "ds-top");
+          top.appendChild(makeEl("div", "ds-title", ds.title || ds.id));
+          top.appendChild(makeEl("span", "pill", ds.release || ""));
+          card.appendChild(top);
+
+          card.appendChild(makeEl("div", "ds-desc", ds.description || ""));
+
+          var meta = makeEl("div", "ds-meta");
+          meta.appendChild(makeEl("span", "", (Number(ds.rows || 0)).toLocaleString("en-US") + " rows"));
+          meta.appendChild(makeEl("span", "", "· " + (ds.columns_count || 0) + " cols"));
+          meta.appendChild(makeEl("span", "", "· " + fmtBytes(ds.parquet_bytes)));
+          if (ds.wave) meta.appendChild(makeEl("span", "", "· " + ds.wave));
+          if (ds.parquet_sha256) meta.appendChild(makeEl("span", "", "· sha256:" + String(ds.parquet_sha256).slice(0, 10)));
+          card.appendChild(meta);
+
+          var links = makeEl("div", "ds-links");
+          var files = ds.files || {};
+          var linkDefs = [
+            ["Hugging Face ↗", files.hf_repo],
+            ["Kaggle ↗", files.kaggle_dataset_url],
+            ["Parquet", files.hf_parquet_url || files.github_parquet_url],
+            ["CSV", files.hf_csv_url || files.github_csv_url]
+          ];
+          linkDefs.forEach(function (pair) {
+            if (!pair[1]) return;
+            var a = makeEl("a", "", pair[0]);
+            a.href = pair[1];
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            links.appendChild(a);
+          });
+          if (ds.duckdb_oneliner) {
+            var btn = makeEl("button", "copy-btn", "Copy DuckDB SQL");
+            btn.type = "button";
+            btn.addEventListener("click", function () { copyText(ds.duckdb_oneliner, btn); });
+            links.appendChild(btn);
+          }
+          card.appendChild(links);
+          grid.appendChild(card);
+        });
+      }
+
+      function renderNotebooks() {
+        var grid = el("notebooks-grid");
+        clearNode(grid);
+        state.notebooks.forEach(function (nb) {
+          var card = makeEl("article", "nb-card");
+          var head = makeEl("div", "nb-head");
+          head.appendChild(makeEl("span", "", (nb.id || "") + ". " + (nb.title || "")));
+          head.appendChild(makeEl("span", "pill", (nb.charts || 0) + " charts"));
+          card.appendChild(head);
+
+          if (Array.isArray(nb.datasets) && nb.datasets.length) {
+            card.appendChild(makeEl("div", "ds-meta", "Datasets: " + nb.datasets.slice(0, 4).join(", ")));
+          }
+
+          var links = makeEl("div", "nb-links");
+          if (nb.kaggle_url) {
+            var aK = makeEl("a", "", "Open on Kaggle ↗");
+            aK.href = nb.kaggle_url;
+            aK.target = "_blank";
+            aK.rel = "noopener noreferrer";
+            links.appendChild(aK);
+          }
+          if (nb.colab_url) {
+            var aC = makeEl("a", "", "Run in Google Colab ↗");
+            aC.href = nb.colab_url;
+            aC.target = "_blank";
+            aC.rel = "noopener noreferrer";
+            links.appendChild(aC);
+          }
+          card.appendChild(links);
+          grid.appendChild(card);
+        });
+      }
+
+      function fetchCatalog(idx) {
+        if (idx >= CATALOG_URLS.length) {
+          el("catalog-status").textContent = "Could not fetch CATALOG.json directly. Open github.com/sumlator/sumlator-open-datasets to browse all 36 datasets.";
+          return;
+        }
+        fetch(CATALOG_URLS[idx], { headers: { Accept: "application/json" } })
+          .then(function (r) {
+            if (!r.ok) throw new Error("HTTP " + r.status);
+            return r.json();
+          })
+          .then(function (data) {
+            state.datasets = Array.isArray(data.datasets) ? data.datasets : [];
+            state.notebooks = Array.isArray(data.notebooks) ? data.notebooks : [];
+            if (data.totals) {
+              if (data.totals.datasets) el("kpi-datasets").textContent = String(data.totals.datasets);
+              if (data.totals.rows_total) el("kpi-rows").textContent = Number(data.totals.rows_total).toLocaleString("en-US");
+              if (data.totals.columns_total) el("kpi-cols").textContent = String(data.totals.columns_total);
+              if (data.totals.public_notebooks) el("kpi-notebooks").textContent = String(data.totals.public_notebooks);
+            }
+            renderDatasets();
+            renderNotebooks();
+          })
+          .catch(function () { fetchCatalog(idx + 1); });
+      }
+
+      el("catalog-search").addEventListener("input", function (e) {
+        state.q = e.target.value || "";
+        renderDatasets();
       });
-    });
+      el("release-filter").addEventListener("change", function (e) {
+        state.release = e.target.value || "";
+        renderDatasets();
+      });
+      document.querySelectorAll("#pillar-chips .chip").forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          document.querySelectorAll("#pillar-chips .chip").forEach(function (c) { c.classList.remove("active"); });
+          chip.classList.add("active");
+          state.pillar = chip.getAttribute("data-pillar") || "";
+          renderDatasets();
+        });
+      });
+      document.querySelectorAll(".copy-static").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          copyText(btn.getAttribute("data-copy") || "", btn);
+        });
+      });
+      el("theme-toggle").addEventListener("click", function () {
+        var root = document.documentElement;
+        var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+        root.setAttribute("data-theme", next);
+        el("theme-toggle").textContent = next === "light" ? "Dark" : "Light";
+      });
+
+      fetchCatalog(0);
+    })();
   </script>
 </body>
 </html>
