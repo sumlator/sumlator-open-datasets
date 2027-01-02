@@ -18,7 +18,20 @@ Open, reproducible Apache Parquet (ZSTD), CSV (UTF-8, CWE-1236 formula-safe), an
 duckdb -c "SELECT tld, ranked_domains, security_maturity_index, nextjs_pct, wordpress_pct FROM read_parquet('https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet') WHERE tld IN ('sg','gov','ai','edu','io','dev','com','xyz') ORDER BY security_maturity_index DESC;"
 ```
 
-![Web CVE OS-Backport Noise Across 6.6M Crawled Sites](charts/cve-backporting-noise-6m.svg)
+### State of the Live Web (`2027-01`) — 4-Pillar Empirical Showcase
+
+> Reproduced directly from our **36 CC BY 4.0 Parquet datasets** in Flagship Master Notebook 11 ([Kaggle Public](https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report) · [Open in Colab](https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb)) · Full machine-readable manifest: [`2027-01/CATALOG.json`](2027-01/CATALOG.json) · [`2027-01/DATA_DICTIONARY.md`](2027-01/DATA_DICTIONARY.md).
+
+<table>
+  <tr>
+    <td><img alt="Pillar 1: 19.5M+ Multi-Source Website Rankings Divergence &amp; Top-500 TLD Economy" src="charts/2027-01/01-multisource-rankings-divergence.png" width="100%" /><br/><sub><b>Pillar 1 (`19.5M+` Rankings &amp; Top-500 TLDs):</b> 9-source Top-100K overlap (<code>Majestic↔OPR 49.7%</code>) &amp; TLD Security vs Elite Density (<code>.ai 50.8</code>, <code>.gov 50.6</code>).</sub></td>
+    <td><img alt="Pillar 2: JS Frameworks Real CrUX Mobile CWV &amp; Global Fintech Payment Rails" src="charts/2027-01/02-js-frameworks-cwv-and-payments.png" width="100%" /><br/><sub><b>Pillar 2 (`8.9M+` Stack &amp; Payments):</b> Real CrUX Mobile CWV (<code>Alpine 60%</code>, <code>Svelte 50%</code>, <code>Astro 46.9%</code>) &amp; <code>Stripe 66.7%</code> Top-1K checkout dominance.</sub></td>
+  </tr>
+  <tr>
+    <td><img alt="Pillar 3: 201-Country Internet Protocol Modernization (IPv6, HTTP/3, DNSSEC, DMARC)" src="charts/2027-01/03-global-protocol-modernization-201-countries.png" width="100%" /><br/><sub><b>Pillar 3 (`7M+` Protocols · 201 Countries):</b> Top-10 nations lead global baseline by <code>+29.9pp</code> DMARC &amp; <code>+28.3pp</code> DNSSEC (<code>NL 50.0</code>, <code>SG 42.3</code>, <code>DK 67.7%</code> DNSSEC).</sub></td>
+    <td><img alt="Pillar 4: 4.37M+ AI Governance Cliff &amp; Training-vs-Search Crawler Blocking" src="charts/2027-01/04-ai-crawler-blocking-by-tier-and-industry.png" width="100%" /><br/><sub><b>Pillar 4 (`4.37M+` AI Economy · 102 Industries):</b> <code>3.0x</code> Top-1K GPTBot cliff (<code>30.8%</code> vs <code>10.2%</code>) &amp; Training-vs-Search split (<code>Gaming +18.5pp</code>, <code>Daily News +18.4pp</code>).</sub></td>
+  </tr>
+</table>
 
 ---
 
