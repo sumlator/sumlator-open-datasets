@@ -16,8 +16,8 @@
 - Official MCP Registry (`v2.1.0`): https://registry.modelcontextprotocol.io/v0.1/servers/io.github.sumlator%2Fsumlator-mcp/versions/latest
 - Live Raw Web Search Explorer: https://sumlator.com/explorer
 - Open Datasets Portal (24 CC BY 4.0 Parquet Sets): https://sumlator.com/datasets
-- Hugging Face Hub (8 Public CC BY 4.0 Repos): https://huggingface.co/sumlator
-- Kaggle Mirror (8 Public CC BY 4.0 Repos): https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12
+- Hugging Face Hub (12 Public CC BY 4.0 Repos): https://huggingface.co/sumlator
+- Kaggle Mirror (12 Public CC BY 4.0 Repos): https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12
 
 ## All 6 Sumlator GitHub Pages Portals
 - https://sumlator.github.io/sumlator-mcp/
