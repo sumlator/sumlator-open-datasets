@@ -1,0 +1,7 @@
+# Reproducible MyBinder environment for Sumlator Open Web Intelligence Datasets (CC BY 4.0)
+duckdb>=1.1.0
+pandas>=2.2.0
+pyarrow>=17.0.0
+matplotlib>=3.9.0
+sumlator==1.0.0
+jupyterlab>=4.2.0
