@@ -1,0 +1,4344 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2027-01-02",
+  "organization": "Sumlator",
+  "homepage": "https://sumlator.com",
+  "datasets_portal": "https://sumlator.com/datasets",
+  "reports_portal": "https://sumlator.com/reports",
+  "developers_portal": "https://sumlator.com/developers",
+  "repository": "https://github.com/sumlator/sumlator-open-datasets",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "doi": "10.5281/zenodo.25889302",
+  "doi_url": "https://doi.org/10.5281/zenodo.25889302",
+  "pypi_sdk": "pip install sumlator",
+  "mcp_endpoint": "https://sumlator.com/mcp",
+  "pillars": [
+    {
+      "id": "multi-source-rankings",
+      "name": "Multi-Source Website Rankings",
+      "scale": "19.5M+ domains · 9 independent sources · 238 countries",
+      "url": "https://sumlator.com/top"
+    },
+    {
+      "id": "web-stack-and-commerce",
+      "name": "Raw Web Stack Search & Tech/Commerce Intelligence",
+      "scale": "8.9M+ deep-crawled sites · 126.1M backlinks · 9,200+ signatures",
+      "url": "https://sumlator.com/explorer"
+    },
+    {
+      "id": "infra-and-security",
+      "name": "Infrastructure, Protocols & Security Posture",
+      "scale": "7.7M+ DNS/SPF/DMARC · 5.8M+ TLS CAs · 201 countries · Top 500 ASNs",
+      "url": "https://sumlator.com/security"
+    },
+    {
+      "id": "ai-readiness-and-governance",
+      "name": "AI Economy, Crawler Governance & /llms.txt Readiness",
+      "scale": "4.37M+ sites · 7 AI crawlers · 102 industries",
+      "url": "https://sumlator.com/datasets"
+    }
+  ],
+  "totals": {
+    "datasets": 36,
+    "rows_total": 209481,
+    "columns_total": 705,
+    "hf_dataset_repos": 24,
+    "kaggle_datasets": 24,
+    "public_notebooks": 11,
+    "embedded_charts": 34
+  },
+  "notebooks": [
+    {
+      "id": "01",
+      "filename": "01_ai_economy_llms_txt_adoption_3m.ipynb",
+      "title": "AI Economy & /llms.txt Adoption Across 3.45M+ Ranked Websites",
+      "kaggle_slug": "ai-economy-llms-txt-adoption-3m",
+      "kaggle_url": "https://www.kaggle.com/code/sumlator/ai-economy-llms-txt-adoption-3m",
+      "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/01_ai_economy_llms_txt_adoption_3m.ipynb",
+      "charts": 3,
+      "datasets": [
+        "ai-economy-index-3m",
+        "ai-crawlers-and-llms-txt-6m-2026-12",
+        "ai-bot-blocking-and-llms-txt"
+      ]
+    },
+    {
+      "id": "02",
+      "filename": "02_email_dns_infrastructure_centralization_7m.ipynb",
+      "title": "Email & DNS Infrastructure Centralization Across 7.71M Domains",
+      "kaggle_slug": "email-dns-infrastructure-centralization-7m",
+      "kaggle_url": "https://www.kaggle.com/code/sumlator/email-dns-infrastructure-centralization-7m",
+      "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/02_email_dns_infrastructure_centralization_7m.ipynb",
+      "charts": 3,
+      "datasets": [
+        "dns-infrastructure-tech-share-7m",
+        "spf-email-senders-share-7m",
+        "dns-email-ca-ecosystems-6m-2026-12"
+      ]
+    },
+    {
+      "id": "03",
+      "filename": "03_web_cve_hosting_asn_security_posture.ipynb",
+      "title": "Web CVE OS-Backport Noise & Hosting ASN Security Posture (500 ASNs)",
+      "kaggle_slug": "web-cve-hosting-asn-security-posture",
+      "kaggle_url": "https://www.kaggle.com/code/sumlator/web-cve-hosting-asn-security-posture",
+      "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/03_web_cve_hosting_asn_security_posture.ipynb",
+      "charts": 3,
+      "datasets": [
+        "web-cve-exposure-aggregate-2026-12",
+        "hosting-asn-security-posture-6m-2026-12",
+        "web-centralization-cloud-asn-6m-2026-12"
+      ]
+    },
+    {
+      "id": "04",
+      "filename": "04_b2b_saas_dns_txt_verification_share_7m.ipynb",
+      "title": "B2B SaaS Adoption via DNS TXT Verification Records Across 7.71M Domains",
+      "kaggle_slug": "b2b-saas-dns-txt-verification-share-7m",
+      "kaggle_url": "https://www.kaggle.com/code/sumlator/b2b-saas-dns-txt-verification-share-7m",
+      "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/04_b2b_saas_dns_txt_verification_share_7m.ipynb",
+      "charts": 3,
+      "datasets": [
+        "dns-txt-saas-verification-share-7m",
+        "spf-email-senders-share-7m"
+      ]
+    },
+    {
+      "id": "05",
+      "filename": "05_global_country_web_security_index.ipynb",
+      "title": "Global 201-Country Web Security Header Index & Tech Stack Migrations",
+      "kaggle_slug": "global-country-web-security-index",
+      "kaggle_url": "https://www.kaggle.com/code/sumlator/global-country-web-security-index",
+      "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/05_global_country_web_security_index.ipynb",
+      "charts": 3,
+      "datasets": [
+        "http-security-headers-by-country-7m",
+        "web-cms-ecommerce-migrations-6m",
+        "country-web-security-and-stack-index-2026-12",
+        "ecommerce-cms-and-migrations-6m-2026-12"
+      ]
+    },
+    {
+      "id": "06",
+      "filename": "06_tld_economy_and_ai_blocking_by_category.ipynb",
+      "title": "Top-500 TLD Security Economy & AI Crawler Blocking Across 102 Industries",
+      "kaggle_slug": "tld-economy-ai-blocking-by-category",
+      "kaggle_url": "https://www.kaggle.com/code/sumlator/tld-economy-ai-blocking-by-category",
+      "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/06_tld_economy_and_ai_blocking_by_category.ipynb",
+      "charts": 3,
+      "datasets": [
+        "tld-security-and-tech-economy-19m",
+        "ai-crawler-blocking-by-category-7m",
+        "tld-economy-and-security-19m-2026-12"
+      ]
+    },
+    {
+      "id": "07",
+      "filename": "07_cdn_edge_and_ssl_ca_centralization.ipynb",
+      "title": "Global CDN/Edge Network & SSL Certificate Authority Centralization",
+      "kaggle_slug": "cdn-edge-and-ssl-ca-centralization",
+      "kaggle_url": "https://www.kaggle.com/code/sumlator/cdn-edge-and-ssl-ca-centralization",
+      "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/07_cdn_edge_and_ssl_ca_centralization.ipynb",
+      "charts": 3,
+      "datasets": [
+        "cdn-and-edge-network-market-share-19m",
+        "ssl-certificate-authorities-and-tls-7m",
+        "infra-spof-concentration-6m-2026-12"
+      ]
+    },
+    {
+      "id": "08",
+      "filename": "08_js_frameworks_cwv_and_global_ecommerce_stack.ipynb",
+      "title": "JS Frameworks Real CrUX Core Web Vitals & Global E-Commerce Stack",
+      "kaggle_slug": "js-frameworks-cwv-and-ecommerce-stack",
+      "kaggle_url": "https://www.kaggle.com/code/sumlator/js-frameworks-cwv-and-ecommerce-stack",
+      "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/08_js_frameworks_cwv_and_global_ecommerce_stack.ipynb",
+      "charts": 3,
+      "datasets": [
+        "js-frameworks-and-metaframeworks-7m",
+        "global-ecommerce-platform-stack-7m",
+        "modern-web-protocols-and-frameworks-6m-2026-12"
+      ]
+    },
+    {
+      "id": "09",
+      "filename": "09_web_servers_and_global_protocol_modernization.ipynb",
+      "title": "Web Servers, Reverse Proxies & 201-Country Internet Protocol Modernization",
+      "kaggle_slug": "web-servers-and-protocol-modernization",
+      "kaggle_url": "https://www.kaggle.com/code/sumlator/web-servers-and-protocol-modernization",
+      "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/09_web_servers_and_global_protocol_modernization.ipynb",
+      "charts": 3,
+      "datasets": [
+        "web-servers-and-reverse-proxies-7m",
+        "ipv6-http3-and-dnssec-global-adoption-19m",
+        "security-headers-and-email-auth"
+      ]
+    },
+    {
+      "id": "10",
+      "filename": "10_web_analytics_and_payment_gateways_global.ipynb",
+      "title": "Global Web Analytics, Privacy Telemetry & Fintech Payment Gateways",
+      "kaggle_slug": "web-analytics-and-payment-gateways-global",
+      "kaggle_url": "https://www.kaggle.com/code/sumlator/web-analytics-and-payment-gateways-global",
+      "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/10_web_analytics_and_payment_gateways_global.ipynb",
+      "charts": 3,
+      "datasets": [
+        "analytics-and-tag-managers-7m",
+        "payment-gateways-and-checkout-tech-7m",
+        "payments-analytics-cmp-and-b2b-6m-2026-12",
+        "gdpr-cmp-analytics-adtech-density-4m-2026-12"
+      ]
+    },
+    {
+      "id": "11",
+      "filename": "11_state_of_the_live_web_2027_master_report.ipynb",
+      "title": "State of the Live Web 2027 — Flagship 4-Pillar Master Report (36 Datasets)",
+      "kaggle_slug": "state-of-the-live-web-2027-master-report",
+      "kaggle_url": "https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report",
+      "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb",
+      "charts": 4,
+      "datasets": [
+        "multisource-web-ranking-divergence-19m-2026-12",
+        "tld-security-and-tech-economy-19m",
+        "cdn-and-edge-network-market-share-19m",
+        "js-frameworks-and-metaframeworks-7m",
+        "payment-gateways-and-checkout-tech-7m",
+        "ipv6-http3-and-dnssec-global-adoption-19m",
+        "ai-crawler-blocking-by-category-7m",
+        "ai-economy-index-3m"
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "index": 1,
+      "id": "analytics-and-tag-managers-7m",
+      "release": "2027-01",
+      "wave": "Wave 12",
+      "pillar": "web-stack-and-commerce",
+      "title": "Global Web Analytics, Privacy Telemetry & Tag Managers (7M+ Sites)",
+      "description": "17 analytics, tag managers, session replay & privacy-first telemetry tools (GTM, GA4, Cloudflare Web Analytics, Clarity, Matomo, Plausible, Umami, PostHog, Mixpanel) across 5 rank tiers and Top 30 countries.",
+      "rows": 496,
+      "columns_count": 11,
+      "parquet_bytes": 15450,
+      "parquet_sha256": "d3bd89d4b6bbf87865f91b39db60512e9aa1dbbc4cfee71a67c6eba4aff9ed1d",
+      "csv_sha256": "5fb095c8293071beffaa5c8ed4f2d3a0092ec467739112eeb5d54db25d317d23",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/analytics-and-tag-managers-7m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/analytics-and-tag-managers-7m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/analytics-and-tag-managers-7m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-7m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-7m/resolve/main/data/analytics-and-tag-managers-7m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-7m/resolve/main/data/analytics-and-tag-managers-7m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/analytics-and-tag-managers-7m"
+      },
+      "notebooks": [
+        {
+          "id": "10",
+          "title": "Global Web Analytics, Privacy Telemetry & Fintech Payment Gateways",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/web-analytics-and-payment-gateways-global",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/10_web_analytics_and_payment_gateways_global.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT tool_name, sites, share_pct, tier_vs_all_skew_x FROM read_parquet('https://huggingface.co/datasets/sumlator/analytics-and-tag-managers-7m/resolve/main/data/analytics-and-tag-managers-7m.parquet') WHERE record_type='rank_tier' AND cohort_key='top_1k' ORDER BY sites DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "record_type",
+          "type": "large_string"
+        },
+        {
+          "name": "cohort_key",
+          "type": "large_string"
+        },
+        {
+          "name": "tool_slug",
+          "type": "large_string"
+        },
+        {
+          "name": "tool_name",
+          "type": "large_string"
+        },
+        {
+          "name": "tool_category",
+          "type": "large_string"
+        },
+        {
+          "name": "sites",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "tier_vs_all_skew_x",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "ipv6-http3-and-dnssec-global-adoption-19m",
+      "release": "2027-01",
+      "wave": "Wave 12",
+      "pillar": "infra-and-security",
+      "title": "Global IPv6, HTTP/3, DNSSEC, CAA & Security Protocol Modernization Index (19.5M+ Domains)",
+      "description": "Composite Internet Protocol Modernization Index across 201 countries and 5 rank tiers covering IPv6, HTTP/3, valid TLS, DNSSEC, CAA, HSTS, CSP, SPF, and DMARC.",
+      "rows": 206,
+      "columns_count": 17,
+      "parquet_bytes": 22784,
+      "parquet_sha256": "f2c1f4053654a369a7086e3ab57f84b04054cdcdf8d029c166cc62da96d4cb2f",
+      "csv_sha256": "56cabf32ebfac5b2562f37198594ac155e3b1b1e88f7139485c9eca340a5ed67",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ipv6-http3-and-dnssec-global-adoption-19m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ipv6-http3-and-dnssec-global-adoption-19m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ipv6-http3-and-dnssec-global-adoption-19m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/ipv6-http3-and-dnssec-global-adoption-19m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/ipv6-http3-and-dnssec-global-adoption-19m/resolve/main/data/ipv6-http3-and-dnssec-global-adoption-19m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/ipv6-http3-and-dnssec-global-adoption-19m/resolve/main/data/ipv6-http3-and-dnssec-global-adoption-19m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/ipv6-http3-and-dnssec-global-adoption-19m"
+      },
+      "notebooks": [
+        {
+          "id": "09",
+          "title": "Web Servers, Reverse Proxies & 201-Country Internet Protocol Modernization",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/web-servers-and-protocol-modernization",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/09_web_servers_and_global_protocol_modernization.ipynb"
+        },
+        {
+          "id": "11",
+          "title": "State of the Live Web 2027 — Flagship 4-Pillar Master Report (36 Datasets)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT cohort_key AS country, graded_sites, protocol_modernization_index, dnssec_pct, http3_pct, dmarc_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/ipv6-http3-and-dnssec-global-adoption-19m/resolve/main/data/ipv6-http3-and-dnssec-global-adoption-19m.parquet') WHERE record_type='country' AND graded_sites>=5000 ORDER BY protocol_modernization_index DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "record_type",
+          "type": "large_string"
+        },
+        {
+          "name": "cohort_key",
+          "type": "large_string"
+        },
+        {
+          "name": "ranked_domains",
+          "type": "int64"
+        },
+        {
+          "name": "graded_sites",
+          "type": "int64"
+        },
+        {
+          "name": "dns_probed_sites",
+          "type": "int64"
+        },
+        {
+          "name": "ipv6_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "tls_valid_pct",
+          "type": "double"
+        },
+        {
+          "name": "dnssec_pct",
+          "type": "double"
+        },
+        {
+          "name": "caa_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "spf_pct",
+          "type": "double"
+        },
+        {
+          "name": "dmarc_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "protocol_modernization_index",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "payment-gateways-and-checkout-tech-7m",
+      "release": "2027-01",
+      "wave": "Wave 12",
+      "pillar": "web-stack-and-commerce",
+      "title": "Global Payment Gateways, Digital Wallets & Checkout Tech (7M+ Sites)",
+      "description": "16 Fintech payment gateways, wallets & BNPL rails (Apple Pay, Shop Pay, Stripe, PayPal, Klarna, Adyen, Razorpay, Square) across 5 rank tiers and Top 30 countries with HSTS/CSP & Grade A/A+ security posture.",
+      "rows": 353,
+      "columns_count": 13,
+      "parquet_bytes": 15513,
+      "parquet_sha256": "b822f6684bc09516be6880e4b9e1f2adc9bb336ea0f4a10f95eb8859c2543d9d",
+      "csv_sha256": "4379659d77af1899bed9fdec4c3525c50f36b9d9d3520d910d2e118cc4fe0d85",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/payment-gateways-and-checkout-tech-7m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/payment-gateways-and-checkout-tech-7m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/payment-gateways-and-checkout-tech-7m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/payment-gateways-and-checkout-tech-7m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/payment-gateways-and-checkout-tech-7m/resolve/main/data/payment-gateways-and-checkout-tech-7m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/payment-gateways-and-checkout-tech-7m/resolve/main/data/payment-gateways-and-checkout-tech-7m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/payment-gateways-and-checkout-tech-7m"
+      },
+      "notebooks": [
+        {
+          "id": "10",
+          "title": "Global Web Analytics, Privacy Telemetry & Fintech Payment Gateways",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/web-analytics-and-payment-gateways-global",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/10_web_analytics_and_payment_gateways_global.ipynb"
+        },
+        {
+          "id": "11",
+          "title": "State of the Live Web 2027 — Flagship 4-Pillar Master Report (36 Datasets)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT gateway_name, gateway_type, sites, cohort_share_pct, hsts_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/payment-gateways-and-checkout-tech-7m/resolve/main/data/payment-gateways-and-checkout-tech-7m.parquet') WHERE record_type='rank_tier' AND cohort_key='all' ORDER BY sites DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "record_type",
+          "type": "large_string"
+        },
+        {
+          "name": "cohort_key",
+          "type": "large_string"
+        },
+        {
+          "name": "gateway_slug",
+          "type": "large_string"
+        },
+        {
+          "name": "gateway_name",
+          "type": "large_string"
+        },
+        {
+          "name": "gateway_type",
+          "type": "large_string"
+        },
+        {
+          "name": "sites",
+          "type": "int64"
+        },
+        {
+          "name": "cohort_share_pct",
+          "type": "double"
+        },
+        {
+          "name": "all_web_pct",
+          "type": "double"
+        },
+        {
+          "name": "tier_vs_all_skew_x",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "web-servers-and-reverse-proxies-7m",
+      "release": "2027-01",
+      "wave": "Wave 12",
+      "pillar": "infra-and-security",
+      "title": "Web Servers & Reverse Proxies Market Share, HTTP/3 & CrUX TTFB (7M+ Sites)",
+      "description": "14 major web servers & reverse proxies (Cloudflare, Nginx, Apache, LiteSpeed, OpenResty, Envoy, Caddy, IIS) across 5 multi-source rank tiers with HTTP/3 adoption, CrUX mobile TTFB/CWV pass rate, and HTTP security grades.",
+      "rows": 63,
+      "columns_count": 15,
+      "parquet_bytes": 12544,
+      "parquet_sha256": "e42892dd5f07ac923aefcf1eb91c9aa0cc2209d4492e87c1a139b2079add219a",
+      "csv_sha256": "421d1386f0f2df5a2ec2734f0e1a74f63eb178e241613c2348404f90a8b1e646",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/web-servers-and-reverse-proxies-7m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/web-servers-and-reverse-proxies-7m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/web-servers-and-reverse-proxies-7m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/web-servers-and-reverse-proxies-7m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/web-servers-and-reverse-proxies-7m/resolve/main/data/web-servers-and-reverse-proxies-7m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/web-servers-and-reverse-proxies-7m/resolve/main/data/web-servers-and-reverse-proxies-7m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/web-servers-and-reverse-proxies-7m"
+      },
+      "notebooks": [
+        {
+          "id": "09",
+          "title": "Web Servers, Reverse Proxies & 201-Country Internet Protocol Modernization",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/web-servers-and-protocol-modernization",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/09_web_servers_and_global_protocol_modernization.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT server_name, sites, share_pct, http3_pct, cwv_phone_ttfb_ms FROM read_parquet('https://huggingface.co/datasets/sumlator/web-servers-and-reverse-proxies-7m/resolve/main/data/web-servers-and-reverse-proxies-7m.parquet') WHERE rank_tier='all' ORDER BY sites DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "rank_tier",
+          "type": "large_string"
+        },
+        {
+          "name": "server_slug",
+          "type": "large_string"
+        },
+        {
+          "name": "server_name",
+          "type": "large_string"
+        },
+        {
+          "name": "sites",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "tier_vs_all_skew_x",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "tls_valid_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_pass_pct",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_ttfb_ms",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_lcp_ms",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "cdn-and-edge-network-market-share-19m",
+      "release": "2027-01",
+      "wave": "Wave 11",
+      "pillar": "infra-and-security",
+      "title": "Global CDN & Edge Network Market Share & Security Posture (19.5M+ Domains)",
+      "description": "Top 35 CDN & Edge providers across 5 multi-source rank tiers with enterprise skew, HTTP/3, Grade A/A+, HSTS, CSP, TLS validity, and average HTML payload size.",
+      "rows": 50,
+      "columns_count": 13,
+      "parquet_bytes": 10915,
+      "parquet_sha256": "f319df3bdf461ba2e7ca6346915f71b8afd2a9de86d497f9126517cd38f1e5db",
+      "csv_sha256": "d4202e4aebf9428df5c5c0ec3ebce28e5ed2b1ed73000a9f9894591fa36870f5",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/cdn-and-edge-network-market-share-19m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/cdn-and-edge-network-market-share-19m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/cdn-and-edge-network-market-share-19m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/cdn-and-edge-network-market-share-19m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/cdn-and-edge-network-market-share-19m/resolve/main/data/cdn-and-edge-network-market-share-19m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/cdn-and-edge-network-market-share-19m/resolve/main/data/cdn-and-edge-network-market-share-19m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/cdn-and-edge-network-market-share-19m"
+      },
+      "notebooks": [
+        {
+          "id": "07",
+          "title": "Global CDN/Edge Network & SSL Certificate Authority Centralization",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/cdn-edge-and-ssl-ca-centralization",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/07_cdn_edge_and_ssl_ca_centralization.ipynb"
+        },
+        {
+          "id": "11",
+          "title": "State of the Live Web 2027 — Flagship 4-Pillar Master Report (36 Datasets)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT cdn_provider, sites, share_pct, http3_pct, hsts_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/cdn-and-edge-network-market-share-19m/resolve/main/data/cdn-and-edge-network-market-share-19m.parquet') WHERE rank_tier='all' ORDER BY sites DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "rank_tier",
+          "type": "large_string"
+        },
+        {
+          "name": "tier_universe_sites",
+          "type": "int64"
+        },
+        {
+          "name": "cdn_provider",
+          "type": "large_string"
+        },
+        {
+          "name": "sites",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "tier_vs_all_skew_x",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "tls_valid_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "avg_page_kb",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "global-ecommerce-platform-stack-7m",
+      "release": "2027-01",
+      "wave": "Wave 11",
+      "pillar": "web-stack-and-commerce",
+      "title": "Global E-Commerce Platform Market Share, CrUX CWV & Country Mix (7M+ Sites)",
+      "description": "Open CC BY 4.0 e-commerce platform benchmark covering 16 platforms (Shopify, WooCommerce, Wix, Magento, PrestaShop, Shopware, Webflow) across 5 rank tiers and Top 35 countries.",
+      "rows": 450,
+      "columns_count": 14,
+      "parquet_bytes": 21600,
+      "parquet_sha256": "9c48e8da9c2a593dd147627ab09fde3feb70a65d0df2c25388c858890bf8676b",
+      "csv_sha256": "0452aeb12220ba64b83993cd9d619fd9ed06bf3a24bd0ff92a2f6d5c56ae0483",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/global-ecommerce-platform-stack-7m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/global-ecommerce-platform-stack-7m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/global-ecommerce-platform-stack-7m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/global-ecommerce-platform-stack-7m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/global-ecommerce-platform-stack-7m/resolve/main/data/global-ecommerce-platform-stack-7m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/global-ecommerce-platform-stack-7m/resolve/main/data/global-ecommerce-platform-stack-7m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/global-ecommerce-platform-stack-7m"
+      },
+      "notebooks": [
+        {
+          "id": "08",
+          "title": "JS Frameworks Real CrUX Core Web Vitals & Global E-Commerce Stack",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/js-frameworks-cwv-and-ecommerce-stack",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/08_js_frameworks_cwv_and_global_ecommerce_stack.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT platform_name, sites, cohort_share_pct, grade_a_or_aplus_pct, cwv_phone_pass_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/global-ecommerce-platform-stack-7m/resolve/main/data/global-ecommerce-platform-stack-7m.parquet') WHERE record_type='rank_tier' AND cohort_key='all' ORDER BY sites DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "record_type",
+          "type": "large_string"
+        },
+        {
+          "name": "cohort_key",
+          "type": "large_string"
+        },
+        {
+          "name": "platform_slug",
+          "type": "large_string"
+        },
+        {
+          "name": "platform_name",
+          "type": "large_string"
+        },
+        {
+          "name": "sites",
+          "type": "int64"
+        },
+        {
+          "name": "cohort_share_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "cloudflare_pct",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_pass_pct",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_lcp_ms",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "js-frameworks-and-metaframeworks-7m",
+      "release": "2027-01",
+      "wave": "Wave 11",
+      "pillar": "web-stack-and-commerce",
+      "title": "JavaScript Frameworks, Metaframeworks & Real CrUX Core Web Vitals (7M+ Sites)",
+      "description": "18 JS frameworks & metaframeworks (React, Next.js, Vue, Nuxt, Astro, Svelte, Angular, Gatsby, Remix) across 5 rank tiers paired with real Google CrUX mobile/desktop CWV (LCP, TTFB, INP, CLS, pass%).",
+      "rows": 83,
+      "columns_count": 19,
+      "parquet_bytes": 16418,
+      "parquet_sha256": "d08bfff0ced30573176dd2bf1aca0314234ba21ac084b912b0b19ad24c9dd2ea",
+      "csv_sha256": "26e557541f82c4c5760a3fef3db05b424f63edfc66d01352a6ea1901c29d1ddb",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/js-frameworks-and-metaframeworks-7m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/js-frameworks-and-metaframeworks-7m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/js-frameworks-and-metaframeworks-7m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/js-frameworks-and-metaframeworks-7m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/js-frameworks-and-metaframeworks-7m/resolve/main/data/js-frameworks-and-metaframeworks-7m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/js-frameworks-and-metaframeworks-7m/resolve/main/data/js-frameworks-and-metaframeworks-7m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/js-frameworks-and-metaframeworks-7m"
+      },
+      "notebooks": [
+        {
+          "id": "08",
+          "title": "JS Frameworks Real CrUX Core Web Vitals & Global E-Commerce Stack",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/js-frameworks-cwv-and-ecommerce-stack",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/08_js_frameworks_cwv_and_global_ecommerce_stack.ipynb"
+        },
+        {
+          "id": "11",
+          "title": "State of the Live Web 2027 — Flagship 4-Pillar Master Report (36 Datasets)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT tech_name, sites, share_pct, cwv_phone_pass_pct, cwv_phone_lcp_ms FROM read_parquet('https://huggingface.co/datasets/sumlator/js-frameworks-and-metaframeworks-7m/resolve/main/data/js-frameworks-and-metaframeworks-7m.parquet') WHERE rank_tier='all' ORDER BY sites DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "rank_tier",
+          "type": "large_string"
+        },
+        {
+          "name": "tech_slug",
+          "type": "large_string"
+        },
+        {
+          "name": "tech_name",
+          "type": "large_string"
+        },
+        {
+          "name": "sites",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "tier_vs_all_skew_x",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "avg_page_kb",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_evaluated",
+          "type": "int64"
+        },
+        {
+          "name": "cwv_phone_pass_pct",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_lcp_ms",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_ttfb_ms",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_inp_ms",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_cls",
+          "type": "double"
+        },
+        {
+          "name": "cwv_desktop_pass_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "ssl-certificate-authorities-and-tls-7m",
+      "release": "2027-01",
+      "wave": "Wave 11",
+      "pillar": "infra-and-security",
+      "title": "Global SSL/TLS Certificate Authorities Market Share & Hardening (5.8M+ HTTPS Sites)",
+      "description": "Top 40 SSL/TLS Certificate Authorities (Let's Encrypt, Google Trust Services, Sectigo, DigiCert, Amazon) across 5 rank tiers with TLS validity, HSTS, CSP, HTTP/3, CAA, and DNSSEC adoption.",
+      "rows": 131,
+      "columns_count": 14,
+      "parquet_bytes": 14477,
+      "parquet_sha256": "ea09c42f6003bcbf671595a6ad7ec270a1384d149a944a795cae6e0b43ad48fa",
+      "csv_sha256": "8dbd3dafd71cd0f58096931231ad454871526d108d64c99a29364d1ed5f6cdfb",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ssl-certificate-authorities-and-tls-7m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ssl-certificate-authorities-and-tls-7m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ssl-certificate-authorities-and-tls-7m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/ssl-certificate-authorities-and-tls-7m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/ssl-certificate-authorities-and-tls-7m/resolve/main/data/ssl-certificate-authorities-and-tls-7m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/ssl-certificate-authorities-and-tls-7m/resolve/main/data/ssl-certificate-authorities-and-tls-7m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/ssl-certificate-authorities-and-tls-7m"
+      },
+      "notebooks": [
+        {
+          "id": "07",
+          "title": "Global CDN/Edge Network & SSL Certificate Authority Centralization",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/cdn-edge-and-ssl-ca-centralization",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/07_cdn_edge_and_ssl_ca_centralization.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT ca_issuer, sites, share_pct, hsts_pct, dnssec_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/ssl-certificate-authorities-and-tls-7m/resolve/main/data/ssl-certificate-authorities-and-tls-7m.parquet') WHERE rank_tier='all' ORDER BY sites DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "rank_tier",
+          "type": "large_string"
+        },
+        {
+          "name": "tier_tls_universe",
+          "type": "int64"
+        },
+        {
+          "name": "ca_issuer",
+          "type": "large_string"
+        },
+        {
+          "name": "sites",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "tier_vs_all_skew_x",
+          "type": "double"
+        },
+        {
+          "name": "tls_valid_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "caa_pct",
+          "type": "double"
+        },
+        {
+          "name": "dnssec_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "ai-crawler-blocking-by-category-7m",
+      "release": "2027-01",
+      "wave": "Wave 10",
+      "pillar": "ai-readiness-and-governance",
+      "title": "AI Crawler robots.txt Blocking & /llms.txt Adoption Across 102 Industries",
+      "description": "Granular robots.txt disallow rates for 7 AI crawlers (GPTBot, ClaudeBot, CCBot, Google-Extended, Applebot-Extended, PerplexityBot, OAI-SearchBot), Training-vs-Search divergence gap, and /llms.txt across 102 industries.",
+      "rows": 102,
+      "columns_count": 19,
+      "parquet_bytes": 23207,
+      "parquet_sha256": "b48a03b9d5133a2261c8b46fb8c779aada706a26ed143735f15f584cad42c278",
+      "csv_sha256": "e743a1cc7658aa9551ba01d23e5e8524ed2865e95a6b93a1a58e49d466a87d76",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ai-crawler-blocking-by-category-7m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ai-crawler-blocking-by-category-7m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ai-crawler-blocking-by-category-7m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/ai-crawler-blocking-by-category-7m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/ai-crawler-blocking-by-category-7m/resolve/main/data/ai-crawler-blocking-by-category-7m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/ai-crawler-blocking-by-category-7m/resolve/main/data/ai-crawler-blocking-by-category-7m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/ai-crawler-blocking-by-category-7m"
+      },
+      "notebooks": [
+        {
+          "id": "06",
+          "title": "Top-500 TLD Security Economy & AI Crawler Blocking Across 102 Industries",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/tld-economy-ai-blocking-by-category",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/06_tld_economy_and_ai_blocking_by_category.ipynb"
+        },
+        {
+          "id": "11",
+          "title": "State of the Live Web 2027 — Flagship 4-Pillar Master Report (36 Datasets)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT category_name, bots_checked_sites, gptbot_disallow_pct, oai_search_disallow_pct, training_vs_search_gap_pp, llms_txt_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/ai-crawler-blocking-by-category-7m/resolve/main/data/ai-crawler-blocking-by-category-7m.parquet') WHERE bots_checked_sites>=2000 ORDER BY training_vs_search_gap_pp DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "category_slug",
+          "type": "large_string"
+        },
+        {
+          "name": "category_name",
+          "type": "large_string"
+        },
+        {
+          "name": "classified_domains",
+          "type": "int64"
+        },
+        {
+          "name": "bots_checked_sites",
+          "type": "int64"
+        },
+        {
+          "name": "llms_txt_checked_sites",
+          "type": "int64"
+        },
+        {
+          "name": "llms_txt_count",
+          "type": "int64"
+        },
+        {
+          "name": "llms_txt_pct",
+          "type": "double"
+        },
+        {
+          "name": "gptbot_disallow_pct",
+          "type": "double"
+        },
+        {
+          "name": "claudebot_disallow_pct",
+          "type": "double"
+        },
+        {
+          "name": "ccbot_disallow_pct",
+          "type": "double"
+        },
+        {
+          "name": "google_extended_disallow_pct",
+          "type": "double"
+        },
+        {
+          "name": "applebot_extended_disallow_pct",
+          "type": "double"
+        },
+        {
+          "name": "perplexity_disallow_pct",
+          "type": "double"
+        },
+        {
+          "name": "oai_search_disallow_pct",
+          "type": "double"
+        },
+        {
+          "name": "any_training_bot_blocked_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "cloudflare_pct",
+          "type": "double"
+        },
+        {
+          "name": "training_vs_search_gap_pp",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "http-security-headers-by-country-7m",
+      "release": "2027-01",
+      "wave": "Wave 10",
+      "pillar": "infra-and-security",
+      "title": "Global HTTP Security Headers & Email Authentication by Country (201 Countries)",
+      "description": "Per-country adoption of HSTS, CSP, X-Frame-Options, XCTO, Referrer-Policy, Permissions-Policy, Security Grades A+/A/F, TLS, HTTP/3, DNSSEC, CAA, IPv6, SPF, DMARC, and /llms.txt across 201 countries.",
+      "rows": 201,
+      "columns_count": 25,
+      "parquet_bytes": 34629,
+      "parquet_sha256": "0a022f1ff3c44117b7f561c1f356d52c4508b4a40869c81e7b4661c78729728a",
+      "csv_sha256": "e732d1cff19f9008a2aa5782354358e382ba742bfa543000786781b64515d188",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/http-security-headers-by-country-7m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/http-security-headers-by-country-7m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/http-security-headers-by-country-7m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/http-security-headers-by-country-7m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/http-security-headers-by-country-7m/resolve/main/data/http-security-headers-by-country-7m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/http-security-headers-by-country-7m/resolve/main/data/http-security-headers-by-country-7m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/http-security-headers-by-country-7m"
+      },
+      "notebooks": [
+        {
+          "id": "05",
+          "title": "Global 201-Country Web Security Header Index & Tech Stack Migrations",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/global-country-web-security-index",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/05_global_country_web_security_index.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT country_code, graded_sites, security_maturity_index, hsts_pct, csp_pct, dmarc_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/http-security-headers-by-country-7m/resolve/main/data/http-security-headers-by-country-7m.parquet') WHERE graded_sites>=5000 ORDER BY security_maturity_index DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "country_code",
+          "type": "large_string"
+        },
+        {
+          "name": "ranked_domains",
+          "type": "int64"
+        },
+        {
+          "name": "top10k_domains",
+          "type": "int64"
+        },
+        {
+          "name": "top100k_domains",
+          "type": "int64"
+        },
+        {
+          "name": "graded_sites",
+          "type": "int64"
+        },
+        {
+          "name": "dns_probed_sites",
+          "type": "int64"
+        },
+        {
+          "name": "grade_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_f_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "x_frame_options_pct",
+          "type": "double"
+        },
+        {
+          "name": "x_content_type_options_pct",
+          "type": "double"
+        },
+        {
+          "name": "referrer_policy_pct",
+          "type": "double"
+        },
+        {
+          "name": "permissions_policy_pct",
+          "type": "double"
+        },
+        {
+          "name": "tls_valid_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "dnssec_pct",
+          "type": "double"
+        },
+        {
+          "name": "caa_pct",
+          "type": "double"
+        },
+        {
+          "name": "ipv6_pct",
+          "type": "double"
+        },
+        {
+          "name": "spf_pct",
+          "type": "double"
+        },
+        {
+          "name": "dmarc_pct",
+          "type": "double"
+        },
+        {
+          "name": "llms_txt_pct",
+          "type": "double"
+        },
+        {
+          "name": "security_maturity_index",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "tld-security-and-tech-economy-19m",
+      "release": "2027-01",
+      "wave": "Wave 10",
+      "pillar": "multi-source-rankings",
+      "title": "Top-500 Global TLD Security, Elite Density & Tech Stack Economy (19.5M+ Domains)",
+      "description": "Top 500 IANA root TLDs across 19.5M+ multi-source ranked domains: Top-100K elite density, PageRank, Grade A/A+, HSTS, CSP, HTTP/3, IPv6, SPF/DMARC, /llms.txt, Cloudflare, WordPress, Shopify, and Next.js.",
+      "rows": 500,
+      "columns_count": 28,
+      "parquet_bytes": 57714,
+      "parquet_sha256": "ed7cd5c160b968af0d906c008b3b639a278d56f5857bca9b36306bb3b2174362",
+      "csv_sha256": "42a6143dece6d6400511c887327bcf704e69b0a0c744c1dee953fea85f24db20",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/tld-security-and-tech-economy-19m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/tld-security-and-tech-economy-19m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/tld-security-and-tech-economy-19m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/tld-security-and-tech-economy-19m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/tld-security-and-tech-economy-19m/resolve/main/data/tld-security-and-tech-economy-19m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/tld-security-and-tech-economy-19m/resolve/main/data/tld-security-and-tech-economy-19m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/tld-security-and-tech-economy-19m"
+      },
+      "notebooks": [
+        {
+          "id": "06",
+          "title": "Top-500 TLD Security Economy & AI Crawler Blocking Across 102 Industries",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/tld-economy-ai-blocking-by-category",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/06_tld_economy_and_ai_blocking_by_category.ipynb"
+        },
+        {
+          "id": "11",
+          "title": "State of the Live Web 2027 — Flagship 4-Pillar Master Report (36 Datasets)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT tld, tld_class, ranked_domains, elite_density_top100k_pct, security_maturity_index, nextjs_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/tld-security-and-tech-economy-19m/resolve/main/data/tld-security-and-tech-economy-19m.parquet') WHERE ranked_domains>=25000 ORDER BY security_maturity_index DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "tld",
+          "type": "large_string"
+        },
+        {
+          "name": "tld_class",
+          "type": "large_string"
+        },
+        {
+          "name": "ranked_domains",
+          "type": "int64"
+        },
+        {
+          "name": "top10k_domains",
+          "type": "int64"
+        },
+        {
+          "name": "top100k_domains",
+          "type": "int64"
+        },
+        {
+          "name": "top1m_domains",
+          "type": "int64"
+        },
+        {
+          "name": "elite_density_top100k_pct",
+          "type": "double"
+        },
+        {
+          "name": "avg_pagerank",
+          "type": "double"
+        },
+        {
+          "name": "tech_detected_sites",
+          "type": "int64"
+        },
+        {
+          "name": "graded_sites",
+          "type": "int64"
+        },
+        {
+          "name": "dns_probed_sites",
+          "type": "int64"
+        },
+        {
+          "name": "grade_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "tls_valid_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "ipv6_pct",
+          "type": "double"
+        },
+        {
+          "name": "spf_pct",
+          "type": "double"
+        },
+        {
+          "name": "dmarc_pct",
+          "type": "double"
+        },
+        {
+          "name": "llms_txt_pct",
+          "type": "double"
+        },
+        {
+          "name": "cloudflare_pct",
+          "type": "double"
+        },
+        {
+          "name": "wordpress_pct",
+          "type": "double"
+        },
+        {
+          "name": "shopify_pct",
+          "type": "double"
+        },
+        {
+          "name": "nextjs_pct",
+          "type": "double"
+        },
+        {
+          "name": "top_cdn",
+          "type": "large_string"
+        },
+        {
+          "name": "security_maturity_index",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "web-cms-ecommerce-migrations-6m",
+      "release": "2027-01",
+      "wave": "Wave 10",
+      "pillar": "web-stack-and-commerce",
+      "title": "Longitudinal Web Tech, CMS, CDN & E-Commerce Migrations (6M+ Sites)",
+      "description": "1-year and 90-day net gains, retention rates, and pairwise switch corridors across 9 technology layers (CMS, E-Commerce, CDN, Hosting, JS Frameworks, Web Servers, Analytics, Payments, Frameworks).",
+      "rows": 845,
+      "columns_count": 19,
+      "parquet_bytes": 28444,
+      "parquet_sha256": "485a6e01f14806136c0ca15f232b0c9315ab7c14451d04998ad65540554e11cc",
+      "csv_sha256": "4485cff4b5a0f58b39738d969ab0ff987dce86a2409e4e2e395501e1469bec42",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/web-cms-ecommerce-migrations-6m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/web-cms-ecommerce-migrations-6m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/web-cms-ecommerce-migrations-6m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/web-cms-ecommerce-migrations-6m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/web-cms-ecommerce-migrations-6m/resolve/main/data/web-cms-ecommerce-migrations-6m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/web-cms-ecommerce-migrations-6m/resolve/main/data/web-cms-ecommerce-migrations-6m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/web-cms-ecommerce-migrations-6m"
+      },
+      "notebooks": [
+        {
+          "id": "05",
+          "title": "Global 201-Country Web Security Header Index & Tech Stack Migrations",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/global-country-web-security-index",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/05_global_country_web_security_index.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT tech_group, tech_name, net_change, retention_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/web-cms-ecommerce-migrations-6m/resolve/main/data/web-cms-ecommerce-migrations-6m.parquet') WHERE record_type='tech_net_flow' AND \"window\"='all' ORDER BY net_change DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "window",
+          "type": "large_string"
+        },
+        {
+          "name": "since_date",
+          "type": "large_string"
+        },
+        {
+          "name": "until_date",
+          "type": "large_string"
+        },
+        {
+          "name": "tech_group",
+          "type": "large_string"
+        },
+        {
+          "name": "record_type",
+          "type": "large_string"
+        },
+        {
+          "name": "tech_name",
+          "type": "large_string"
+        },
+        {
+          "name": "tech_slug",
+          "type": "large_string"
+        },
+        {
+          "name": "from_tech",
+          "type": "large_string"
+        },
+        {
+          "name": "to_tech",
+          "type": "large_string"
+        },
+        {
+          "name": "before_sites",
+          "type": "int64"
+        },
+        {
+          "name": "after_sites",
+          "type": "int64"
+        },
+        {
+          "name": "joined_sites",
+          "type": "int64"
+        },
+        {
+          "name": "left_sites",
+          "type": "int64"
+        },
+        {
+          "name": "net_change",
+          "type": "int64"
+        },
+        {
+          "name": "retention_pct",
+          "type": "double"
+        },
+        {
+          "name": "switch_count",
+          "type": "int64"
+        },
+        {
+          "name": "top10k_count",
+          "type": "int64"
+        },
+        {
+          "name": "pct_of_left",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "id": "ai-economy-index-3m",
+      "release": "2027-01",
+      "wave": "Wave 9",
+      "pillar": "ai-readiness-and-governance",
+      "title": "AI Web Economy Index: /llms.txt & AI Bot Policies (3.45M+ Sites)",
+      "description": "AI governance across rank tiers, top countries, 24 industries, and hosting/CDN infrastructure measuring /llms.txt adoption and GPTBot, ClaudeBot, OAI-SearchBot, and PerplexityBot blocking.",
+      "rows": 68,
+      "columns_count": 12,
+      "parquet_bytes": 5376,
+      "parquet_sha256": "504eb94429d6905c399ed891dafff46c94925306220615c332ac413dd238a770",
+      "csv_sha256": "a3c3a75c07282e3f62038d7bc736d4b4a2cb346005ab36d119f30f7327acf9b2",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ai-economy-index-3m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ai-economy-index-3m.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/ai-economy-index-3m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/ai-economy-index-3m/resolve/main/data/ai-economy-index.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/ai-economy-index-3m/resolve/main/data/ai-economy-index.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/ai-economy-index-3m"
+      },
+      "notebooks": [
+        {
+          "id": "01",
+          "title": "AI Economy & /llms.txt Adoption Across 3.45M+ Ranked Websites",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/ai-economy-llms-txt-adoption-3m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/01_ai_economy_llms_txt_adoption_3m.ipynb"
+        },
+        {
+          "id": "11",
+          "title": "State of the Live Web 2027 — Flagship 4-Pillar Master Report (36 Datasets)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT segment_label, sample_size, llms_txt_pct, gptbot_disallow_pct, oai_search_disallow_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/ai-economy-index-3m/resolve/main/data/ai-economy-index.parquet') WHERE segment_type='tier' ORDER BY sample_size ASC;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "string"
+        },
+        {
+          "name": "segment_type",
+          "type": "string"
+        },
+        {
+          "name": "segment_key",
+          "type": "string"
+        },
+        {
+          "name": "segment_label",
+          "type": "string"
+        },
+        {
+          "name": "sample_size",
+          "type": "int64"
+        },
+        {
+          "name": "llms_txt_checked",
+          "type": "int64"
+        },
+        {
+          "name": "llms_txt_count",
+          "type": "int64"
+        },
+        {
+          "name": "llms_txt_pct",
+          "type": "double"
+        },
+        {
+          "name": "gptbot_disallow_pct",
+          "type": "double"
+        },
+        {
+          "name": "claudebot_disallow_pct",
+          "type": "double"
+        },
+        {
+          "name": "oai_search_disallow_pct",
+          "type": "double"
+        },
+        {
+          "name": "perplexity_disallow_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "id": "dns-infrastructure-tech-share-7m",
+      "release": "2027-01",
+      "wave": "Wave 9",
+      "pillar": "infra-and-security",
+      "title": "DNS-Detected Infrastructure, CDN & Cloud Tech Share (7.71M Domains)",
+      "description": "79 DNS-detected CDN, cloud, authoritative DNS, and edge technologies across 7.71M ranked domains with All-Web, Top 1M, Top 100K, and Top 10K splits.",
+      "rows": 80,
+      "columns_count": 9,
+      "parquet_bytes": 6473,
+      "parquet_sha256": "53fff369fc5d205138f7b22db997e31eafb3248e197739e4d5160659b5efccea",
+      "csv_sha256": "ac3416dfa20193fca79b37cec113a9c0a488f0be01ee6b70260dba53cc564ac2",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/dns-infrastructure-tech-share-7m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/dns-infrastructure-tech-share-7m.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/dns-infrastructure-tech-share-7m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/dns-infrastructure-tech-share-7m/resolve/main/data/dns-tech-share.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/dns-infrastructure-tech-share-7m/resolve/main/data/dns-tech-share.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/dns-infrastructure-tech-share-7m"
+      },
+      "notebooks": [
+        {
+          "id": "02",
+          "title": "Email & DNS Infrastructure Centralization Across 7.71M Domains",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/email-dns-infrastructure-centralization-7m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/02_email_dns_infrastructure_centralization_7m.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT name, count, share_pct, top10k_count FROM read_parquet('https://huggingface.co/datasets/sumlator/dns-infrastructure-tech-share-7m/resolve/main/data/dns-tech-share.parquet') ORDER BY count DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "slug",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "category",
+          "type": "string"
+        },
+        {
+          "name": "count",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "top10k_count",
+          "type": "int64"
+        },
+        {
+          "name": "top100k_count",
+          "type": "int64"
+        },
+        {
+          "name": "top1m_count",
+          "type": "int64"
+        },
+        {
+          "name": "sample_domains",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "id": "dns-txt-saas-verification-share-7m",
+      "release": "2027-01",
+      "wave": "Wave 9",
+      "pillar": "web-stack-and-commerce",
+      "title": "B2B SaaS Adoption via DNS TXT Domain Verification Records (7.71M Domains)",
+      "description": "218 B2B SaaS, security, cloud, developer & analytics vendors verified via public DNS TXT domain-ownership proofs across 7.71M ranked domains.",
+      "rows": 219,
+      "columns_count": 8,
+      "parquet_bytes": 12475,
+      "parquet_sha256": "23714b7d6db937be042b7af5266b1417099abafe86020b0e23e545aafa93cb98",
+      "csv_sha256": "3f7142766aa3df9b973834c0c9b87527b2b6c383e50728be60e157c832d9dd28",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/dns-txt-saas-verification-share-7m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/dns-txt-saas-verification-share-7m.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/dns-txt-saas-verification-share-7m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/dns-txt-saas-verification-share-7m/resolve/main/data/txt-saas-share.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/dns-txt-saas-verification-share-7m/resolve/main/data/txt-saas-share.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/dns-txt-saas-verification-share-7m"
+      },
+      "notebooks": [
+        {
+          "id": "04",
+          "title": "B2B SaaS Adoption via DNS TXT Verification Records Across 7.71M Domains",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/b2b-saas-dns-txt-verification-share-7m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/04_b2b_saas_dns_txt_verification_share_7m.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT name, count, share_pct, top10k_count FROM read_parquet('https://huggingface.co/datasets/sumlator/dns-txt-saas-verification-share-7m/resolve/main/data/txt-saas-share.parquet') ORDER BY top10k_count DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "slug",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "count",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "top10k_count",
+          "type": "int64"
+        },
+        {
+          "name": "top100k_count",
+          "type": "int64"
+        },
+        {
+          "name": "top1m_count",
+          "type": "int64"
+        },
+        {
+          "name": "sample_domains",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "id": "spf-email-senders-share-7m",
+      "release": "2027-01",
+      "wave": "Wave 9",
+      "pillar": "infra-and-security",
+      "title": "SPF-Authorized Corporate & Transactional Email Senders (7.71M Domains)",
+      "description": "67 SPF-authorized corporate, marketing, and transactional email senders across 7.71M ranked domains with Top 10K / 100K / 1M enterprise skew.",
+      "rows": 67,
+      "columns_count": 8,
+      "parquet_bytes": 5804,
+      "parquet_sha256": "58553db7c7ab76e78c91f5aaeaba6bb9949220509ac42b6fba62ce301c2c3ba5",
+      "csv_sha256": "9c1cd80e00afd95a36a5975e31ab55f7e4393de88fec2523144700a38b33dfdc",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/spf-email-senders-share-7m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/spf-email-senders-share-7m.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/spf-email-senders-share-7m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/spf-email-senders-share-7m/resolve/main/data/spf-senders-share.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/spf-email-senders-share-7m/resolve/main/data/spf-senders-share.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/spf-email-senders-share-7m"
+      },
+      "notebooks": [
+        {
+          "id": "02",
+          "title": "Email & DNS Infrastructure Centralization Across 7.71M Domains",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/email-dns-infrastructure-centralization-7m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/02_email_dns_infrastructure_centralization_7m.ipynb"
+        },
+        {
+          "id": "04",
+          "title": "B2B SaaS Adoption via DNS TXT Verification Records Across 7.71M Domains",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/b2b-saas-dns-txt-verification-share-7m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/04_b2b_saas_dns_txt_verification_share_7m.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT name, count, share_pct, top10k_count FROM read_parquet('https://huggingface.co/datasets/sumlator/spf-email-senders-share-7m/resolve/main/data/spf-senders-share.parquet') ORDER BY top10k_count DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "slug",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "count",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "top10k_count",
+          "type": "int64"
+        },
+        {
+          "name": "top100k_count",
+          "type": "int64"
+        },
+        {
+          "name": "top1m_count",
+          "type": "int64"
+        },
+        {
+          "name": "sample_domains",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "id": "ai-bot-blocking-and-llms-txt",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "ai-readiness-and-governance",
+      "title": "AI Bot Blocking & /llms.txt Compact Segment Summary (2026-12)",
+      "description": "Compact summary table of robots.txt disallow rates for 7 AI crawlers and /llms.txt adoption across global rank segments.",
+      "rows": 28,
+      "columns_count": 13,
+      "parquet_bytes": 3465,
+      "parquet_sha256": "5f2db13a6bf6ac2470aeb0be1eac31a12df05012a9bb7dded9cc0caa89da4a1f",
+      "csv_sha256": "66016ea94c04f539050378440535421f89ba52a086a89185e03fcd9d2ea696be",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-bot-blocking-and-llms-txt.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-bot-blocking-and-llms-txt.csv.gz",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/ai-crawler-robots-llms-txt-7m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/ai-crawler-robots-llms-txt-7m/resolve/main/data/ai-bot-blocking-and-llms-txt.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/ai-crawler-robots-llms-txt-7m/resolve/main/exports/ai-crawlers-and-llms-txt-6m-2026-12.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/ai-crawler-robots-llms-txt-7m"
+      },
+      "notebooks": [
+        {
+          "id": "01",
+          "title": "AI Economy & /llms.txt Adoption Across 3.45M+ Ranked Websites",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/ai-economy-llms-txt-adoption-3m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/01_ai_economy_llms_txt_adoption_3m.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT segment, bot, total_checked, disallow_pct, llms_txt_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/ai-crawler-robots-llms-txt-7m/resolve/main/data/ai-bot-blocking-and-llms-txt.parquet') WHERE bot='GPTBot' ORDER BY disallow_pct DESC;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "string"
+        },
+        {
+          "name": "segment",
+          "type": "string"
+        },
+        {
+          "name": "bot",
+          "type": "string"
+        },
+        {
+          "name": "total_checked",
+          "type": "int32"
+        },
+        {
+          "name": "allow_count",
+          "type": "int32"
+        },
+        {
+          "name": "disallow_count",
+          "type": "int32"
+        },
+        {
+          "name": "unspecified_count",
+          "type": "int32"
+        },
+        {
+          "name": "allow_pct",
+          "type": "double"
+        },
+        {
+          "name": "disallow_pct",
+          "type": "double"
+        },
+        {
+          "name": "unspecified_pct",
+          "type": "double"
+        },
+        {
+          "name": "llms_txt_checked",
+          "type": "int32"
+        },
+        {
+          "name": "llms_txt_count",
+          "type": "int32"
+        },
+        {
+          "name": "llms_txt_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "id": "ai-crawlers-and-llms-txt-6m-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "ai-readiness-and-governance",
+      "title": "AI Crawler robots.txt Blocking & /llms.txt Policy (2026-12 Baseline, 2.31M Sites)",
+      "description": "2026-12 longitudinal baseline of robots.txt allow/disallow rates for 7 AI crawlers and /llms.txt adoption across 5 rank tiers and 25 industry categories.",
+      "rows": 300,
+      "columns_count": 17,
+      "parquet_bytes": 10791,
+      "parquet_sha256": "83c4e2669477f99c6b7e8ac8dd2c4f67f034887da52ca884aa29f86b46f5461b",
+      "csv_sha256": "816f801e748e043ebfbdf692ebf958ae26e71950123d63f0231a633b430f6f27",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/ai-crawler-robots-llms-txt-7m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/ai-crawler-robots-llms-txt-7m/resolve/main/data/ai-crawlers-and-llms-txt-6m-2026-12.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/ai-crawler-robots-llms-txt-7m/resolve/main/exports/ai-crawlers-and-llms-txt-6m-2026-12.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/ai-crawler-robots-llms-txt-7m"
+      },
+      "notebooks": [
+        {
+          "id": "01",
+          "title": "AI Economy & /llms.txt Adoption Across 3.45M+ Ranked Websites",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/ai-economy-llms-txt-adoption-3m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/01_ai_economy_llms_txt_adoption_3m.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT segment_name, bot_or_metric, bots_checked, disallow_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/ai-crawler-robots-llms-txt-7m/resolve/main/data/ai-crawlers-and-llms-txt-6m-2026-12.parquet') WHERE segment_type='rank_tier' AND bot_or_metric='GPTBot' ORDER BY disallow_pct DESC;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "string"
+        },
+        {
+          "name": "measured_at",
+          "type": "string"
+        },
+        {
+          "name": "segment_type",
+          "type": "string"
+        },
+        {
+          "name": "segment_slug",
+          "type": "string"
+        },
+        {
+          "name": "segment_name",
+          "type": "string"
+        },
+        {
+          "name": "bot_or_metric",
+          "type": "string"
+        },
+        {
+          "name": "bot_role",
+          "type": "string"
+        },
+        {
+          "name": "bots_checked",
+          "type": "int32"
+        },
+        {
+          "name": "allow_count",
+          "type": "int32"
+        },
+        {
+          "name": "disallow_count",
+          "type": "int32"
+        },
+        {
+          "name": "unspecified_count",
+          "type": "int32"
+        },
+        {
+          "name": "allow_pct",
+          "type": "double"
+        },
+        {
+          "name": "disallow_pct",
+          "type": "double"
+        },
+        {
+          "name": "unspecified_pct",
+          "type": "double"
+        },
+        {
+          "name": "llms_txt_checked",
+          "type": "int32"
+        },
+        {
+          "name": "llms_txt_count",
+          "type": "int32"
+        },
+        {
+          "name": "llms_txt_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "id": "category-and-ownership-clusters-summary-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "multi-source-rankings",
+      "title": "Website Industry Categories (1.09M) & Brand Ownership Clusters (4.67M Signals)",
+      "description": "Aggregate stats across 107 website industry categories and 4.67M brand ownership signal clusters measuring domain counts, share, security grades, and top market country.",
+      "rows": 119,
+      "columns_count": 25,
+      "parquet_bytes": 15705,
+      "parquet_sha256": "600a24376f01ff63bbe5ec8e50242746c1fe6ab764cdcfa967ce1f5ede15d4a2",
+      "csv_sha256": "3698354ae4cc3da156bd03d2f0e9f79d20c5dcbb0233bdfa38b8b9fb46102614",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/category-and-ownership-clusters-summary-2026-12.parquet",
+        "hf_csv_url": null,
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12"
+      },
+      "notebooks": [],
+      "duckdb_oneliner": "duckdb -c \"SELECT name, distinct_domains, share_pct, sec_grade_a_pct, top_market_country FROM read_parquet('https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/category-and-ownership-clusters-summary-2026-12.parquet') WHERE record_type='website_category' ORDER BY distinct_domains DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "string"
+        },
+        {
+          "name": "measured_at",
+          "type": "string"
+        },
+        {
+          "name": "record_type",
+          "type": "string"
+        },
+        {
+          "name": "slug",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "parent_slug",
+          "type": "string"
+        },
+        {
+          "name": "total_rows",
+          "type": "int64"
+        },
+        {
+          "name": "distinct_domains",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "top_10k_domains",
+          "type": "int32"
+        },
+        {
+          "name": "top_100k_domains",
+          "type": "int32"
+        },
+        {
+          "name": "top_1m_domains",
+          "type": "int32"
+        },
+        {
+          "name": "median_global_rank",
+          "type": "int32"
+        },
+        {
+          "name": "distinct_identifiers",
+          "type": "int64"
+        },
+        {
+          "name": "shared_identifiers_2plus",
+          "type": "int64"
+        },
+        {
+          "name": "shared_identifier_pct",
+          "type": "double"
+        },
+        {
+          "name": "avg_confidence",
+          "type": "double"
+        },
+        {
+          "name": "min_confidence",
+          "type": "int32"
+        },
+        {
+          "name": "max_confidence",
+          "type": "int32"
+        },
+        {
+          "name": "sec_grade_a_pct",
+          "type": "double"
+        },
+        {
+          "name": "sec_grade_checked",
+          "type": "int32"
+        },
+        {
+          "name": "top_market_country",
+          "type": "string"
+        },
+        {
+          "name": "top_market_pct",
+          "type": "double"
+        },
+        {
+          "name": "dominant_tech_top3",
+          "type": "string"
+        },
+        {
+          "name": "source_breakdown_json",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "id": "country-web-security-and-stack-index-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "infra-and-security",
+      "title": "Global 64-Country Web Security & Stack Index (2026-12 Baseline)",
+      "description": "2026-12 baseline web security maturity index, tech stack mix (Cloudflare, WordPress, Shopify, Next.js), and AI-crawler blocking across 64 countries.",
+      "rows": 64,
+      "columns_count": 25,
+      "parquet_bytes": 10832,
+      "parquet_sha256": "0e131a017f41376e082dabc1f2b68c6b00193e0ef65605b3265879de1358b953",
+      "csv_sha256": "fbfea96112ebe5e6129ed247986ff8cf1c190f7f8a6f7c08916ce91df79103f8",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/country-web-security-and-stack-index-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/country-web-security-and-stack-index-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/country-web-security-and-stack-index-2026-12.parquet",
+        "hf_csv_url": null,
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12"
+      },
+      "notebooks": [
+        {
+          "id": "05",
+          "title": "Global 201-Country Web Security Header Index & Tech Stack Migrations",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/global-country-web-security-index",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/05_global_country_web_security_index.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT country_code, country_name, security_maturity_index, dmarc_pct, http3_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/country-web-security-and-stack-index-2026-12.parquet') ORDER BY security_maturity_index DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "string"
+        },
+        {
+          "name": "measured_at",
+          "type": "string"
+        },
+        {
+          "name": "country_code",
+          "type": "string"
+        },
+        {
+          "name": "country_name",
+          "type": "string"
+        },
+        {
+          "name": "region",
+          "type": "string"
+        },
+        {
+          "name": "ranked_domains",
+          "type": "int32"
+        },
+        {
+          "name": "crawled_sites",
+          "type": "int32"
+        },
+        {
+          "name": "graded_sites",
+          "type": "int32"
+        },
+        {
+          "name": "security_maturity_index",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "tls_valid_pct",
+          "type": "double"
+        },
+        {
+          "name": "dns_ok_sites",
+          "type": "int32"
+        },
+        {
+          "name": "spf_pct",
+          "type": "double"
+        },
+        {
+          "name": "dmarc_pct",
+          "type": "double"
+        },
+        {
+          "name": "ipv6_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "cloudflare_pct",
+          "type": "double"
+        },
+        {
+          "name": "wordpress_pct",
+          "type": "double"
+        },
+        {
+          "name": "shopify_pct",
+          "type": "double"
+        },
+        {
+          "name": "nextjs_pct",
+          "type": "double"
+        },
+        {
+          "name": "ai_bots_checked",
+          "type": "int32"
+        },
+        {
+          "name": "gptbot_block_pct",
+          "type": "double"
+        },
+        {
+          "name": "any_ai_bot_block_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "id": "dns-email-ca-ecosystems-6m-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "infra-and-security",
+      "title": "DNS, Email, TLS CA, CDN & Hosting Provider Ecosystems (6.01M Domains)",
+      "description": "Provider market share and enterprise skew (Top 10K vs All) across DNS, Email, TLS Certificate Authorities, CDN, Hosting, SPF Senders, and TXT SaaS verifications.",
+      "rows": 691,
+      "columns_count": 19,
+      "parquet_bytes": 29704,
+      "parquet_sha256": "03623dd706080dfb077c3e6f626c02f45c5b0186247318b9697d054304bc5be2",
+      "csv_sha256": "3b682efc0806615ad0c0bcfb4d7e61bffa5e1ba8dfe025ebddd271a65d04d0fb",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/dns-email-ca-ecosystems-6m-2026-12.parquet",
+        "hf_csv_url": null,
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12"
+      },
+      "notebooks": [
+        {
+          "id": "02",
+          "title": "Email & DNS Infrastructure Centralization Across 7.71M Domains",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/email-dns-infrastructure-centralization-7m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/02_email_dns_infrastructure_centralization_7m.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT ecosystem, name, all_count, all_pct, top_10k_pct, top_10k_vs_all_ratio FROM read_parquet('https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/dns-email-ca-ecosystems-6m-2026-12.parquet') WHERE ecosystem='ca_issuer' ORDER BY all_count DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "string"
+        },
+        {
+          "name": "measured_at",
+          "type": "string"
+        },
+        {
+          "name": "ecosystem",
+          "type": "string"
+        },
+        {
+          "name": "slug",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "denominator_basis",
+          "type": "string"
+        },
+        {
+          "name": "all_total",
+          "type": "int32"
+        },
+        {
+          "name": "all_count",
+          "type": "int32"
+        },
+        {
+          "name": "all_pct",
+          "type": "double"
+        },
+        {
+          "name": "top_10k_total",
+          "type": "int32"
+        },
+        {
+          "name": "top_10k_count",
+          "type": "int32"
+        },
+        {
+          "name": "top_10k_pct",
+          "type": "double"
+        },
+        {
+          "name": "top_100k_total",
+          "type": "int32"
+        },
+        {
+          "name": "top_100k_count",
+          "type": "int32"
+        },
+        {
+          "name": "top_100k_pct",
+          "type": "double"
+        },
+        {
+          "name": "top_1m_total",
+          "type": "int32"
+        },
+        {
+          "name": "top_1m_count",
+          "type": "int32"
+        },
+        {
+          "name": "top_1m_pct",
+          "type": "double"
+        },
+        {
+          "name": "top_10k_vs_all_ratio",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "id": "ecommerce-cms-and-migrations-6m-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "web-stack-and-commerce",
+      "title": "E-Commerce, CMS Rank Tiers & 1-Year Tech Migrations (2026-12 Baseline)",
+      "description": "16 major CMS & E-Commerce platforms across 5 rank tiers plus 1-year longitudinal migration/retention flows.",
+      "rows": 228,
+      "columns_count": 26,
+      "parquet_bytes": 13315,
+      "parquet_sha256": "59d7d7a3c3994cee018b94e99bb21934e945b1ac1050bb09369134504195ee0e",
+      "csv_sha256": "bfba188b9af1158b7d49efc80909180cbf91efed4afc7af372962dfd37484973",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ecommerce-cms-and-migrations-6m-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ecommerce-cms-and-migrations-6m-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/ecommerce-cms-and-migrations-6m-2026-12.parquet",
+        "hf_csv_url": null,
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12"
+      },
+      "notebooks": [
+        {
+          "id": "05",
+          "title": "Global 201-Country Web Security Header Index & Tech Stack Migrations",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/global-country-web-security-index",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/05_global_country_web_security_index.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT name, mig_before_sites, mig_after_sites, mig_net_change, mig_retention_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/ecommerce-cms-and-migrations-6m-2026-12.parquet') WHERE record_type='longitudinal_migration' ORDER BY mig_net_change DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "string"
+        },
+        {
+          "name": "measured_at",
+          "type": "string"
+        },
+        {
+          "name": "record_type",
+          "type": "string"
+        },
+        {
+          "name": "group_category",
+          "type": "string"
+        },
+        {
+          "name": "slug",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "rank_tier",
+          "type": "string"
+        },
+        {
+          "name": "checked_sites",
+          "type": "int32"
+        },
+        {
+          "name": "adopted_sites",
+          "type": "int32"
+        },
+        {
+          "name": "adoption_pct",
+          "type": "double"
+        },
+        {
+          "name": "top_10k_vs_all_ratio",
+          "type": "double"
+        },
+        {
+          "name": "top_1k_vs_all_ratio",
+          "type": "double"
+        },
+        {
+          "name": "graded_or_distinct_sites",
+          "type": "int32"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "avg_techs_per_site",
+          "type": "double"
+        },
+        {
+          "name": "mig_before_sites",
+          "type": "int32"
+        },
+        {
+          "name": "mig_after_sites",
+          "type": "int32"
+        },
+        {
+          "name": "mig_joined_sites",
+          "type": "int32"
+        },
+        {
+          "name": "mig_left_sites",
+          "type": "int32"
+        },
+        {
+          "name": "mig_net_change",
+          "type": "int32"
+        },
+        {
+          "name": "mig_retention_pct",
+          "type": "double"
+        },
+        {
+          "name": "mig_joined_top10k",
+          "type": "int32"
+        },
+        {
+          "name": "mig_left_top10k",
+          "type": "int32"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "id": "gdpr-cmp-analytics-adtech-density-4m-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "web-stack-and-commerce",
+      "title": "Global GDPR Cookie CMP, Privacy-First Analytics & Ad-Tech Density (4.37M Sites)",
+      "description": "Cookie Consent CMP adoption, privacy-first analytics (Matomo/Plausible/Fathom), and programmatic ad-tech SSP density across EU, UK, US, and APAC jurisdictions and website categories.",
+      "rows": 90,
+      "columns_count": 25,
+      "parquet_bytes": 12308,
+      "parquet_sha256": "cb3ad85d2fe8fd002ac1d44f296c326670d109b64faf0a9963ebd7d2c5f9b5c4",
+      "csv_sha256": "debc72f47e8d205c6e98456566191e1ae13d2713da4b6a405e128dfcee08e6a2",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/gdpr-cmp-analytics-adtech-density-4m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/gdpr-cmp-analytics-adtech-density-4m/resolve/main/data/gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/gdpr-cmp-analytics-adtech-density-4m/resolve/main/exports/gdpr-cmp-analytics-adtech-density-4m-2026-12.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/gdpr-cmp-analytics-adtech-density-4m"
+      },
+      "notebooks": [
+        {
+          "id": "10",
+          "title": "Global Web Analytics, Privacy Telemetry & Fintech Payment Gateways",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/web-analytics-and-payment-gateways-global",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/10_web_analytics_and_payment_gateways_global.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT cohort_key, jurisdiction_group, any_cmp_pct, top_cmp_vendor, privacy_first_analytics_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/gdpr-cmp-analytics-adtech-density-4m/resolve/main/data/gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet') WHERE record_type='country_privacy_index' ORDER BY any_cmp_pct DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "record_type",
+          "type": "string"
+        },
+        {
+          "name": "cohort_key",
+          "type": "string"
+        },
+        {
+          "name": "cohort_label",
+          "type": "string"
+        },
+        {
+          "name": "jurisdiction_group",
+          "type": "string"
+        },
+        {
+          "name": "reachable_sites",
+          "type": "int64"
+        },
+        {
+          "name": "top_10k_sites",
+          "type": "int32"
+        },
+        {
+          "name": "ga_or_gtm_pct",
+          "type": "double"
+        },
+        {
+          "name": "any_mainstream_analytics_pct",
+          "type": "double"
+        },
+        {
+          "name": "privacy_first_analytics_pct",
+          "type": "double"
+        },
+        {
+          "name": "matomo_pct",
+          "type": "double"
+        },
+        {
+          "name": "plausible_pct",
+          "type": "double"
+        },
+        {
+          "name": "any_ad_network_pct",
+          "type": "double"
+        },
+        {
+          "name": "programmatic_ssp_pct",
+          "type": "double"
+        },
+        {
+          "name": "meta_pixel_pct",
+          "type": "double"
+        },
+        {
+          "name": "mean_ad_networks_on_ad_sites",
+          "type": "double"
+        },
+        {
+          "name": "any_cmp_pct",
+          "type": "double"
+        },
+        {
+          "name": "top_cmp_vendor",
+          "type": "string"
+        },
+        {
+          "name": "top_cmp_share_of_cmp_pct",
+          "type": "double"
+        },
+        {
+          "name": "cmp_with_raw_ga_gtm_pct",
+          "type": "double"
+        },
+        {
+          "name": "trackers_without_cmp_pct",
+          "type": "double"
+        },
+        {
+          "name": "median_page_kb",
+          "type": "double"
+        },
+        {
+          "name": "eu_eea_share_pct",
+          "type": "double"
+        },
+        {
+          "name": "us_share_pct",
+          "type": "double"
+        },
+        {
+          "name": "median_global_rank",
+          "type": "int32"
+        },
+        {
+          "name": "notes",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "id": "hosting-asn-security-posture-6m-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "infra-and-security",
+      "title": "Top 500 Global Hosting Providers & ASN Security Posture (3.43M Sites)",
+      "description": "Top 500 ASNs across CDN-Edge, Hyperscaler, Managed-Platform, Dedicated-VPS, Shared-Hosting & Telco-ISP tiers scored on HSTS, CSP, HTTP/3, TLS, IPv6, SPF, DMARC, Grade A/A+, and GPTBot blocking.",
+      "rows": 500,
+      "columns_count": 23,
+      "parquet_bytes": 38064,
+      "parquet_sha256": "4d74b0e6380427d14e048ba89201b0df0f59c777f27d2caf88cd759cadcbe1bc",
+      "csv_sha256": "479a22e65fdfba77a13f54c5b62a16ebcd31c99a05a37c80e1b3ede48956b43e",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/hosting-asn-security-posture-6m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/hosting-asn-security-posture-6m/resolve/main/data/hosting-asn-security-posture-6m-2026-12.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/hosting-asn-security-posture-6m/resolve/main/exports/hosting-asn-security-posture-6m-2026-12.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/hosting-asn-security-posture-6m"
+      },
+      "notebooks": [
+        {
+          "id": "03",
+          "title": "Web CVE OS-Backport Noise & Hosting ASN Security Posture (500 ASNs)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/web-cve-hosting-asn-security-posture",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/03_web_cve_hosting_asn_security_posture.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT asn, asn_name, provider_group, domains_crawled, security_index_score FROM read_parquet('https://huggingface.co/datasets/sumlator/hosting-asn-security-posture-6m/resolve/main/data/hosting-asn-security-posture-6m-2026-12.parquet') WHERE domains_crawled>=10000 ORDER BY security_index_score DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "string"
+        },
+        {
+          "name": "measured_at",
+          "type": "string"
+        },
+        {
+          "name": "asn_volume_rank",
+          "type": "int32"
+        },
+        {
+          "name": "asn",
+          "type": "int32"
+        },
+        {
+          "name": "asn_name",
+          "type": "string"
+        },
+        {
+          "name": "asn_country",
+          "type": "string"
+        },
+        {
+          "name": "provider_group",
+          "type": "string"
+        },
+        {
+          "name": "domains_crawled",
+          "type": "int64"
+        },
+        {
+          "name": "top10k_domains",
+          "type": "int64"
+        },
+        {
+          "name": "top100k_domains",
+          "type": "int64"
+        },
+        {
+          "name": "graded_sites",
+          "type": "int64"
+        },
+        {
+          "name": "dns_ok_sites",
+          "type": "int64"
+        },
+        {
+          "name": "gptbot_checked_sites",
+          "type": "int64"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "tls_valid_pct",
+          "type": "double"
+        },
+        {
+          "name": "ipv6_pct",
+          "type": "double"
+        },
+        {
+          "name": "dmarc_pct",
+          "type": "double"
+        },
+        {
+          "name": "spf_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_pct",
+          "type": "double"
+        },
+        {
+          "name": "gptbot_block_pct",
+          "type": "double"
+        },
+        {
+          "name": "security_index_score",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "id": "infra-spof-concentration-6m-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "infra-and-security",
+      "title": "Global 4-Layer Web Infrastructure SPOF & Vendor Concentration Index (6.58M Domains)",
+      "description": "4-layer infrastructure concentration (DNS, Hosting, Email, TLS CA) measuring HHI, US Big-4 dependency, Cloudflare DNS+Host dual-layer SPOF, and DORA Zero-Big-4 sovereignty by country and industry.",
+      "rows": 85,
+      "columns_count": 39,
+      "parquet_bytes": 18185,
+      "parquet_sha256": "3bbd8c8762a932ad4d9ae9331f013968639459dc7fb9787ea06fae193d3d794d",
+      "csv_sha256": "aa335aa6a4933987143c870d7a3dc5c24bb2fb6a9f20a61f2edd11a2bf1c75e2",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/infra-spof-concentration-6m-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/infra-spof-concentration-6m-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/web-infra-spof-concentration-6m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/web-infra-spof-concentration-6m/resolve/main/data/infra-spof-concentration-6m-2026-12.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/web-infra-spof-concentration-6m/resolve/main/exports/infra-spof-concentration-6m-2026-12.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/web-infra-spof-concentration-6m"
+      },
+      "notebooks": [
+        {
+          "id": "07",
+          "title": "Global CDN/Edge Network & SSL Certificate Authority Centralization",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/cdn-edge-and-ssl-ca-centralization",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/07_cdn_edge_and_ssl_ca_centralization.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT cohort_key, total_dns_domains, mean_4layer_hhi, cf_dns_and_host_spof_pct, zero_big4_sovereign_all4_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/web-infra-spof-concentration-6m/resolve/main/data/infra-spof-concentration-6m-2026-12.parquet') WHERE record_type='country_spof' ORDER BY zero_big4_sovereign_all4_pct DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "record_type",
+          "type": "string"
+        },
+        {
+          "name": "cohort_key",
+          "type": "string"
+        },
+        {
+          "name": "cohort_label",
+          "type": "string"
+        },
+        {
+          "name": "total_dns_domains",
+          "type": "int64"
+        },
+        {
+          "name": "dns_classified_n",
+          "type": "int64"
+        },
+        {
+          "name": "host_classified_n",
+          "type": "int64"
+        },
+        {
+          "name": "email_classified_n",
+          "type": "int64"
+        },
+        {
+          "name": "tls_classified_n",
+          "type": "int64"
+        },
+        {
+          "name": "all4_classified_n",
+          "type": "int64"
+        },
+        {
+          "name": "dns_hhi",
+          "type": "int32"
+        },
+        {
+          "name": "dns_top1_provider",
+          "type": "string"
+        },
+        {
+          "name": "dns_cr1_pct",
+          "type": "double"
+        },
+        {
+          "name": "dns_cr3_pct",
+          "type": "double"
+        },
+        {
+          "name": "host_hhi",
+          "type": "int32"
+        },
+        {
+          "name": "host_top1_provider",
+          "type": "string"
+        },
+        {
+          "name": "host_cr1_pct",
+          "type": "double"
+        },
+        {
+          "name": "host_cr3_pct",
+          "type": "double"
+        },
+        {
+          "name": "email_hhi",
+          "type": "int32"
+        },
+        {
+          "name": "email_top1_provider",
+          "type": "string"
+        },
+        {
+          "name": "email_cr1_pct",
+          "type": "double"
+        },
+        {
+          "name": "email_cr3_pct",
+          "type": "double"
+        },
+        {
+          "name": "tls_hhi",
+          "type": "int32"
+        },
+        {
+          "name": "tls_top1_provider",
+          "type": "string"
+        },
+        {
+          "name": "tls_cr1_pct",
+          "type": "double"
+        },
+        {
+          "name": "tls_cr3_pct",
+          "type": "double"
+        },
+        {
+          "name": "mean_4layer_hhi",
+          "type": "int32"
+        },
+        {
+          "name": "email_m365_pct",
+          "type": "double"
+        },
+        {
+          "name": "email_gws_pct",
+          "type": "double"
+        },
+        {
+          "name": "email_duopoly_pct",
+          "type": "double"
+        },
+        {
+          "name": "cf_dns_and_host_spof_pct",
+          "type": "double"
+        },
+        {
+          "name": "aws_dns_and_host_spof_pct",
+          "type": "double"
+        },
+        {
+          "name": "big4_any_layer_all4_pct",
+          "type": "double"
+        },
+        {
+          "name": "big4_2plus_layers_all4_pct",
+          "type": "double"
+        },
+        {
+          "name": "zero_big4_sovereign_all4_pct",
+          "type": "double"
+        },
+        {
+          "name": "corr_pair_n",
+          "type": "int64"
+        },
+        {
+          "name": "corr_p_target_given_source_pct",
+          "type": "double"
+        },
+        {
+          "name": "corr_p_source_given_target_pct",
+          "type": "double"
+        },
+        {
+          "name": "corr_lift",
+          "type": "double"
+        },
+        {
+          "name": "notes",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "id": "modern-web-protocols-and-frameworks-6m-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "web-stack-and-commerce",
+      "title": "Modern Web Protocols & Frontend/Backend Frameworks by Rank Tier (2026-12)",
+      "description": "Adoption of HTTP/3, IPv6, HSTS, CSP, DNSSEC, CAA, and 19 major frameworks/CMS across 5 rank tiers (All to Top 1K).",
+      "rows": 150,
+      "columns_count": 13,
+      "parquet_bytes": 6351,
+      "parquet_sha256": "c5d3a064522d2c691884e18a210a95071d3627a55ddce7dcbf1318406fed4468",
+      "csv_sha256": "593286c668d6ccadba189ddc107bb5979bfc2cf8b5a0da23318811d1987c05ee",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/modern-web-protocols-and-frameworks-6m-2026-12.parquet",
+        "hf_csv_url": null,
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12"
+      },
+      "notebooks": [
+        {
+          "id": "08",
+          "title": "JS Frameworks Real CrUX Core Web Vitals & Global E-Commerce Stack",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/js-frameworks-cwv-and-ecommerce-stack",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/08_js_frameworks_cwv_and_global_ecommerce_stack.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT name, rank_tier, adoption_pct, top_1k_vs_all_ratio FROM read_parquet('https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/modern-web-protocols-and-frameworks-6m-2026-12.parquet') WHERE category='frontend_framework' AND rank_tier='top_1k' ORDER BY adoption_pct DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "string"
+        },
+        {
+          "name": "measured_at",
+          "type": "string"
+        },
+        {
+          "name": "category",
+          "type": "string"
+        },
+        {
+          "name": "slug",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "denominator_basis",
+          "type": "string"
+        },
+        {
+          "name": "rank_tier",
+          "type": "string"
+        },
+        {
+          "name": "rank_tier_label",
+          "type": "string"
+        },
+        {
+          "name": "checked_sites",
+          "type": "int32"
+        },
+        {
+          "name": "adopted_sites",
+          "type": "int32"
+        },
+        {
+          "name": "adoption_pct",
+          "type": "double"
+        },
+        {
+          "name": "top_10k_vs_all_ratio",
+          "type": "double"
+        },
+        {
+          "name": "top_1k_vs_all_ratio",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "id": "multisource-web-ranking-divergence-19m-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "multi-source-rankings",
+      "title": "Multi-Source Web Ranking Divergence Across 9 Global Lists (19.39M Apex Domains)",
+      "description": "Pairwise Jaccard similarity, Overlap Coefficient, Spearman rank correlation, exclusive blind spots, and consensus tiers across 9 public web ranking sources (19.39M apex domains).",
+      "rows": 220,
+      "columns_count": 37,
+      "parquet_bytes": 21955,
+      "parquet_sha256": "705df57b5262101070584ed0df518fbda2143da29100f4994d7732b05697db55",
+      "csv_sha256": "8b0d25dd3434ed8f9eefea2966d594ecd2cae6791647e5ab7f4ea8ea59249a7e",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/multisource-web-ranking-divergence-19m-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/multisource-web-ranking-divergence-19m-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/multisource-web-ranking-divergence-19m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/multisource-web-ranking-divergence-19m/resolve/main/data/multisource-web-ranking-divergence-19m-2026-12.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/multisource-web-ranking-divergence-19m/resolve/main/exports/multisource-web-ranking-divergence-19m-2026-12.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/multisource-web-ranking-divergence-19m"
+      },
+      "notebooks": [
+        {
+          "id": "11",
+          "title": "State of the Live Web 2027 — Flagship 4-Pillar Master Report (36 Datasets)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/state-of-the-live-web-2027-master-report",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/11_state_of_the_live_web_2027_master_report.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT source_a, source_b, intersection_count, jaccard_pct, spearman_rho FROM read_parquet('https://huggingface.co/datasets/sumlator/multisource-web-ranking-divergence-19m/resolve/main/data/multisource-web-ranking-divergence-19m-2026-12.parquet') WHERE record_type='pairwise_divergence' AND tier='top_100k' ORDER BY jaccard_pct DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "record_type",
+          "type": "string"
+        },
+        {
+          "name": "cohort_key",
+          "type": "string"
+        },
+        {
+          "name": "cohort_label",
+          "type": "string"
+        },
+        {
+          "name": "tier",
+          "type": "string"
+        },
+        {
+          "name": "source_a",
+          "type": "string"
+        },
+        {
+          "name": "source_b",
+          "type": "string"
+        },
+        {
+          "name": "methodology_a",
+          "type": "string"
+        },
+        {
+          "name": "methodology_b",
+          "type": "string"
+        },
+        {
+          "name": "count_a",
+          "type": "int64"
+        },
+        {
+          "name": "count_b",
+          "type": "int64"
+        },
+        {
+          "name": "intersection_count",
+          "type": "int64"
+        },
+        {
+          "name": "union_count",
+          "type": "int64"
+        },
+        {
+          "name": "jaccard_pct",
+          "type": "double"
+        },
+        {
+          "name": "overlap_coeff_pct",
+          "type": "double"
+        },
+        {
+          "name": "a_in_b_pct",
+          "type": "double"
+        },
+        {
+          "name": "b_in_a_pct",
+          "type": "double"
+        },
+        {
+          "name": "spearman_rho",
+          "type": "double"
+        },
+        {
+          "name": "median_abs_rank_gap",
+          "type": "int32"
+        },
+        {
+          "name": "p90_abs_rank_gap",
+          "type": "int32"
+        },
+        {
+          "name": "exclusive_top100k_pct",
+          "type": "double"
+        },
+        {
+          "name": "crawled_reachable_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "security_grade_a_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "crux_share_pct",
+          "type": "double"
+        },
+        {
+          "name": "cf_radar_share_pct",
+          "type": "double"
+        },
+        {
+          "name": "tranco_share_pct",
+          "type": "double"
+        },
+        {
+          "name": "umbrella_share_pct",
+          "type": "double"
+        },
+        {
+          "name": "majestic_share_pct",
+          "type": "double"
+        },
+        {
+          "name": "opr_share_pct",
+          "type": "double"
+        },
+        {
+          "name": "cc_hc_share_pct",
+          "type": "double"
+        },
+        {
+          "name": "hostio_share_pct",
+          "type": "double"
+        },
+        {
+          "name": "builtwith_share_pct",
+          "type": "double"
+        },
+        {
+          "name": "browser_vs_dns_ratio",
+          "type": "double"
+        },
+        {
+          "name": "browser_vs_backlink_ratio",
+          "type": "double"
+        },
+        {
+          "name": "notes",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "id": "payments-analytics-cmp-and-b2b-6m-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "web-stack-and-commerce",
+      "title": "Payments, Analytics, Cookie CMP & B2B Commercial Signals (3.78M Sites)",
+      "description": "Adoption across 3.78M reachable sites for 11 payment rails, 13 analytics/replay platforms, 11 Cookie Consent CMPs, 8 B2B site paths, and 7 Schema.org types across 5 rank tiers.",
+      "rows": 250,
+      "columns_count": 15,
+      "parquet_bytes": 7989,
+      "parquet_sha256": "682091573339247d0ad0a7c107be95729360c4597b83211adaa61d4dac55a22e",
+      "csv_sha256": "4cca51abc234fe473f1fb49b85fed38b5080ca76b6043f5f98a8124ed791dedb",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/payments-analytics-cmp-and-b2b-6m-2026-12.parquet",
+        "hf_csv_url": null,
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12"
+      },
+      "notebooks": [
+        {
+          "id": "10",
+          "title": "Global Web Analytics, Privacy Telemetry & Fintech Payment Gateways",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/web-analytics-and-payment-gateways-global",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/10_web_analytics_and_payment_gateways_global.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT category, name, adoption_pct, top_10k_vs_all_ratio FROM read_parquet('https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/payments-analytics-cmp-and-b2b-6m-2026-12.parquet') WHERE rank_tier='top_10k' ORDER BY adoption_pct DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "string"
+        },
+        {
+          "name": "measured_at",
+          "type": "string"
+        },
+        {
+          "name": "category",
+          "type": "string"
+        },
+        {
+          "name": "slug",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "denominator_basis",
+          "type": "string"
+        },
+        {
+          "name": "rank_tier",
+          "type": "string"
+        },
+        {
+          "name": "rank_tier_label",
+          "type": "string"
+        },
+        {
+          "name": "checked_sites",
+          "type": "int32"
+        },
+        {
+          "name": "adopted_sites",
+          "type": "int32"
+        },
+        {
+          "name": "adoption_pct",
+          "type": "double"
+        },
+        {
+          "name": "top_10k_vs_all_ratio",
+          "type": "double"
+        },
+        {
+          "name": "top_1k_vs_all_ratio",
+          "type": "double"
+        },
+        {
+          "name": "cooccurs_ga_or_gtm_sites",
+          "type": "int32"
+        },
+        {
+          "name": "cooccurs_ga_or_gtm_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "id": "security-headers-and-email-auth",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "infra-and-security",
+      "title": "Security Headers & Email Authentication Distribution Summary (2026-12)",
+      "description": "Compact breakdown of SPF, DMARC, DNSSEC, IPv6, CAA, HSTS, CSP, and Security Grades (A+..F) across global rank tiers.",
+      "rows": 68,
+      "columns_count": 8,
+      "parquet_bytes": 2782,
+      "parquet_sha256": "a4f7c8e60e5bfcaaf243995324d0bc9f4e172b972a5d6226c34e3b287cf633a1",
+      "csv_sha256": "1a841fe7eb8689d1a81d373c04606b35287a638580311dbf9117cb3a13ea56e8",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/security-headers-and-email-auth.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/security-headers-and-email-auth.csv.gz",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/security-headers-and-email-auth.parquet",
+        "hf_csv_url": null,
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12"
+      },
+      "notebooks": [
+        {
+          "id": "09",
+          "title": "Web Servers, Reverse Proxies & 201-Country Internet Protocol Modernization",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/web-servers-and-protocol-modernization",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/09_web_servers_and_global_protocol_modernization.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT segment, signal, present_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/security-headers-and-email-auth.parquet') WHERE signal IN ('hsts','csp','dmarc','dnssec','caa') ORDER BY signal, segment LIMIT 15;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "string"
+        },
+        {
+          "name": "segment",
+          "type": "string"
+        },
+        {
+          "name": "signal",
+          "type": "string"
+        },
+        {
+          "name": "checked_count",
+          "type": "int32"
+        },
+        {
+          "name": "present_count",
+          "type": "int32"
+        },
+        {
+          "name": "absent_count",
+          "type": "int32"
+        },
+        {
+          "name": "present_pct",
+          "type": "double"
+        },
+        {
+          "name": "absent_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "id": "tld-economy-and-security-19m-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "multi-source-rankings",
+      "title": "Global 80-TLD Economy & Web Security Index (2026-12 Baseline, 18.52M Domains)",
+      "description": "2026-12 longitudinal baseline across 80 IANA root TLDs covering elite Top-100K density, security maturity index, IPv6, HTTP/3, Cloudflare, WordPress, Shopify, Next.js, and AI-bot blocking.",
+      "rows": 80,
+      "columns_count": 29,
+      "parquet_bytes": 13627,
+      "parquet_sha256": "7fc2b58e2e45069fc68b09b9eef2c21274c5f93cb003116a22d062a437206c38",
+      "csv_sha256": "1b52733dbb0b4a2b23b396b6196a607883091082acff0cb793f82af6a677f71d",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/tld-economy-and-security-19m-2026-12.parquet",
+        "hf_csv_url": null,
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12"
+      },
+      "notebooks": [
+        {
+          "id": "06",
+          "title": "Top-500 TLD Security Economy & AI Crawler Blocking Across 102 Industries",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/tld-economy-ai-blocking-by-category",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/06_tld_economy_and_ai_blocking_by_category.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT tld, tld_class, ranked_domains, elite_density_top_100k_pct, security_maturity_index FROM read_parquet('https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/tld-economy-and-security-19m-2026-12.parquet') ORDER BY security_maturity_index DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "string"
+        },
+        {
+          "name": "measured_at",
+          "type": "string"
+        },
+        {
+          "name": "tld",
+          "type": "string"
+        },
+        {
+          "name": "tld_class",
+          "type": "string"
+        },
+        {
+          "name": "ranked_domains",
+          "type": "int64"
+        },
+        {
+          "name": "share_of_19m_pct",
+          "type": "double"
+        },
+        {
+          "name": "top_100k_domains",
+          "type": "int64"
+        },
+        {
+          "name": "top_10k_domains",
+          "type": "int64"
+        },
+        {
+          "name": "top_1k_domains",
+          "type": "int64"
+        },
+        {
+          "name": "elite_density_top_100k_pct",
+          "type": "double"
+        },
+        {
+          "name": "elite_density_top_10k_pct",
+          "type": "double"
+        },
+        {
+          "name": "crawled_reachable_sites",
+          "type": "int64"
+        },
+        {
+          "name": "graded_sites",
+          "type": "int64"
+        },
+        {
+          "name": "security_maturity_index",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "dns_ok_sites",
+          "type": "int64"
+        },
+        {
+          "name": "spf_pct",
+          "type": "double"
+        },
+        {
+          "name": "dmarc_pct",
+          "type": "double"
+        },
+        {
+          "name": "ipv6_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "cloudflare_pct",
+          "type": "double"
+        },
+        {
+          "name": "nextjs_pct",
+          "type": "double"
+        },
+        {
+          "name": "wordpress_pct",
+          "type": "double"
+        },
+        {
+          "name": "shopify_pct",
+          "type": "double"
+        },
+        {
+          "name": "ai_bots_checked_sites",
+          "type": "int64"
+        },
+        {
+          "name": "gptbot_block_pct",
+          "type": "double"
+        },
+        {
+          "name": "any_ai_bot_block_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "id": "top-100k-rankings",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "multi-source-rankings",
+      "title": "Top 100,000 Global Websites Multi-Source Consensus Rankings",
+      "description": "Top 100,000 websites ranked via 9-source Reciprocal Rank Fusion consensus (CrUX across 238 countries, Cloudflare Radar, Tranco, Majestic, Cisco Umbrella, Open PageRank, Common Crawl, Host.io, BuiltWith).",
+      "rows": 100000,
+      "columns_count": 19,
+      "parquet_bytes": 4064044,
+      "parquet_sha256": "8c4ffea543e2e547a4e72536b6942ef7b8fbd2727d51b826ab64e193e831f29a",
+      "csv_sha256": "3327b42c8600b37e74beeb405210e34aee5258b31d1e586dcb99bb4d63fd81fe",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-rankings.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-rankings.csv.gz",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/top-100k-rankings.parquet",
+        "hf_csv_url": null,
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12"
+      },
+      "notebooks": [],
+      "duckdb_oneliner": "duckdb -c \"SELECT global_rank, domain, primary_country, crux_rank, tranco_rank, ROUND(pagerank,2) AS pr FROM read_parquet('https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/top-100k-rankings.parquet') ORDER BY global_rank ASC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "global_rank",
+          "type": "int32"
+        },
+        {
+          "name": "domain",
+          "type": "string"
+        },
+        {
+          "name": "tld",
+          "type": "string"
+        },
+        {
+          "name": "primary_country",
+          "type": "string"
+        },
+        {
+          "name": "crux_rank",
+          "type": "int32"
+        },
+        {
+          "name": "cf_radar_rank",
+          "type": "int32"
+        },
+        {
+          "name": "tranco_rank",
+          "type": "int32"
+        },
+        {
+          "name": "majestic_rank",
+          "type": "int32"
+        },
+        {
+          "name": "umbrella_rank",
+          "type": "int32"
+        },
+        {
+          "name": "opr_rank",
+          "type": "int32"
+        },
+        {
+          "name": "hostio_rank",
+          "type": "int32"
+        },
+        {
+          "name": "cc_hc_rank",
+          "type": "int32"
+        },
+        {
+          "name": "ref_subnets",
+          "type": "int32"
+        },
+        {
+          "name": "ref_ips",
+          "type": "int32"
+        },
+        {
+          "name": "subdomain_count",
+          "type": "int32"
+        },
+        {
+          "name": "pagerank",
+          "type": "double"
+        },
+        {
+          "name": "composite_score",
+          "type": "double"
+        },
+        {
+          "name": "rank_delta",
+          "type": "int32"
+        },
+        {
+          "name": "updated_at",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "id": "top-100k-tech-stack",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "web-stack-and-commerce",
+      "title": "Top 100,000 Global Websites Tech Stack, CDN & TLS Snapshot",
+      "description": "Detected technology stacks, CDN/hosting/CMS providers, HTTP protocol, IPv6, DMARC, and TLS issuers across Top 100,000 ranked domains.",
+      "rows": 100000,
+      "columns_count": 26,
+      "parquet_bytes": 1446615,
+      "parquet_sha256": "423f746acad7a0f860d8d5664f61686232647f79705ec5ba47cc4e38c52eb841",
+      "csv_sha256": "6f3c2360728e5f9cb79a4098560570cd4df156bf946d7293e0f83150f2477fc9",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-tech-stack.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-tech-stack.csv.gz",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/top-100k-tech-stack.parquet",
+        "hf_csv_url": null,
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12"
+      },
+      "notebooks": [],
+      "duckdb_oneliner": "duckdb -c \"SELECT cdn_provider, COUNT(*) AS sites FROM read_parquet('https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/top-100k-tech-stack.parquet') WHERE cdn_provider IS NOT NULL AND cdn_provider<>'' GROUP BY 1 ORDER BY 2 DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "global_rank",
+          "type": "int32"
+        },
+        {
+          "name": "domain",
+          "type": "string"
+        },
+        {
+          "name": "primary_country",
+          "type": "string"
+        },
+        {
+          "name": "http_status",
+          "type": "int16"
+        },
+        {
+          "name": "http_protocol",
+          "type": "string"
+        },
+        {
+          "name": "cdn_provider",
+          "type": "string"
+        },
+        {
+          "name": "hosting_provider",
+          "type": "string"
+        },
+        {
+          "name": "dns_provider",
+          "type": "string"
+        },
+        {
+          "name": "email_provider",
+          "type": "string"
+        },
+        {
+          "name": "server_header",
+          "type": "string"
+        },
+        {
+          "name": "security_grade",
+          "type": "string"
+        },
+        {
+          "name": "asn",
+          "type": "int32"
+        },
+        {
+          "name": "asn_org",
+          "type": "string"
+        },
+        {
+          "name": "ip_country",
+          "type": "string"
+        },
+        {
+          "name": "has_ipv6",
+          "type": "bool"
+        },
+        {
+          "name": "has_dnssec",
+          "type": "bool"
+        },
+        {
+          "name": "has_spf",
+          "type": "bool"
+        },
+        {
+          "name": "has_dmarc",
+          "type": "bool"
+        },
+        {
+          "name": "has_caa",
+          "type": "bool"
+        },
+        {
+          "name": "has_llms_txt",
+          "type": "bool"
+        },
+        {
+          "name": "has_ads_txt",
+          "type": "bool"
+        },
+        {
+          "name": "ttfb_ms",
+          "type": "int32"
+        },
+        {
+          "name": "page_bytes",
+          "type": "int32"
+        },
+        {
+          "name": "tech_stack",
+          "type": "string"
+        },
+        {
+          "name": "ad_networks",
+          "type": "string"
+        },
+        {
+          "name": "checked_at",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "id": "web-centralization-cloud-asn-6m-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "infra-and-security",
+      "title": "Web Centralization, Cloud/ASN Concentration & Hosting Sovereignty (3.78M Sites)",
+      "description": "Top 30 hosting/cloud/CDN providers & Top 30 ASNs across 5 rank tiers, CR1..CR25 & HHI concentration ratios, and cross-border hosting sovereignty across 30 countries.",
+      "rows": 345,
+      "columns_count": 23,
+      "parquet_bytes": 13199,
+      "parquet_sha256": "836487aa1ed824edc25bdc1d67021ac16cd277bbaa9e3c5ae23fb8cab25e7ef6",
+      "csv_sha256": "506f0c66cc21a64b12b4c5f13756c37407bb7b505a1cdd14f4d66d25ca616ab0",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-centralization-cloud-asn-6m-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-centralization-cloud-asn-6m-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/web-centralization-cloud-asn-6m-2026-12.parquet",
+        "hf_csv_url": null,
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12"
+      },
+      "notebooks": [
+        {
+          "id": "03",
+          "title": "Web CVE OS-Backport Noise & Hosting ASN Security Posture (500 ASNs)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/web-cve-hosting-asn-security-posture",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/03_web_cve_hosting_asn_security_posture.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT rank_tier, total_sites, cr1_pct, cr3_pct, hhi_index FROM read_parquet('https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/web-centralization-cloud-asn-6m-2026-12.parquet') WHERE record_type='asn_concentration' ORDER BY total_sites ASC;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "string"
+        },
+        {
+          "name": "measured_at",
+          "type": "string"
+        },
+        {
+          "name": "record_type",
+          "type": "string"
+        },
+        {
+          "name": "rank_tier",
+          "type": "string"
+        },
+        {
+          "name": "slug",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "total_sites",
+          "type": "int32"
+        },
+        {
+          "name": "matched_or_distinct",
+          "type": "int32"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "top_10k_vs_all_ratio",
+          "type": "double"
+        },
+        {
+          "name": "top_1k_vs_all_ratio",
+          "type": "double"
+        },
+        {
+          "name": "cr1_pct",
+          "type": "double"
+        },
+        {
+          "name": "cr3_pct",
+          "type": "double"
+        },
+        {
+          "name": "cr5_pct",
+          "type": "double"
+        },
+        {
+          "name": "cr10_pct",
+          "type": "double"
+        },
+        {
+          "name": "cr25_pct",
+          "type": "double"
+        },
+        {
+          "name": "hhi_index",
+          "type": "double"
+        },
+        {
+          "name": "raw_domestic_ip_pct",
+          "type": "double"
+        },
+        {
+          "name": "raw_us_ip_pct",
+          "type": "double"
+        },
+        {
+          "name": "cloudflare_asn13335_pct",
+          "type": "double"
+        },
+        {
+          "name": "ex_cloudflare_sites",
+          "type": "int32"
+        },
+        {
+          "name": "ex_cf_domestic_ip_pct",
+          "type": "double"
+        },
+        {
+          "name": "ex_cf_us_ip_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "id": "web-cve-exposure-aggregate-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "infra-and-security",
+      "title": "Aggregate Passive Web CVE Exposure & OS-Backport Noise Telemetry (6.61M Sites)",
+      "description": "1,491 aggregate web CVE exposure rows separating High-Confidence app/CMS/JS CVEs from OS-backport Advisories with CISA KEV, CVSS, and EPSS (strictly aggregate — zero domain target lists).",
+      "rows": 1491,
+      "columns_count": 23,
+      "parquet_bytes": 132779,
+      "parquet_sha256": "fbe00781a1044e27a7b4978e3b4baef5b3a82a830769171025707ca5c98b6c1a",
+      "csv_sha256": "5e5ac73cd83093a2444ff097cf8f2b9cfd661c85c2514d538e0bedf0eca17ca7",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/web-cve-exposure-telemetry",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/web-cve-exposure-telemetry/resolve/main/data/web-cve-exposure-aggregate-2026-12.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/web-cve-exposure-telemetry/resolve/main/exports/web-cve-exposure-aggregate-2026-12.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/web-cve-exposure-telemetry"
+      },
+      "notebooks": [
+        {
+          "id": "03",
+          "title": "Web CVE OS-Backport Noise & Hosting ASN Security Posture (500 ASNs)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/web-cve-hosting-asn-security-posture",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/03_web_cve_hosting_asn_security_posture.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT cve_id, tech_slug, confidence_tier, affected_sites, is_kev, epss_score FROM read_parquet('https://huggingface.co/datasets/sumlator/web-cve-exposure-telemetry/resolve/main/data/web-cve-exposure-aggregate-2026-12.parquet') WHERE confidence_tier='high' AND is_kev ORDER BY affected_sites DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "snapshot_date",
+          "type": "string"
+        },
+        {
+          "name": "cve_id",
+          "type": "string"
+        },
+        {
+          "name": "tech_slug",
+          "type": "string"
+        },
+        {
+          "name": "confidence_tier",
+          "type": "string"
+        },
+        {
+          "name": "affected_sites",
+          "type": "int32"
+        },
+        {
+          "name": "top_rank_count",
+          "type": "int32"
+        },
+        {
+          "name": "share_of_versioned_pct",
+          "type": "double"
+        },
+        {
+          "name": "is_kev",
+          "type": "bool"
+        },
+        {
+          "name": "kev_date_added",
+          "type": "string"
+        },
+        {
+          "name": "cvss_score",
+          "type": "double"
+        },
+        {
+          "name": "cvss_severity",
+          "type": "string"
+        },
+        {
+          "name": "epss_score",
+          "type": "double"
+        },
+        {
+          "name": "epss_percentile",
+          "type": "double"
+        },
+        {
+          "name": "is_web_reachable",
+          "type": "bool"
+        },
+        {
+          "name": "ssvc_exploitation",
+          "type": "string"
+        },
+        {
+          "name": "ssvc_automatable",
+          "type": "string"
+        },
+        {
+          "name": "cwe_ids",
+          "type": "string"
+        },
+        {
+          "name": "published_at",
+          "type": "string"
+        },
+        {
+          "name": "rule_count",
+          "type": "int32"
+        },
+        {
+          "name": "top_versions_json",
+          "type": "string"
+        },
+        {
+          "name": "top_countries_json",
+          "type": "string"
+        },
+        {
+          "name": "top_asns_json",
+          "type": "string"
+        },
+        {
+          "name": "title",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "id": "web-tech-cooccurrence-gravity-4m-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "web-stack-and-commerce",
+      "title": "Web Tech Stack Co-Occurrence Gravity Matrix (Top 500 Pairs, 4.26M Sites)",
+      "description": "Top 500 cross-layer technology co-occurrence pairs across 117 technologies & 10 layers with conditional probabilities, Lift, PMI (bits), gravity asymmetry, and security defaults.",
+      "rows": 500,
+      "columns_count": 29,
+      "parquet_bytes": 43745,
+      "parquet_sha256": "5fa23dcde9a9411c26e9dfc3b219e0881e69ee9fa1de42c689a0c91f11a0f453",
+      "csv_sha256": "83cfcf0dd551d2475cb9c1eedbf722c244a35bf6974a7bb69ddd6cb63738a9dd",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-cooccurrence-gravity-4m-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-cooccurrence-gravity-4m-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/web-tech-stack-cooccurrence-4m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/web-tech-stack-cooccurrence-4m/resolve/main/data/web-tech-cooccurrence-gravity-4m-2026-12.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/web-tech-stack-cooccurrence-4m/resolve/main/exports/web-tech-cooccurrence-gravity-4m-2026-12.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/web-tech-stack-cooccurrence-4m"
+      },
+      "notebooks": [],
+      "duckdb_oneliner": "duckdb -c \"SELECT tech_a_name, tech_b_name, cooccurrence_sites, lift, hsts_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/web-tech-stack-cooccurrence-4m/resolve/main/data/web-tech-cooccurrence-gravity-4m-2026-12.parquet') WHERE signal_class='organic_stack_pairing' ORDER BY lift DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "pair_rank",
+          "type": "int32"
+        },
+        {
+          "name": "tech_a_slug",
+          "type": "string"
+        },
+        {
+          "name": "tech_a_name",
+          "type": "string"
+        },
+        {
+          "name": "tech_a_layer",
+          "type": "string"
+        },
+        {
+          "name": "tech_b_slug",
+          "type": "string"
+        },
+        {
+          "name": "tech_b_name",
+          "type": "string"
+        },
+        {
+          "name": "tech_b_layer",
+          "type": "string"
+        },
+        {
+          "name": "layer_pair",
+          "type": "string"
+        },
+        {
+          "name": "cooccurrence_sites",
+          "type": "int64"
+        },
+        {
+          "name": "tech_a_sites",
+          "type": "int64"
+        },
+        {
+          "name": "tech_b_sites",
+          "type": "int64"
+        },
+        {
+          "name": "cooccurrence_share_pct",
+          "type": "double"
+        },
+        {
+          "name": "p_b_given_a_pct",
+          "type": "double"
+        },
+        {
+          "name": "p_a_given_b_pct",
+          "type": "double"
+        },
+        {
+          "name": "jaccard_pct",
+          "type": "double"
+        },
+        {
+          "name": "lift",
+          "type": "double"
+        },
+        {
+          "name": "pmi_bits",
+          "type": "double"
+        },
+        {
+          "name": "gravity_direction",
+          "type": "string"
+        },
+        {
+          "name": "gravity_asymmetry_ratio",
+          "type": "double"
+        },
+        {
+          "name": "top_10k_sites",
+          "type": "int32"
+        },
+        {
+          "name": "top_100k_sites",
+          "type": "int32"
+        },
+        {
+          "name": "top_1m_sites",
+          "type": "int32"
+        },
+        {
+          "name": "elite_density_10k_pct",
+          "type": "double"
+        },
+        {
+          "name": "median_global_rank",
+          "type": "int32"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "security_grade_a_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "signal_class",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "id": "web-tech-stack-and-security-posture-6m-2026-12",
+      "release": "2026-12",
+      "wave": "Snapshot 2026-12",
+      "pillar": "infra-and-security",
+      "title": "Web Tech Stack Market Share & HTTP Security Posture (6.62M Sites)",
+      "description": "HTTP security header posture (Grades A+..F, HSTS, CSP, TLS validity) across 57 major CMS/frameworks/CDNs plus Top 300 technology market share.",
+      "rows": 358,
+      "columns_count": 27,
+      "parquet_bytes": 23848,
+      "parquet_sha256": "03b8db690437fce97a8f5e98260a895b7e5a481ca00567247dc8d8a7dc531bcd",
+      "csv_sha256": "8876270f376ab85536178ac1413b6564814c3559f60f2077d08b925907726591",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889302",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.csv",
+        "github_json_url": null,
+        "hf_repo": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/web-tech-stack-and-security-posture-6m-2026-12.parquet",
+        "hf_csv_url": null,
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/sumlator-open-web-datasets-2026-12"
+      },
+      "notebooks": [],
+      "duckdb_oneliner": "duckdb -c \"SELECT tech_name, category, graded_sites, grade_a_or_aplus_pct, hsts_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/sumlator-open-web-datasets/resolve/main/data/web-tech-stack-and-security-posture-6m-2026-12.parquet') WHERE record_type='stack_security_posture' AND graded_sites>=10000 ORDER BY grade_a_or_aplus_pct DESC LIMIT 10;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "string"
+        },
+        {
+          "name": "measured_at",
+          "type": "string"
+        },
+        {
+          "name": "record_type",
+          "type": "string"
+        },
+        {
+          "name": "tech_slug",
+          "type": "string"
+        },
+        {
+          "name": "tech_name",
+          "type": "string"
+        },
+        {
+          "name": "category",
+          "type": "string"
+        },
+        {
+          "name": "corpus_total",
+          "type": "int32"
+        },
+        {
+          "name": "sites_count",
+          "type": "int32"
+        },
+        {
+          "name": "corpus_share_pct",
+          "type": "double"
+        },
+        {
+          "name": "graded_sites",
+          "type": "int32"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_plus_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_b_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_c_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_d_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_f_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_count",
+          "type": "int32"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_count",
+          "type": "int32"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "tls_valid_count",
+          "type": "int32"
+        },
+        {
+          "name": "tls_valid_pct",
+          "type": "double"
+        },
+        {
+          "name": "top_10k_sites",
+          "type": "int32"
+        },
+        {
+          "name": "top_100k_sites",
+          "type": "int32"
+        },
+        {
+          "name": "top_1m_sites",
+          "type": "int32"
+        },
+        {
+          "name": "median_page_bytes",
+          "type": "int32"
+        }
+      ]
+    }
+  ]
+}

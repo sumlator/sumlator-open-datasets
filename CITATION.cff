@@ -13,8 +13,8 @@ authors:
     website: "https://sumlator.com"
 abstract: >-
   Open CC BY 4.0 archive of 36 ZSTD-compressed Apache Parquet, CWE-1236
-  formula-safe CSV, and JSON datasets (with SHA-256 digests, 16 standalone
-  monochrome SVG charts, and 10 executable Google Colab & Kaggle DuckDB
+  formula-safe CSV, and JSON datasets (with machine-readable 2027-01/CATALOG.json & DATA_DICTIONARY.md, SHA-256 digests, 16 standalone
+  monochrome SVG charts, 11 executable Google Colab & Kaggle DuckDB
   notebooks) published by Sumlator (sumlator.com) — an Open Web Intelligence
   platform uniting 4 core pillars: (1) Multi-Source Website Rankings across
   19.5M+ domains, 9 independent sources (Chrome CrUX, Cloudflare Radar, Tranco,
