@@ -1,0 +1,497 @@
+period,record_type,cohort_key,tool_slug,tool_name,tool_category,sites,share_pct,tier_vs_all_skew_x,grade_a_or_aplus_pct,csp_pct
+2027-01,rank_tier,top_1k,google-tag-manager,Google Tag Manager,tag-manager,277,32.55,1.17,37.5,43.75
+2027-01,rank_tier,top_1k,google-analytics,Google Analytics,commercial,145,17.039,0.75,12.5,12.5
+2027-01,rank_tier,top_1k,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,25,2.938,0.22,0.0,0.0
+2027-01,rank_tier,top_1k,microsoft-clarity,Microsoft Clarity,session-replay,11,1.293,0.95,0.0,0.0
+2027-01,rank_tier,top_1k,matomo,Matomo,privacy-first,1,0.118,0.08,0.0,0.0
+2027-01,rank_tier,top_1k,hotjar,Hotjar,session-replay,8,0.94,2.18,0.0,0.0
+2027-01,rank_tier,top_1k,adobe-analytics,Adobe Analytics,enterprise,18,2.115,7.41,0.0,0.0
+2027-01,rank_tier,top_1k,posthog,PostHog,product-analytics,4,0.47,3.95,0.0,0.0
+2027-01,rank_tier,top_1k,segment,Segment,cdp,4,0.47,27.64,0.0,0.0
+2027-01,rank_tier,top_1k,heap,Heap,product-analytics,1,0.118,17.24,0.0,0.0
+2027-01,rank_tier,top_10k,google-tag-manager,Google Tag Manager,tag-manager,2813,31.494,1.14,36.02,36.62
+2027-01,rank_tier,top_10k,google-analytics,Google Analytics,commercial,1240,13.883,0.61,29.95,26.2
+2027-01,rank_tier,top_10k,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,384,4.299,0.32,20.0,24.44
+2027-01,rank_tier,top_10k,microsoft-clarity,Microsoft Clarity,session-replay,144,1.612,1.18,39.13,47.83
+2027-01,rank_tier,top_10k,matomo,Matomo,privacy-first,134,1.5,1.0,21.74,39.13
+2027-01,rank_tier,top_10k,yandex-metrica,Yandex Metrica,commercial,63,0.705,0.57,25.0,33.33
+2027-01,rank_tier,top_10k,umami,Umami,privacy-first,15,0.168,0.27,50.0,50.0
+2027-01,rank_tier,top_10k,hotjar,Hotjar,session-replay,85,0.952,2.21,50.0,62.5
+2027-01,rank_tier,top_10k,adobe-analytics,Adobe Analytics,enterprise,262,2.933,10.28,58.57,61.43
+2027-01,rank_tier,top_10k,posthog,PostHog,product-analytics,39,0.437,3.67,0.0,0.0
+2027-01,rank_tier,top_10k,plausible,Plausible,privacy-first,25,0.28,1.2,50.0,0.0
+2027-01,rank_tier,top_10k,fathom-analytics,Fathom Analytics,privacy-first,3,0.034,0.33,0.0,0.0
+2027-01,rank_tier,top_10k,mixpanel,Mixpanel,product-analytics,10,0.112,5.3,100.0,100.0
+2027-01,rank_tier,top_10k,segment,Segment,cdp,27,0.302,17.76,0.0,0.0
+2027-01,rank_tier,top_10k,amplitude,Amplitude,product-analytics,3,0.034,4.1,0.0,0.0
+2027-01,rank_tier,top_10k,heap,Heap,product-analytics,5,0.056,8.18,0.0,0.0
+2027-01,rank_tier,top_100k,google-tag-manager,Google Tag Manager,tag-manager,34480,38.062,1.37,32.25,33.04
+2027-01,rank_tier,top_100k,google-analytics,Google Analytics,commercial,17479,19.295,0.85,25.65,25.73
+2027-01,rank_tier,top_100k,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,3863,4.264,0.32,20.56,19.75
+2027-01,rank_tier,top_100k,microsoft-clarity,Microsoft Clarity,session-replay,1706,1.883,1.38,44.94,49.52
+2027-01,rank_tier,top_100k,matomo,Matomo,privacy-first,1693,1.869,1.25,35.65,32.14
+2027-01,rank_tier,top_100k,yandex-metrica,Yandex Metrica,commercial,824,0.91,0.73,14.2,21.66
+2027-01,rank_tier,top_100k,umami,Umami,privacy-first,215,0.237,0.39,31.25,27.6
+2027-01,rank_tier,top_100k,hotjar,Hotjar,session-replay,373,0.412,0.95,44.54,49.34
+2027-01,rank_tier,top_100k,adobe-analytics,Adobe Analytics,enterprise,1584,1.749,6.13,49.93,50.07
+2027-01,rank_tier,top_100k,posthog,PostHog,product-analytics,144,0.159,1.34,52.44,46.34
+2027-01,rank_tier,top_100k,plausible,Plausible,privacy-first,442,0.488,2.09,34.34,29.04
+2027-01,rank_tier,top_100k,fathom-analytics,Fathom Analytics,privacy-first,149,0.164,1.58,41.61,37.96
+2027-01,rank_tier,top_100k,mixpanel,Mixpanel,product-analytics,30,0.033,1.56,53.33,46.67
+2027-01,rank_tier,top_100k,segment,Segment,cdp,46,0.051,3.0,16.67,0.0
+2027-01,rank_tier,top_100k,amplitude,Amplitude,product-analytics,23,0.025,3.02,35.29,29.41
+2027-01,rank_tier,top_100k,heap,Heap,product-analytics,8,0.009,1.31,50.0,0.0
+2027-01,rank_tier,top_100k,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,7,0.008,0.14,40.0,20.0
+2027-01,rank_tier,top_1m,google-tag-manager,Google Tag Manager,tag-manager,293655,33.895,1.22,26.02,26.36
+2027-01,rank_tier,top_1m,google-analytics,Google Analytics,commercial,201184,23.222,1.02,20.91,22.16
+2027-01,rank_tier,top_1m,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,85073,9.82,0.73,10.08,9.82
+2027-01,rank_tier,top_1m,microsoft-clarity,Microsoft Clarity,session-replay,15443,1.783,1.3,45.64,48.43
+2027-01,rank_tier,top_1m,matomo,Matomo,privacy-first,12371,1.428,0.95,31.05,24.07
+2027-01,rank_tier,top_1m,yandex-metrica,Yandex Metrica,commercial,8517,0.983,0.79,11.54,15.43
+2027-01,rank_tier,top_1m,umami,Umami,privacy-first,4469,0.516,0.84,18.52,14.58
+2027-01,rank_tier,top_1m,hotjar,Hotjar,session-replay,2509,0.29,0.67,33.63,40.85
+2027-01,rank_tier,top_1m,adobe-analytics,Adobe Analytics,enterprise,5590,0.645,2.26,47.5,44.22
+2027-01,rank_tier,top_1m,posthog,PostHog,product-analytics,976,0.113,0.95,44.47,35.27
+2027-01,rank_tier,top_1m,plausible,Plausible,privacy-first,3095,0.357,1.53,29.09,24.79
+2027-01,rank_tier,top_1m,fathom-analytics,Fathom Analytics,privacy-first,1307,0.151,1.45,30.45,24.88
+2027-01,rank_tier,top_1m,mixpanel,Mixpanel,product-analytics,151,0.017,0.8,61.48,57.04
+2027-01,rank_tier,top_1m,segment,Segment,cdp,110,0.013,0.76,25.71,28.57
+2027-01,rank_tier,top_1m,amplitude,Amplitude,product-analytics,121,0.014,1.69,26.96,27.83
+2027-01,rank_tier,top_1m,heap,Heap,product-analytics,27,0.003,0.44,28.57,28.57
+2027-01,rank_tier,top_1m,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,148,0.017,0.3,40.41,34.25
+2027-01,rank_tier,all,google-tag-manager,Google Tag Manager,tag-manager,1790617,27.729,1.0,19.6,20.34
+2027-01,rank_tier,all,google-analytics,Google Analytics,commercial,1469132,22.75,1.0,15.92,17.45
+2027-01,rank_tier,all,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,869461,13.464,1.0,11.17,10.61
+2027-01,rank_tier,all,microsoft-clarity,Microsoft Clarity,session-replay,88274,1.367,1.0,38.32,39.05
+2027-01,rank_tier,all,matomo,Matomo,privacy-first,96573,1.495,1.0,24.14,16.98
+2027-01,rank_tier,all,yandex-metrica,Yandex Metrica,commercial,80161,1.241,1.0,8.69,12.02
+2027-01,rank_tier,all,umami,Umami,privacy-first,39546,0.612,1.0,14.46,11.73
+2027-01,rank_tier,all,hotjar,Hotjar,session-replay,27862,0.431,1.0,28.31,27.62
+2027-01,rank_tier,all,adobe-analytics,Adobe Analytics,enterprise,18428,0.285,1.0,29.72,29.34
+2027-01,rank_tier,all,posthog,PostHog,product-analytics,7685,0.119,1.0,36.84,28.19
+2027-01,rank_tier,all,plausible,Plausible,privacy-first,15050,0.233,1.0,24.87,25.72
+2027-01,rank_tier,all,fathom-analytics,Fathom Analytics,privacy-first,6716,0.104,1.0,25.08,19.39
+2027-01,rank_tier,all,mixpanel,Mixpanel,product-analytics,1365,0.021,0.99,52.34,49.3
+2027-01,rank_tier,all,segment,Segment,cdp,1098,0.017,1.0,35.16,28.45
+2027-01,rank_tier,all,amplitude,Amplitude,product-analytics,535,0.008,0.97,24.39,48.39
+2027-01,rank_tier,all,heap,Heap,product-analytics,442,0.007,1.02,40.37,38.3
+2027-01,rank_tier,all,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,3610,0.056,1.0,30.93,23.61
+2027-01,country,US,google-tag-manager,Google Tag Manager,tag-manager,150182,48.7,,30.08,30.86
+2027-01,country,US,google-analytics,Google Analytics,commercial,108171,35.07,,25.53,26.45
+2027-01,country,US,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,26357,8.55,,25.0,24.13
+2027-01,country,US,microsoft-clarity,Microsoft Clarity,session-replay,11577,3.75,,58.54,60.75
+2027-01,country,US,matomo,Matomo,privacy-first,2070,0.67,,26.24,22.55
+2027-01,country,US,yandex-metrica,Yandex Metrica,commercial,668,0.22,,11.47,11.47
+2027-01,country,US,umami,Umami,privacy-first,1652,0.54,,19.12,15.29
+2027-01,country,US,hotjar,Hotjar,session-replay,2253,0.73,,42.2,43.9
+2027-01,country,US,adobe-analytics,Adobe Analytics,enterprise,2126,0.69,,36.23,45.08
+2027-01,country,US,posthog,PostHog,product-analytics,857,0.28,,42.84,33.58
+2027-01,country,US,plausible,Plausible,privacy-first,1152,0.37,,31.7,31.43
+2027-01,country,US,fathom-analytics,Fathom Analytics,privacy-first,610,0.2,,30.05,23.04
+2027-01,country,US,mixpanel,Mixpanel,product-analytics,263,0.09,,77.87,75.89
+2027-01,country,US,segment,Segment,cdp,142,0.05,,32.73,28.18
+2027-01,country,US,amplitude,Amplitude,product-analytics,55,0.02,,38.46,38.46
+2027-01,country,US,heap,Heap,product-analytics,40,0.01,,44.44,36.11
+2027-01,country,US,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,225,0.07,,22.77,19.2
+2027-01,country,JP,google-tag-manager,Google Tag Manager,tag-manager,110800,54.71,,10.34,10.19
+2027-01,country,JP,google-analytics,Google Analytics,commercial,80227,39.61,,9.0,9.55
+2027-01,country,JP,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,5172,2.55,,16.39,12.5
+2027-01,country,JP,microsoft-clarity,Microsoft Clarity,session-replay,4948,2.44,,23.7,22.12
+2027-01,country,JP,matomo,Matomo,privacy-first,554,0.27,,8.91,7.82
+2027-01,country,JP,yandex-metrica,Yandex Metrica,commercial,55,0.03,,7.27,5.45
+2027-01,country,JP,umami,Umami,privacy-first,105,0.05,,21.36,16.5
+2027-01,country,JP,hotjar,Hotjar,session-replay,192,0.09,,11.98,13.02
+2027-01,country,JP,adobe-analytics,Adobe Analytics,enterprise,336,0.17,,33.75,22.81
+2027-01,country,JP,posthog,PostHog,product-analytics,39,0.02,,42.11,31.58
+2027-01,country,JP,plausible,Plausible,privacy-first,36,0.02,,30.56,33.33
+2027-01,country,JP,fathom-analytics,Fathom Analytics,privacy-first,18,0.01,,16.67,11.11
+2027-01,country,JP,mixpanel,Mixpanel,product-analytics,11,0.01,,20.0,30.0
+2027-01,country,JP,segment,Segment,cdp,5,0.0,,40.0,60.0
+2027-01,country,JP,amplitude,Amplitude,product-analytics,6,0.0,,16.67,16.67
+2027-01,country,JP,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,30,0.01,,40.0,23.33
+2027-01,country,GB,google-tag-manager,Google Tag Manager,tag-manager,65684,48.48,,27.78,26.04
+2027-01,country,GB,google-analytics,Google Analytics,commercial,46393,34.24,,21.92,21.79
+2027-01,country,GB,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,12450,9.19,,23.37,20.56
+2027-01,country,GB,microsoft-clarity,Microsoft Clarity,session-replay,4646,3.43,,50.3,49.91
+2027-01,country,GB,matomo,Matomo,privacy-first,1399,1.03,,34.89,27.36
+2027-01,country,GB,yandex-metrica,Yandex Metrica,commercial,222,0.16,,15.45,11.36
+2027-01,country,GB,umami,Umami,privacy-first,599,0.44,,27.85,26.01
+2027-01,country,GB,hotjar,Hotjar,session-replay,1798,1.33,,36.93,34.64
+2027-01,country,GB,adobe-analytics,Adobe Analytics,enterprise,431,0.32,,53.38,42.51
+2027-01,country,GB,posthog,PostHog,product-analytics,315,0.23,,44.9,39.81
+2027-01,country,GB,plausible,Plausible,privacy-first,797,0.59,,27.83,22.92
+2027-01,country,GB,fathom-analytics,Fathom Analytics,privacy-first,540,0.4,,31.67,24.26
+2027-01,country,GB,mixpanel,Mixpanel,product-analytics,43,0.03,,51.16,53.49
+2027-01,country,GB,segment,Segment,cdp,23,0.02,,66.67,47.62
+2027-01,country,GB,amplitude,Amplitude,product-analytics,12,0.01,,25.0,25.0
+2027-01,country,GB,heap,Heap,product-analytics,13,0.01,,45.45,45.45
+2027-01,country,GB,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,129,0.1,,37.98,27.13
+2027-01,country,IN,google-tag-manager,Google Tag Manager,tag-manager,48235,42.3,,23.46,33.26
+2027-01,country,IN,google-analytics,Google Analytics,commercial,41211,36.14,,21.35,32.19
+2027-01,country,IN,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,16674,14.62,,16.37,16.31
+2027-01,country,IN,microsoft-clarity,Microsoft Clarity,session-replay,5020,4.4,,43.72,50.24
+2027-01,country,IN,matomo,Matomo,privacy-first,513,0.45,,30.92,20.94
+2027-01,country,IN,yandex-metrica,Yandex Metrica,commercial,392,0.34,,13.02,12.5
+2027-01,country,IN,umami,Umami,privacy-first,470,0.41,,26.5,21.58
+2027-01,country,IN,hotjar,Hotjar,session-replay,486,0.43,,32.29,33.33
+2027-01,country,IN,adobe-analytics,Adobe Analytics,enterprise,229,0.2,,59.82,57.99
+2027-01,country,IN,posthog,PostHog,product-analytics,280,0.25,,42.55,31.64
+2027-01,country,IN,plausible,Plausible,privacy-first,230,0.2,,22.61,22.61
+2027-01,country,IN,fathom-analytics,Fathom Analytics,privacy-first,77,0.07,,27.27,19.48
+2027-01,country,IN,mixpanel,Mixpanel,product-analytics,40,0.04,,27.5,27.5
+2027-01,country,IN,segment,Segment,cdp,28,0.02,,50.0,34.62
+2027-01,country,IN,amplitude,Amplitude,product-analytics,23,0.02,,77.27,81.82
+2027-01,country,IN,heap,Heap,product-analytics,8,0.01,,25.0,25.0
+2027-01,country,IN,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,114,0.1,,38.94,31.86
+2027-01,country,FR,google-tag-manager,Google Tag Manager,tag-manager,50120,46.08,,22.13,19.02
+2027-01,country,FR,google-analytics,Google Analytics,commercial,37365,34.35,,17.76,15.4
+2027-01,country,FR,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,7164,6.59,,23.82,17.72
+2027-01,country,FR,microsoft-clarity,Microsoft Clarity,session-replay,1725,1.59,,50.78,47.24
+2027-01,country,FR,matomo,Matomo,privacy-first,9133,8.4,,31.29,17.67
+2027-01,country,FR,yandex-metrica,Yandex Metrica,commercial,134,0.12,,12.78,11.28
+2027-01,country,FR,umami,Umami,privacy-first,1287,1.18,,19.13,15.47
+2027-01,country,FR,hotjar,Hotjar,session-replay,637,0.59,,31.17,28.96
+2027-01,country,FR,adobe-analytics,Adobe Analytics,enterprise,185,0.17,,53.04,39.78
+2027-01,country,FR,posthog,PostHog,product-analytics,224,0.21,,42.41,27.23
+2027-01,country,FR,plausible,Plausible,privacy-first,588,0.54,,28.16,20.14
+2027-01,country,FR,fathom-analytics,Fathom Analytics,privacy-first,129,0.12,,34.88,33.33
+2027-01,country,FR,mixpanel,Mixpanel,product-analytics,14,0.01,,57.14,57.14
+2027-01,country,FR,segment,Segment,cdp,12,0.01,,41.67,25.0
+2027-01,country,FR,amplitude,Amplitude,product-analytics,8,0.01,,50.0,25.0
+2027-01,country,FR,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,49,0.05,,34.69,26.53
+2027-01,country,DE,google-tag-manager,Google Tag Manager,tag-manager,44157,43.59,,24.78,18.68
+2027-01,country,DE,google-analytics,Google Analytics,commercial,31292,30.89,,19.66,14.26
+2027-01,country,DE,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,5585,5.51,,22.72,16.32
+2027-01,country,DE,microsoft-clarity,Microsoft Clarity,session-replay,2108,2.08,,54.7,51.6
+2027-01,country,DE,matomo,Matomo,privacy-first,13996,13.82,,26.29,16.62
+2027-01,country,DE,yandex-metrica,Yandex Metrica,commercial,357,0.35,,11.58,13.28
+2027-01,country,DE,umami,Umami,privacy-first,1679,1.66,,17.21,11.44
+2027-01,country,DE,hotjar,Hotjar,session-replay,654,0.65,,40.71,36.56
+2027-01,country,DE,adobe-analytics,Adobe Analytics,enterprise,334,0.33,,46.3,38.89
+2027-01,country,DE,posthog,PostHog,product-analytics,229,0.23,,35.81,31.0
+2027-01,country,DE,plausible,Plausible,privacy-first,582,0.57,,31.61,26.08
+2027-01,country,DE,fathom-analytics,Fathom Analytics,privacy-first,244,0.24,,30.74,24.18
+2027-01,country,DE,mixpanel,Mixpanel,product-analytics,12,0.01,,50.0,58.33
+2027-01,country,DE,segment,Segment,cdp,11,0.01,,45.45,45.45
+2027-01,country,DE,amplitude,Amplitude,product-analytics,8,0.01,,25.0,25.0
+2027-01,country,DE,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,51,0.05,,41.18,39.22
+2027-01,country,BR,google-tag-manager,Google Tag Manager,tag-manager,31836,45.11,,19.77,28.74
+2027-01,country,BR,google-analytics,Google Analytics,commercial,24191,34.28,,16.92,27.14
+2027-01,country,BR,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,10616,15.04,,18.09,20.26
+2027-01,country,BR,microsoft-clarity,Microsoft Clarity,session-replay,2027,2.87,,32.44,37.93
+2027-01,country,BR,matomo,Matomo,privacy-first,494,0.7,,26.58,15.75
+2027-01,country,BR,yandex-metrica,Yandex Metrica,commercial,151,0.21,,12.67,12.67
+2027-01,country,BR,umami,Umami,privacy-first,248,0.35,,29.03,29.03
+2027-01,country,BR,hotjar,Hotjar,session-replay,510,0.72,,23.27,30.57
+2027-01,country,BR,adobe-analytics,Adobe Analytics,enterprise,114,0.16,,52.21,39.82
+2027-01,country,BR,posthog,PostHog,product-analytics,112,0.16,,36.61,30.36
+2027-01,country,BR,plausible,Plausible,privacy-first,73,0.1,,35.21,25.35
+2027-01,country,BR,fathom-analytics,Fathom Analytics,privacy-first,16,0.02,,25.0,12.5
+2027-01,country,BR,mixpanel,Mixpanel,product-analytics,16,0.02,,37.5,25.0
+2027-01,country,BR,segment,Segment,cdp,10,0.01,,30.0,30.0
+2027-01,country,BR,amplitude,Amplitude,product-analytics,46,0.07,,2.17,86.96
+2027-01,country,BR,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,115,0.16,,57.39,55.65
+2027-01,country,ID,google-tag-manager,Google Tag Manager,tag-manager,23410,34.19,,14.12,14.98
+2027-01,country,ID,google-analytics,Google Analytics,commercial,21279,31.07,,12.25,13.66
+2027-01,country,ID,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,21669,31.64,,10.35,8.03
+2027-01,country,ID,microsoft-clarity,Microsoft Clarity,session-replay,637,0.93,,21.11,23.33
+2027-01,country,ID,matomo,Matomo,privacy-first,250,0.37,,14.46,11.65
+2027-01,country,ID,yandex-metrica,Yandex Metrica,commercial,311,0.45,,20.65,6.13
+2027-01,country,ID,umami,Umami,privacy-first,209,0.31,,23.56,20.67
+2027-01,country,ID,hotjar,Hotjar,session-replay,112,0.16,,18.18,22.73
+2027-01,country,ID,adobe-analytics,Adobe Analytics,enterprise,421,0.61,,5.48,4.29
+2027-01,country,ID,posthog,PostHog,product-analytics,43,0.06,,34.88,20.93
+2027-01,country,ID,plausible,Plausible,privacy-first,49,0.07,,24.49,16.33
+2027-01,country,ID,fathom-analytics,Fathom Analytics,privacy-first,19,0.03,,21.05,5.26
+2027-01,country,ID,mixpanel,Mixpanel,product-analytics,6,0.01,,0.0,16.67
+2027-01,country,ID,segment,Segment,cdp,11,0.02,,0.0,63.64
+2027-01,country,ID,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,46,0.07,,34.78,21.74
+2027-01,country,CA,google-tag-manager,Google Tag Manager,tag-manager,31540,49.33,,23.28,21.68
+2027-01,country,CA,google-analytics,Google Analytics,commercial,23903,37.39,,20.23,19.4
+2027-01,country,CA,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,4703,7.36,,20.71,18.73
+2027-01,country,CA,microsoft-clarity,Microsoft Clarity,session-replay,1549,2.42,,46.22,45.38
+2027-01,country,CA,matomo,Matomo,privacy-first,598,0.94,,43.98,36.12
+2027-01,country,CA,yandex-metrica,Yandex Metrica,commercial,12,0.02,,8.33,8.33
+2027-01,country,CA,umami,Umami,privacy-first,214,0.33,,15.02,10.33
+2027-01,country,CA,hotjar,Hotjar,session-replay,607,0.95,,28.74,31.23
+2027-01,country,CA,adobe-analytics,Adobe Analytics,enterprise,375,0.59,,37.33,34.88
+2027-01,country,CA,posthog,PostHog,product-analytics,109,0.17,,41.28,30.28
+2027-01,country,CA,plausible,Plausible,privacy-first,120,0.19,,27.5,23.33
+2027-01,country,CA,fathom-analytics,Fathom Analytics,privacy-first,110,0.17,,30.91,20.91
+2027-01,country,CA,mixpanel,Mixpanel,product-analytics,24,0.04,,37.5,45.83
+2027-01,country,CA,segment,Segment,cdp,18,0.03,,44.44,50.0
+2027-01,country,CA,heap,Heap,product-analytics,6,0.01,,50.0,33.33
+2027-01,country,CA,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,41,0.06,,48.78,36.59
+2027-01,country,NL,google-tag-manager,Google Tag Manager,tag-manager,34984,56.07,,28.87,20.58
+2027-01,country,NL,google-analytics,Google Analytics,commercial,19464,31.2,,21.38,15.45
+2027-01,country,NL,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,3545,5.68,,32.45,18.85
+2027-01,country,NL,microsoft-clarity,Microsoft Clarity,session-replay,1224,1.96,,48.12,44.04
+2027-01,country,NL,matomo,Matomo,privacy-first,1285,2.06,,43.11,33.46
+2027-01,country,NL,yandex-metrica,Yandex Metrica,commercial,14,0.02,,0.0,21.43
+2027-01,country,NL,umami,Umami,privacy-first,350,0.56,,19.71,13.43
+2027-01,country,NL,hotjar,Hotjar,session-replay,806,1.29,,26.62,19.4
+2027-01,country,NL,adobe-analytics,Adobe Analytics,enterprise,82,0.13,,53.09,45.68
+2027-01,country,NL,posthog,PostHog,product-analytics,90,0.14,,37.78,28.89
+2027-01,country,NL,plausible,Plausible,privacy-first,391,0.63,,22.25,56.27
+2027-01,country,NL,fathom-analytics,Fathom Analytics,privacy-first,119,0.19,,26.89,23.53
+2027-01,country,NL,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,26,0.04,,15.38,11.54
+2027-01,country,RU,google-tag-manager,Google Tag Manager,tag-manager,11913,20.19,,8.82,13.93
+2027-01,country,RU,google-analytics,Google Analytics,commercial,10664,18.08,,7.78,12.0
+2027-01,country,RU,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,1239,2.1,,13.75,12.29
+2027-01,country,RU,microsoft-clarity,Microsoft Clarity,session-replay,156,0.26,,19.23,17.31
+2027-01,country,RU,matomo,Matomo,privacy-first,234,0.4,,18.45,16.31
+2027-01,country,RU,yandex-metrica,Yandex Metrica,commercial,34552,58.57,,9.2,14.47
+2027-01,country,RU,umami,Umami,privacy-first,150,0.25,,37.33,24.0
+2027-01,country,RU,hotjar,Hotjar,session-replay,22,0.04,,4.55,13.64
+2027-01,country,RU,adobe-analytics,Adobe Analytics,enterprise,14,0.02,,64.29,78.57
+2027-01,country,RU,posthog,PostHog,product-analytics,28,0.05,,37.04,29.63
+2027-01,country,RU,plausible,Plausible,privacy-first,10,0.02,,20.0,10.0
+2027-01,country,ES,google-tag-manager,Google Tag Manager,tag-manager,29066,49.46,,16.97,17.61
+2027-01,country,ES,google-analytics,Google Analytics,commercial,23062,39.24,,12.73,14.53
+2027-01,country,ES,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,3221,5.48,,19.5,17.35
+2027-01,country,ES,microsoft-clarity,Microsoft Clarity,session-replay,1119,1.9,,37.46,37.9
+2027-01,country,ES,matomo,Matomo,privacy-first,921,1.57,,32.39,13.52
+2027-01,country,ES,yandex-metrica,Yandex Metrica,commercial,74,0.13,,12.33,8.22
+2027-01,country,ES,umami,Umami,privacy-first,401,0.68,,20.7,16.71
+2027-01,country,ES,hotjar,Hotjar,session-replay,369,0.63,,23.16,21.53
+2027-01,country,ES,adobe-analytics,Adobe Analytics,enterprise,236,0.4,,48.26,43.04
+2027-01,country,ES,posthog,PostHog,product-analytics,80,0.14,,21.25,17.5
+2027-01,country,ES,plausible,Plausible,privacy-first,151,0.26,,20.53,17.22
+2027-01,country,ES,fathom-analytics,Fathom Analytics,privacy-first,31,0.05,,32.26,25.81
+2027-01,country,ES,mixpanel,Mixpanel,product-analytics,8,0.01,,42.86,28.57
+2027-01,country,ES,segment,Segment,cdp,6,0.01,,25.0,0.0
+2027-01,country,ES,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,20,0.03,,25.0,20.0
+2027-01,country,AU,google-tag-manager,Google Tag Manager,tag-manager,29845,50.81,,30.69,26.58
+2027-01,country,AU,google-analytics,Google Analytics,commercial,20135,34.28,,26.04,23.42
+2027-01,country,AU,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,4122,7.02,,27.64,19.34
+2027-01,country,AU,microsoft-clarity,Microsoft Clarity,session-replay,2599,4.42,,57.57,55.72
+2027-01,country,AU,matomo,Matomo,privacy-first,288,0.49,,31.25,17.01
+2027-01,country,AU,yandex-metrica,Yandex Metrica,commercial,22,0.04,,18.18,18.18
+2027-01,country,AU,umami,Umami,privacy-first,175,0.3,,20.0,12.0
+2027-01,country,AU,hotjar,Hotjar,session-replay,930,1.58,,41.27,37.5
+2027-01,country,AU,adobe-analytics,Adobe Analytics,enterprise,261,0.44,,55.78,52.59
+2027-01,country,AU,posthog,PostHog,product-analytics,102,0.17,,51.96,44.12
+2027-01,country,AU,plausible,Plausible,privacy-first,84,0.14,,25.0,22.62
+2027-01,country,AU,fathom-analytics,Fathom Analytics,privacy-first,46,0.08,,35.56,31.11
+2027-01,country,AU,mixpanel,Mixpanel,product-analytics,40,0.07,,82.5,80.0
+2027-01,country,AU,segment,Segment,cdp,22,0.04,,36.36,27.27
+2027-01,country,AU,amplitude,Amplitude,product-analytics,6,0.01,,33.33,66.67
+2027-01,country,AU,heap,Heap,product-analytics,7,0.01,,42.86,28.57
+2027-01,country,AU,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,56,0.1,,28.57,14.29
+2027-01,country,IT,google-tag-manager,Google Tag Manager,tag-manager,28324,50.19,,15.58,15.68
+2027-01,country,IT,google-analytics,Google Analytics,commercial,19820,35.12,,12.03,12.03
+2027-01,country,IT,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,3862,6.84,,15.36,14.06
+2027-01,country,IT,microsoft-clarity,Microsoft Clarity,session-replay,1038,1.84,,38.03,36.97
+2027-01,country,IT,matomo,Matomo,privacy-first,2214,3.92,,20.19,16.33
+2027-01,country,IT,yandex-metrica,Yandex Metrica,commercial,63,0.11,,9.52,9.52
+2027-01,country,IT,umami,Umami,privacy-first,311,0.55,,24.12,19.61
+2027-01,country,IT,hotjar,Hotjar,session-replay,358,0.63,,20.73,21.57
+2027-01,country,IT,adobe-analytics,Adobe Analytics,enterprise,182,0.32,,48.02,39.55
+2027-01,country,IT,posthog,PostHog,product-analytics,47,0.08,,38.3,21.28
+2027-01,country,IT,plausible,Plausible,privacy-first,141,0.25,,29.5,28.06
+2027-01,country,IT,fathom-analytics,Fathom Analytics,privacy-first,24,0.04,,25.0,20.83
+2027-01,country,IT,mixpanel,Mixpanel,product-analytics,8,0.01,,25.0,25.0
+2027-01,country,IT,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,32,0.06,,25.0,15.62
+2027-01,country,PL,google-tag-manager,Google Tag Manager,tag-manager,20942,50.2,,15.03,13.14
+2027-01,country,PL,google-analytics,Google Analytics,commercial,14836,35.56,,11.05,9.94
+2027-01,country,PL,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,3739,8.96,,16.2,12.32
+2027-01,country,PL,microsoft-clarity,Microsoft Clarity,session-replay,858,2.06,,29.05,22.64
+2027-01,country,PL,matomo,Matomo,privacy-first,446,1.07,,22.57,16.03
+2027-01,country,PL,yandex-metrica,Yandex Metrica,commercial,79,0.19,,7.59,10.13
+2027-01,country,PL,umami,Umami,privacy-first,184,0.44,,27.17,18.48
+2027-01,country,PL,hotjar,Hotjar,session-replay,420,1.01,,15.51,13.37
+2027-01,country,PL,adobe-analytics,Adobe Analytics,enterprise,63,0.15,,51.61,45.16
+2027-01,country,PL,posthog,PostHog,product-analytics,59,0.14,,42.37,22.03
+2027-01,country,PL,plausible,Plausible,privacy-first,45,0.11,,35.56,17.78
+2027-01,country,PL,fathom-analytics,Fathom Analytics,privacy-first,6,0.01,,0.0,0.0
+2027-01,country,PL,heap,Heap,product-analytics,5,0.01,,0.0,0.0
+2027-01,country,PL,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,32,0.08,,31.25,12.5
+2027-01,country,CZ,google-tag-manager,Google Tag Manager,tag-manager,17796,53.06,,19.24,21.03
+2027-01,country,CZ,google-analytics,Google Analytics,commercial,12367,36.87,,13.53,17.32
+2027-01,country,CZ,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,1407,4.2,,25.84,22.21
+2027-01,country,CZ,microsoft-clarity,Microsoft Clarity,session-replay,785,2.34,,22.93,23.69
+2027-01,country,CZ,matomo,Matomo,privacy-first,579,1.73,,32.58,23.57
+2027-01,country,CZ,yandex-metrica,Yandex Metrica,commercial,30,0.09,,3.33,23.33
+2027-01,country,CZ,umami,Umami,privacy-first,137,0.41,,31.39,25.55
+2027-01,country,CZ,hotjar,Hotjar,session-replay,231,0.69,,21.3,22.17
+2027-01,country,CZ,adobe-analytics,Adobe Analytics,enterprise,91,0.27,,35.56,36.67
+2027-01,country,CZ,posthog,PostHog,product-analytics,20,0.06,,25.0,20.0
+2027-01,country,CZ,plausible,Plausible,privacy-first,69,0.21,,28.99,23.19
+2027-01,country,CZ,fathom-analytics,Fathom Analytics,privacy-first,12,0.04,,25.0,25.0
+2027-01,country,CZ,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,11,0.03,,45.45,36.36
+2027-01,country,TR,google-tag-manager,Google Tag Manager,tag-manager,11398,39.74,,26.72,25.89
+2027-01,country,TR,google-analytics,Google Analytics,commercial,10021,34.94,,25.05,24.26
+2027-01,country,TR,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,5393,18.8,,16.76,17.7
+2027-01,country,TR,microsoft-clarity,Microsoft Clarity,session-replay,580,2.02,,42.76,44.33
+2027-01,country,TR,matomo,Matomo,privacy-first,88,0.31,,28.41,32.95
+2027-01,country,TR,yandex-metrica,Yandex Metrica,commercial,838,2.92,,27.26,31.12
+2027-01,country,TR,umami,Umami,privacy-first,135,0.47,,35.56,28.89
+2027-01,country,TR,hotjar,Hotjar,session-replay,106,0.37,,33.33,30.48
+2027-01,country,TR,adobe-analytics,Adobe Analytics,enterprise,36,0.13,,45.71,42.86
+2027-01,country,TR,posthog,PostHog,product-analytics,29,0.1,,35.71,28.57
+2027-01,country,TR,plausible,Plausible,privacy-first,20,0.07,,25.0,30.0
+2027-01,country,TR,fathom-analytics,Fathom Analytics,privacy-first,5,0.02,,40.0,20.0
+2027-01,country,TR,mixpanel,Mixpanel,product-analytics,5,0.02,,0.0,0.0
+2027-01,country,TR,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,26,0.09,,46.15,30.77
+2027-01,country,CH,google-tag-manager,Google Tag Manager,tag-manager,13046,51.17,,23.52,16.21
+2027-01,country,CH,google-analytics,Google Analytics,commercial,8682,34.05,,18.32,12.91
+2027-01,country,CH,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,890,3.49,,22.66,16.91
+2027-01,country,CH,microsoft-clarity,Microsoft Clarity,session-replay,307,1.2,,45.28,40.39
+2027-01,country,CH,matomo,Matomo,privacy-first,1785,7.0,,37.05,14.13
+2027-01,country,CH,yandex-metrica,Yandex Metrica,commercial,7,0.03,,0.0,0.0
+2027-01,country,CH,umami,Umami,privacy-first,211,0.83,,14.22,9.0
+2027-01,country,CH,hotjar,Hotjar,session-replay,203,0.8,,26.6,22.17
+2027-01,country,CH,adobe-analytics,Adobe Analytics,enterprise,88,0.35,,54.02,42.53
+2027-01,country,CH,posthog,PostHog,product-analytics,34,0.13,,33.33,15.15
+2027-01,country,CH,plausible,Plausible,privacy-first,205,0.8,,26.34,17.56
+2027-01,country,CH,fathom-analytics,Fathom Analytics,privacy-first,26,0.1,,34.62,30.77
+2027-01,country,CH,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,7,0.03,,42.86,28.57
+2027-01,country,SE,google-tag-manager,Google Tag Manager,tag-manager,12300,54.77,,18.8,18.1
+2027-01,country,SE,google-analytics,Google Analytics,commercial,7203,32.07,,14.61,14.74
+2027-01,country,SE,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,1261,5.61,,21.83,20.95
+2027-01,country,SE,microsoft-clarity,Microsoft Clarity,session-replay,366,1.63,,46.17,46.72
+2027-01,country,SE,matomo,Matomo,privacy-first,601,2.68,,23.27,22.26
+2027-01,country,SE,umami,Umami,privacy-first,127,0.57,,27.56,18.11
+2027-01,country,SE,hotjar,Hotjar,session-replay,247,1.1,,21.86,19.84
+2027-01,country,SE,adobe-analytics,Adobe Analytics,enterprise,55,0.24,,47.17,35.85
+2027-01,country,SE,posthog,PostHog,product-analytics,44,0.2,,38.64,27.27
+2027-01,country,SE,plausible,Plausible,privacy-first,166,0.74,,22.42,21.21
+2027-01,country,SE,fathom-analytics,Fathom Analytics,privacy-first,59,0.26,,8.47,10.17
+2027-01,country,SE,mixpanel,Mixpanel,product-analytics,5,0.02,,60.0,60.0
+2027-01,country,SE,segment,Segment,cdp,11,0.05,,72.73,54.55
+2027-01,country,SE,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,8,0.04,,25.0,12.5
+2027-01,country,UA,google-tag-manager,Google Tag Manager,tag-manager,10915,48.71,,11.75,9.89
+2027-01,country,UA,google-analytics,Google Analytics,commercial,7952,35.49,,10.24,9.16
+2027-01,country,UA,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,2365,10.55,,14.63,11.07
+2027-01,country,UA,microsoft-clarity,Microsoft Clarity,session-replay,674,3.01,,16.47,12.76
+2027-01,country,UA,matomo,Matomo,privacy-first,58,0.26,,12.07,8.62
+2027-01,country,UA,yandex-metrica,Yandex Metrica,commercial,224,1.0,,3.57,5.36
+2027-01,country,UA,umami,Umami,privacy-first,36,0.16,,19.44,19.44
+2027-01,country,UA,hotjar,Hotjar,session-replay,123,0.55,,17.21,18.85
+2027-01,country,UA,adobe-analytics,Adobe Analytics,enterprise,14,0.06,,50.0,35.71
+2027-01,country,UA,posthog,PostHog,product-analytics,14,0.06,,57.14,7.14
+2027-01,country,UA,plausible,Plausible,privacy-first,8,0.04,,25.0,0.0
+2027-01,country,UA,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,16,0.07,,25.0,18.75
+2027-01,country,VN,google-tag-manager,Google Tag Manager,tag-manager,9303,41.55,,14.19,16.03
+2027-01,country,VN,google-analytics,Google Analytics,commercial,8573,38.29,,13.9,15.92
+2027-01,country,VN,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,3817,17.05,,13.19,13.04
+2027-01,country,VN,microsoft-clarity,Microsoft Clarity,session-replay,373,1.67,,20.0,19.38
+2027-01,country,VN,matomo,Matomo,privacy-first,51,0.23,,15.0,15.0
+2027-01,country,VN,yandex-metrica,Yandex Metrica,commercial,60,0.27,,20.75,15.09
+2027-01,country,VN,umami,Umami,privacy-first,72,0.32,,13.04,13.04
+2027-01,country,VN,hotjar,Hotjar,session-replay,56,0.25,,18.75,25.0
+2027-01,country,VN,adobe-analytics,Adobe Analytics,enterprise,28,0.13,,75.0,45.83
+2027-01,country,VN,posthog,PostHog,product-analytics,15,0.07,,28.57,14.29
+2027-01,country,VN,plausible,Plausible,privacy-first,5,0.02,,25.0,50.0
+2027-01,country,VN,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,22,0.1,,22.73,18.18
+2027-01,country,MX,google-tag-manager,Google Tag Manager,tag-manager,8453,45.94,,19.51,25.21
+2027-01,country,MX,google-analytics,Google Analytics,commercial,6553,35.62,,15.82,22.59
+2027-01,country,MX,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,2124,11.54,,15.88,16.73
+2027-01,country,MX,microsoft-clarity,Microsoft Clarity,session-replay,624,3.39,,43.02,45.1
+2027-01,country,MX,matomo,Matomo,privacy-first,115,0.63,,20.87,13.04
+2027-01,country,MX,yandex-metrica,Yandex Metrica,commercial,32,0.17,,21.88,28.12
+2027-01,country,MX,umami,Umami,privacy-first,116,0.63,,14.66,8.62
+2027-01,country,MX,hotjar,Hotjar,session-replay,181,0.98,,21.91,32.02
+2027-01,country,MX,adobe-analytics,Adobe Analytics,enterprise,96,0.52,,51.06,43.62
+2027-01,country,MX,posthog,PostHog,product-analytics,25,0.14,,26.09,17.39
+2027-01,country,MX,plausible,Plausible,privacy-first,27,0.15,,11.11,18.52
+2027-01,country,MX,fathom-analytics,Fathom Analytics,privacy-first,11,0.06,,36.36,18.18
+2027-01,country,MX,mixpanel,Mixpanel,product-analytics,13,0.07,,61.54,53.85
+2027-01,country,MX,amplitude,Amplitude,product-analytics,5,0.03,,0.0,80.0
+2027-01,country,MX,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,18,0.1,,33.33,11.11
+2027-01,country,KR,google-tag-manager,Google Tag Manager,tag-manager,8522,46.47,,19.08,10.33
+2027-01,country,KR,google-analytics,Google Analytics,commercial,7681,41.89,,19.13,10.17
+2027-01,country,KR,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,1391,7.59,,15.71,13.47
+2027-01,country,KR,microsoft-clarity,Microsoft Clarity,session-replay,491,2.68,,31.15,10.04
+2027-01,country,KR,matomo,Matomo,privacy-first,86,0.47,,17.44,13.95
+2027-01,country,KR,yandex-metrica,Yandex Metrica,commercial,26,0.14,,15.38,3.85
+2027-01,country,KR,umami,Umami,privacy-first,22,0.12,,27.27,18.18
+2027-01,country,KR,hotjar,Hotjar,session-replay,38,0.21,,47.37,7.89
+2027-01,country,KR,adobe-analytics,Adobe Analytics,enterprise,26,0.14,,50.0,38.46
+2027-01,country,KR,posthog,PostHog,product-analytics,15,0.08,,46.67,33.33
+2027-01,country,KR,plausible,Plausible,privacy-first,10,0.05,,10.0,20.0
+2027-01,country,KR,mixpanel,Mixpanel,product-analytics,12,0.07,,50.0,8.33
+2027-01,country,KR,amplitude,Amplitude,product-analytics,9,0.05,,33.33,33.33
+2027-01,country,KR,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,6,0.03,,33.33,16.67
+2027-01,country,TH,google-tag-manager,Google Tag Manager,tag-manager,6129,35.27,,16.51,15.53
+2027-01,country,TH,google-analytics,Google Analytics,commercial,4829,27.79,,15.87,13.68
+2027-01,country,TH,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,6021,34.65,,8.64,10.88
+2027-01,country,TH,microsoft-clarity,Microsoft Clarity,session-replay,167,0.96,,29.52,25.9
+2027-01,country,TH,matomo,Matomo,privacy-first,43,0.25,,16.28,11.63
+2027-01,country,TH,yandex-metrica,Yandex Metrica,commercial,18,0.1,,11.11,16.67
+2027-01,country,TH,umami,Umami,privacy-first,41,0.24,,26.83,19.51
+2027-01,country,TH,hotjar,Hotjar,session-replay,64,0.37,,10.94,15.62
+2027-01,country,TH,adobe-analytics,Adobe Analytics,enterprise,29,0.17,,48.28,27.59
+2027-01,country,TH,posthog,PostHog,product-analytics,13,0.07,,15.38,7.69
+2027-01,country,TH,plausible,Plausible,privacy-first,5,0.03,,0.0,20.0
+2027-01,country,TH,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,11,0.06,,45.45,18.18
+2027-01,country,BE,google-tag-manager,Google Tag Manager,tag-manager,8628,54.13,,23.42,17.99
+2027-01,country,BE,google-analytics,Google Analytics,commercial,4943,31.01,,15.61,12.23
+2027-01,country,BE,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,745,4.67,,25.23,19.19
+2027-01,country,BE,microsoft-clarity,Microsoft Clarity,session-replay,230,1.44,,45.65,40.87
+2027-01,country,BE,matomo,Matomo,privacy-first,593,3.72,,30.74,23.82
+2027-01,country,BE,umami,Umami,privacy-first,287,1.8,,13.59,9.06
+2027-01,country,BE,hotjar,Hotjar,session-replay,169,1.06,,21.89,20.12
+2027-01,country,BE,adobe-analytics,Adobe Analytics,enterprise,77,0.48,,53.25,51.95
+2027-01,country,BE,posthog,PostHog,product-analytics,18,0.11,,38.89,27.78
+2027-01,country,BE,plausible,Plausible,privacy-first,171,1.07,,20.12,23.67
+2027-01,country,BE,fathom-analytics,Fathom Analytics,privacy-first,63,0.4,,33.33,12.7
+2027-01,country,BE,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,5,0.03,,20.0,0.0
+2027-01,country,AR,google-tag-manager,Google Tag Manager,tag-manager,7025,46.55,,11.21,36.92
+2027-01,country,AR,google-analytics,Google Analytics,commercial,5834,38.66,,9.43,38.59
+2027-01,country,AR,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,1604,10.63,,12.61,24.97
+2027-01,country,AR,microsoft-clarity,Microsoft Clarity,session-replay,287,1.9,,27.53,36.24
+2027-01,country,AR,matomo,Matomo,privacy-first,49,0.32,,20.41,14.29
+2027-01,country,AR,yandex-metrica,Yandex Metrica,commercial,21,0.14,,4.76,4.76
+2027-01,country,AR,umami,Umami,privacy-first,65,0.43,,18.75,17.19
+2027-01,country,AR,hotjar,Hotjar,session-replay,60,0.4,,15.25,28.81
+2027-01,country,AR,adobe-analytics,Adobe Analytics,enterprise,26,0.17,,61.54,50.0
+2027-01,country,AR,posthog,PostHog,product-analytics,17,0.11,,29.41,17.65
+2027-01,country,AR,plausible,Plausible,privacy-first,6,0.04,,33.33,50.0
+2027-01,country,AR,amplitude,Amplitude,product-analytics,87,0.58,,0.0,98.85
+2027-01,country,AR,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,6,0.04,,0.0,0.0
+2027-01,country,TW,google-tag-manager,Google Tag Manager,tag-manager,6604,44.52,,30.3,24.25
+2027-01,country,TW,google-analytics,Google Analytics,commercial,5649,38.08,,29.03,22.69
+2027-01,country,TW,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,1880,12.67,,24.12,19.49
+2027-01,country,TW,microsoft-clarity,Microsoft Clarity,session-replay,226,1.52,,43.3,37.05
+2027-01,country,TW,matomo,Matomo,privacy-first,105,0.71,,13.33,13.33
+2027-01,country,TW,yandex-metrica,Yandex Metrica,commercial,9,0.06,,22.22,22.22
+2027-01,country,TW,umami,Umami,privacy-first,69,0.47,,39.13,30.43
+2027-01,country,TW,hotjar,Hotjar,session-replay,247,1.67,,86.23,17.41
+2027-01,country,TW,adobe-analytics,Adobe Analytics,enterprise,22,0.15,,63.64,54.55
+2027-01,country,TW,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,14,0.09,,57.14,50.0
+2027-01,country,GR,google-tag-manager,Google Tag Manager,tag-manager,6551,46.24,,12.85,12.52
+2027-01,country,GR,google-analytics,Google Analytics,commercial,5759,40.65,,9.67,10.22
+2027-01,country,GR,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,1413,9.97,,14.35,11.72
+2027-01,country,GR,microsoft-clarity,Microsoft Clarity,session-replay,154,1.09,,28.67,24.67
+2027-01,country,GR,matomo,Matomo,privacy-first,122,0.86,,20.49,19.67
+2027-01,country,GR,yandex-metrica,Yandex Metrica,commercial,10,0.07,,0.0,0.0
+2027-01,country,GR,umami,Umami,privacy-first,37,0.26,,13.51,5.41
+2027-01,country,GR,hotjar,Hotjar,session-replay,66,0.47,,20.31,14.06
+2027-01,country,GR,adobe-analytics,Adobe Analytics,enterprise,29,0.2,,41.38,31.03
+2027-01,country,GR,posthog,PostHog,product-analytics,7,0.05,,14.29,14.29
+2027-01,country,GR,plausible,Plausible,privacy-first,7,0.05,,28.57,14.29
+2027-01,country,GR,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,9,0.06,,0.0,11.11
+2027-01,country,DK,google-tag-manager,Google Tag Manager,tag-manager,7371,54.65,,23.26,19.83
+2027-01,country,DK,google-analytics,Google Analytics,commercial,3897,28.89,,21.02,16.71
+2027-01,country,DK,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,795,5.89,,20.15,15.62
+2027-01,country,DK,microsoft-clarity,Microsoft Clarity,session-replay,409,3.03,,52.32,47.68
+2027-01,country,DK,matomo,Matomo,privacy-first,405,3.0,,16.3,11.36
+2027-01,country,DK,umami,Umami,privacy-first,56,0.42,,25.0,12.5
+2027-01,country,DK,hotjar,Hotjar,session-replay,172,1.28,,24.56,21.64
+2027-01,country,DK,adobe-analytics,Adobe Analytics,enterprise,43,0.32,,48.84,41.86
+2027-01,country,DK,posthog,PostHog,product-analytics,26,0.19,,38.46,26.92
+2027-01,country,DK,plausible,Plausible,privacy-first,233,1.73,,20.6,9.44
+2027-01,country,DK,fathom-analytics,Fathom Analytics,privacy-first,59,0.44,,22.03,11.86
+2027-01,country,DK,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,15,0.11,,20.0,6.67
+2027-01,country,HU,google-tag-manager,Google Tag Manager,tag-manager,6719,49.93,,11.0,18.49
+2027-01,country,HU,google-analytics,Google Analytics,commercial,5312,39.48,,7.93,18.24
+2027-01,country,HU,cloudflare-web-analytics,Cloudflare Web Analytics,privacy-first,747,5.55,,13.79,11.38
+2027-01,country,HU,microsoft-clarity,Microsoft Clarity,session-replay,289,2.15,,13.15,36.33
+2027-01,country,HU,matomo,Matomo,privacy-first,104,0.77,,9.71,12.62
+2027-01,country,HU,yandex-metrica,Yandex Metrica,commercial,7,0.05,,0.0,0.0
+2027-01,country,HU,umami,Umami,privacy-first,38,0.28,,7.89,10.53
+2027-01,country,HU,hotjar,Hotjar,session-replay,185,1.37,,12.57,22.4
+2027-01,country,HU,adobe-analytics,Adobe Analytics,enterprise,31,0.23,,48.39,41.94
+2027-01,country,HU,plausible,Plausible,privacy-first,11,0.08,,9.09,18.18
+2027-01,country,HU,cloudflare-zaraz,Cloudflare Zaraz,tag-manager,5,0.04,,0.0,0.0

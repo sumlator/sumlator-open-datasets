@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use Sumlator Open Web Intelligence Datasets, notebooks, charts, or DuckDB benchmarks in research, journalism, or engineering analysis, please cite them using the metadata below."
 type: dataset
-title: "Sumlator Open Web Intelligence Datasets (32 CC BY 4.0 Parquet & CSV Releases)"
+title: "Sumlator Open Web Intelligence Datasets (36 CC BY 4.0 Parquet & CSV Releases)"
 version: "2027.01"
 doi: 10.5281/zenodo.25889302
 date-released: "2027-01-02"
@@ -12,9 +12,9 @@ authors:
   - name: "Sumlator"
     website: "https://sumlator.com"
 abstract: >-
-  Open CC BY 4.0 archive of 32 ZSTD-compressed Apache Parquet, CWE-1236
+  Open CC BY 4.0 archive of 36 ZSTD-compressed Apache Parquet, CWE-1236
   formula-safe CSV, and JSON datasets (with SHA-256 digests, 16 standalone
-  monochrome SVG charts, and 8 executable Google Colab & Kaggle DuckDB
+  monochrome SVG charts, and 10 executable Google Colab & Kaggle DuckDB
   notebooks) published by Sumlator (sumlator.com) — an Open Web Intelligence
   platform uniting 4 core pillars: (1) Multi-Source Website Rankings across
   19.5M+ domains, 9 independent sources (Chrome CrUX, Cloudflare Radar, Tranco,
