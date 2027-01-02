@@ -1,0 +1,278 @@
+period,record_type,cohort_key,email_provider,provider_category,domains,share_pct,tier_vs_all_skew_x,spf_pct,dmarc_pct,dual_spf_dmarc_pct,bimi_pct,ipv6_pct,avg_mx_hosts
+2027-01,rank_tier,all,Google Workspace,suite,805157,12.575,1.0,76.18,61.9,56.13,1.52,30.55,4.32
+2027-01,rank_tier,top_1m,Google Workspace,suite,162898,16.2225,1.29,76.18,61.9,56.13,1.52,30.55,4.32
+2027-01,rank_tier,top_100k,Google Workspace,suite,22768,21.1294,1.68,86.79,82.05,77.58,9.98,30.55,4.32
+2027-01,rank_tier,top_10k,Google Workspace,suite,2798,26.7521,2.13,91.57,89.78,85.28,18.37,30.55,4.32
+2027-01,rank_tier,top_1k,Google Workspace,suite,244,24.1824,1.92,91.57,89.78,85.28,18.37,30.55,4.32
+2027-01,rank_tier,all,Microsoft 365,suite,734873,11.4773,1.0,97.17,72.33,70.93,1.18,24.33,1.07
+2027-01,rank_tier,top_1m,Microsoft 365,suite,134948,13.439,1.17,97.17,72.33,70.93,1.18,24.33,1.07
+2027-01,rank_tier,top_100k,Microsoft 365,suite,18203,16.893,1.47,92.35,88.0,84.98,7.07,24.33,1.07
+2027-01,rank_tier,top_10k,Microsoft 365,suite,1598,15.2787,1.33,92.8,91.43,87.23,12.02,24.33,1.07
+2027-01,rank_tier,top_1k,Microsoft 365,suite,125,12.3885,1.08,92.8,91.43,87.23,12.02,24.33,1.07
+2027-01,rank_tier,all,Cloudflare Email,routing-transactional,77140,1.2048,1.0,97.98,40.05,39.77,0.62,86.58,3.0
+2027-01,rank_tier,top_1m,Cloudflare Email,routing-transactional,19418,1.9338,1.61,97.98,40.05,39.77,0.62,86.58,3.0
+2027-01,rank_tier,top_100k,Cloudflare Email,routing-transactional,1135,1.0533,0.87,95.33,57.89,57.62,3.35,86.58,3.0
+2027-01,rank_tier,top_10k,Cloudflare Email,routing-transactional,83,0.7936,0.66,96.39,71.08,71.08,12.05,86.58,3.0
+2027-01,rank_tier,top_1k,Cloudflare Email,routing-transactional,3,0.2973,0.25,96.39,71.08,71.08,12.05,86.58,3.0
+2027-01,rank_tier,all,Proofpoint,enterprise-seg,58064,0.9068,1.0,94.44,80.08,77.11,1.93,17.76,2.24
+2027-01,rank_tier,top_1m,Proofpoint,enterprise-seg,17088,1.7017,1.88,94.44,80.08,77.11,1.93,17.76,2.24
+2027-01,rank_tier,top_100k,Proofpoint,enterprise-seg,4260,3.9534,4.36,90.56,92.14,88.0,10.09,17.76,2.24
+2027-01,rank_tier,top_10k,Proofpoint,enterprise-seg,667,6.3773,7.03,90.4,93.7,88.46,20.24,17.76,2.24
+2027-01,rank_tier,top_1k,Proofpoint,enterprise-seg,84,8.3251,9.18,90.4,93.7,88.46,20.24,17.76,2.24
+2027-01,rank_tier,all,GoDaddy Email,registrar-hosting,44297,0.6918,1.0,38.47,31.71,29.13,0.11,14.39,2.01
+2027-01,rank_tier,top_1m,GoDaddy Email,registrar-hosting,5381,0.5359,0.77,38.47,31.71,29.13,0.11,14.39,2.01
+2027-01,rank_tier,top_100k,GoDaddy Email,registrar-hosting,313,0.2905,0.42,49.52,41.53,36.42,1.28,14.39,2.01
+2027-01,rank_tier,top_10k,GoDaddy Email,registrar-hosting,33,0.3155,0.46,69.7,57.58,51.52,6.06,14.39,2.01
+2027-01,rank_tier,top_1k,GoDaddy Email,registrar-hosting,2,0.1982,0.29,69.7,57.58,51.52,6.06,14.39,2.01
+2027-01,rank_tier,all,Zoho Mail,suite,43756,0.6834,1.0,93.8,57.44,56.09,1.6,44.43,2.92
+2027-01,rank_tier,top_1m,Zoho Mail,suite,9517,0.9478,1.39,93.8,57.44,56.09,1.6,44.43,2.92
+2027-01,rank_tier,top_100k,Zoho Mail,suite,681,0.632,0.92,91.34,57.71,56.24,3.82,44.43,2.92
+2027-01,rank_tier,top_10k,Zoho Mail,suite,45,0.4303,0.63,97.78,84.44,84.44,2.22,44.43,2.92
+2027-01,rank_tier,top_1k,Zoho Mail,suite,4,0.3964,0.58,97.78,84.44,84.44,2.22,44.43,2.92
+2027-01,rank_tier,all,Namecheap Private Email,registrar-hosting,39983,0.6245,1.0,97.41,4.52,4.4,0.01,28.83,5.02
+2027-01,rank_tier,top_1m,Namecheap Private Email,registrar-hosting,6248,0.6222,1.0,97.41,4.52,4.4,0.01,28.83,5.02
+2027-01,rank_tier,top_100k,Namecheap Private Email,registrar-hosting,509,0.4724,0.76,79.57,3.34,3.14,0.0,28.83,5.02
+2027-01,rank_tier,top_10k,Namecheap Private Email,registrar-hosting,27,0.2582,0.41,100.0,18.52,18.52,0.0,28.83,5.02
+2027-01,rank_tier,top_1k,Namecheap Private Email,registrar-hosting,1,0.0991,0.16,100.0,18.52,18.52,0.0,28.83,5.02
+2027-01,rank_tier,all,Mimecast,enterprise-seg,29609,0.4624,1.0,92.31,83.52,79.76,2.39,22.39,2.06
+2027-01,rank_tier,top_1m,Mimecast,enterprise-seg,10655,1.0611,2.29,92.31,83.52,79.76,2.39,22.39,2.06
+2027-01,rank_tier,top_100k,Mimecast,enterprise-seg,2275,2.1113,4.57,91.69,90.07,86.59,8.44,22.39,2.06
+2027-01,rank_tier,top_10k,Mimecast,enterprise-seg,218,2.0843,4.51,89.91,90.83,84.86,15.6,22.39,2.06
+2027-01,rank_tier,top_1k,Mimecast,enterprise-seg,21,2.0813,4.5,89.91,90.83,84.86,15.6,22.39,2.06
+2027-01,rank_tier,all,Yandex Mail,regional-suite,28036,0.4379,1.0,88.22,32.02,31.19,0.39,17.05,1.07
+2027-01,rank_tier,top_1m,Yandex Mail,regional-suite,7234,0.7204,1.65,88.22,32.02,31.19,0.39,17.05,1.07
+2027-01,rank_tier,top_100k,Yandex Mail,regional-suite,685,0.6357,1.45,84.96,55.91,54.45,2.63,17.05,1.07
+2027-01,rank_tier,top_10k,Yandex Mail,regional-suite,61,0.5832,1.33,93.44,68.85,68.85,4.92,17.05,1.07
+2027-01,rank_tier,top_1k,Yandex Mail,regional-suite,4,0.3964,0.91,93.44,68.85,68.85,4.92,17.05,1.07
+2027-01,rank_tier,all,Tencent Enterprise Mail,regional-suite,20148,0.3147,1.0,56.77,19.44,18.23,0.13,9.75,1.93
+2027-01,rank_tier,top_1m,Tencent Enterprise Mail,regional-suite,5196,0.5175,1.64,56.77,19.44,18.23,0.13,9.75,1.93
+2027-01,rank_tier,top_100k,Tencent Enterprise Mail,regional-suite,686,0.6366,2.02,62.83,27.7,26.09,0.44,9.75,1.93
+2027-01,rank_tier,top_10k,Tencent Enterprise Mail,regional-suite,58,0.5545,1.76,68.97,41.38,39.66,0.0,9.75,1.93
+2027-01,rank_tier,top_1k,Tencent Enterprise Mail,regional-suite,6,0.5946,1.89,68.97,41.38,39.66,0.0,9.75,1.93
+2027-01,rank_tier,all,Barracuda,enterprise-seg,19583,0.3058,1.0,95.69,86.04,83.86,1.35,19.47,2.07
+2027-01,rank_tier,top_1m,Barracuda,enterprise-seg,4366,0.4348,1.42,95.69,86.04,83.86,1.35,19.47,2.07
+2027-01,rank_tier,top_100k,Barracuda,enterprise-seg,513,0.4761,1.56,92.01,89.47,86.55,6.43,19.47,2.07
+2027-01,rank_tier,top_10k,Barracuda,enterprise-seg,26,0.2486,0.81,100.0,96.15,96.15,3.85,19.47,2.07
+2027-01,rank_tier,all,Rackspace Email,registrar-hosting,14057,0.2195,1.0,81.11,51.14,49.18,0.5,30.32,2.01
+2027-01,rank_tier,top_1m,Rackspace Email,registrar-hosting,2293,0.2284,1.04,81.11,51.14,49.18,0.5,30.32,2.01
+2027-01,rank_tier,top_100k,Rackspace Email,registrar-hosting,222,0.206,0.94,85.59,67.12,66.67,2.7,30.32,2.01
+2027-01,rank_tier,top_10k,Rackspace Email,registrar-hosting,15,0.1434,0.65,86.67,80.0,80.0,0.0,30.32,2.01
+2027-01,rank_tier,top_1k,Rackspace Email,registrar-hosting,3,0.2973,1.35,86.67,80.0,80.0,0.0,30.32,2.01
+2027-01,rank_tier,all,Hornetsecurity,enterprise-seg,13918,0.2174,1.0,97.51,80.54,79.38,1.7,25.71,4.04
+2027-01,rank_tier,top_1m,Hornetsecurity,enterprise-seg,2103,0.2094,0.96,97.51,80.54,79.38,1.7,25.71,4.04
+2027-01,rank_tier,top_100k,Hornetsecurity,enterprise-seg,206,0.1912,0.88,92.72,92.23,89.32,8.25,25.71,4.04
+2027-01,rank_tier,top_10k,Hornetsecurity,enterprise-seg,11,0.1052,0.48,100.0,100.0,100.0,18.18,25.71,4.04
+2027-01,rank_tier,top_1k,Hornetsecurity,enterprise-seg,1,0.0991,0.46,100.0,100.0,100.0,18.18,25.71,4.04
+2027-01,rank_tier,all,Mailgun,routing-transactional,11185,0.1747,1.0,95.82,43.74,42.99,0.87,35.67,2.11
+2027-01,rank_tier,top_1m,Mailgun,routing-transactional,2371,0.2361,1.35,95.82,43.74,42.99,0.87,35.67,2.11
+2027-01,rank_tier,top_100k,Mailgun,routing-transactional,270,0.2506,1.43,91.11,57.41,56.67,2.22,35.67,2.11
+2027-01,rank_tier,top_10k,Mailgun,routing-transactional,31,0.2964,1.7,87.1,61.29,58.06,3.23,35.67,2.11
+2027-01,rank_tier,top_1k,Mailgun,routing-transactional,3,0.2973,1.7,87.1,61.29,58.06,3.23,35.67,2.11
+2027-01,rank_tier,all,Amazon SES,routing-transactional,11042,0.1725,1.0,64.46,69.73,56.17,1.82,24.86,1.14
+2027-01,rank_tier,top_1m,Amazon SES,routing-transactional,4020,0.4003,2.32,64.46,69.73,56.17,1.82,24.86,1.14
+2027-01,rank_tier,top_100k,Amazon SES,routing-transactional,637,0.5912,3.43,70.33,72.68,62.64,5.02,24.86,1.14
+2027-01,rank_tier,top_10k,Amazon SES,routing-transactional,77,0.7362,4.27,70.13,68.83,59.74,5.19,24.86,1.14
+2027-01,rank_tier,top_1k,Amazon SES,routing-transactional,3,0.2973,1.72,70.13,68.83,59.74,5.19,24.86,1.14
+2027-01,rank_tier,all,Fastmail,privacy,10852,0.1695,1.0,96.33,52.89,52.53,1.55,44.49,2.01
+2027-01,rank_tier,top_1m,Fastmail,privacy,1992,0.1984,1.17,96.33,52.89,52.53,1.55,44.49,2.01
+2027-01,rank_tier,top_100k,Fastmail,privacy,282,0.2617,1.54,94.33,66.67,65.25,6.74,44.49,2.01
+2027-01,rank_tier,top_10k,Fastmail,privacy,25,0.239,1.41,92.0,60.0,60.0,4.0,44.49,2.01
+2027-01,rank_tier,top_1k,Fastmail,privacy,1,0.0991,0.58,92.0,60.0,60.0,4.0,44.49,2.01
+2027-01,rank_tier,all,Proton Mail,privacy,10776,0.1683,1.0,97.73,91.54,90.57,1.87,44.72,2.07
+2027-01,rank_tier,top_1m,Proton Mail,privacy,1850,0.1842,1.09,97.73,91.54,90.57,1.87,44.72,2.07
+2027-01,rank_tier,top_100k,Proton Mail,privacy,254,0.2357,1.4,93.31,86.61,85.43,4.33,44.72,2.07
+2027-01,rank_tier,top_10k,Proton Mail,privacy,27,0.2582,1.53,96.3,85.19,85.19,11.11,44.72,2.07
+2027-01,rank_tier,all,Mail.ru,regional-suite,8529,0.1332,1.0,93.0,33.54,32.57,0.47,12.02,1.07
+2027-01,rank_tier,top_1m,Mail.ru,regional-suite,2078,0.2069,1.55,93.0,33.54,32.57,0.47,12.02,1.07
+2027-01,rank_tier,top_100k,Mail.ru,regional-suite,195,0.181,1.36,90.26,54.87,53.33,2.05,12.02,1.07
+2027-01,rank_tier,top_10k,Mail.ru,regional-suite,20,0.1912,1.44,90.0,70.0,70.0,0.0,12.02,1.07
+2027-01,rank_tier,top_1k,Mail.ru,regional-suite,7,0.6938,5.21,90.0,70.0,70.0,0.0,12.02,1.07
+2027-01,rank_tier,all,Cisco Secure Email,enterprise-seg,5658,0.0884,1.0,90.93,83.67,79.18,3.87,17.44,2.2
+2027-01,rank_tier,top_1m,Cisco Secure Email,enterprise-seg,2407,0.2397,2.71,90.93,83.67,79.18,3.87,17.44,2.2
+2027-01,rank_tier,top_100k,Cisco Secure Email,enterprise-seg,576,0.5345,6.05,91.15,91.84,87.5,13.54,17.44,2.2
+2027-01,rank_tier,top_10k,Cisco Secure Email,enterprise-seg,84,0.8031,9.09,91.67,95.24,91.67,25.0,17.44,2.2
+2027-01,rank_tier,top_1k,Cisco Secure Email,enterprise-seg,9,0.892,10.09,91.67,95.24,91.67,25.0,17.44,2.2
+2027-01,rank_tier,all,NetEase Mail,regional-suite,5614,0.0877,1.0,94.55,84.65,82.29,0.11,12.74,2.01
+2027-01,rank_tier,top_1m,NetEase Mail,regional-suite,1422,0.1416,1.62,94.55,84.65,82.29,0.11,12.74,2.01
+2027-01,rank_tier,top_100k,NetEase Mail,regional-suite,175,0.1624,1.85,92.0,82.86,80.0,1.14,12.74,2.01
+2027-01,rank_tier,top_10k,NetEase Mail,regional-suite,13,0.1243,1.42,92.31,61.54,61.54,0.0,12.74,2.01
+2027-01,rank_tier,top_1k,NetEase Mail,regional-suite,3,0.2973,3.39,92.31,61.54,61.54,0.0,12.74,2.01
+2027-01,rank_tier,all,Apple iCloud,consumer-suite,5206,0.0813,1.0,98.33,48.42,48.06,1.38,45.43,2.02
+2027-01,rank_tier,top_1m,Apple iCloud,consumer-suite,559,0.0557,0.68,98.33,48.42,48.06,1.38,45.43,2.02
+2027-01,rank_tier,top_100k,Apple iCloud,consumer-suite,35,0.0325,0.4,88.57,57.14,54.29,8.57,45.43,2.02
+2027-01,rank_tier,top_10k,Apple iCloud,consumer-suite,4,0.0382,0.47,100.0,100.0,100.0,75.0,45.43,2.02
+2027-01,rank_tier,top_1k,Apple iCloud,consumer-suite,2,0.1982,2.44,100.0,100.0,100.0,75.0,45.43,2.02
+2027-01,rank_tier,all,Yahoo Mail,consumer-suite,2689,0.042,1.0,21.9,22.16,15.99,0.22,6.88,1.8
+2027-01,rank_tier,top_1m,Yahoo Mail,consumer-suite,259,0.0258,0.61,21.9,22.16,15.99,0.22,6.88,1.8
+2027-01,rank_tier,top_100k,Yahoo Mail,consumer-suite,36,0.0334,0.8,75.0,77.78,69.44,5.56,6.88,1.8
+2027-01,rank_tier,top_10k,Yahoo Mail,consumer-suite,10,0.0956,2.28,100.0,100.0,100.0,10.0,6.88,1.8
+2027-01,rank_tier,top_1k,Yahoo Mail,consumer-suite,3,0.2973,7.08,100.0,100.0,100.0,10.0,6.88,1.8
+2027-01,rank_tier,all,Broadcom / Symantec,enterprise-seg,1803,0.0282,1.0,81.7,63.45,59.46,1.83,15.25,2.15
+2027-01,rank_tier,top_1m,Broadcom / Symantec,enterprise-seg,544,0.0542,1.92,81.7,63.45,59.46,1.83,15.25,2.15
+2027-01,rank_tier,top_100k,Broadcom / Symantec,enterprise-seg,130,0.1206,4.28,90.77,88.46,83.85,11.54,15.25,2.15
+2027-01,rank_tier,top_10k,Broadcom / Symantec,enterprise-seg,12,0.1147,4.07,91.67,100.0,91.67,33.33,15.25,2.15
+2027-01,rank_tier,top_1k,Broadcom / Symantec,enterprise-seg,2,0.1982,7.04,91.67,100.0,91.67,33.33,15.25,2.15
+2027-01,rank_tier,all,Cloudflare Email Security,enterprise-seg,785,0.0123,1.0,94.9,92.74,89.94,4.08,52.74,2.78
+2027-01,rank_tier,top_1m,Cloudflare Email Security,enterprise-seg,493,0.0491,4.0,94.9,92.74,89.94,4.08,52.74,2.78
+2027-01,rank_tier,top_100k,Cloudflare Email Security,enterprise-seg,79,0.0733,5.98,93.67,97.47,92.41,13.92,52.74,2.78
+2027-01,rank_tier,top_10k,Cloudflare Email Security,enterprise-seg,16,0.153,12.48,100.0,100.0,100.0,18.75,52.74,2.78
+2027-01,rank_tier,top_1k,Cloudflare Email Security,enterprise-seg,1,0.0991,8.08,100.0,100.0,100.0,18.75,52.74,2.78
+2027-01,rank_tier,all,Trellix / FireEye,enterprise-seg,692,0.0108,1.0,94.22,81.5,79.34,1.88,13.29,3.73
+2027-01,rank_tier,top_1m,Trellix / FireEye,enterprise-seg,282,0.0281,2.6,94.22,81.5,79.34,1.88,13.29,3.73
+2027-01,rank_tier,top_100k,Trellix / FireEye,enterprise-seg,71,0.0659,6.1,97.18,91.55,91.55,8.45,13.29,3.73
+2027-01,rank_tier,top_10k,Trellix / FireEye,enterprise-seg,10,0.0956,8.85,100.0,100.0,100.0,20.0,13.29,3.73
+2027-01,rank_tier,top_1k,Trellix / FireEye,enterprise-seg,2,0.1982,18.34,100.0,100.0,100.0,20.0,13.29,3.73
+2027-01,country,AU,Microsoft 365,suite,7825,17.4821,1.52,98.2,83.4,82.5,0.63,7.76,
+2027-01,country,AU,Google Workspace,suite,3446,7.6988,0.61,87.64,75.33,71.15,0.58,15.7,
+2027-01,country,AU,Fastmail,privacy,392,0.8758,5.17,98.98,90.31,89.8,1.02,6.12,
+2027-01,country,AU,Proofpoint,enterprise-seg,387,0.8646,0.95,97.42,88.89,87.34,0.52,3.1,
+2027-01,country,AU,Mimecast,enterprise-seg,327,0.7306,1.58,91.74,89.3,83.79,3.36,4.28,
+2027-01,country,AU,Barracuda,enterprise-seg,145,0.3239,1.06,97.93,96.55,94.48,0.0,0.69,
+2027-01,country,AU,Zoho Mail,suite,107,0.2391,0.35,92.52,68.22,64.49,1.87,12.15,
+2027-01,country,CA,Microsoft 365,suite,5226,14.2382,1.24,97.8,76.27,75.09,0.69,1.86,
+2027-01,country,CA,Google Workspace,suite,3176,8.653,0.69,79.41,58.94,54.12,0.69,2.42,
+2027-01,country,CA,Proofpoint,enterprise-seg,324,0.8827,0.97,93.21,84.26,79.63,1.54,0.93,
+2027-01,country,CA,Namecheap Private Email,registrar-hosting,204,0.5558,0.89,96.57,3.92,3.92,0.0,0.0,
+2027-01,country,CA,Barracuda,enterprise-seg,183,0.4986,1.63,95.08,75.96,73.77,0.55,0.0,
+2027-01,country,CA,GoDaddy Email,registrar-hosting,181,0.4931,0.71,29.83,20.99,18.23,0.0,0.0,
+2027-01,country,CA,Mimecast,enterprise-seg,180,0.4904,1.06,95.0,86.67,83.33,1.11,0.0,
+2027-01,country,CA,Hornetsecurity,enterprise-seg,153,0.4168,1.92,99.35,92.16,92.16,0.65,1.96,
+2027-01,country,CA,Zoho Mail,suite,149,0.406,0.59,95.3,60.4,59.06,1.34,2.68,
+2027-01,country,CH,Microsoft 365,suite,15192,23.9082,2.08,98.97,72.53,71.89,0.56,44.15,
+2027-01,country,CH,Google Workspace,suite,2314,3.6416,0.29,89.02,68.5,65.99,1.3,56.66,
+2027-01,country,CH,Proofpoint,enterprise-seg,264,0.4155,0.46,96.97,80.3,79.92,0.0,40.91,
+2027-01,country,CH,Hornetsecurity,enterprise-seg,259,0.4076,1.88,99.61,82.63,82.63,1.54,40.15,
+2027-01,country,CH,Barracuda,enterprise-seg,145,0.2282,0.75,96.55,84.83,83.45,1.38,36.55,
+2027-01,country,CN,Tencent Enterprise Mail,regional-suite,14325,10.4861,33.32,53.91,13.95,13.26,0.06,4.29,
+2027-01,country,CN,Microsoft 365,suite,760,0.5563,0.05,96.58,52.11,51.45,1.05,4.08,
+2027-01,country,CN,Google Workspace,suite,665,0.4868,0.04,62.86,43.31,38.8,1.05,1.65,
+2027-01,country,CN,Zoho Mail,suite,248,0.1815,0.27,92.74,32.26,31.45,0.81,2.82,
+2027-01,country,CN,Cloudflare Email,routing-transactional,130,0.0952,0.08,97.69,46.15,46.15,0.0,6.15,
+2027-01,country,CN,GoDaddy Email,registrar-hosting,121,0.0886,0.13,65.29,52.07,51.24,0.83,1.65,
+2027-01,country,CY,Google Workspace,suite,13797,14.1312,1.12,87.71,68.96,65.22,0.65,51.05,
+2027-01,country,CY,Microsoft 365,suite,7845,8.035,0.7,98.43,75.0,74.05,0.64,30.25,
+2027-01,country,CY,Zoho Mail,suite,1773,1.8159,2.66,96.79,60.12,59.11,1.13,52.06,
+2027-01,country,CY,Namecheap Private Email,registrar-hosting,408,0.4179,0.67,99.02,5.15,5.15,0.0,2.45,
+2027-01,country,CY,GoDaddy Email,registrar-hosting,384,0.3933,0.57,85.68,70.57,68.49,0.52,30.73,
+2027-01,country,CY,Proofpoint,enterprise-seg,314,0.3216,0.35,98.73,73.25,72.61,0.64,20.7,
+2027-01,country,CY,Cloudflare Email,routing-transactional,175,0.1792,0.15,98.29,60.0,59.43,1.14,9.71,
+2027-01,country,CY,Barracuda,enterprise-seg,123,0.126,0.41,97.56,86.18,83.74,0.0,11.38,
+2027-01,country,CY,Yandex Mail,regional-suite,106,0.1086,0.25,74.53,29.25,28.3,0.0,20.75,
+2027-01,country,CZ,Microsoft 365,suite,5973,11.9017,1.04,98.28,55.83,55.3,1.02,29.63,
+2027-01,country,CZ,Google Workspace,suite,3993,7.9564,0.63,74.46,55.87,51.52,1.08,31.05,
+2027-01,country,DE,Microsoft 365,suite,74974,14.1234,1.23,98.6,62.35,61.68,0.75,26.99,
+2027-01,country,DE,Google Workspace,suite,24065,4.5333,0.36,81.62,61.45,57.5,1.14,22.56,
+2027-01,country,DE,Hornetsecurity,enterprise-seg,6678,1.258,5.79,98.14,77.3,76.49,1.29,26.98,
+2027-01,country,DE,GoDaddy Email,registrar-hosting,2759,0.5197,0.75,68.43,56.29,55.2,0.04,14.9,
+2027-01,country,DE,Zoho Mail,suite,1807,0.3404,0.5,96.02,59.66,58.88,1.55,14.17,
+2027-01,country,DE,Proofpoint,enterprise-seg,1463,0.2756,0.3,93.78,80.59,77.72,2.19,14.63,
+2027-01,country,DE,Namecheap Private Email,registrar-hosting,1255,0.2364,0.38,98.57,5.5,5.5,0.0,6.53,
+2027-01,country,DE,Mimecast,enterprise-seg,972,0.1831,0.4,94.44,72.94,70.68,1.44,14.4,
+2027-01,country,DE,Barracuda,enterprise-seg,868,0.1635,0.53,96.66,77.76,76.84,0.46,20.05,
+2027-01,country,DE,Fastmail,privacy,822,0.1548,0.91,97.69,51.58,51.46,0.97,37.71,
+2027-01,country,DE,Cloudflare Email,routing-transactional,720,0.1356,0.11,98.75,60.42,60.0,0.69,18.33,
+2027-01,country,DE,Yandex Mail,regional-suite,597,0.1125,0.26,84.92,25.8,25.46,0.34,6.87,
+2027-01,country,DE,Mailgun,routing-transactional,389,0.0733,0.42,88.69,41.39,40.87,1.29,21.34,
+2027-01,country,DE,Amazon SES,routing-transactional,223,0.042,0.24,70.4,73.99,56.5,1.79,9.87,
+2027-01,country,DE,Rackspace Email,registrar-hosting,167,0.0315,0.14,83.83,50.9,49.7,0.0,16.77,
+2027-01,country,DK,Microsoft 365,suite,6299,19.1739,1.67,98.71,69.77,69.2,0.59,20.77,
+2027-01,country,DK,Google Workspace,suite,1613,4.9099,0.39,75.76,62.99,58.03,0.62,36.14,
+2027-01,country,ES,Microsoft 365,suite,5397,13.4912,1.18,98.33,72.5,71.69,0.63,3.09,
+2027-01,country,ES,Google Workspace,suite,3717,9.2916,0.74,91.04,67.04,65.11,0.73,6.19,
+2027-01,country,ES,Proofpoint,enterprise-seg,331,0.8274,0.91,94.56,85.8,83.08,2.11,1.51,
+2027-01,country,ES,Hornetsecurity,enterprise-seg,133,0.3325,1.53,93.98,79.7,77.44,3.01,0.75,
+2027-01,country,FR,Microsoft 365,suite,27270,13.2497,1.15,98.36,71.6,70.67,0.8,14.94,
+2027-01,country,FR,Google Workspace,suite,17473,8.4896,0.68,88.55,64.32,61.65,1.21,15.87,
+2027-01,country,FR,Hornetsecurity,enterprise-seg,2204,1.0709,4.93,98.28,81.26,80.17,1.13,13.02,
+2027-01,country,FR,Proofpoint,enterprise-seg,1340,0.6511,0.72,95.22,89.93,86.27,1.72,15.67,
+2027-01,country,FR,Zoho Mail,suite,684,0.3323,0.49,93.13,54.39,53.36,1.75,11.55,
+2027-01,country,FR,Namecheap Private Email,registrar-hosting,560,0.2721,0.44,99.46,5.71,5.71,0.0,5.89,
+2027-01,country,FR,Mimecast,enterprise-seg,513,0.2493,0.54,93.57,85.19,81.09,2.14,9.75,
+2027-01,country,FR,GoDaddy Email,registrar-hosting,329,0.1599,0.23,33.43,27.36,24.92,0.0,4.86,
+2027-01,country,FR,Cloudflare Email,routing-transactional,286,0.139,0.12,98.95,47.55,47.2,0.35,10.49,
+2027-01,country,FR,Fastmail,privacy,252,0.1224,0.72,97.22,46.43,46.43,2.78,25.0,
+2027-01,country,FR,Barracuda,enterprise-seg,249,0.121,0.4,97.59,83.53,81.53,0.4,8.03,
+2027-01,country,FR,Mailgun,routing-transactional,171,0.0831,0.48,97.66,50.88,50.29,0.0,15.2,
+2027-01,country,FR,Yandex Mail,regional-suite,135,0.0656,0.15,79.26,24.44,21.48,0.0,7.41,
+2027-01,country,GB,Microsoft 365,suite,15551,17.1025,1.49,98.19,72.7,71.81,0.75,14.04,
+2027-01,country,GB,Google Workspace,suite,8778,9.6538,0.77,84.28,59.55,55.91,1.3,20.07,
+2027-01,country,GB,Mimecast,enterprise-seg,1163,1.279,2.77,94.5,80.31,78.07,1.03,4.73,
+2027-01,country,GB,Proofpoint,enterprise-seg,600,0.6599,0.73,97.33,84.0,82.17,2.17,11.0,
+2027-01,country,GB,Zoho Mail,suite,548,0.6027,0.88,96.35,56.02,55.47,1.09,16.24,
+2027-01,country,GB,Barracuda,enterprise-seg,485,0.5334,1.74,98.35,87.84,87.01,1.24,11.34,
+2027-01,country,GB,GoDaddy Email,registrar-hosting,407,0.4476,0.65,78.62,54.55,53.56,0.0,6.14,
+2027-01,country,GB,Cloudflare Email,routing-transactional,314,0.3453,0.29,99.68,16.56,16.56,0.0,64.65,
+2027-01,country,GB,Namecheap Private Email,registrar-hosting,234,0.2573,0.41,96.58,6.41,6.41,0.0,23.08,
+2027-01,country,GB,Fastmail,privacy,227,0.2496,1.47,97.8,61.67,61.67,2.2,47.14,
+2027-01,country,GB,Hornetsecurity,enterprise-seg,216,0.2376,1.09,99.07,83.33,82.87,0.93,11.11,
+2027-01,country,GB,Rackspace Email,registrar-hosting,185,0.2035,0.93,87.03,52.97,50.27,0.0,12.43,
+2027-01,country,GB,Yandex Mail,regional-suite,149,0.1639,0.37,84.56,26.85,26.85,0.0,5.37,
+2027-01,country,HK,Google Workspace,suite,615,0.2738,0.02,75.77,46.34,45.04,0.98,3.09,
+2027-01,country,HK,Microsoft 365,suite,546,0.2431,0.02,96.89,55.68,54.58,0.73,0.73,
+2027-01,country,HK,Tencent Enterprise Mail,regional-suite,395,0.1759,0.56,50.13,16.96,16.2,0.0,1.27,
+2027-01,country,IL,Google Workspace,suite,25773,37.3105,2.97,71.45,57.42,45.3,0.21,0.07,
+2027-01,country,IL,Microsoft 365,suite,11586,16.7726,1.46,92.53,65.79,63.18,0.47,0.44,
+2027-01,country,IL,GoDaddy Email,registrar-hosting,1721,2.4914,3.6,16.21,14.76,9.41,0.0,0.0,
+2027-01,country,IL,Proofpoint,enterprise-seg,693,1.0032,1.11,96.39,70.13,68.4,0.58,0.0,
+2027-01,country,IL,Zoho Mail,suite,538,0.7788,1.14,79.55,54.09,47.4,0.37,0.0,
+2027-01,country,IL,Barracuda,enterprise-seg,203,0.2939,0.96,97.04,83.25,82.27,0.0,0.49,
+2027-01,country,IL,Namecheap Private Email,registrar-hosting,179,0.2591,0.41,32.4,1.68,1.68,0.0,0.0,
+2027-01,country,IL,Mimecast,enterprise-seg,155,0.2244,0.49,90.32,81.94,77.42,0.65,1.29,
+2027-01,country,IL,Rackspace Email,registrar-hosting,154,0.2229,1.02,46.75,27.27,22.73,0.0,0.0,
+2027-01,country,IT,Microsoft 365,suite,6535,10.5678,0.92,98.75,79.65,78.99,0.52,9.41,
+2027-01,country,IT,Google Workspace,suite,4765,7.7055,0.61,85.94,72.76,65.79,0.67,17.36,
+2027-01,country,IT,Proofpoint,enterprise-seg,192,0.3105,0.34,95.31,84.38,81.25,1.04,2.6,
+2027-01,country,JP,Google Workspace,suite,12293,7.7199,0.61,88.51,51.02,49.74,0.24,2.28,
+2027-01,country,JP,Microsoft 365,suite,6497,4.0801,0.36,98.81,58.44,57.95,0.28,1.42,
+2027-01,country,JP,Proofpoint,enterprise-seg,130,0.0816,0.09,92.31,73.08,70.77,0.77,0.0,
+2027-01,country,NL,Microsoft 365,suite,26829,24.1324,2.1,98.35,80.1,79.08,0.96,42.71,
+2027-01,country,NL,Google Workspace,suite,7365,6.6248,0.53,90.06,70.63,68.38,0.96,39.14,
+2027-01,country,NL,Proofpoint,enterprise-seg,1364,1.2269,1.35,94.35,91.79,88.05,4.91,54.55,
+2027-01,country,NL,Mimecast,enterprise-seg,554,0.4983,1.08,92.06,83.94,80.87,6.86,54.51,
+2027-01,country,NL,Barracuda,enterprise-seg,543,0.4884,1.6,96.69,92.82,90.06,1.1,37.75,
+2027-01,country,NL,Namecheap Private Email,registrar-hosting,286,0.2573,0.41,99.3,3.5,3.15,0.0,7.34,
+2027-01,country,NL,Zoho Mail,suite,253,0.2276,0.33,94.07,54.55,53.36,0.4,33.2,
+2027-01,country,NL,GoDaddy Email,registrar-hosting,228,0.2051,0.3,25.0,17.11,12.72,0.0,53.07,
+2027-01,country,NL,Rackspace Email,registrar-hosting,189,0.17,0.77,51.85,24.34,22.22,0.0,76.19,
+2027-01,country,NL,Amazon SES,routing-transactional,171,0.1538,0.89,90.06,87.72,83.04,0.58,78.36,
+2027-01,country,NL,Yandex Mail,regional-suite,155,0.1394,0.32,86.45,30.97,30.97,1.29,1.29,
+2027-01,country,NL,Hornetsecurity,enterprise-seg,131,0.1178,0.54,99.24,80.92,80.15,1.53,32.82,
+2027-01,country,NL,Fastmail,privacy,127,0.1142,0.67,96.85,55.91,55.91,1.57,45.67,
+2027-01,country,NL,Mailgun,routing-transactional,100,0.0899,0.51,98.0,55.0,55.0,0.0,33.0,
+2027-01,country,PL,Microsoft 365,suite,3850,7.245,0.63,98.39,69.71,68.99,0.75,1.12,
+2027-01,country,PL,Google Workspace,suite,2957,5.5645,0.44,92.56,69.94,68.11,0.37,1.32,
+2027-01,country,PL,Zoho Mail,suite,106,0.1995,0.29,95.28,68.87,65.09,1.89,2.83,
+2027-01,country,RU,Yandex Mail,regional-suite,19271,18.8129,42.96,90.88,33.21,32.58,0.4,8.62,
+2027-01,country,RU,Google Workspace,suite,2813,2.7461,0.22,80.27,44.72,42.8,0.64,7.25,
+2027-01,country,RU,Microsoft 365,suite,419,0.409,0.04,96.42,51.79,50.36,0.24,3.58,
+2027-01,country,RU,Namecheap Private Email,registrar-hosting,295,0.288,0.46,98.64,2.71,2.71,0.0,0.68,
+2027-01,country,RU,Cloudflare Email,routing-transactional,263,0.2567,0.21,97.72,47.91,47.53,1.9,4.56,
+2027-01,country,RU,Zoho Mail,suite,159,0.1552,0.23,95.6,66.67,66.04,0.63,2.52,
+2027-01,country,SG,Google Workspace,suite,6755,17.8647,1.42,62.77,41.76,38.34,0.83,14.63,
+2027-01,country,SG,Microsoft 365,suite,3934,10.4041,0.91,98.42,72.67,71.99,0.92,11.41,
+2027-01,country,SG,Fastmail,privacy,480,1.2694,7.49,96.04,37.08,36.88,0.63,38.54,
+2027-01,country,SG,Zoho Mail,suite,466,1.2324,1.8,96.35,45.28,45.28,1.29,22.96,
+2027-01,country,SG,Namecheap Private Email,registrar-hosting,371,0.9812,1.57,100.0,3.23,3.23,0.0,6.2,
+2027-01,country,SG,GoDaddy Email,registrar-hosting,353,0.9336,1.35,40.79,32.29,30.88,0.28,7.37,
+2027-01,country,SG,Proofpoint,enterprise-seg,282,0.7458,0.82,97.16,82.98,81.91,1.77,11.7,
+2027-01,country,SG,Tencent Enterprise Mail,regional-suite,249,0.6585,2.09,61.45,26.51,24.5,0.0,23.69,
+2027-01,country,SG,Mimecast,enterprise-seg,185,0.4893,1.06,95.14,84.32,81.62,1.08,10.81,
+2027-01,country,SG,Rackspace Email,registrar-hosting,176,0.4655,2.12,76.14,50.0,48.3,0.57,12.5,
+2027-01,country,SG,Mailgun,routing-transactional,161,0.4258,2.44,93.79,41.61,41.61,1.24,20.5,
+2027-01,country,SG,Barracuda,enterprise-seg,152,0.402,1.31,96.05,83.55,80.92,3.95,9.21,
+2027-01,country,US,Google Workspace,suite,599046,17.0375,1.35,75.06,63.17,57.02,1.78,35.76,
+2027-01,country,US,Microsoft 365,suite,426017,12.1164,1.06,97.53,75.04,73.53,1.48,27.13,
+2027-01,country,US,Cloudflare Email,routing-transactional,71007,2.0195,1.68,98.74,40.36,40.12,0.64,93.06,
+2027-01,country,US,Proofpoint,enterprise-seg,45624,1.2976,1.43,95.56,79.85,77.18,1.86,18.56,
+2027-01,country,US,GoDaddy Email,registrar-hosting,35859,1.0199,1.47,35.95,29.84,27.3,0.11,15.59,
+2027-01,country,US,Zoho Mail,suite,32987,0.9382,1.37,94.57,59.04,57.72,1.77,53.36,
+2027-01,country,US,Namecheap Private Email,registrar-hosting,32874,0.935,1.5,98.02,4.51,4.37,0.01,34.14,
+2027-01,country,US,Mimecast,enterprise-seg,23373,0.6648,1.44,93.32,85.38,81.74,2.49,25.11,
+2027-01,country,US,Barracuda,enterprise-seg,14941,0.4249,1.39,96.35,87.52,85.4,1.49,20.99,
+2027-01,country,US,Rackspace Email,registrar-hosting,12396,0.3526,1.61,82.26,52.05,50.14,0.52,32.34,
+2027-01,country,US,Mailgun,routing-transactional,9051,0.2574,1.47,96.86,44.11,43.39,0.8,41.07,
+2027-01,country,US,Amazon SES,routing-transactional,8369,0.238,1.38,65.62,72.53,58.27,2.09,30.09,
+2027-01,country,US,Fastmail,privacy,7679,0.2184,1.29,96.52,52.7,52.31,1.71,51.48,
+2027-01,country,US,Yandex Mail,regional-suite,3644,0.1036,0.24,79.39,32.0,30.49,0.6,76.21,
+2027-01,country,US,Hornetsecurity,enterprise-seg,3131,0.089,0.41,97.25,88.15,86.43,3.16,36.09,
+2027-01,country,US,Tencent Enterprise Mail,regional-suite,2834,0.0806,0.26,71.59,45.7,42.31,0.6,43.65,

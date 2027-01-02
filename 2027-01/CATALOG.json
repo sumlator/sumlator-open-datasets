@@ -9,27 +9,27 @@
   "repository": "https://github.com/sumlator/sumlator-open-datasets",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-  "doi": "10.5281/zenodo.25889302",
-  "doi_url": "https://doi.org/10.5281/zenodo.25889302",
+  "doi": "10.5281/zenodo.25889301",
+  "doi_url": "https://doi.org/10.5281/zenodo.25889301",
   "pypi_sdk": "pip install sumlator",
   "mcp_endpoint": "https://sumlator.com/mcp",
   "pillars": [
     {
       "id": "multi-source-rankings",
       "name": "Multi-Source Website Rankings",
-      "scale": "19.5M+ domains · 9 independent sources · 238 countries",
+      "scale": "19.3M+ domains · 9 independent sources · 238 countries",
       "url": "https://sumlator.com/top"
     },
     {
       "id": "web-stack-and-commerce",
       "name": "Raw Web Stack Search & Tech/Commerce Intelligence",
-      "scale": "8.9M+ deep-crawled sites · 126.1M backlinks · 9,200+ signatures",
+      "scale": "9.0M+ deep-crawled sites · 126.1M backlinks · 50,000+ tracked technologies",
       "url": "https://sumlator.com/explorer"
     },
     {
       "id": "infra-and-security",
       "name": "Infrastructure, Protocols & Security Posture",
-      "scale": "7.7M+ DNS/SPF/DMARC · 5.8M+ TLS CAs · 201 countries · Top 500 ASNs",
+      "scale": "7.83M+ DNS/MX/SPF/DMARC · 5.8M+ TLS CAs · 201 countries · Top 500 ASNs",
       "url": "https://sumlator.com/security"
     },
     {
@@ -40,13 +40,13 @@
     }
   ],
   "totals": {
-    "datasets": 36,
-    "rows_total": 209481,
-    "columns_total": 705,
-    "hf_dataset_repos": 24,
-    "kaggle_datasets": 24,
-    "public_notebooks": 11,
-    "embedded_charts": 34
+    "datasets": 40,
+    "rows_total": 210330,
+    "columns_total": 762,
+    "hf_dataset_repos": 28,
+    "kaggle_datasets": 28,
+    "public_notebooks": 13,
+    "embedded_charts": 40
   },
   "notebooks": [
     {
@@ -208,11 +208,409 @@
         "ai-crawler-blocking-by-category-7m",
         "ai-economy-index-3m"
       ]
+    },
+    {
+      "id": "12",
+      "filename": "12_cms_headless_and_cloud_paas_share_9m.ipynb",
+      "title": "CMS, Headless Platforms & Global Cloud/PaaS Market Share (9.0M+ Sites)",
+      "kaggle_slug": "cms-headless-and-cloud-paas-share-9m",
+      "kaggle_url": "https://www.kaggle.com/code/sumlator/cms-headless-and-cloud-paas-share-9m",
+      "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/12_cms_headless_and_cloud_paas_share_9m.ipynb",
+      "charts": 3,
+      "datasets": [
+        "cms-and-headless-platforms-9m",
+        "cloud-hosting-and-paas-share-9m"
+      ]
+    },
+    {
+      "id": "13",
+      "filename": "13_email_mx_dmarc_enforcement_and_schema_org_9m.ipynb",
+      "title": "Email MX Providers, SPF/DMARC/BIMI & Schema.org Structured Data (9.0M+ Sites)",
+      "kaggle_slug": "email-mx-dmarc-enforcement-and-schema-org-9m",
+      "kaggle_url": "https://www.kaggle.com/code/sumlator/email-mx-dmarc-enforcement-and-schema-org-9m",
+      "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/13_email_mx_dmarc_enforcement_and_schema_org_9m.ipynb",
+      "charts": 3,
+      "datasets": [
+        "email-providers-mx-and-dmarc-enforcement-8m",
+        "schema-org-and-structured-data-adoption-9m"
+      ]
     }
   ],
   "datasets": [
     {
       "index": 1,
+      "id": "cms-and-headless-platforms-9m",
+      "release": "2027-01",
+      "wave": "Wave 13",
+      "pillar": "web-stack-and-commerce",
+      "title": "CMS & Headless Platforms Benchmark, CrUX CWV & Security (9.0M+ Sites)",
+      "description": "26 CMS, Headless CMS, Enterprise DXP & Static Site Generators (WordPress, Shopify, Squarespace, Wix, Drupal, Astro, Webflow, TYPO3, Joomla, AEM, Hugo, Sanity, Contentful, Payload CMS, Storyblok, Ghost) across 5 rank tiers with HTTP security grades & real Google CrUX CWV.",
+      "rows": 111,
+      "columns_count": 19,
+      "parquet_bytes": 16964,
+      "parquet_sha256": "0b14e33e085c44c25ca1634a3f58094c978911297c1d4636d102d55b87dc9d7f",
+      "csv_sha256": "a966b1c9f510b7f9643010e8ac57fda221da91536c8c23f3ae02c738b35c58ab",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889301",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/cms-and-headless-platforms-9m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/cms-and-headless-platforms-9m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/cms-and-headless-platforms-9m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/cms-and-headless-platforms-9m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/cms-and-headless-platforms-9m/resolve/main/data/cms-and-headless-platforms-9m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/cms-and-headless-platforms-9m/resolve/main/data/cms-and-headless-platforms-9m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/cms-and-headless-platforms-9m"
+      },
+      "notebooks": [
+        {
+          "id": "12",
+          "title": "CMS, Headless Platforms & Global Cloud/PaaS Market Share (9.0M+ Sites)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/cms-headless-and-cloud-paas-share-9m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/12_cms_headless_and_cloud_paas_share_9m.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT platform_name, architecture, sites, share_pct, grade_a_or_aplus_pct, cwv_phone_pass_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/cms-and-headless-platforms-9m/resolve/main/data/cms-and-headless-platforms-9m.parquet') WHERE rank_tier='all' ORDER BY sites DESC LIMIT 12;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "rank_tier",
+          "type": "large_string"
+        },
+        {
+          "name": "platform_slug",
+          "type": "large_string"
+        },
+        {
+          "name": "platform_name",
+          "type": "large_string"
+        },
+        {
+          "name": "architecture",
+          "type": "large_string"
+        },
+        {
+          "name": "sites",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "tier_vs_all_skew_x",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "csp_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "avg_page_kb",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_evaluated",
+          "type": "int64"
+        },
+        {
+          "name": "cwv_phone_pass_pct",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_lcp_ms",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_ttfb_ms",
+          "type": "double"
+        },
+        {
+          "name": "cwv_phone_inp_ms",
+          "type": "double"
+        },
+        {
+          "name": "cwv_desktop_pass_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "cloud-hosting-and-paas-share-9m",
+      "release": "2027-01",
+      "wave": "Wave 13",
+      "pillar": "infra-and-security",
+      "title": "Cloud Hosting IaaS & Modern Developer PaaS Market Share (9.0M+ Sites)",
+      "description": "22 Cloud IaaS providers across 6.40M DNS-resolved domains (5 rank tiers & Top 25 countries) paired with 16 Modern Developer PaaS & Managed Hosting platforms (Vercel, Netlify, GitHub Pages, Railway, Render, Fly.io, WP Engine, Kinsta).",
+      "rows": 235,
+      "columns_count": 13,
+      "parquet_bytes": 13694,
+      "parquet_sha256": "08919f927f5b1b9056f99bda5fa8b0faa1de3bdd52b104e7ceaed974d31381d2",
+      "csv_sha256": "f6e93e6302f26bf6b7169a74000c2d57e3299287d129588f5b6ead43b6f513e9",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889301",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/cloud-hosting-and-paas-share-9m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/cloud-hosting-and-paas-share-9m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/cloud-hosting-and-paas-share-9m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/cloud-hosting-and-paas-share-9m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/cloud-hosting-and-paas-share-9m/resolve/main/data/cloud-hosting-and-paas-share-9m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/cloud-hosting-and-paas-share-9m/resolve/main/data/cloud-hosting-and-paas-share-9m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/cloud-hosting-and-paas-share-9m"
+      },
+      "notebooks": [
+        {
+          "id": "12",
+          "title": "CMS, Headless Platforms & Global Cloud/PaaS Market Share (9.0M+ Sites)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/cms-headless-and-cloud-paas-share-9m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/12_cms_headless_and_cloud_paas_share_9m.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT provider_layer, provider_name, sites, share_pct, ipv6_pct, grade_a_or_aplus_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/cloud-hosting-and-paas-share-9m/resolve/main/data/cloud-hosting-and-paas-share-9m.parquet') WHERE record_type='rank_tier' AND cohort_key='all' ORDER BY sites DESC LIMIT 12;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "record_type",
+          "type": "large_string"
+        },
+        {
+          "name": "cohort_key",
+          "type": "large_string"
+        },
+        {
+          "name": "provider_layer",
+          "type": "large_string"
+        },
+        {
+          "name": "provider_name",
+          "type": "large_string"
+        },
+        {
+          "name": "sites",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "tier_vs_all_skew_x",
+          "type": "double"
+        },
+        {
+          "name": "ipv6_pct",
+          "type": "double"
+        },
+        {
+          "name": "dmarc_pct",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "email-providers-mx-and-dmarc-enforcement-8m",
+      "release": "2027-01",
+      "wave": "Wave 13",
+      "pillar": "infra-and-security",
+      "title": "Email MX Providers & SPF/DMARC/BIMI Enforcement (7.83M Probed Domains)",
+      "description": "25 major Email MX & Secure Email Gateway (SEG) providers (Google Workspace, Microsoft 365, Cloudflare Email, Proofpoint, Mimecast, Barracuda, Zoho, Proton, Fastmail) across 5 rank tiers & Top 20 countries with SPF, DMARC, Dual SPF+DMARC, and BIMI adoption.",
+      "rows": 277,
+      "columns_count": 14,
+      "parquet_bytes": 18424,
+      "parquet_sha256": "e5e46d4c560bbf0a1706b88cafe46b44e62abaf2fd5bd2f473b8fe511982ff05",
+      "csv_sha256": "12b3d17ef8e85488ae554ce73b4bb4b7c1f202274211a3dc8f7a5827e69ceb91",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889301",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/email-providers-mx-and-dmarc-enforcement-8m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/email-providers-mx-and-dmarc-enforcement-8m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/email-providers-mx-and-dmarc-enforcement-8m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/email-providers-mx-and-dmarc-enforcement-8m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/email-providers-mx-and-dmarc-enforcement-8m/resolve/main/data/email-providers-mx-and-dmarc-enforcement-8m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/email-providers-mx-and-dmarc-enforcement-8m/resolve/main/data/email-providers-mx-and-dmarc-enforcement-8m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/email-providers-mx-and-dmarc-enforcement-8m"
+      },
+      "notebooks": [
+        {
+          "id": "13",
+          "title": "Email MX Providers, SPF/DMARC/BIMI & Schema.org Structured Data (9.0M+ Sites)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/email-mx-dmarc-enforcement-and-schema-org-9m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/13_email_mx_dmarc_enforcement_and_schema_org_9m.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT email_provider, provider_category, domains, share_pct, spf_pct, dmarc_pct, dual_spf_dmarc_pct, bimi_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/email-providers-mx-and-dmarc-enforcement-8m/resolve/main/data/email-providers-mx-and-dmarc-enforcement-8m.parquet') WHERE record_type='rank_tier' AND cohort_key='all' ORDER BY domains DESC LIMIT 12;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "record_type",
+          "type": "large_string"
+        },
+        {
+          "name": "cohort_key",
+          "type": "large_string"
+        },
+        {
+          "name": "email_provider",
+          "type": "large_string"
+        },
+        {
+          "name": "provider_category",
+          "type": "large_string"
+        },
+        {
+          "name": "domains",
+          "type": "int64"
+        },
+        {
+          "name": "share_pct",
+          "type": "double"
+        },
+        {
+          "name": "tier_vs_all_skew_x",
+          "type": "double"
+        },
+        {
+          "name": "spf_pct",
+          "type": "double"
+        },
+        {
+          "name": "dmarc_pct",
+          "type": "double"
+        },
+        {
+          "name": "dual_spf_dmarc_pct",
+          "type": "double"
+        },
+        {
+          "name": "bimi_pct",
+          "type": "double"
+        },
+        {
+          "name": "ipv6_pct",
+          "type": "double"
+        },
+        {
+          "name": "avg_mx_hosts",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "schema-org-and-structured-data-adoption-9m",
+      "release": "2027-01",
+      "wave": "Wave 13",
+      "pillar": "web-stack-and-commerce",
+      "title": "Schema.org & JSON-LD Structured Data Adoption (8.51M Crawled Sites)",
+      "description": "Top 50 JSON-LD / Schema.org @type structured data types across 8,515,413 deep-crawled websites (2,568,218 JSON-LD sites = 30.16%) and 5 rank tiers with Top-10K enterprise skew and security hardening.",
+      "rows": 226,
+      "columns_count": 11,
+      "parquet_bytes": 13981,
+      "parquet_sha256": "3ced9a266ca1567ecb6b21341f0f1685950281fd475672505c56722d9946397d",
+      "csv_sha256": "5927ff297785c0bc8cb5cad3f4b05d10fbcf05992f3269561aabd95b4831c6d2",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25889301",
+      "files": {
+        "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/schema-org-and-structured-data-adoption-9m.parquet",
+        "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/schema-org-and-structured-data-adoption-9m.csv",
+        "github_json_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/schema-org-and-structured-data-adoption-9m.json",
+        "hf_repo": "https://huggingface.co/datasets/sumlator/schema-org-and-structured-data-adoption-9m",
+        "hf_parquet_url": "https://huggingface.co/datasets/sumlator/schema-org-and-structured-data-adoption-9m/resolve/main/data/schema-org-and-structured-data-adoption-9m.parquet",
+        "hf_csv_url": "https://huggingface.co/datasets/sumlator/schema-org-and-structured-data-adoption-9m/resolve/main/data/schema-org-and-structured-data-adoption-9m.csv",
+        "kaggle_dataset_url": "https://www.kaggle.com/datasets/sumlator/schema-org-and-structured-data-adoption-9m"
+      },
+      "notebooks": [
+        {
+          "id": "13",
+          "title": "Email MX Providers, SPF/DMARC/BIMI & Schema.org Structured Data (9.0M+ Sites)",
+          "kaggle_url": "https://www.kaggle.com/code/sumlator/email-mx-dmarc-enforcement-and-schema-org-9m",
+          "colab_url": "https://colab.research.google.com/github/sumlator/sumlator-open-datasets/blob/main/notebooks/13_email_mx_dmarc_enforcement_and_schema_org_9m.ipynb"
+        }
+      ],
+      "duckdb_oneliner": "duckdb -c \"SELECT schema_type, sites, share_of_crawled_pct, share_of_jsonld_sites_pct, tier_vs_all_skew_x, grade_a_or_aplus_pct FROM read_parquet('https://huggingface.co/datasets/sumlator/schema-org-and-structured-data-adoption-9m/resolve/main/data/schema-org-and-structured-data-adoption-9m.parquet') WHERE rank_tier='all' ORDER BY sites DESC LIMIT 15;\"",
+      "columns": [
+        {
+          "name": "period",
+          "type": "large_string"
+        },
+        {
+          "name": "rank_tier",
+          "type": "large_string"
+        },
+        {
+          "name": "schema_type",
+          "type": "large_string"
+        },
+        {
+          "name": "sites",
+          "type": "int64"
+        },
+        {
+          "name": "share_of_crawled_pct",
+          "type": "double"
+        },
+        {
+          "name": "share_of_jsonld_sites_pct",
+          "type": "double"
+        },
+        {
+          "name": "tier_vs_all_skew_x",
+          "type": "double"
+        },
+        {
+          "name": "grade_a_or_aplus_pct",
+          "type": "double"
+        },
+        {
+          "name": "hsts_pct",
+          "type": "double"
+        },
+        {
+          "name": "http3_pct",
+          "type": "double"
+        },
+        {
+          "name": "avg_page_kb",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "index": 5,
       "id": "analytics-and-tag-managers-7m",
       "release": "2027-01",
       "wave": "Wave 12",
@@ -225,7 +623,7 @@
       "parquet_sha256": "d3bd89d4b6bbf87865f91b39db60512e9aa1dbbc4cfee71a67c6eba4aff9ed1d",
       "csv_sha256": "5fb095c8293071beffaa5c8ed4f2d3a0092ec467739112eeb5d54db25d317d23",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/analytics-and-tag-managers-7m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/analytics-and-tag-managers-7m.csv",
@@ -292,7 +690,7 @@
       ]
     },
     {
-      "index": 2,
+      "index": 6,
       "id": "ipv6-http3-and-dnssec-global-adoption-19m",
       "release": "2027-01",
       "wave": "Wave 12",
@@ -305,7 +703,7 @@
       "parquet_sha256": "f2c1f4053654a369a7086e3ab57f84b04054cdcdf8d029c166cc62da96d4cb2f",
       "csv_sha256": "56cabf32ebfac5b2562f37198594ac155e3b1b1e88f7139485c9eca340a5ed67",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ipv6-http3-and-dnssec-global-adoption-19m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ipv6-http3-and-dnssec-global-adoption-19m.csv",
@@ -402,7 +800,7 @@
       ]
     },
     {
-      "index": 3,
+      "index": 7,
       "id": "payment-gateways-and-checkout-tech-7m",
       "release": "2027-01",
       "wave": "Wave 12",
@@ -415,7 +813,7 @@
       "parquet_sha256": "b822f6684bc09516be6880e4b9e1f2adc9bb336ea0f4a10f95eb8859c2543d9d",
       "csv_sha256": "4379659d77af1899bed9fdec4c3525c50f36b9d9d3520d910d2e118cc4fe0d85",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/payment-gateways-and-checkout-tech-7m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/payment-gateways-and-checkout-tech-7m.csv",
@@ -496,7 +894,7 @@
       ]
     },
     {
-      "index": 4,
+      "index": 8,
       "id": "web-servers-and-reverse-proxies-7m",
       "release": "2027-01",
       "wave": "Wave 12",
@@ -509,7 +907,7 @@
       "parquet_sha256": "e42892dd5f07ac923aefcf1eb91c9aa0cc2209d4492e87c1a139b2079add219a",
       "csv_sha256": "421d1386f0f2df5a2ec2734f0e1a74f63eb178e241613c2348404f90a8b1e646",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/web-servers-and-reverse-proxies-7m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/web-servers-and-reverse-proxies-7m.csv",
@@ -592,7 +990,7 @@
       ]
     },
     {
-      "index": 5,
+      "index": 9,
       "id": "cdn-and-edge-network-market-share-19m",
       "release": "2027-01",
       "wave": "Wave 11",
@@ -605,7 +1003,7 @@
       "parquet_sha256": "f319df3bdf461ba2e7ca6346915f71b8afd2a9de86d497f9126517cd38f1e5db",
       "csv_sha256": "d4202e4aebf9428df5c5c0ec3ebce28e5ed2b1ed73000a9f9894591fa36870f5",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/cdn-and-edge-network-market-share-19m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/cdn-and-edge-network-market-share-19m.csv",
@@ -686,7 +1084,7 @@
       ]
     },
     {
-      "index": 6,
+      "index": 10,
       "id": "global-ecommerce-platform-stack-7m",
       "release": "2027-01",
       "wave": "Wave 11",
@@ -699,7 +1097,7 @@
       "parquet_sha256": "9c48e8da9c2a593dd147627ab09fde3feb70a65d0df2c25388c858890bf8676b",
       "csv_sha256": "0452aeb12220ba64b83993cd9d619fd9ed06bf3a24bd0ff92a2f6d5c56ae0483",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/global-ecommerce-platform-stack-7m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/global-ecommerce-platform-stack-7m.csv",
@@ -778,7 +1176,7 @@
       ]
     },
     {
-      "index": 7,
+      "index": 11,
       "id": "js-frameworks-and-metaframeworks-7m",
       "release": "2027-01",
       "wave": "Wave 11",
@@ -791,7 +1189,7 @@
       "parquet_sha256": "d08bfff0ced30573176dd2bf1aca0314234ba21ac084b912b0b19ad24c9dd2ea",
       "csv_sha256": "26e557541f82c4c5760a3fef3db05b424f63edfc66d01352a6ea1901c29d1ddb",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/js-frameworks-and-metaframeworks-7m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/js-frameworks-and-metaframeworks-7m.csv",
@@ -896,7 +1294,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 12,
       "id": "ssl-certificate-authorities-and-tls-7m",
       "release": "2027-01",
       "wave": "Wave 11",
@@ -909,7 +1307,7 @@
       "parquet_sha256": "ea09c42f6003bcbf671595a6ad7ec270a1384d149a944a795cae6e0b43ad48fa",
       "csv_sha256": "8dbd3dafd71cd0f58096931231ad454871526d108d64c99a29364d1ed5f6cdfb",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ssl-certificate-authorities-and-tls-7m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ssl-certificate-authorities-and-tls-7m.csv",
@@ -988,7 +1386,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 13,
       "id": "ai-crawler-blocking-by-category-7m",
       "release": "2027-01",
       "wave": "Wave 10",
@@ -1001,7 +1399,7 @@
       "parquet_sha256": "b48a03b9d5133a2261c8b46fb8c779aada706a26ed143735f15f584cad42c278",
       "csv_sha256": "e743a1cc7658aa9551ba01d23e5e8524ed2865e95a6b93a1a58e49d466a87d76",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ai-crawler-blocking-by-category-7m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ai-crawler-blocking-by-category-7m.csv",
@@ -1106,7 +1504,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 14,
       "id": "http-security-headers-by-country-7m",
       "release": "2027-01",
       "wave": "Wave 10",
@@ -1119,7 +1517,7 @@
       "parquet_sha256": "0a022f1ff3c44117b7f561c1f356d52c4508b4a40869c81e7b4661c78729728a",
       "csv_sha256": "e732d1cff19f9008a2aa5782354358e382ba742bfa543000786781b64515d188",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/http-security-headers-by-country-7m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/http-security-headers-by-country-7m.csv",
@@ -1242,7 +1640,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 15,
       "id": "tld-security-and-tech-economy-19m",
       "release": "2027-01",
       "wave": "Wave 10",
@@ -1255,7 +1653,7 @@
       "parquet_sha256": "ed7cd5c160b968af0d906c008b3b639a278d56f5857bca9b36306bb3b2174362",
       "csv_sha256": "42a6143dece6d6400511c887327bcf704e69b0a0c744c1dee953fea85f24db20",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/tld-security-and-tech-economy-19m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/tld-security-and-tech-economy-19m.csv",
@@ -1396,7 +1794,7 @@
       ]
     },
     {
-      "index": 12,
+      "index": 16,
       "id": "web-cms-ecommerce-migrations-6m",
       "release": "2027-01",
       "wave": "Wave 10",
@@ -1409,7 +1807,7 @@
       "parquet_sha256": "485a6e01f14806136c0ca15f232b0c9315ab7c14451d04998ad65540554e11cc",
       "csv_sha256": "4485cff4b5a0f58b39738d969ab0ff987dce86a2409e4e2e395501e1469bec42",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/web-cms-ecommerce-migrations-6m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/web-cms-ecommerce-migrations-6m.csv",
@@ -1508,7 +1906,7 @@
       ]
     },
     {
-      "index": 13,
+      "index": 17,
       "id": "ai-economy-index-3m",
       "release": "2027-01",
       "wave": "Wave 9",
@@ -1521,7 +1919,7 @@
       "parquet_sha256": "504eb94429d6905c399ed891dafff46c94925306220615c332ac413dd238a770",
       "csv_sha256": "a3c3a75c07282e3f62038d7bc736d4b4a2cb346005ab36d119f30f7327acf9b2",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ai-economy-index-3m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/ai-economy-index-3m.csv",
@@ -1598,7 +1996,7 @@
       ]
     },
     {
-      "index": 14,
+      "index": 18,
       "id": "dns-infrastructure-tech-share-7m",
       "release": "2027-01",
       "wave": "Wave 9",
@@ -1611,7 +2009,7 @@
       "parquet_sha256": "53fff369fc5d205138f7b22db997e31eafb3248e197739e4d5160659b5efccea",
       "csv_sha256": "ac3416dfa20193fca79b37cec113a9c0a488f0be01ee6b70260dba53cc564ac2",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/dns-infrastructure-tech-share-7m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/dns-infrastructure-tech-share-7m.csv",
@@ -1670,7 +2068,7 @@
       ]
     },
     {
-      "index": 15,
+      "index": 19,
       "id": "dns-txt-saas-verification-share-7m",
       "release": "2027-01",
       "wave": "Wave 9",
@@ -1683,7 +2081,7 @@
       "parquet_sha256": "23714b7d6db937be042b7af5266b1417099abafe86020b0e23e545aafa93cb98",
       "csv_sha256": "3f7142766aa3df9b973834c0c9b87527b2b6c383e50728be60e157c832d9dd28",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/dns-txt-saas-verification-share-7m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/dns-txt-saas-verification-share-7m.csv",
@@ -1738,7 +2136,7 @@
       ]
     },
     {
-      "index": 16,
+      "index": 20,
       "id": "spf-email-senders-share-7m",
       "release": "2027-01",
       "wave": "Wave 9",
@@ -1751,7 +2149,7 @@
       "parquet_sha256": "58553db7c7ab76e78c91f5aaeaba6bb9949220509ac42b6fba62ce301c2c3ba5",
       "csv_sha256": "9c1cd80e00afd95a36a5975e31ab55f7e4393de88fec2523144700a38b33dfdc",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/spf-email-senders-share-7m.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2027-01/spf-email-senders-share-7m.csv",
@@ -1812,7 +2210,7 @@
       ]
     },
     {
-      "index": 17,
+      "index": 21,
       "id": "ai-bot-blocking-and-llms-txt",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -1825,7 +2223,7 @@
       "parquet_sha256": "5f2db13a6bf6ac2470aeb0be1eac31a12df05012a9bb7dded9cc0caa89da4a1f",
       "csv_sha256": "66016ea94c04f539050378440535421f89ba52a086a89185e03fcd9d2ea696be",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-bot-blocking-and-llms-txt.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-bot-blocking-and-llms-txt.csv.gz",
@@ -1900,7 +2298,7 @@
       ]
     },
     {
-      "index": 18,
+      "index": 22,
       "id": "ai-crawlers-and-llms-txt-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -1913,7 +2311,7 @@
       "parquet_sha256": "83c4e2669477f99c6b7e8ac8dd2c4f67f034887da52ca884aa29f86b46f5461b",
       "csv_sha256": "816f801e748e043ebfbdf692ebf958ae26e71950123d63f0231a633b430f6f27",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ai-crawlers-and-llms-txt-6m-2026-12.csv",
@@ -2004,7 +2402,7 @@
       ]
     },
     {
-      "index": 19,
+      "index": 23,
       "id": "category-and-ownership-clusters-summary-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -2017,7 +2415,7 @@
       "parquet_sha256": "600a24376f01ff63bbe5ec8e50242746c1fe6ab764cdcfa967ce1f5ede15d4a2",
       "csv_sha256": "3698354ae4cc3da156bd03d2f0e9f79d20c5dcbb0233bdfa38b8b9fb46102614",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/category-and-ownership-clusters-summary-2026-12.csv",
@@ -2133,7 +2531,7 @@
       ]
     },
     {
-      "index": 20,
+      "index": 24,
       "id": "country-web-security-and-stack-index-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -2146,7 +2544,7 @@
       "parquet_sha256": "0e131a017f41376e082dabc1f2b68c6b00193e0ef65605b3265879de1358b953",
       "csv_sha256": "fbfea96112ebe5e6129ed247986ff8cf1c190f7f8a6f7c08916ce91df79103f8",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/country-web-security-and-stack-index-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/country-web-security-and-stack-index-2026-12.csv",
@@ -2269,7 +2667,7 @@
       ]
     },
     {
-      "index": 21,
+      "index": 25,
       "id": "dns-email-ca-ecosystems-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -2282,7 +2680,7 @@
       "parquet_sha256": "03623dd706080dfb077c3e6f626c02f45c5b0186247318b9697d054304bc5be2",
       "csv_sha256": "3b682efc0806615ad0c0bcfb4d7e61bffa5e1ba8dfe025ebddd271a65d04d0fb",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/dns-email-ca-ecosystems-6m-2026-12.csv",
@@ -2381,7 +2779,7 @@
       ]
     },
     {
-      "index": 22,
+      "index": 26,
       "id": "ecommerce-cms-and-migrations-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -2394,7 +2792,7 @@
       "parquet_sha256": "59d7d7a3c3994cee018b94e99bb21934e945b1ac1050bb09369134504195ee0e",
       "csv_sha256": "bfba188b9af1158b7d49efc80909180cbf91efed4afc7af372962dfd37484973",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ecommerce-cms-and-migrations-6m-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/ecommerce-cms-and-migrations-6m-2026-12.csv",
@@ -2521,7 +2919,7 @@
       ]
     },
     {
-      "index": 23,
+      "index": 27,
       "id": "gdpr-cmp-analytics-adtech-density-4m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -2534,7 +2932,7 @@
       "parquet_sha256": "cb3ad85d2fe8fd002ac1d44f296c326670d109b64faf0a9963ebd7d2c5f9b5c4",
       "csv_sha256": "debc72f47e8d205c6e98456566191e1ae13d2713da4b6a405e128dfcee08e6a2",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/gdpr-cmp-analytics-adtech-density-4m-2026-12.csv",
@@ -2657,7 +3055,7 @@
       ]
     },
     {
-      "index": 24,
+      "index": 28,
       "id": "hosting-asn-security-posture-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -2670,7 +3068,7 @@
       "parquet_sha256": "4d74b0e6380427d14e048ba89201b0df0f59c777f27d2caf88cd759cadcbe1bc",
       "csv_sha256": "479a22e65fdfba77a13f54c5b62a16ebcd31c99a05a37c80e1b3ede48956b43e",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/hosting-asn-security-posture-6m-2026-12.csv",
@@ -2785,7 +3183,7 @@
       ]
     },
     {
-      "index": 25,
+      "index": 29,
       "id": "infra-spof-concentration-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -2798,7 +3196,7 @@
       "parquet_sha256": "3bbd8c8762a932ad4d9ae9331f013968639459dc7fb9787ea06fae193d3d794d",
       "csv_sha256": "aa335aa6a4933987143c870d7a3dc5c24bb2fb6a9f20a61f2edd11a2bf1c75e2",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/infra-spof-concentration-6m-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/infra-spof-concentration-6m-2026-12.csv",
@@ -2977,7 +3375,7 @@
       ]
     },
     {
-      "index": 26,
+      "index": 30,
       "id": "modern-web-protocols-and-frameworks-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -2990,7 +3388,7 @@
       "parquet_sha256": "c5d3a064522d2c691884e18a210a95071d3627a55ddce7dcbf1318406fed4468",
       "csv_sha256": "593286c668d6ccadba189ddc107bb5979bfc2cf8b5a0da23318811d1987c05ee",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/modern-web-protocols-and-frameworks-6m-2026-12.csv",
@@ -3065,7 +3463,7 @@
       ]
     },
     {
-      "index": 27,
+      "index": 31,
       "id": "multisource-web-ranking-divergence-19m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -3078,7 +3476,7 @@
       "parquet_sha256": "705df57b5262101070584ed0df518fbda2143da29100f4994d7732b05697db55",
       "csv_sha256": "8b0d25dd3434ed8f9eefea2966d594ecd2cae6791647e5ab7f4ea8ea59249a7e",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/multisource-web-ranking-divergence-19m-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/multisource-web-ranking-divergence-19m-2026-12.csv",
@@ -3249,7 +3647,7 @@
       ]
     },
     {
-      "index": 28,
+      "index": 32,
       "id": "payments-analytics-cmp-and-b2b-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -3262,7 +3660,7 @@
       "parquet_sha256": "682091573339247d0ad0a7c107be95729360c4597b83211adaa61d4dac55a22e",
       "csv_sha256": "4cca51abc234fe473f1fb49b85fed38b5080ca76b6043f5f98a8124ed791dedb",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/payments-analytics-cmp-and-b2b-6m-2026-12.csv",
@@ -3345,7 +3743,7 @@
       ]
     },
     {
-      "index": 29,
+      "index": 33,
       "id": "security-headers-and-email-auth",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -3358,7 +3756,7 @@
       "parquet_sha256": "a4f7c8e60e5bfcaaf243995324d0bc9f4e172b972a5d6226c34e3b287cf633a1",
       "csv_sha256": "1a841fe7eb8689d1a81d373c04606b35287a638580311dbf9117cb3a13ea56e8",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/security-headers-and-email-auth.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/security-headers-and-email-auth.csv.gz",
@@ -3413,7 +3811,7 @@
       ]
     },
     {
-      "index": 30,
+      "index": 34,
       "id": "tld-economy-and-security-19m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -3426,7 +3824,7 @@
       "parquet_sha256": "7fc2b58e2e45069fc68b09b9eef2c21274c5f93cb003116a22d062a437206c38",
       "csv_sha256": "1b52733dbb0b4a2b23b396b6196a607883091082acff0cb793f82af6a677f71d",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/tld-economy-and-security-19m-2026-12.csv",
@@ -3565,7 +3963,7 @@
       ]
     },
     {
-      "index": 31,
+      "index": 35,
       "id": "top-100k-rankings",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -3578,7 +3976,7 @@
       "parquet_sha256": "8c4ffea543e2e547a4e72536b6942ef7b8fbd2727d51b826ab64e193e831f29a",
       "csv_sha256": "3327b42c8600b37e74beeb405210e34aee5258b31d1e586dcb99bb4d63fd81fe",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-rankings.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-rankings.csv.gz",
@@ -3670,7 +4068,7 @@
       ]
     },
     {
-      "index": 32,
+      "index": 36,
       "id": "top-100k-tech-stack",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -3683,7 +4081,7 @@
       "parquet_sha256": "423f746acad7a0f860d8d5664f61686232647f79705ec5ba47cc4e38c52eb841",
       "csv_sha256": "6f3c2360728e5f9cb79a4098560570cd4df156bf946d7293e0f83150f2477fc9",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-tech-stack.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/top-100k-tech-stack.csv.gz",
@@ -3803,7 +4201,7 @@
       ]
     },
     {
-      "index": 33,
+      "index": 37,
       "id": "web-centralization-cloud-asn-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -3816,7 +4214,7 @@
       "parquet_sha256": "836487aa1ed824edc25bdc1d67021ac16cd277bbaa9e3c5ae23fb8cab25e7ef6",
       "csv_sha256": "506f0c66cc21a64b12b4c5f13756c37407bb7b505a1cdd14f4d66d25ca616ab0",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-centralization-cloud-asn-6m-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-centralization-cloud-asn-6m-2026-12.csv",
@@ -3931,7 +4329,7 @@
       ]
     },
     {
-      "index": 34,
+      "index": 38,
       "id": "web-cve-exposure-aggregate-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -3944,7 +4342,7 @@
       "parquet_sha256": "fbe00781a1044e27a7b4978e3b4baef5b3a82a830769171025707ca5c98b6c1a",
       "csv_sha256": "5e5ac73cd83093a2444ff097cf8f2b9cfd661c85c2514d538e0bedf0eca17ca7",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-cve-exposure-aggregate-2026-12.csv",
@@ -4059,7 +4457,7 @@
       ]
     },
     {
-      "index": 35,
+      "index": 39,
       "id": "web-tech-cooccurrence-gravity-4m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -4072,7 +4470,7 @@
       "parquet_sha256": "5fa23dcde9a9411c26e9dfc3b219e0881e69ee9fa1de42c689a0c91f11a0f453",
       "csv_sha256": "83cfcf0dd551d2475cb9c1eedbf722c244a35bf6974a7bb69ddd6cb63738a9dd",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-cooccurrence-gravity-4m-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-cooccurrence-gravity-4m-2026-12.csv",
@@ -4204,7 +4602,7 @@
       ]
     },
     {
-      "index": 36,
+      "index": 40,
       "id": "web-tech-stack-and-security-posture-6m-2026-12",
       "release": "2026-12",
       "wave": "Snapshot 2026-12",
@@ -4217,7 +4615,7 @@
       "parquet_sha256": "03b8db690437fce97a8f5e98260a895b7e5a481ca00567247dc8d8a7dc531bcd",
       "csv_sha256": "8876270f376ab85536178ac1413b6564814c3559f60f2077d08b925907726591",
       "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.25889302",
+      "doi": "10.5281/zenodo.25889301",
       "files": {
         "github_parquet_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.parquet",
         "github_csv_url": "https://raw.githubusercontent.com/sumlator/sumlator-open-datasets/main/2026-12/web-tech-stack-and-security-posture-6m-2026-12.csv",
@@ -4340,5 +4738,7 @@
         }
       ]
     }
-  ]
+  ],
+  "version_doi": "10.5281/zenodo.25889963",
+  "hero_anchor": "Global Website Rankings & Live Web Stack Search."
 }

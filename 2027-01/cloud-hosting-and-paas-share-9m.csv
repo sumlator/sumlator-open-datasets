@@ -1,0 +1,236 @@
+period,record_type,cohort_key,provider_layer,provider_name,sites,share_pct,tier_vs_all_skew_x,ipv6_pct,dmarc_pct,grade_a_or_aplus_pct,hsts_pct,http3_pct
+2027-01,rank_tier,all,cloud-iaas,Cloudflare,1872055,29.2379,1.0,81.0,35.01,,,
+2027-01,rank_tier,top_1m,cloud-iaas,Cloudflare,392135,39.0514,1.34,81.0,35.01,,,
+2027-01,rank_tier,top_100k,cloud-iaas,Cloudflare,32249,29.9281,1.02,81.0,35.01,,,
+2027-01,rank_tier,top_10k,cloud-iaas,Cloudflare,2415,23.0902,0.79,81.0,35.01,,,
+2027-01,rank_tier,top_1k,cloud-iaas,Cloudflare,150,14.8662,0.51,81.0,35.01,,,
+2027-01,rank_tier,all,cloud-iaas,AWS,479744,7.4927,1.0,9.05,48.93,,,
+2027-01,rank_tier,top_1m,cloud-iaas,AWS,100098,9.9684,1.33,9.05,48.93,,,
+2027-01,rank_tier,top_100k,cloud-iaas,AWS,16053,14.8977,1.99,9.05,48.93,,,
+2027-01,rank_tier,top_10k,cloud-iaas,AWS,2028,19.39,2.59,9.05,48.93,,,
+2027-01,rank_tier,top_1k,cloud-iaas,AWS,214,21.2091,2.83,9.05,48.93,,,
+2027-01,rank_tier,all,cloud-iaas,Google Cloud,161828,2.5274,1.0,4.8,66.68,,,
+2027-01,rank_tier,top_1m,cloud-iaas,Google Cloud,21104,2.1017,0.83,4.8,66.68,,,
+2027-01,rank_tier,top_100k,cloud-iaas,Google Cloud,2709,2.514,0.99,4.8,66.68,,,
+2027-01,rank_tier,top_10k,cloud-iaas,Google Cloud,563,5.3829,2.13,4.8,66.68,,,
+2027-01,rank_tier,top_1k,cloud-iaas,Google Cloud,86,8.5233,3.37,4.8,66.68,,,
+2027-01,rank_tier,all,cloud-iaas,Hetzner,159361,2.4889,1.0,25.22,53.26,,,
+2027-01,rank_tier,top_1m,cloud-iaas,Hetzner,20415,2.0331,0.82,25.22,53.26,,,
+2027-01,rank_tier,top_100k,cloud-iaas,Hetzner,1425,1.3224,0.53,25.22,53.26,,,
+2027-01,rank_tier,top_10k,cloud-iaas,Hetzner,98,0.937,0.38,25.22,53.26,,,
+2027-01,rank_tier,top_1k,cloud-iaas,Hetzner,3,0.2973,0.12,25.22,53.26,,,
+2027-01,rank_tier,all,cloud-iaas,OVHcloud,156895,2.4504,1.0,17.52,46.66,,,
+2027-01,rank_tier,top_1m,cloud-iaas,OVHcloud,17456,1.7384,0.71,17.52,46.66,,,
+2027-01,rank_tier,top_100k,cloud-iaas,OVHcloud,1140,1.058,0.43,17.52,46.66,,,
+2027-01,rank_tier,top_10k,cloud-iaas,OVHcloud,69,0.6597,0.27,17.52,46.66,,,
+2027-01,rank_tier,top_1k,cloud-iaas,OVHcloud,5,0.4955,0.2,17.52,46.66,,,
+2027-01,rank_tier,all,cloud-iaas,GoDaddy,133043,2.0779,1.0,9.63,44.19,,,
+2027-01,rank_tier,top_1m,cloud-iaas,GoDaddy,11252,1.1205,0.54,9.63,44.19,,,
+2027-01,rank_tier,top_100k,cloud-iaas,GoDaddy,530,0.4919,0.24,9.63,44.19,,,
+2027-01,rank_tier,top_10k,cloud-iaas,GoDaddy,33,0.3155,0.15,9.63,44.19,,,
+2027-01,rank_tier,all,cloud-iaas,Squarespace,103290,1.6132,1.0,0.14,43.01,,,
+2027-01,rank_tier,top_1m,cloud-iaas,Squarespace,3959,0.3943,0.24,0.14,43.01,,,
+2027-01,rank_tier,top_100k,cloud-iaas,Squarespace,118,0.1095,0.07,0.14,43.01,,,
+2027-01,rank_tier,top_10k,cloud-iaas,Squarespace,10,0.0956,0.06,0.14,43.01,,,
+2027-01,rank_tier,top_1k,cloud-iaas,Squarespace,1,0.0991,0.06,0.14,43.01,,,
+2027-01,rank_tier,all,cloud-iaas,DigitalOcean,74208,1.159,1.0,3.99,48.6,,,
+2027-01,rank_tier,top_1m,cloud-iaas,DigitalOcean,9791,0.9751,0.84,3.99,48.6,,,
+2027-01,rank_tier,top_100k,cloud-iaas,DigitalOcean,644,0.5977,0.52,3.99,48.6,,,
+2027-01,rank_tier,top_10k,cloud-iaas,DigitalOcean,35,0.3346,0.29,3.99,48.6,,,
+2027-01,rank_tier,all,cloud-iaas,IONOS,68583,1.0711,1.0,62.73,87.68,,,
+2027-01,rank_tier,top_1m,cloud-iaas,IONOS,3016,0.3004,0.28,62.73,87.68,,,
+2027-01,rank_tier,top_100k,cloud-iaas,IONOS,89,0.0826,0.08,62.73,87.68,,,
+2027-01,rank_tier,top_10k,cloud-iaas,IONOS,20,0.1912,0.18,62.73,87.68,,,
+2027-01,rank_tier,all,cloud-iaas,Hostinger,66993,1.0463,1.0,89.92,69.02,,,
+2027-01,rank_tier,top_1m,cloud-iaas,Hostinger,5278,0.5256,0.5,89.92,69.02,,,
+2027-01,rank_tier,top_100k,cloud-iaas,Hostinger,101,0.0937,0.09,89.92,69.02,,,
+2027-01,rank_tier,top_10k,cloud-iaas,Hostinger,27,0.2582,0.25,89.92,69.02,,,
+2027-01,rank_tier,top_1k,cloud-iaas,Hostinger,2,0.1982,0.19,89.92,69.02,,,
+2027-01,rank_tier,all,cloud-iaas,Microsoft Azure,62114,0.9701,1.0,4.2,59.57,,,
+2027-01,rank_tier,top_1m,cloud-iaas,Microsoft Azure,16271,1.6204,1.67,4.2,59.57,,,
+2027-01,rank_tier,top_100k,cloud-iaas,Microsoft Azure,2600,2.4129,2.49,4.2,59.57,,,
+2027-01,rank_tier,top_10k,cloud-iaas,Microsoft Azure,227,2.1704,2.24,4.2,59.57,,,
+2027-01,rank_tier,top_1k,cloud-iaas,Microsoft Azure,30,2.9732,3.06,4.2,59.57,,,
+2027-01,rank_tier,all,cloud-iaas,Oracle Cloud,58111,0.9076,1.0,0.51,34.35,,,
+2027-01,rank_tier,top_1m,cloud-iaas,Oracle Cloud,4642,0.4623,0.51,0.51,34.35,,,
+2027-01,rank_tier,top_100k,cloud-iaas,Oracle Cloud,293,0.2719,0.3,0.51,34.35,,,
+2027-01,rank_tier,top_10k,cloud-iaas,Oracle Cloud,44,0.4207,0.46,0.51,34.35,,,
+2027-01,rank_tier,top_1k,cloud-iaas,Oracle Cloud,4,0.3964,0.44,0.51,34.35,,,
+2027-01,rank_tier,all,cloud-iaas,Alibaba Cloud,56880,0.8884,1.0,1.65,8.54,,,
+2027-01,rank_tier,top_1m,cloud-iaas,Alibaba Cloud,9752,0.9712,1.09,1.65,8.54,,,
+2027-01,rank_tier,top_100k,cloud-iaas,Alibaba Cloud,1166,1.0821,1.22,1.65,8.54,,,
+2027-01,rank_tier,top_10k,cloud-iaas,Alibaba Cloud,115,1.0995,1.24,1.65,8.54,,,
+2027-01,rank_tier,top_1k,cloud-iaas,Alibaba Cloud,16,1.5857,1.79,1.65,8.54,,,
+2027-01,rank_tier,all,cloud-iaas,Fastly,55562,0.8678,1.0,24.97,47.45,,,
+2027-01,rank_tier,top_1m,cloud-iaas,Fastly,14296,1.4237,1.64,24.97,47.45,,,
+2027-01,rank_tier,top_100k,cloud-iaas,Fastly,3031,2.8129,3.24,24.97,47.45,,,
+2027-01,rank_tier,top_10k,cloud-iaas,Fastly,447,4.2738,4.93,24.97,47.45,,,
+2027-01,rank_tier,top_1k,cloud-iaas,Fastly,73,7.2349,8.34,24.97,47.45,,,
+2027-01,rank_tier,all,cloud-iaas,Akamai,38668,0.6039,1.0,34.33,49.16,,,
+2027-01,rank_tier,top_1m,cloud-iaas,Akamai,11394,1.1347,1.88,34.33,49.16,,,
+2027-01,rank_tier,top_100k,cloud-iaas,Akamai,2730,2.5335,4.2,34.33,49.16,,,
+2027-01,rank_tier,top_10k,cloud-iaas,Akamai,423,4.0444,6.7,34.33,49.16,,,
+2027-01,rank_tier,top_1k,cloud-iaas,Akamai,49,4.8563,8.04,34.33,49.16,,,
+2027-01,rank_tier,all,cloud-iaas,Automattic,33889,0.5293,1.0,1.65,55.44,,,
+2027-01,rank_tier,top_1m,cloud-iaas,Automattic,4467,0.4449,0.84,1.65,55.44,,,
+2027-01,rank_tier,top_100k,cloud-iaas,Automattic,795,0.7378,1.39,1.65,55.44,,,
+2027-01,rank_tier,top_10k,cloud-iaas,Automattic,130,1.2429,2.35,1.65,55.44,,,
+2027-01,rank_tier,top_1k,cloud-iaas,Automattic,17,1.6848,3.18,1.65,55.44,,,
+2027-01,rank_tier,all,cloud-iaas,Tencent Cloud,30660,0.4789,1.0,1.38,4.9,,,
+2027-01,rank_tier,top_1m,cloud-iaas,Tencent Cloud,2234,0.2225,0.46,1.38,4.9,,,
+2027-01,rank_tier,top_100k,cloud-iaas,Tencent Cloud,339,0.3146,0.66,1.38,4.9,,,
+2027-01,rank_tier,top_10k,cloud-iaas,Tencent Cloud,43,0.4111,0.86,1.38,4.9,,,
+2027-01,rank_tier,top_1k,cloud-iaas,Tencent Cloud,5,0.4955,1.03,1.38,4.9,,,
+2027-01,rank_tier,all,cloud-iaas,DreamHost,24013,0.375,1.0,2.64,19.56,,,
+2027-01,rank_tier,top_1m,cloud-iaas,DreamHost,1473,0.1467,0.39,2.64,19.56,,,
+2027-01,rank_tier,top_100k,cloud-iaas,DreamHost,70,0.065,0.17,2.64,19.56,,,
+2027-01,rank_tier,top_10k,cloud-iaas,DreamHost,8,0.0765,0.2,2.64,19.56,,,
+2027-01,rank_tier,all,cloud-iaas,Vultr,20680,0.323,1.0,20.14,53.02,,,
+2027-01,rank_tier,top_1m,cloud-iaas,Vultr,2022,0.2014,0.62,20.14,53.02,,,
+2027-01,rank_tier,top_100k,cloud-iaas,Vultr,144,0.1336,0.41,20.14,53.02,,,
+2027-01,rank_tier,top_10k,cloud-iaas,Vultr,9,0.0861,0.27,20.14,53.02,,,
+2027-01,rank_tier,all,cloud-iaas,Infomaniak,17870,0.2791,1.0,81.89,70.13,,,
+2027-01,rank_tier,top_1m,cloud-iaas,Infomaniak,736,0.0733,0.26,81.89,70.13,,,
+2027-01,rank_tier,top_100k,cloud-iaas,Infomaniak,35,0.0325,0.12,81.89,70.13,,,
+2027-01,rank_tier,top_10k,cloud-iaas,Infomaniak,2,0.0191,0.07,81.89,70.13,,,
+2027-01,rank_tier,all,cloud-iaas,Scaleway,8819,0.1377,1.0,12.87,54.16,,,
+2027-01,rank_tier,top_1m,cloud-iaas,Scaleway,1335,0.1329,0.97,12.87,54.16,,,
+2027-01,rank_tier,top_100k,cloud-iaas,Scaleway,128,0.1188,0.86,12.87,54.16,,,
+2027-01,rank_tier,top_10k,cloud-iaas,Scaleway,5,0.0478,0.35,12.87,54.16,,,
+2027-01,country,AU,cloud-iaas,GoDaddy,1009,2.2542,1.08,1.09,55.7,,,
+2027-01,country,BE,cloud-iaas,GoDaddy,508,1.7025,0.82,74.8,59.06,,,
+2027-01,country,BE,cloud-iaas,IONOS,492,1.6488,1.54,84.35,85.16,,,
+2027-01,country,BE,cloud-iaas,OVHcloud,391,1.3104,0.53,24.81,59.85,,,
+2027-01,country,BR,cloud-iaas,GoDaddy,172,0.8875,0.43,1.16,59.88,,,
+2027-01,country,CA,cloud-iaas,GoDaddy,1954,5.3237,2.56,0.46,54.3,,,
+2027-01,country,CA,cloud-iaas,OVHcloud,289,0.7874,0.32,0.0,50.17,,,
+2027-01,country,CH,cloud-iaas,Infomaniak,16299,25.6503,91.91,88.64,69.87,,,
+2027-01,country,CH,cloud-iaas,OVHcloud,1523,2.3968,0.98,44.25,55.88,,,
+2027-01,country,CH,cloud-iaas,GoDaddy,310,0.4879,0.23,22.58,48.39,,,
+2027-01,country,CH,cloud-iaas,IONOS,172,0.2707,0.25,43.02,84.3,,,
+2027-01,country,CN,cloud-iaas,Alibaba Cloud,56674,41.4863,46.7,1.66,8.53,,,
+2027-01,country,CN,cloud-iaas,Tencent Cloud,30660,22.4436,46.87,1.38,4.9,,,
+2027-01,country,CY,cloud-iaas,Hostinger,64827,66.3973,63.46,92.67,69.79,,,
+2027-01,country,CY,cloud-iaas,GoDaddy,5332,5.4612,2.63,1.13,65.9,,,
+2027-01,country,CY,cloud-iaas,OVHcloud,670,0.6862,0.28,5.37,54.63,,,
+2027-01,country,CY,cloud-iaas,IONOS,412,0.422,0.39,3.64,85.44,,,
+2027-01,country,DE,cloud-iaas,Hetzner,158414,29.8415,11.99,25.3,53.31,,,
+2027-01,country,DE,cloud-iaas,IONOS,62652,11.8022,11.02,67.54,88.24,,,
+2027-01,country,DE,cloud-iaas,GoDaddy,29453,5.5483,2.67,39.2,35.23,,,
+2027-01,country,DE,cloud-iaas,OVHcloud,1203,0.2266,0.09,11.39,44.64,,,
+2027-01,country,DE,cloud-iaas,Hostinger,195,0.0367,0.04,9.23,65.13,,,
+2027-01,country,DE,cloud-iaas,Infomaniak,171,0.0322,0.12,21.05,72.51,,,
+2027-01,country,DK,cloud-iaas,GoDaddy,107,0.3257,0.16,1.87,43.93,,,
+2027-01,country,ES,cloud-iaas,IONOS,583,1.4574,1.36,2.4,87.14,,,
+2027-01,country,ES,cloud-iaas,OVHcloud,359,0.8974,0.37,1.11,46.8,,,
+2027-01,country,ES,cloud-iaas,GoDaddy,277,0.6924,0.33,1.44,50.54,,,
+2027-01,country,FR,cloud-iaas,OVHcloud,148243,72.027,29.39,17.85,46.72,,,
+2027-01,country,FR,cloud-iaas,Scaleway,8819,4.2849,31.11,12.87,54.16,,,
+2027-01,country,FR,cloud-iaas,IONOS,625,0.3037,0.28,5.76,85.28,,,
+2027-01,country,FR,cloud-iaas,Infomaniak,366,0.1778,0.64,14.75,74.59,,,
+2027-01,country,FR,cloud-iaas,GoDaddy,155,0.0753,0.04,2.58,61.29,,,
+2027-01,country,GB,cloud-iaas,GoDaddy,6181,6.7977,3.27,1.73,56.59,,,
+2027-01,country,GB,cloud-iaas,IONOS,956,1.0514,0.98,5.02,81.69,,,
+2027-01,country,GB,cloud-iaas,OVHcloud,205,0.2255,0.09,1.95,37.56,,,
+2027-01,country,HK,cloud-iaas,GoDaddy,2051,0.9131,0.44,0.2,35.54,,,
+2027-01,country,IE,cloud-iaas,Google Cloud,19471,91.3274,36.13,0.03,86.08,,,
+2027-01,country,IL,cloud-iaas,GoDaddy,3334,4.8265,2.32,0.3,61.82,,,
+2027-01,country,IL,cloud-iaas,IONOS,362,0.5241,0.49,1.93,82.87,,,
+2027-01,country,IL,cloud-iaas,OVHcloud,270,0.3909,0.16,1.85,40.37,,,
+2027-01,country,IT,cloud-iaas,OVHcloud,525,0.849,0.35,1.33,45.52,,,
+2027-01,country,IT,cloud-iaas,GoDaddy,297,0.4803,0.23,0.0,48.82,,,
+2027-01,country,JP,cloud-iaas,GoDaddy,120,0.0754,0.04,4.17,35.83,,,
+2027-01,country,NL,cloud-iaas,Akamai,10258,9.227,15.28,63.49,59.64,,,
+2027-01,country,NL,cloud-iaas,GoDaddy,1277,1.1486,0.55,6.03,55.29,,,
+2027-01,country,NL,cloud-iaas,OVHcloud,163,0.1466,0.06,13.5,51.53,,,
+2027-01,country,PL,cloud-iaas,OVHcloud,1543,2.9037,1.18,0.39,35.9,,,
+2027-01,country,RU,cloud-iaas,GoDaddy,184,0.1796,0.09,1.09,55.98,,,
+2027-01,country,SE,cloud-iaas,GoDaddy,392,1.241,0.6,5.36,39.03,,,
+2027-01,country,SG,cloud-iaas,Akamai,25821,68.2878,113.07,22.4,42.87,,,
+2027-01,country,SG,cloud-iaas,GoDaddy,215,0.5686,0.27,1.4,60.0,,,
+2027-01,country,SG,cloud-iaas,Alibaba Cloud,201,0.5316,0.6,0.0,10.95,,,
+2027-01,country,US,cloud-iaas,Cloudflare,1872055,53.2433,1.82,81.0,35.01,,,
+2027-01,country,US,cloud-iaas,AWS,479733,13.6441,1.82,9.05,48.93,,,
+2027-01,country,US,cloud-iaas,Google Cloud,142357,4.0488,1.6,5.46,64.03,,,
+2027-01,country,US,cloud-iaas,Squarespace,103290,2.9377,1.82,0.14,43.01,,,
+2027-01,country,US,cloud-iaas,DigitalOcean,74208,2.1106,1.82,3.99,48.6,,,
+2027-01,country,US,cloud-iaas,GoDaddy,68900,1.9596,0.94,0.59,44.37,,,
+2027-01,country,US,cloud-iaas,Microsoft Azure,62111,1.7665,1.82,4.2,59.57,,,
+2027-01,country,US,cloud-iaas,Oracle Cloud,58111,1.6527,1.82,0.51,34.35,,,
+2027-01,country,US,cloud-iaas,Fastly,55562,1.5802,1.82,24.97,47.45,,,
+2027-01,country,US,cloud-iaas,Automattic,33889,0.9638,1.82,1.65,55.44,,,
+2027-01,country,US,cloud-iaas,DreamHost,22729,0.6464,1.72,2.71,19.6,,,
+2027-01,country,US,cloud-iaas,Vultr,20680,0.5882,1.82,20.14,53.02,,,
+2027-01,country,US,cloud-iaas,Akamai,2589,0.0736,0.12,37.78,70.37,,,
+2027-01,country,US,cloud-iaas,IONOS,1001,0.0285,0.03,3.8,81.02,,,
+2027-01,country,US,cloud-iaas,Hostinger,310,0.0088,0.01,4.19,41.61,,,
+2027-01,country,US,cloud-iaas,OVHcloud,274,0.0078,0.0,5.11,46.35,,,
+2027-01,rank_tier,all,managed-hosting,Hostinger,127485,1.9599,1.0,,,10.39,12.2,98.62
+2027-01,rank_tier,top_1m,managed-hosting,Hostinger,8200,0.9499,0.48,,,10.39,12.2,98.62
+2027-01,rank_tier,top_100k,managed-hosting,Hostinger,35,0.0388,0.02,,,10.39,12.2,98.62
+2027-01,rank_tier,top_10k,managed-hosting,Hostinger,2,0.0225,0.01,,,10.39,12.2,98.62
+2027-01,rank_tier,all,modern-paas,Vercel,95942,1.475,1.0,,,34.06,99.97,7.63
+2027-01,rank_tier,top_1m,modern-paas,Vercel,20151,2.3344,1.58,,,34.06,99.97,7.63
+2027-01,rank_tier,top_100k,modern-paas,Vercel,2351,2.6095,1.77,,,34.06,99.97,7.63
+2027-01,rank_tier,top_10k,modern-paas,Vercel,237,2.6665,1.81,,,34.06,99.97,7.63
+2027-01,rank_tier,top_1k,modern-paas,Vercel,17,2.0,1.36,,,34.06,99.97,7.63
+2027-01,rank_tier,all,managed-hosting,WP Engine,83984,1.2911,1.0,,,12.9,18.12,74.71
+2027-01,rank_tier,top_1m,managed-hosting,WP Engine,19221,2.2267,1.72,,,12.9,18.12,74.71
+2027-01,rank_tier,top_100k,managed-hosting,WP Engine,2038,2.2621,1.75,,,12.9,18.12,74.71
+2027-01,rank_tier,top_10k,managed-hosting,WP Engine,59,0.6638,0.51,,,12.9,18.12,74.71
+2027-01,rank_tier,top_1k,managed-hosting,WP Engine,2,0.2353,0.18,,,12.9,18.12,74.71
+2027-01,rank_tier,all,modern-paas,GitHub Pages,31081,0.4778,1.0,,,2.7,16.82,17.58
+2027-01,rank_tier,top_1m,modern-paas,GitHub Pages,5948,0.6891,1.44,,,2.7,16.82,17.58
+2027-01,rank_tier,top_100k,modern-paas,GitHub Pages,510,0.5661,1.18,,,2.7,16.82,17.58
+2027-01,rank_tier,top_10k,modern-paas,GitHub Pages,33,0.3713,0.78,,,2.7,16.82,17.58
+2027-01,rank_tier,top_1k,modern-paas,GitHub Pages,4,0.4706,0.98,,,2.7,16.82,17.58
+2027-01,rank_tier,all,modern-paas,Netlify,29727,0.457,1.0,,,27.04,97.79,11.39
+2027-01,rank_tier,top_1m,modern-paas,Netlify,5710,0.6615,1.45,,,27.04,97.79,11.39
+2027-01,rank_tier,top_100k,modern-paas,Netlify,705,0.7825,1.71,,,27.04,97.79,11.39
+2027-01,rank_tier,top_10k,modern-paas,Netlify,70,0.7876,1.72,,,27.04,97.79,11.39
+2027-01,rank_tier,top_1k,modern-paas,Netlify,11,1.2941,2.83,,,27.04,97.79,11.39
+2027-01,rank_tier,all,managed-hosting,Kinsta,28680,0.4409,1.0,,,16.34,19.94,95.01
+2027-01,rank_tier,top_1m,managed-hosting,Kinsta,5590,0.6476,1.47,,,16.34,19.94,95.01
+2027-01,rank_tier,top_100k,managed-hosting,Kinsta,234,0.2597,0.59,,,16.34,19.94,95.01
+2027-01,rank_tier,top_10k,managed-hosting,Kinsta,22,0.2475,0.56,,,16.34,19.94,95.01
+2027-01,rank_tier,all,managed-hosting,Bluehost,24920,0.3831,1.0,,,2.75,3.45,9.63
+2027-01,rank_tier,top_1m,managed-hosting,Bluehost,1801,0.2086,0.54,,,2.75,3.45,9.63
+2027-01,rank_tier,top_100k,managed-hosting,Bluehost,12,0.0133,0.03,,,2.75,3.45,9.63
+2027-01,rank_tier,all,modern-paas,Azure App Service,22563,0.3469,1.0,,,42.31,67.1,5.46
+2027-01,rank_tier,top_1m,modern-paas,Azure App Service,6731,0.7798,2.25,,,42.31,67.1,5.46
+2027-01,rank_tier,top_100k,modern-paas,Azure App Service,1284,1.4252,4.11,,,42.31,67.1,5.46
+2027-01,rank_tier,top_10k,modern-paas,Azure App Service,36,0.405,1.17,,,42.31,67.1,5.46
+2027-01,rank_tier,top_1k,modern-paas,Azure App Service,1,0.1176,0.34,,,42.31,67.1,5.46
+2027-01,rank_tier,all,modern-paas,Google Cloud Run,15384,0.2365,1.0,,,23.96,44.23,71.39
+2027-01,rank_tier,top_1m,modern-paas,Google Cloud Run,3402,0.3941,1.67,,,23.96,44.23,71.39
+2027-01,rank_tier,top_100k,modern-paas,Google Cloud Run,394,0.4373,1.85,,,23.96,44.23,71.39
+2027-01,rank_tier,top_10k,modern-paas,Google Cloud Run,61,0.6863,2.9,,,23.96,44.23,71.39
+2027-01,rank_tier,top_1k,modern-paas,Google Cloud Run,4,0.4706,1.99,,,23.96,44.23,71.39
+2027-01,rank_tier,all,managed-hosting,Pantheon,9518,0.1463,1.0,,,25.96,96.07,9.71
+2027-01,rank_tier,top_1m,managed-hosting,Pantheon,2791,0.3233,2.21,,,25.96,96.07,9.71
+2027-01,rank_tier,top_100k,managed-hosting,Pantheon,197,0.2187,1.49,,,25.96,96.07,9.71
+2027-01,rank_tier,top_10k,managed-hosting,Pantheon,42,0.4725,3.23,,,25.96,96.07,9.71
+2027-01,rank_tier,all,modern-paas,Firebase Hosting,6863,0.1055,1.0,,,25.46,45.27,52.13
+2027-01,rank_tier,top_1m,modern-paas,Firebase Hosting,1192,0.1381,1.31,,,25.46,45.27,52.13
+2027-01,rank_tier,top_100k,modern-paas,Firebase Hosting,211,0.2342,2.22,,,25.46,45.27,52.13
+2027-01,rank_tier,top_10k,modern-paas,Firebase Hosting,24,0.27,2.56,,,25.46,45.27,52.13
+2027-01,rank_tier,all,modern-paas,Railway,5377,0.0827,1.0,,,39.22,42.59,49.53
+2027-01,rank_tier,top_1m,modern-paas,Railway,694,0.0804,0.97,,,39.22,42.59,49.53
+2027-01,rank_tier,top_100k,modern-paas,Railway,10,0.0111,0.13,,,39.22,42.59,49.53
+2027-01,rank_tier,top_10k,modern-paas,Railway,2,0.0225,0.27,,,39.22,42.59,49.53
+2027-01,rank_tier,all,modern-paas,Render,3613,0.0555,1.0,,,55.93,69.89,95.85
+2027-01,rank_tier,top_1m,modern-paas,Render,478,0.0554,1.0,,,55.93,69.89,95.85
+2027-01,rank_tier,top_100k,modern-paas,Render,11,0.0122,0.22,,,55.93,69.89,95.85
+2027-01,rank_tier,top_10k,modern-paas,Render,2,0.0225,0.41,,,55.93,69.89,95.85
+2027-01,rank_tier,all,modern-paas,DigitalOcean App Platform,3194,0.0491,1.0,,,21.03,23.95,94.9
+2027-01,rank_tier,top_1m,modern-paas,DigitalOcean App Platform,604,0.07,1.42,,,21.03,23.95,94.9
+2027-01,rank_tier,top_100k,modern-paas,DigitalOcean App Platform,11,0.0122,0.25,,,21.03,23.95,94.9
+2027-01,rank_tier,top_10k,modern-paas,DigitalOcean App Platform,3,0.0338,0.69,,,21.03,23.95,94.9
+2027-01,rank_tier,all,managed-hosting,WordPress VIP,3006,0.0462,1.0,,,35.45,58.87,2.86
+2027-01,rank_tier,top_1m,managed-hosting,WordPress VIP,1341,0.1553,3.36,,,35.45,58.87,2.86
+2027-01,rank_tier,top_100k,managed-hosting,WordPress VIP,327,0.363,7.85,,,35.45,58.87,2.86
+2027-01,rank_tier,top_10k,managed-hosting,WordPress VIP,7,0.0788,1.7,,,35.45,58.87,2.86
+2027-01,rank_tier,all,modern-paas,Fly.io,2339,0.036,1.0,,,38.69,52.12,25.14
+2027-01,rank_tier,top_1m,modern-paas,Fly.io,407,0.0471,1.31,,,38.69,52.12,25.14
+2027-01,rank_tier,top_100k,modern-paas,Fly.io,38,0.0422,1.17,,,38.69,52.12,25.14
+2027-01,rank_tier,top_10k,modern-paas,Fly.io,1,0.0113,0.31,,,38.69,52.12,25.14
